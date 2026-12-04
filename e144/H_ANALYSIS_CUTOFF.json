@@ -1,0 +1,16 @@
+{
+ "cutoff": "2026-11-22T13:57:37Z",
+ "reason": "OWNER-DIRECTED EARLY STOP at the owner's explicit request; the preregistered stopping rule (20/12/20 verified or campaign start + 10 h) was NOT met. All confirmatory tests are reported UNDERPOWERED and no hypothesis is called supported or contradicted. Remaining campaign rows are post-cutoff and are not merged.",
+ "counts_at_cutoff": {
+  "e144_director": 7,
+  "e144_meta": 5,
+  "e144_selfmodel": 7
+ },
+ "campaign_start": "2026-11-22T11:59:21Z",
+ "required": {
+  "e144_director": 20,
+  "e144_meta": 12,
+  "e144_selfmodel": 20
+ },
+ "deviation": "protocol deviation, owner-directed; recorded before export"
+}

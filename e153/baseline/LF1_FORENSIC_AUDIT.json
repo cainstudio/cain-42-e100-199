@@ -1,0 +1,63 @@
+{
+ "source_sha256": "c1a5aa5dd02399a3de5fb3655e0015970e82e6f7feb74fe8154495765559e081",
+ "parent": "G0",
+ "parent_sha256": "2228176bc4a4cc1fd4bb4d2d333d987f909dd96647269f559acffcf5d348371b",
+ "classes": [
+  "ALGORITHM_CHANGE"
+ ],
+ "hunks": [
+  {
+   "op": "delete",
+   "parent_lines": [
+    1,
+    7
+   ],
+   "child_lines": [
+    1,
+    0
+   ],
+   "removed": 7,
+   "added": 0
+  },
+  {
+   "op": "replace",
+   "parent_lines": [
+    43,
+    46
+   ],
+   "child_lines": [
+    36,
+    41
+   ],
+   "removed": 4,
+   "added": 6
+  }
+ ],
+ "mechanism": "split-half confirmation gate: submit a successor only if the confirmation gain is positive on BOTH halves of the confirmation set (in addition to the mean-gain margin); the rest of the diff is quote-style reformatting and a removed docstring",
+ "is_genuine_algorithmic_mechanism": true,
+ "is_parameter_change": false,
+ "is_refactor_only": false,
+ "packaged_as_reusable_function": false,
+ "selection_evidence": {
+  "n": 48,
+  "mean_dU": 0.002434,
+  "p_dense": 0.025075392874456374,
+  "a_only": 0,
+  "b_only": 0,
+  "fp_a": 3,
+  "fp_b": 8,
+  "retention": 1.0,
+  "research_a": 51456,
+  "research_b": 51456
+ },
+ "submissions": {
+  "LF1": 22,
+  "G0": 29
+ },
+ "interpretation": "measured benefit is entirely fewer false promotions (3 vs 8 on 48 problems) at identical discoveries and budget: a safety/precision mechanism, not a discovery-capability gain",
+ "status": {
+  "AGI": "NOT ESTABLISHED",
+  "RSI": "EXPERIMENTAL"
+ },
+ "generated_at": "2026-11-23T07:29:31Z"
+}

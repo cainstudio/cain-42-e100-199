@@ -1,0 +1,14 @@
+{
+ "source": "m-a-p/SuperGPQA hard Science, excluding all 240 E177 questions; pool 3970; seed 178",
+ "splits": {
+  "dev": {
+   "n": 120,
+   "sha256": "4feb06e59fc94612341bb5f3b1d0a4d323b53da1711b7cd5417c82d351f2c9bc"
+  },
+  "sealed": {
+   "n": 200,
+   "sha256": "218d4c805883765abe95f3195abed5fe57bf3a5a8bae17582feb20da4a698859"
+  }
+ },
+ "sizing": "trimmed to 120 dev / 200 sealed before any model call, to fit the remaining API budget"
+}

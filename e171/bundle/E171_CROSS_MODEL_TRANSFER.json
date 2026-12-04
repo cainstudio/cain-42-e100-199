@@ -1,0 +1,183 @@
+{
+  "arms": {
+    "baseline_sonnet_frozen": {
+      "access_date": "2026-11-24",
+      "accuracy": 0.8333,
+      "correct": 10,
+      "harness_sha256": "dd1b29025969801a",
+      "input_tokens": 1571,
+      "memory_version_sha256": "6202c7d829fc5772",
+      "model_id": "claude-sonnet-5-5",
+      "n": 12,
+      "ok_vector": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "output_tokens": 429,
+      "request_ids": [
+        "msg_011ChMjifEpMuUiZP6q6fd3p",
+        "msg_011ChMjimVbL4AYwB94LtSLe"
+      ]
+    },
+    "cross_model_sonnet_adapt_no_memory": {
+      "access_date": "2026-11-24",
+      "accuracy": 0.75,
+      "correct": 9,
+      "harness_sha256": "24d319298c786f10",
+      "input_tokens": 1601,
+      "memory_version_sha256": "6202c7d829fc5772",
+      "model_id": "claude-sonnet-5-5",
+      "n": 12,
+      "ok_vector": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "output_tokens": 383,
+      "request_ids": [
+        "msg_011ChMjjKkKKzB5XUt5yoZKc",
+        "msg_011ChMjjSNvfLZkSokFVy91T"
+      ]
+    },
+    "cross_model_sonnet_raw_haiku_rules": {
+      "access_date": "2026-11-24",
+      "accuracy": 0.5833,
+      "correct": 7,
+      "harness_sha256": "bf2d7511ae50d0c5",
+      "input_tokens": 1627,
+      "memory_version_sha256": "6202c7d829fc5772",
+      "model_id": "claude-sonnet-5-5",
+      "n": 12,
+      "ok_vector": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "output_tokens": 598,
+      "request_ids": [
+        "msg_011ChMjivP8dRm7gh91P8ysw",
+        "msg_011ChMjjAvWQdhHhvF1hfYo8"
+      ]
+    },
+    "cross_model_sonnet_structured_memory": {
+      "access_date": "2026-11-24",
+      "accuracy": 0.9167,
+      "correct": 11,
+      "harness_sha256": "d9a9500f95b362c0",
+      "input_tokens": 1467,
+      "memory_version_sha256": "6202c7d829fc5772",
+      "model_id": "claude-sonnet-5-5",
+      "n": 12,
+      "ok_vector": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "output_tokens": 423,
+      "request_ids": [
+        "msg_011ChMjjanhP2T2kSMLQE7De",
+        "msg_011ChMjjmYbmMR5AJRYnrBUY"
+      ]
+    },
+    "same_model_haiku_continuation": {
+      "access_date": "2026-11-24",
+      "accuracy": 0.9167,
+      "correct": 11,
+      "harness_sha256": "d969f0e06da402c0",
+      "input_tokens": 1737,
+      "memory_version_sha256": "6202c7d829fc5772",
+      "model_id": "claude-haiku-5-5",
+      "n": 12,
+      "ok_vector": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "output_tokens": 332,
+      "request_ids": [
+        "msg_011ChMjiW9cnmsjewJWzUQQe",
+        "msg_011ChMjiboBmRgPsuTgnFzn1"
+      ]
+    }
+  },
+  "budget_cap_usd": 1.5,
+  "contrasts": {
+    "sonnet_structured_mem_vs_baseline": {
+      "diff": 0.0833,
+      "losses": 0,
+      "p_mcnemar_one_sided": 0.5,
+      "wins": 1
+    },
+    "sonnet_structured_mem_vs_haiku_same_model": {
+      "diff": 0.0,
+      "losses": 1,
+      "p_mcnemar_one_sided": 0.75,
+      "wins": 1
+    },
+    "sonnet_structured_mem_vs_no_mem_adapt": {
+      "diff": 0.1667,
+      "losses": 0,
+      "p_mcnemar_one_sided": 0.25,
+      "wins": 2
+    },
+    "sonnet_structured_mem_vs_raw_haiku_rules": {
+      "diff": 0.3333,
+      "losses": 0,
+      "p_mcnemar_one_sided": 0.0625,
+      "wins": 4
+    }
+  },
+  "distinct_models_verified": true,
+  "estimated_usd": 0.032933,
+  "model_a": "claude-haiku-5-5",
+  "model_b": "claude-sonnet-5-5",
+  "schema": "cain42.e171.cross_model_transfer.v1",
+  "status": "EXECUTED_REAL_TWO_MODELS",
+  "total_api_calls": 10
+}

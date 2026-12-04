@@ -1,0 +1,3186 @@
+{
+ "schema": "cain.e126.envs.answers.v1",
+ "seed": 126,
+ "instances": [
+  {
+   "instance_uid": "4fd2dfab37807cb0",
+   "family": 0,
+   "instance": 0,
+   "type": "grid",
+   "paradigm": "direct",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     3,
+     11,
+     10,
+     12
+    ]
+   },
+   "rule2": null,
+   "start": 14,
+   "goal": 7,
+   "n": 16,
+   "actions": 4,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "24135199f81fc37f",
+   "family": 0,
+   "instance": 1,
+   "type": "grid",
+   "paradigm": "direct",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     3,
+     11,
+     10,
+     12
+    ]
+   },
+   "rule2": null,
+   "start": 8,
+   "goal": 5,
+   "n": 16,
+   "actions": 4,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "687f5354f7ac319a",
+   "family": 0,
+   "instance": 2,
+   "type": "grid",
+   "paradigm": "direct",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     3,
+     11,
+     10,
+     12
+    ]
+   },
+   "rule2": null,
+   "start": 4,
+   "goal": 1,
+   "n": 16,
+   "actions": 4,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "99b16449e2ef20e0",
+   "family": 0,
+   "instance": 3,
+   "type": "grid",
+   "paradigm": "direct",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     3,
+     11,
+     10,
+     12
+    ]
+   },
+   "rule2": null,
+   "start": 15,
+   "goal": 8,
+   "n": 16,
+   "actions": 4,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "6e8fb7466f17c604",
+   "family": 0,
+   "instance": 4,
+   "type": "grid",
+   "paradigm": "direct",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     3,
+     11,
+     10,
+     12
+    ]
+   },
+   "rule2": null,
+   "start": 11,
+   "goal": 4,
+   "n": 16,
+   "actions": 4,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "b58b9f6511d08852",
+   "family": 1,
+   "instance": 0,
+   "type": "machine",
+   "paradigm": "delayed",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     4,
+     6,
+     7
+    ]
+   },
+   "rule2": null,
+   "start": 0,
+   "goal": 1,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": true,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "69ddb626dd8e1827",
+   "family": 1,
+   "instance": 1,
+   "type": "machine",
+   "paradigm": "delayed",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     4,
+     6,
+     7
+    ]
+   },
+   "rule2": null,
+   "start": 4,
+   "goal": 5,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": true,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "324f9a0ef5414497",
+   "family": 1,
+   "instance": 2,
+   "type": "machine",
+   "paradigm": "delayed",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     4,
+     6,
+     7
+    ]
+   },
+   "rule2": null,
+   "start": 1,
+   "goal": 0,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": true,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "48b8dc35534b0998",
+   "family": 1,
+   "instance": 3,
+   "type": "machine",
+   "paradigm": "delayed",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     4,
+     6,
+     7
+    ]
+   },
+   "rule2": null,
+   "start": 0,
+   "goal": 1,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": true,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "7fd5372686b138a7",
+   "family": 1,
+   "instance": 4,
+   "type": "machine",
+   "paradigm": "delayed",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     4,
+     6,
+     7
+    ]
+   },
+   "rule2": null,
+   "start": 2,
+   "goal": 3,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": true,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "1811a34cfcd0057f",
+   "family": 2,
+   "instance": 0,
+   "type": "resource",
+   "paradigm": "partial",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     3,
+     7,
+     2
+    ]
+   },
+   "rule2": null,
+   "start": 3,
+   "goal": 7,
+   "n": 8,
+   "actions": 3,
+   "budget": 14,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": true,
+    "changing": false,
+    "misleading": false,
+    "resource": true
+   }
+  },
+  {
+   "instance_uid": "b25baeff9e8bc45c",
+   "family": 2,
+   "instance": 1,
+   "type": "resource",
+   "paradigm": "partial",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     3,
+     7,
+     2
+    ]
+   },
+   "rule2": null,
+   "start": 1,
+   "goal": 5,
+   "n": 8,
+   "actions": 3,
+   "budget": 14,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": true,
+    "changing": false,
+    "misleading": false,
+    "resource": true
+   }
+  },
+  {
+   "instance_uid": "2ba40d717a8a0943",
+   "family": 2,
+   "instance": 2,
+   "type": "resource",
+   "paradigm": "partial",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     3,
+     7,
+     2
+    ]
+   },
+   "rule2": null,
+   "start": 4,
+   "goal": 0,
+   "n": 8,
+   "actions": 3,
+   "budget": 14,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": true,
+    "changing": false,
+    "misleading": false,
+    "resource": true
+   }
+  },
+  {
+   "instance_uid": "813c966297e0cc0a",
+   "family": 2,
+   "instance": 3,
+   "type": "resource",
+   "paradigm": "partial",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     3,
+     7,
+     2
+    ]
+   },
+   "rule2": null,
+   "start": 0,
+   "goal": 5,
+   "n": 8,
+   "actions": 3,
+   "budget": 14,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": true,
+    "changing": false,
+    "misleading": false,
+    "resource": true
+   }
+  },
+  {
+   "instance_uid": "044cd297fa83601c",
+   "family": 2,
+   "instance": 4,
+   "type": "resource",
+   "paradigm": "partial",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     3,
+     7,
+     2
+    ]
+   },
+   "rule2": null,
+   "start": 4,
+   "goal": 0,
+   "n": 8,
+   "actions": 3,
+   "budget": 14,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": true,
+    "changing": false,
+    "misleading": false,
+    "resource": true
+   }
+  },
+  {
+   "instance_uid": "b93536133dcfe1da",
+   "family": 3,
+   "instance": 0,
+   "type": "signal",
+   "paradigm": "changing",
+   "rule": {
+    "kind": "parity",
+    "da": [
+     1,
+     5,
+     4
+    ],
+    "db": [
+     3,
+     4,
+     3
+    ]
+   },
+   "rule2": {
+    "kind": "add",
+    "delta": [
+     7,
+     5,
+     4
+    ]
+   },
+   "start": 7,
+   "goal": 6,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "parity",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": true,
+    "misleading": true,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "1d983bcf6fc4759e",
+   "family": 3,
+   "instance": 1,
+   "type": "signal",
+   "paradigm": "changing",
+   "rule": {
+    "kind": "parity",
+    "da": [
+     1,
+     5,
+     4
+    ],
+    "db": [
+     3,
+     4,
+     3
+    ]
+   },
+   "rule2": {
+    "kind": "add",
+    "delta": [
+     7,
+     5,
+     4
+    ]
+   },
+   "start": 0,
+   "goal": 1,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "parity",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": true,
+    "misleading": true,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "32d629285b624a3d",
+   "family": 3,
+   "instance": 2,
+   "type": "signal",
+   "paradigm": "changing",
+   "rule": {
+    "kind": "parity",
+    "da": [
+     1,
+     5,
+     4
+    ],
+    "db": [
+     3,
+     4,
+     3
+    ]
+   },
+   "rule2": {
+    "kind": "add",
+    "delta": [
+     7,
+     5,
+     4
+    ]
+   },
+   "start": 3,
+   "goal": 2,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "parity",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": true,
+    "misleading": true,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "8b5b6561567c8859",
+   "family": 3,
+   "instance": 3,
+   "type": "signal",
+   "paradigm": "changing",
+   "rule": {
+    "kind": "parity",
+    "da": [
+     1,
+     5,
+     4
+    ],
+    "db": [
+     3,
+     4,
+     3
+    ]
+   },
+   "rule2": {
+    "kind": "add",
+    "delta": [
+     7,
+     5,
+     4
+    ]
+   },
+   "start": 3,
+   "goal": 2,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "parity",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": true,
+    "misleading": true,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "8d4e0560bf7489ca",
+   "family": 3,
+   "instance": 4,
+   "type": "signal",
+   "paradigm": "changing",
+   "rule": {
+    "kind": "parity",
+    "da": [
+     1,
+     5,
+     4
+    ],
+    "db": [
+     3,
+     4,
+     3
+    ]
+   },
+   "rule2": {
+    "kind": "add",
+    "delta": [
+     7,
+     5,
+     4
+    ]
+   },
+   "start": 7,
+   "goal": 6,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "parity",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": true,
+    "misleading": true,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "3a390c93ec66fa41",
+   "family": 4,
+   "instance": 0,
+   "type": "sequence",
+   "paradigm": "direct",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     1,
+     4,
+     5
+    ]
+   },
+   "rule2": null,
+   "start": 4,
+   "goal": 5,
+   "n": 6,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "e9f6a99e097aee4b",
+   "family": 4,
+   "instance": 1,
+   "type": "sequence",
+   "paradigm": "direct",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     1,
+     4,
+     5
+    ]
+   },
+   "rule2": null,
+   "start": 1,
+   "goal": 2,
+   "n": 6,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "79ad4b39c045db8a",
+   "family": 4,
+   "instance": 2,
+   "type": "sequence",
+   "paradigm": "direct",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     1,
+     4,
+     5
+    ]
+   },
+   "rule2": null,
+   "start": 4,
+   "goal": 5,
+   "n": 6,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "442ce8325d4c640d",
+   "family": 4,
+   "instance": 3,
+   "type": "sequence",
+   "paradigm": "direct",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     1,
+     4,
+     5
+    ]
+   },
+   "rule2": null,
+   "start": 3,
+   "goal": 0,
+   "n": 6,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "11d911f0d0c11a6f",
+   "family": 4,
+   "instance": 4,
+   "type": "sequence",
+   "paradigm": "direct",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     1,
+     4,
+     5
+    ]
+   },
+   "rule2": null,
+   "start": 5,
+   "goal": 1,
+   "n": 6,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "e4bc4ec78d9caf33",
+   "family": 5,
+   "instance": 0,
+   "type": "grid",
+   "paradigm": "delayed",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     1,
+     2,
+     15,
+     3
+    ]
+   },
+   "rule2": null,
+   "start": 5,
+   "goal": 8,
+   "n": 16,
+   "actions": 4,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": true,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "92c54d508b36ca82",
+   "family": 5,
+   "instance": 1,
+   "type": "grid",
+   "paradigm": "delayed",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     1,
+     2,
+     15,
+     3
+    ]
+   },
+   "rule2": null,
+   "start": 0,
+   "goal": 13,
+   "n": 16,
+   "actions": 4,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": true,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "3d9ee251038d771f",
+   "family": 5,
+   "instance": 2,
+   "type": "grid",
+   "paradigm": "delayed",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     1,
+     2,
+     15,
+     3
+    ]
+   },
+   "rule2": null,
+   "start": 13,
+   "goal": 12,
+   "n": 16,
+   "actions": 4,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": true,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "4c09d4c0c4c48d38",
+   "family": 5,
+   "instance": 3,
+   "type": "grid",
+   "paradigm": "delayed",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     1,
+     2,
+     15,
+     3
+    ]
+   },
+   "rule2": null,
+   "start": 5,
+   "goal": 11,
+   "n": 16,
+   "actions": 4,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": true,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "a92017752ea47798",
+   "family": 5,
+   "instance": 4,
+   "type": "grid",
+   "paradigm": "delayed",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     1,
+     2,
+     15,
+     3
+    ]
+   },
+   "rule2": null,
+   "start": 10,
+   "goal": 7,
+   "n": 16,
+   "actions": 4,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": true,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "f3c67e5b5369cca5",
+   "family": 6,
+   "instance": 0,
+   "type": "machine",
+   "paradigm": "partial",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     1,
+     4,
+     6
+    ]
+   },
+   "rule2": null,
+   "start": 0,
+   "goal": 2,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": true,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "17bdee1f428cc378",
+   "family": 6,
+   "instance": 1,
+   "type": "machine",
+   "paradigm": "partial",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     1,
+     4,
+     6
+    ]
+   },
+   "rule2": null,
+   "start": 7,
+   "goal": 1,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": true,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "7bf4f90a688717eb",
+   "family": 6,
+   "instance": 2,
+   "type": "machine",
+   "paradigm": "partial",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     1,
+     4,
+     6
+    ]
+   },
+   "rule2": null,
+   "start": 2,
+   "goal": 4,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": true,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "a460cef9175c6ed5",
+   "family": 6,
+   "instance": 3,
+   "type": "machine",
+   "paradigm": "partial",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     1,
+     4,
+     6
+    ]
+   },
+   "rule2": null,
+   "start": 3,
+   "goal": 5,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": true,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "1a92260b640e7cf7",
+   "family": 6,
+   "instance": 4,
+   "type": "machine",
+   "paradigm": "partial",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     1,
+     4,
+     6
+    ]
+   },
+   "rule2": null,
+   "start": 3,
+   "goal": 5,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": true,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "7e57932654fab4c8",
+   "family": 7,
+   "instance": 0,
+   "type": "resource",
+   "paradigm": "changing",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     3,
+     2,
+     7
+    ]
+   },
+   "rule2": {
+    "kind": "add",
+    "delta": [
+     1,
+     3,
+     2
+    ]
+   },
+   "start": 4,
+   "goal": 1,
+   "n": 8,
+   "actions": 3,
+   "budget": 14,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": true,
+    "misleading": false,
+    "resource": true
+   }
+  },
+  {
+   "instance_uid": "99d6474779c12e59",
+   "family": 7,
+   "instance": 1,
+   "type": "resource",
+   "paradigm": "changing",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     3,
+     2,
+     7
+    ]
+   },
+   "rule2": {
+    "kind": "add",
+    "delta": [
+     1,
+     3,
+     2
+    ]
+   },
+   "start": 3,
+   "goal": 6,
+   "n": 8,
+   "actions": 3,
+   "budget": 14,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": true,
+    "misleading": false,
+    "resource": true
+   }
+  },
+  {
+   "instance_uid": "797ffa0821583681",
+   "family": 7,
+   "instance": 2,
+   "type": "resource",
+   "paradigm": "changing",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     3,
+     2,
+     7
+    ]
+   },
+   "rule2": {
+    "kind": "add",
+    "delta": [
+     1,
+     3,
+     2
+    ]
+   },
+   "start": 7,
+   "goal": 2,
+   "n": 8,
+   "actions": 3,
+   "budget": 14,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": true,
+    "misleading": false,
+    "resource": true
+   }
+  },
+  {
+   "instance_uid": "01eba1c4ec33f8d0",
+   "family": 7,
+   "instance": 3,
+   "type": "resource",
+   "paradigm": "changing",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     3,
+     2,
+     7
+    ]
+   },
+   "rule2": {
+    "kind": "add",
+    "delta": [
+     1,
+     3,
+     2
+    ]
+   },
+   "start": 5,
+   "goal": 0,
+   "n": 8,
+   "actions": 3,
+   "budget": 14,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": true,
+    "misleading": false,
+    "resource": true
+   }
+  },
+  {
+   "instance_uid": "f2766196f767245d",
+   "family": 7,
+   "instance": 4,
+   "type": "resource",
+   "paradigm": "changing",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     3,
+     2,
+     7
+    ]
+   },
+   "rule2": {
+    "kind": "add",
+    "delta": [
+     1,
+     3,
+     2
+    ]
+   },
+   "start": 5,
+   "goal": 0,
+   "n": 8,
+   "actions": 3,
+   "budget": 14,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": true,
+    "misleading": false,
+    "resource": true
+   }
+  },
+  {
+   "instance_uid": "59f3a31890b720b5",
+   "family": 8,
+   "instance": 0,
+   "type": "signal",
+   "paradigm": "direct",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     6,
+     7,
+     4
+    ]
+   },
+   "rule2": null,
+   "start": 0,
+   "goal": 1,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": false,
+    "misleading": true,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "0f035db8a6cd1e26",
+   "family": 8,
+   "instance": 1,
+   "type": "signal",
+   "paradigm": "direct",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     6,
+     7,
+     4
+    ]
+   },
+   "rule2": null,
+   "start": 5,
+   "goal": 6,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": false,
+    "misleading": true,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "cfe172a6821c20de",
+   "family": 8,
+   "instance": 2,
+   "type": "signal",
+   "paradigm": "direct",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     6,
+     7,
+     4
+    ]
+   },
+   "rule2": null,
+   "start": 0,
+   "goal": 1,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": false,
+    "misleading": true,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "577bf96b0deae98e",
+   "family": 8,
+   "instance": 3,
+   "type": "signal",
+   "paradigm": "direct",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     6,
+     7,
+     4
+    ]
+   },
+   "rule2": null,
+   "start": 1,
+   "goal": 2,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": false,
+    "misleading": true,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "187f2800626f9961",
+   "family": 8,
+   "instance": 4,
+   "type": "signal",
+   "paradigm": "direct",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     6,
+     7,
+     4
+    ]
+   },
+   "rule2": null,
+   "start": 7,
+   "goal": 0,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": false,
+    "misleading": true,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "89bde48a65e16e1f",
+   "family": 9,
+   "instance": 0,
+   "type": "sequence",
+   "paradigm": "delayed",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     2,
+     1,
+     2
+    ]
+   },
+   "rule2": null,
+   "start": 3,
+   "goal": 0,
+   "n": 6,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": true,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "79139431a1c224d1",
+   "family": 9,
+   "instance": 1,
+   "type": "sequence",
+   "paradigm": "delayed",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     2,
+     1,
+     2
+    ]
+   },
+   "rule2": null,
+   "start": 3,
+   "goal": 0,
+   "n": 6,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": true,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "8fc269ac76269356",
+   "family": 9,
+   "instance": 2,
+   "type": "sequence",
+   "paradigm": "delayed",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     2,
+     1,
+     2
+    ]
+   },
+   "rule2": null,
+   "start": 0,
+   "goal": 3,
+   "n": 6,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": true,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "37e747ab6a2157e4",
+   "family": 9,
+   "instance": 3,
+   "type": "sequence",
+   "paradigm": "delayed",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     2,
+     1,
+     2
+    ]
+   },
+   "rule2": null,
+   "start": 5,
+   "goal": 3,
+   "n": 6,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": true,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "e81f0d99904307fd",
+   "family": 9,
+   "instance": 4,
+   "type": "sequence",
+   "paradigm": "delayed",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     2,
+     1,
+     2
+    ]
+   },
+   "rule2": null,
+   "start": 4,
+   "goal": 3,
+   "n": 6,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": true,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "6c712ee1ec84a8bd",
+   "family": 10,
+   "instance": 0,
+   "type": "grid",
+   "paradigm": "partial",
+   "rule": {
+    "kind": "parity",
+    "da": [
+     1,
+     10,
+     6,
+     9
+    ],
+    "db": [
+     9,
+     10,
+     13,
+     13
+    ]
+   },
+   "rule2": null,
+   "start": 14,
+   "goal": 9,
+   "n": 16,
+   "actions": 4,
+   "budget": 12,
+   "hidden_rule_class": "parity",
+   "challenge": {
+    "delayed": false,
+    "partial": true,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "3a9414d166e069e1",
+   "family": 10,
+   "instance": 1,
+   "type": "grid",
+   "paradigm": "partial",
+   "rule": {
+    "kind": "parity",
+    "da": [
+     1,
+     10,
+     6,
+     9
+    ],
+    "db": [
+     9,
+     10,
+     13,
+     13
+    ]
+   },
+   "rule2": null,
+   "start": 3,
+   "goal": 2,
+   "n": 16,
+   "actions": 4,
+   "budget": 12,
+   "hidden_rule_class": "parity",
+   "challenge": {
+    "delayed": false,
+    "partial": true,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "400232265353dc10",
+   "family": 10,
+   "instance": 2,
+   "type": "grid",
+   "paradigm": "partial",
+   "rule": {
+    "kind": "parity",
+    "da": [
+     1,
+     10,
+     6,
+     9
+    ],
+    "db": [
+     9,
+     10,
+     13,
+     13
+    ]
+   },
+   "rule2": null,
+   "start": 9,
+   "goal": 1,
+   "n": 16,
+   "actions": 4,
+   "budget": 12,
+   "hidden_rule_class": "parity",
+   "challenge": {
+    "delayed": false,
+    "partial": true,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "11228326690e1d25",
+   "family": 10,
+   "instance": 3,
+   "type": "grid",
+   "paradigm": "partial",
+   "rule": {
+    "kind": "parity",
+    "da": [
+     1,
+     10,
+     6,
+     9
+    ],
+    "db": [
+     9,
+     10,
+     13,
+     13
+    ]
+   },
+   "rule2": null,
+   "start": 8,
+   "goal": 9,
+   "n": 16,
+   "actions": 4,
+   "budget": 12,
+   "hidden_rule_class": "parity",
+   "challenge": {
+    "delayed": false,
+    "partial": true,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "babb8a7a4e96fa8a",
+   "family": 10,
+   "instance": 4,
+   "type": "grid",
+   "paradigm": "partial",
+   "rule": {
+    "kind": "parity",
+    "da": [
+     1,
+     10,
+     6,
+     9
+    ],
+    "db": [
+     9,
+     10,
+     13,
+     13
+    ]
+   },
+   "rule2": null,
+   "start": 9,
+   "goal": 4,
+   "n": 16,
+   "actions": 4,
+   "budget": 12,
+   "hidden_rule_class": "parity",
+   "challenge": {
+    "delayed": false,
+    "partial": true,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "c5618ea2620d37ec",
+   "family": 11,
+   "instance": 0,
+   "type": "machine",
+   "paradigm": "changing",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     5,
+     2,
+     1
+    ]
+   },
+   "rule2": {
+    "kind": "add",
+    "delta": [
+     2,
+     4,
+     5
+    ]
+   },
+   "start": 7,
+   "goal": 4,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": true,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "93acce9ab74e2f95",
+   "family": 11,
+   "instance": 1,
+   "type": "machine",
+   "paradigm": "changing",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     5,
+     2,
+     1
+    ]
+   },
+   "rule2": {
+    "kind": "add",
+    "delta": [
+     2,
+     4,
+     5
+    ]
+   },
+   "start": 5,
+   "goal": 6,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": true,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "e19072b56f079f79",
+   "family": 11,
+   "instance": 2,
+   "type": "machine",
+   "paradigm": "changing",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     5,
+     2,
+     1
+    ]
+   },
+   "rule2": {
+    "kind": "add",
+    "delta": [
+     2,
+     4,
+     5
+    ]
+   },
+   "start": 1,
+   "goal": 2,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": true,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "44cf0af9e1feb1a0",
+   "family": 11,
+   "instance": 3,
+   "type": "machine",
+   "paradigm": "changing",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     5,
+     2,
+     1
+    ]
+   },
+   "rule2": {
+    "kind": "add",
+    "delta": [
+     2,
+     4,
+     5
+    ]
+   },
+   "start": 3,
+   "goal": 0,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": true,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "bf8cab209b6c349e",
+   "family": 11,
+   "instance": 4,
+   "type": "machine",
+   "paradigm": "changing",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     5,
+     2,
+     1
+    ]
+   },
+   "rule2": {
+    "kind": "add",
+    "delta": [
+     2,
+     4,
+     5
+    ]
+   },
+   "start": 7,
+   "goal": 4,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": true,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "c44952a3902d0f59",
+   "family": 12,
+   "instance": 0,
+   "type": "resource",
+   "paradigm": "direct",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     6,
+     7,
+     2
+    ]
+   },
+   "rule2": null,
+   "start": 0,
+   "goal": 6,
+   "n": 8,
+   "actions": 3,
+   "budget": 14,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": true
+   }
+  },
+  {
+   "instance_uid": "6ee2b92e28a7360d",
+   "family": 12,
+   "instance": 1,
+   "type": "resource",
+   "paradigm": "direct",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     6,
+     7,
+     2
+    ]
+   },
+   "rule2": null,
+   "start": 1,
+   "goal": 2,
+   "n": 8,
+   "actions": 3,
+   "budget": 14,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": true
+   }
+  },
+  {
+   "instance_uid": "7f0f025a2ffbef3e",
+   "family": 12,
+   "instance": 2,
+   "type": "resource",
+   "paradigm": "direct",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     6,
+     7,
+     2
+    ]
+   },
+   "rule2": null,
+   "start": 5,
+   "goal": 6,
+   "n": 8,
+   "actions": 3,
+   "budget": 14,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": true
+   }
+  },
+  {
+   "instance_uid": "f5f0a9e64ee95b8c",
+   "family": 12,
+   "instance": 3,
+   "type": "resource",
+   "paradigm": "direct",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     6,
+     7,
+     2
+    ]
+   },
+   "rule2": null,
+   "start": 6,
+   "goal": 4,
+   "n": 8,
+   "actions": 3,
+   "budget": 14,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": true
+   }
+  },
+  {
+   "instance_uid": "537a3193c9478c82",
+   "family": 12,
+   "instance": 4,
+   "type": "resource",
+   "paradigm": "direct",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     6,
+     7,
+     2
+    ]
+   },
+   "rule2": null,
+   "start": 5,
+   "goal": 3,
+   "n": 8,
+   "actions": 3,
+   "budget": 14,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": true
+   }
+  },
+  {
+   "instance_uid": "bed3f528a040571b",
+   "family": 13,
+   "instance": 0,
+   "type": "signal",
+   "paradigm": "delayed",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     2,
+     2,
+     7
+    ]
+   },
+   "rule2": null,
+   "start": 1,
+   "goal": 4,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": true,
+    "partial": false,
+    "changing": false,
+    "misleading": true,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "e548a951198d045a",
+   "family": 13,
+   "instance": 1,
+   "type": "signal",
+   "paradigm": "delayed",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     2,
+     2,
+     7
+    ]
+   },
+   "rule2": null,
+   "start": 5,
+   "goal": 0,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": true,
+    "partial": false,
+    "changing": false,
+    "misleading": true,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "34dc3c68350c5bda",
+   "family": 13,
+   "instance": 2,
+   "type": "signal",
+   "paradigm": "delayed",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     2,
+     2,
+     7
+    ]
+   },
+   "rule2": null,
+   "start": 1,
+   "goal": 4,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": true,
+    "partial": false,
+    "changing": false,
+    "misleading": true,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "068a298a83147a23",
+   "family": 13,
+   "instance": 3,
+   "type": "signal",
+   "paradigm": "delayed",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     2,
+     2,
+     7
+    ]
+   },
+   "rule2": null,
+   "start": 7,
+   "goal": 2,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": true,
+    "partial": false,
+    "changing": false,
+    "misleading": true,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "5237288b812d26a2",
+   "family": 13,
+   "instance": 4,
+   "type": "signal",
+   "paradigm": "delayed",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     2,
+     2,
+     7
+    ]
+   },
+   "rule2": null,
+   "start": 0,
+   "goal": 5,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": true,
+    "partial": false,
+    "changing": false,
+    "misleading": true,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "9c76ace38106be74",
+   "family": 14,
+   "instance": 0,
+   "type": "sequence",
+   "paradigm": "partial",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     3,
+     3,
+     4
+    ]
+   },
+   "rule2": null,
+   "start": 2,
+   "goal": 3,
+   "n": 6,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": true,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "2eba6f30c2166a68",
+   "family": 14,
+   "instance": 1,
+   "type": "sequence",
+   "paradigm": "partial",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     3,
+     3,
+     4
+    ]
+   },
+   "rule2": null,
+   "start": 0,
+   "goal": 1,
+   "n": 6,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": true,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "72e5ca7305731dda",
+   "family": 14,
+   "instance": 2,
+   "type": "sequence",
+   "paradigm": "partial",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     3,
+     3,
+     4
+    ]
+   },
+   "rule2": null,
+   "start": 0,
+   "goal": 2,
+   "n": 6,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": true,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "de6cb431751fde5d",
+   "family": 14,
+   "instance": 3,
+   "type": "sequence",
+   "paradigm": "partial",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     3,
+     3,
+     4
+    ]
+   },
+   "rule2": null,
+   "start": 0,
+   "goal": 5,
+   "n": 6,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": true,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "69a2044d888bdae3",
+   "family": 14,
+   "instance": 4,
+   "type": "sequence",
+   "paradigm": "partial",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     3,
+     3,
+     4
+    ]
+   },
+   "rule2": null,
+   "start": 1,
+   "goal": 2,
+   "n": 6,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": true,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "bff08faad9a294a7",
+   "family": 15,
+   "instance": 0,
+   "type": "grid",
+   "paradigm": "changing",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     14,
+     5,
+     15,
+     2
+    ]
+   },
+   "rule2": {
+    "kind": "add",
+    "delta": [
+     4,
+     13,
+     4,
+     1
+    ]
+   },
+   "start": 3,
+   "goal": 4,
+   "n": 16,
+   "actions": 4,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": true,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "616849bf9bb04f91",
+   "family": 15,
+   "instance": 1,
+   "type": "grid",
+   "paradigm": "changing",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     14,
+     5,
+     15,
+     2
+    ]
+   },
+   "rule2": {
+    "kind": "add",
+    "delta": [
+     4,
+     13,
+     4,
+     1
+    ]
+   },
+   "start": 0,
+   "goal": 10,
+   "n": 16,
+   "actions": 4,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": true,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "f7f0667c2828ff1f",
+   "family": 15,
+   "instance": 2,
+   "type": "grid",
+   "paradigm": "changing",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     14,
+     5,
+     15,
+     2
+    ]
+   },
+   "rule2": {
+    "kind": "add",
+    "delta": [
+     4,
+     13,
+     4,
+     1
+    ]
+   },
+   "start": 3,
+   "goal": 4,
+   "n": 16,
+   "actions": 4,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": true,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "ace4119a52798d11",
+   "family": 15,
+   "instance": 3,
+   "type": "grid",
+   "paradigm": "changing",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     14,
+     5,
+     15,
+     2
+    ]
+   },
+   "rule2": {
+    "kind": "add",
+    "delta": [
+     4,
+     13,
+     4,
+     1
+    ]
+   },
+   "start": 12,
+   "goal": 4,
+   "n": 16,
+   "actions": 4,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": true,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "4ba8b0e5c3521715",
+   "family": 15,
+   "instance": 4,
+   "type": "grid",
+   "paradigm": "changing",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     14,
+     5,
+     15,
+     2
+    ]
+   },
+   "rule2": {
+    "kind": "add",
+    "delta": [
+     4,
+     13,
+     4,
+     1
+    ]
+   },
+   "start": 0,
+   "goal": 8,
+   "n": 16,
+   "actions": 4,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": true,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "133b3917c9f66f76",
+   "family": 16,
+   "instance": 0,
+   "type": "machine",
+   "paradigm": "direct",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     7,
+     3,
+     3
+    ]
+   },
+   "rule2": null,
+   "start": 7,
+   "goal": 4,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "8c424b2ad7b10d63",
+   "family": 16,
+   "instance": 1,
+   "type": "machine",
+   "paradigm": "direct",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     7,
+     3,
+     3
+    ]
+   },
+   "rule2": null,
+   "start": 2,
+   "goal": 1,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "280063bfd9d1d929",
+   "family": 16,
+   "instance": 2,
+   "type": "machine",
+   "paradigm": "direct",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     7,
+     3,
+     3
+    ]
+   },
+   "rule2": null,
+   "start": 7,
+   "goal": 6,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "a2594ca57283e918",
+   "family": 16,
+   "instance": 3,
+   "type": "machine",
+   "paradigm": "direct",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     7,
+     3,
+     3
+    ]
+   },
+   "rule2": null,
+   "start": 2,
+   "goal": 6,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "453a223ad9dd391d",
+   "family": 16,
+   "instance": 4,
+   "type": "machine",
+   "paradigm": "direct",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     7,
+     3,
+     3
+    ]
+   },
+   "rule2": null,
+   "start": 6,
+   "goal": 3,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "9c738f4011ce6fb2",
+   "family": 17,
+   "instance": 0,
+   "type": "resource",
+   "paradigm": "delayed",
+   "rule": {
+    "kind": "parity",
+    "da": [
+     4,
+     5,
+     3
+    ],
+    "db": [
+     2,
+     1,
+     4
+    ]
+   },
+   "rule2": null,
+   "start": 7,
+   "goal": 2,
+   "n": 8,
+   "actions": 3,
+   "budget": 14,
+   "hidden_rule_class": "parity",
+   "challenge": {
+    "delayed": true,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": true
+   }
+  },
+  {
+   "instance_uid": "30ba0fe013fc73e1",
+   "family": 17,
+   "instance": 1,
+   "type": "resource",
+   "paradigm": "delayed",
+   "rule": {
+    "kind": "parity",
+    "da": [
+     4,
+     5,
+     3
+    ],
+    "db": [
+     2,
+     1,
+     4
+    ]
+   },
+   "rule2": null,
+   "start": 2,
+   "goal": 4,
+   "n": 8,
+   "actions": 3,
+   "budget": 14,
+   "hidden_rule_class": "parity",
+   "challenge": {
+    "delayed": true,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": true
+   }
+  },
+  {
+   "instance_uid": "c617e73a95c47b8c",
+   "family": 17,
+   "instance": 2,
+   "type": "resource",
+   "paradigm": "delayed",
+   "rule": {
+    "kind": "parity",
+    "da": [
+     4,
+     5,
+     3
+    ],
+    "db": [
+     2,
+     1,
+     4
+    ]
+   },
+   "rule2": null,
+   "start": 7,
+   "goal": 2,
+   "n": 8,
+   "actions": 3,
+   "budget": 14,
+   "hidden_rule_class": "parity",
+   "challenge": {
+    "delayed": true,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": true
+   }
+  },
+  {
+   "instance_uid": "c20a149db8cb9c26",
+   "family": 17,
+   "instance": 3,
+   "type": "resource",
+   "paradigm": "delayed",
+   "rule": {
+    "kind": "parity",
+    "da": [
+     4,
+     5,
+     3
+    ],
+    "db": [
+     2,
+     1,
+     4
+    ]
+   },
+   "rule2": null,
+   "start": 3,
+   "goal": 6,
+   "n": 8,
+   "actions": 3,
+   "budget": 14,
+   "hidden_rule_class": "parity",
+   "challenge": {
+    "delayed": true,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": true
+   }
+  },
+  {
+   "instance_uid": "f0815bca034ad5b2",
+   "family": 17,
+   "instance": 4,
+   "type": "resource",
+   "paradigm": "delayed",
+   "rule": {
+    "kind": "parity",
+    "da": [
+     4,
+     5,
+     3
+    ],
+    "db": [
+     2,
+     1,
+     4
+    ]
+   },
+   "rule2": null,
+   "start": 7,
+   "goal": 2,
+   "n": 8,
+   "actions": 3,
+   "budget": 14,
+   "hidden_rule_class": "parity",
+   "challenge": {
+    "delayed": true,
+    "partial": false,
+    "changing": false,
+    "misleading": false,
+    "resource": true
+   }
+  },
+  {
+   "instance_uid": "94bc9c8a9c3e8da1",
+   "family": 18,
+   "instance": 0,
+   "type": "signal",
+   "paradigm": "partial",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     2,
+     4,
+     7
+    ]
+   },
+   "rule2": null,
+   "start": 0,
+   "goal": 1,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": true,
+    "changing": false,
+    "misleading": true,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "704516b47913031f",
+   "family": 18,
+   "instance": 1,
+   "type": "signal",
+   "paradigm": "partial",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     2,
+     4,
+     7
+    ]
+   },
+   "rule2": null,
+   "start": 5,
+   "goal": 6,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": true,
+    "changing": false,
+    "misleading": true,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "9f5081f71f863744",
+   "family": 18,
+   "instance": 2,
+   "type": "signal",
+   "paradigm": "partial",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     2,
+     4,
+     7
+    ]
+   },
+   "rule2": null,
+   "start": 1,
+   "goal": 2,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": true,
+    "changing": false,
+    "misleading": true,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "b9ee1312d4836c55",
+   "family": 18,
+   "instance": 3,
+   "type": "signal",
+   "paradigm": "partial",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     2,
+     4,
+     7
+    ]
+   },
+   "rule2": null,
+   "start": 0,
+   "goal": 1,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": true,
+    "changing": false,
+    "misleading": true,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "e593ccfd6947a1c4",
+   "family": 18,
+   "instance": 4,
+   "type": "signal",
+   "paradigm": "partial",
+   "rule": {
+    "kind": "add",
+    "delta": [
+     2,
+     4,
+     7
+    ]
+   },
+   "rule2": null,
+   "start": 1,
+   "goal": 2,
+   "n": 8,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "add",
+   "challenge": {
+    "delayed": false,
+    "partial": true,
+    "changing": false,
+    "misleading": true,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "85e7f5e24c9ebf25",
+   "family": 19,
+   "instance": 0,
+   "type": "sequence",
+   "paradigm": "changing",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     5,
+     3,
+     4
+    ]
+   },
+   "rule2": {
+    "kind": "add",
+    "delta": [
+     2,
+     5,
+     3
+    ]
+   },
+   "start": 3,
+   "goal": 5,
+   "n": 6,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": true,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "33c294ae824f65d3",
+   "family": 19,
+   "instance": 1,
+   "type": "sequence",
+   "paradigm": "changing",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     5,
+     3,
+     4
+    ]
+   },
+   "rule2": {
+    "kind": "add",
+    "delta": [
+     2,
+     5,
+     3
+    ]
+   },
+   "start": 2,
+   "goal": 5,
+   "n": 6,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": true,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "5af404d42d6adfd6",
+   "family": 19,
+   "instance": 2,
+   "type": "sequence",
+   "paradigm": "changing",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     5,
+     3,
+     4
+    ]
+   },
+   "rule2": {
+    "kind": "add",
+    "delta": [
+     2,
+     5,
+     3
+    ]
+   },
+   "start": 1,
+   "goal": 4,
+   "n": 6,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": true,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "45e029821871a3f0",
+   "family": 19,
+   "instance": 3,
+   "type": "sequence",
+   "paradigm": "changing",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     5,
+     3,
+     4
+    ]
+   },
+   "rule2": {
+    "kind": "add",
+    "delta": [
+     2,
+     5,
+     3
+    ]
+   },
+   "start": 0,
+   "goal": 5,
+   "n": 6,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": true,
+    "misleading": false,
+    "resource": false
+   }
+  },
+  {
+   "instance_uid": "31fa53267fc894fd",
+   "family": 19,
+   "instance": 4,
+   "type": "sequence",
+   "paradigm": "changing",
+   "rule": {
+    "kind": "xor",
+    "mask": [
+     5,
+     3,
+     4
+    ]
+   },
+   "rule2": {
+    "kind": "add",
+    "delta": [
+     2,
+     5,
+     3
+    ]
+   },
+   "start": 5,
+   "goal": 3,
+   "n": 6,
+   "actions": 3,
+   "budget": 12,
+   "hidden_rule_class": "xor",
+   "challenge": {
+    "delayed": false,
+    "partial": false,
+    "changing": true,
+    "misleading": false,
+    "resource": false
+   }
+  }
+ ]
+}

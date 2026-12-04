@@ -1,0 +1,69 @@
+{
+ "label": "main",
+ "seed": 180,
+ "steps": [
+  {
+   "step": 1,
+   "solved_parent": 12,
+   "solved_child": 36,
+   "n": 48,
+   "wins": 24,
+   "losses": 0,
+   "p_one_sided": 5.960464477539063e-08,
+   "supported": true
+  },
+  {
+   "step": 2,
+   "solved_parent": 36,
+   "solved_child": 36,
+   "n": 48,
+   "wins": 0,
+   "losses": 0,
+   "p_one_sided": 1.0,
+   "supported": false
+  },
+  {
+   "step": 3,
+   "solved_parent": 36,
+   "solved_child": 36,
+   "n": 48,
+   "wins": 0,
+   "losses": 0,
+   "p_one_sided": 1.0,
+   "supported": false
+  },
+  {
+   "step": 4,
+   "solved_parent": 36,
+   "solved_child": 36,
+   "n": 48,
+   "wins": 0,
+   "losses": 0,
+   "p_one_sided": 1.0,
+   "supported": false
+  },
+  {
+   "step": 5,
+   "solved_parent": 36,
+   "solved_child": 36,
+   "n": 48,
+   "wins": 0,
+   "losses": 0,
+   "p_one_sided": 1.0,
+   "supported": false
+  },
+  {
+   "step": 6,
+   "solved_parent": 36,
+   "solved_child": 36,
+   "n": 48,
+   "wins": 0,
+   "losses": 0,
+   "p_one_sided": 1.0,
+   "supported": false
+  }
+ ],
+ "consecutive_supported_steps": 1,
+ "elapsed_s": 1577.3,
+ "scoring": "correct == total (E135 official)"
+}

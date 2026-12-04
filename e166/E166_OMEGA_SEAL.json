@@ -1,0 +1,12 @@
+{
+ "status": "SEALED",
+ "seal_label": "OMEGA-000000111",
+ "seal_number": 111,
+ "verdict": "ALLOWED",
+ "sealed_at": "2026-11-24T03:54:14Z",
+ "decision_id": "fd_dc3c819349014ebaa467fae1",
+ "bound_to": "manifest-sha256:04436e30d6e63e455b3a2d8b604a41705e2b26aa546d79e52dfe633ade8302ab",
+ "verifier_at_sealing": "verify_e166_offline.py: exit 0 \u00b7 31/31 checks passed",
+ "index": "https://clawx.click/evidence/omega-publication-seals/",
+ "honesty": "Seal bound to the SHA-256 of E166_EXPERIMENT_MANIFEST.json (a file hash-pinned in the signed E166 manifest), not to the Merkle root: the sealer's manifest search picks that file first. The finish chain's success check misread the sealer's output and re-sealed the bundle several times; every attempt was ALLOWED and the index keeps the last number; earlier numbers issued for E166 are superseded duplicates. A seal certifies re-verification at sealing time, not the scientific claims."
+}

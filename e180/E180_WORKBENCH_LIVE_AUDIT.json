@@ -1,0 +1,47 @@
+{
+  "checked_at": "2026-11-24T16:26:13Z",
+  "sites": {
+    "cainstudio": {
+      "status": 200,
+      "tools": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "all6": true,
+      "js_errors": []
+    },
+    "mcpgate": {
+      "status": 200,
+      "tools": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "all6": true,
+      "js_errors": []
+    },
+    "clawx": {
+      "status": 200,
+      "tools": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "all6": true,
+      "webcrypto_match": "8/8 MATCH (2s)",
+      "js_errors": []
+    }
+  },
+  "all_ok": true,
+  "hf_ok": true
+}

@@ -1,0 +1,28 @@
+{
+  "files_vaulted": 18,
+  "four_host_audit": "SECURITY AUDIT: 23/23 checks passed",
+  "generated_at": "2026-11-24T15:22:24Z",
+  "lockdown_status": "LOCKED_AND_VERIFIED",
+  "offsite_hosts": {
+    "lax": {
+      "ip": "10.88.0.2",
+      "ok": true,
+      "remote_sha256": "8412bd062aaf28d7e42bc2444dfff6002e1669e31a0ed708b6bf3080b3f56af9"
+    },
+    "mia": {
+      "ip": "10.88.0.3",
+      "ok": true,
+      "remote_sha256": "8412bd062aaf28d7e42bc2444dfff6002e1669e31a0ed708b6bf3080b3f56af9"
+    },
+    "sjc": {
+      "ip": "10.88.0.4",
+      "ok": true,
+      "remote_sha256": "8412bd062aaf28d7e42bc2444dfff6002e1669e31a0ed708b6bf3080b3f56af9"
+    }
+  },
+  "offsite_hosts_verified": 3,
+  "schema": "cain42.e180.ip_vault_lockdown.v1",
+  "vault_file": "/root/cain-ip-vault/cain42-e180-compounding-20261124T152209Z.tar.gz.enc",
+  "vault_sha256": "8412bd062aaf28d7e42bc2444dfff6002e1669e31a0ed708b6bf3080b3f56af9",
+  "zero_leaks": true
+}

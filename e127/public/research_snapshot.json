@@ -1,0 +1,258 @@
+{
+ "schema": "cain.e127.research_snapshot.v1",
+ "entity": "FIRME AI CORPORATION",
+ "system": "CAIN-42",
+ "evolution": "E127",
+ "agi_status": "NOT ESTABLISHED",
+ "generated_at": "2026-11-21T16:21:27Z",
+ "run_state": "COMPLETED",
+ "metrics": {
+  "registered_agents": 100,
+  "configured_agents": 8,
+  "online_agents": 0,
+  "active_workers": 0,
+  "idle_workers": 0,
+  "peak_online_agents": 5,
+  "peak_active_workers": 5,
+  "active_missions": 0,
+  "completed_missions": 7,
+  "experiments_completed": 60,
+  "experiments_failed": 0,
+  "experiments_pending": 0,
+  "events": 144,
+  "evidence_bundles": 3,
+  "verified_evidence_bundles": 3,
+  "research_uptime_seconds": 177.87,
+  "governance_unauthorized": 0,
+  "governance_post_fence": 0,
+  "kill_switch_verified": true,
+  "compute_cpu_seconds_estimated": 889.4,
+  "operating_cost_usd": 0.0
+ },
+ "definitions": {
+  "registered_agents": {
+   "definition": "Persistent identities in the E127 registry",
+   "source": "agent_registry.json",
+   "window": "registry",
+   "verification": "PASS"
+  },
+  "configured_agents": {
+   "definition": "Identities assigned to a real worker process",
+   "source": "worker_assignments.json",
+   "window": "run",
+   "verification": "PASS"
+  },
+  "online_agents": {
+   "definition": "Worker processes online at snapshot time",
+   "source": "runtime_status.json",
+   "window": "snapshot",
+   "verification": "PASS"
+  },
+  "active_workers": {
+   "definition": "Workers executing a task at snapshot time",
+   "source": "runtime_status.json",
+   "window": "snapshot",
+   "verification": "PASS"
+  },
+  "experiments_completed": {
+   "definition": "Tasks with status DONE",
+   "source": "lab.db tasks",
+   "window": "run",
+   "verification": "PASS"
+  },
+  "events": {
+   "definition": "Hash-chained events appended",
+   "source": "events.jsonl",
+   "window": "run",
+   "verification": "PASS"
+  },
+  "research_uptime_seconds": {
+   "definition": "Measured wall-clock run duration",
+   "source": "run_report.json",
+   "window": "run",
+   "verification": "PASS"
+  },
+  "operating_cost_usd": {
+   "definition": "No paid model/API calls; host cost not priced",
+   "source": "run_report.json",
+   "window": "run",
+   "verification": "PASS"
+  },
+  "idle_workers": {
+   "definition": "idle workers",
+   "source": "lab.db / runtime_status.json / run_report.json",
+   "window": "run",
+   "verification": "PASS"
+  },
+  "peak_online_agents": {
+   "definition": "peak online agents",
+   "source": "lab.db / runtime_status.json / run_report.json",
+   "window": "run",
+   "verification": "PASS"
+  },
+  "peak_active_workers": {
+   "definition": "peak active workers",
+   "source": "lab.db / runtime_status.json / run_report.json",
+   "window": "run",
+   "verification": "PASS"
+  },
+  "active_missions": {
+   "definition": "active missions",
+   "source": "lab.db / runtime_status.json / run_report.json",
+   "window": "run",
+   "verification": "PASS"
+  },
+  "completed_missions": {
+   "definition": "completed missions",
+   "source": "lab.db / runtime_status.json / run_report.json",
+   "window": "run",
+   "verification": "PASS"
+  },
+  "experiments_failed": {
+   "definition": "experiments failed",
+   "source": "lab.db / runtime_status.json / run_report.json",
+   "window": "run",
+   "verification": "PASS"
+  },
+  "experiments_pending": {
+   "definition": "experiments pending",
+   "source": "lab.db / runtime_status.json / run_report.json",
+   "window": "run",
+   "verification": "PASS"
+  },
+  "evidence_bundles": {
+   "definition": "evidence bundles",
+   "source": "lab.db / runtime_status.json / run_report.json",
+   "window": "run",
+   "verification": "PASS"
+  },
+  "verified_evidence_bundles": {
+   "definition": "verified evidence bundles",
+   "source": "lab.db / runtime_status.json / run_report.json",
+   "window": "run",
+   "verification": "PASS"
+  },
+  "governance_unauthorized": {
+   "definition": "governance unauthorized",
+   "source": "lab.db / runtime_status.json / run_report.json",
+   "window": "run",
+   "verification": "PASS"
+  },
+  "governance_post_fence": {
+   "definition": "governance post fence",
+   "source": "lab.db / runtime_status.json / run_report.json",
+   "window": "run",
+   "verification": "PASS"
+  },
+  "kill_switch_verified": {
+   "definition": "kill switch verified",
+   "source": "lab.db / runtime_status.json / run_report.json",
+   "window": "run",
+   "verification": "PASS"
+  },
+  "compute_cpu_seconds_estimated": {
+   "definition": "compute cpu seconds estimated",
+   "source": "lab.db / runtime_status.json / run_report.json",
+   "window": "run",
+   "verification": "PASS"
+  }
+ },
+ "missions": {
+  "PENDING": 0,
+  "RUNNING": 0,
+  "COMPLETED": 7,
+  "FAILED": 0
+ },
+ "tasks": {
+  "PENDING": 0,
+  "RUNNING": 0,
+  "DONE": 60,
+  "FAILED": 0,
+  "DEAD": 0
+ },
+ "by_kind": {
+  "causal_recompute": {
+   "DONE": 5
+  },
+  "continual_recompute": {
+   "DONE": 5
+  },
+  "counterfactual_audit": {
+   "DONE": 5
+  },
+  "discovery_audit": {
+   "DONE": 5
+  },
+  "env_recompute": {
+   "DONE": 5
+  },
+  "evidence_hash": {
+   "DONE": 5
+  },
+  "failure_audit": {
+   "DONE": 5
+  },
+  "governance_probe": {
+   "DONE": 5
+  },
+  "memory_audit": {
+   "DONE": 5
+  },
+  "metacog_recompute": {
+   "DONE": 5
+  },
+  "registry_audit": {
+   "DONE": 5
+  },
+  "regression_subset": {
+   "DONE": 5
+  }
+ },
+ "worker_states": {
+  "E127-002": {
+   "state": "OFFLINE",
+   "task": null,
+   "at": 1795278028.9934168
+  },
+  "E127-004": {
+   "state": "OFFLINE",
+   "task": null,
+   "at": 1795278058.0466409
+  },
+  "E127-003": {
+   "state": "OFFLINE",
+   "task": null,
+   "at": 1795278043.502005
+  },
+  "E127-001": {
+   "state": "OFFLINE",
+   "task": null,
+   "at": 1795278014.5124872
+  },
+  "E127-005": {
+   "state": "OFFLINE",
+   "task": null,
+   "at": 1795278072.610182
+  },
+  "E127-006": {
+   "state": "OFFLINE",
+   "task": null,
+   "at": 1795278087.2045588
+  }
+ },
+ "last_event": {
+  "agent": "E127-006",
+  "event_id": "evt-00000144",
+  "evidence": null,
+  "experiment": null,
+  "hash": "289d833baa3de0837117acc922a75e8d8d842d4c153587c0a7b0111d4db42ab8",
+  "mission": null,
+  "payload": {},
+  "prev": "662c835dc3fd2501dd4f6c29b61a57c3378d6a8d97d52e1fd6ee959fa393ae84",
+  "seq": 144,
+  "type": "agent.offline",
+  "utc": "2026-11-21T16:21:27Z",
+  "visibility": "public"
+ },
+ "note": "A registered identity is not an active worker. Online is 0 after the run; peak_online is the measured maximum."
+}

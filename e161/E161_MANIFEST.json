@@ -1,0 +1,25 @@
+{
+  "file_count": 13,
+  "files": {
+    "E161_FINAL_REPORT.md": "3f285f542326b252ecb2535f07efbb08189c52f68e7668d5418e768f75693ae0",
+    "E161_GATE_MATRIX.json": "2fa408cc2fe7a06a73a9d9cc95021e66533b6f80b966b88b8a711c28728cd46c",
+    "arc_v3_report.json": "d285619f76f11526a297a9786f189b63eae71983b99d1dc88a53c6f7c7059998",
+    "cladder_full_10560_report.json": "c75f80e928cc6971c8f9e94c7cb2f75cdfc6d138ca912aec3eb2e47a1fbd6d6a",
+    "experiment_summary.json": "97b9d5f6095ff8cc1dd1714e39eabd901798fc47b1f647ba95eaecb85fa6347a",
+    "hypothesis_preregistration.json": "0197cdb148be692acbfd9d83fb355cf5f5ccef60be03f07ef467fff4d9bbd1d9",
+    "independent_replication.json": "37353031902f6b9ec8f4d8fc56a5064134e503b2a5b43010dc8b7420b2e54bba",
+    "ip_vault_lockdown_report.json": "e7886456f64f2f663b2f612ed78deb6e1b7d48edb3d180e339198fbd8fbc0aa1",
+    "negative_results.json": "98d6c8d9fb349a3d4b351e7668021b3d3db61af7cb3749f1d7a89c075f14fcf6",
+    "public_publication_audit.json": "6c90cb6290c2b08f1c4fd75713c9b2f54c330498d26cea1a84cd565095f4b342",
+    "salt_commitments.json": "8d718b2551834022ca97aacfc8886070a7494743ec16d625a89d543800c887fe",
+    "unseen_code_transfer_report.json": "328dfc16eddf783730a26abdad9c49cdb20f8795897be24e1e32e5af3ebdc103",
+    "verify_e161_offline.py": "9b0411008bb12d0b2f30740483cc1135c68804be00bb0ccf59f4b35cf4d087d4"
+  },
+  "generated_at": "2026-11-23T21:51:26Z",
+  "merkle_root": "ae6a4bb3fd8c0969e7b5671637ab01af285411ddf706ac35ea736be6c2284293",
+  "preregistration_sha256": "09297f21d4d304cfc31134d32228cde411af4ff6431efd6d0e7289c15488489e",
+  "pubkey_fingerprint": "148e4be144c08d67",
+  "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAa028o30NcWCYsllFNNa1oy9R7dt6KCmp73UftwhXp5g=\n-----END PUBLIC KEY-----\n",
+  "schema": "cain42.e161.manifest.v1",
+  "signature_b64": "fgwA0cGV0am7lniGutt8ZwvQSsjiSvO+q8WjxLCIBFuPa9Vg20dUk552oL1+bdnDRV3cJEcttdXB5zlltqKWCQ=="
+}

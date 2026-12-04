@@ -1,0 +1,8 @@
+{
+  "dedup_first_accepted": true,
+  "dedup_duplicate_rejected": true,
+  "stale_lease_reclaimed": true,
+  "retry_then_dead_letter": true,
+  "pause_resume_verified": true,
+  "all_passed": true
+}

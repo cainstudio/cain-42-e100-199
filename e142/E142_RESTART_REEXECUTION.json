@@ -1,0 +1,25 @@
+{
+ "checked": 3,
+ "matched": 3,
+ "note": "same team, same host; re-execution after a process restart, not independent reproduction",
+ "records": [
+  {
+   "err": null,
+   "fresh_process": true,
+   "id": "E141-ow_rsi-a2afa01fc203",
+   "match": true
+  },
+  {
+   "err": null,
+   "fresh_process": true,
+   "id": "E141-ow_rsi-d7fbaa30f6ff",
+   "match": true
+  },
+  {
+   "err": null,
+   "fresh_process": true,
+   "id": "E141-ow_rsi-209917e2335a",
+   "match": true
+  }
+ ]
+}

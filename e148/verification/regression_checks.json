@@ -1,0 +1,13 @@
+{
+  "brier_candidate": 0.101845,
+  "brier_ok": true,
+  "brier_parent": 0.23891,
+  "early_ok": true,
+  "early_stop_errors_candidate": 12,
+  "early_stop_errors_parent": 189,
+  "ece_candidate": 0.058851,
+  "ece_parent": 0.228359,
+  "pass": true,
+  "unit_test_tail": "============================== 2 passed in 4.29s ===============================",
+  "unit_tests_pass": true
+}

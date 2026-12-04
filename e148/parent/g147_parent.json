@@ -1,0 +1,18 @@
+{
+  "eb_prior": 4.0,
+  "eps": 0.05,
+  "eta": 1.0,
+  "min_steps": 1.0,
+  "n_cand": 32,
+  "noise_mode": "fixed",
+  "query_mode": "uniform",
+  "repeat_k": 4.0,
+  "score_mode": "eig",
+  "stop": 0.95,
+  "stopper": "threshold",
+  "voi_scale": 1.0,
+  "w_ig": 1.0,
+  "w_novel": 0.0,
+  "w_split": 0.0,
+  "w_top2": 0.0
+}

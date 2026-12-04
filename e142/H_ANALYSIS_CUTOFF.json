@@ -1,0 +1,18 @@
+{
+ "counts_at_cutoff": {
+  "H2": [
+   44,
+   30
+  ],
+  "H3": [
+   43,
+   30
+  ],
+  "H4": [
+   114,
+   30
+  ]
+ },
+ "cutoff": "2026-11-22T03:29:02Z",
+ "reason": "all regimes reached the preregistered count"
+}

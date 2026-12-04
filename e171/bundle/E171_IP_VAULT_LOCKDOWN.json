@@ -1,0 +1,48 @@
+{
+  "encrypted_ip_vault": {
+    "cipher": "AES-256-GCM",
+    "ciphertext_sha256": "609e7feb22bc030a64da4e2bab623d271c16c1e91ac3e04b65fce381ce05906d",
+    "encrypted_bytes": 2236103,
+    "files_vaulted": 1906,
+    "roundtrip_decrypt_verified": true,
+    "vault_file": "/root/cain-ip-vault/cain42_e171_ip_vault.tar.gz.aes256gcm"
+  },
+  "entity": "FIRME AI CORPORATION",
+  "four_host_security_audit": "SECURITY AUDIT: 23/23 checks passed",
+  "generated_at": "2026-11-24T12:28:05Z",
+  "https_leak_probes": {
+    "https://cainstudio.online/.env": 404,
+    "https://clawx.click/.env": 404,
+    "https://clawx.click/evidence/e171-scientific-judgment-organism-2026-11-24/_signing_key.pem": 404,
+    "https://clawx.click/evidence/e171-scientific-judgment-organism-2026-11-24/e171_frozen_genomes.json": 404,
+    "https://mcpgate.online/.env": 404
+  },
+  "lockdown_status": "LOCKED_AND_VERIFIED",
+  "offsite_encrypted_replication": {
+    "hosts": {
+      "lax": {
+        "ip": "10.88.0.2",
+        "key_copied": false,
+        "replicated": true,
+        "sha256_match": true
+      },
+      "mia": {
+        "ip": "10.88.0.3",
+        "key_copied": false,
+        "replicated": true,
+        "sha256_match": true
+      },
+      "sjc": {
+        "ip": "10.88.0.4",
+        "key_copied": false,
+        "replicated": true,
+        "sha256_match": true
+      }
+    },
+    "hosts_total": 3,
+    "hosts_verified": 3,
+    "master_key_replicated": false
+  },
+  "schema": "cain42.e171.ip_vault_lockdown_report.v1",
+  "zero_leaks_in_e171_bundles": true
+}

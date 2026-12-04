@@ -1,0 +1,193 @@
+{
+ "seconds": 196.2,
+ "seed": 777001,
+ "note": "PILOT on a public seed; development/validation scores only; no sealed scoring; not a result",
+ "arms": {
+  "integrate": {
+   "episodes": 228,
+   "promotions": 0,
+   "dev": [
+    0.747512,
+    0.747512,
+    0.747512,
+    0.747512
+   ],
+   "val": [
+    0.832843,
+    0.832843,
+    0.832843,
+    0.832843
+   ],
+   "validation": [
+    {
+     "mean": -0.010902,
+     "se": 0.024498,
+     "t": -0.445,
+     "wins": 6,
+     "losses": 2
+    },
+    {
+     "mean": -0.010902,
+     "se": 0.024498,
+     "t": -0.445,
+     "wins": 6,
+     "losses": 2
+    },
+    {
+     "mean": -0.010902,
+     "se": 0.024498,
+     "t": -0.445,
+     "wins": 6,
+     "losses": 2
+    }
+   ]
+  },
+  "select": {
+   "episodes": 228,
+   "promotions": 0,
+   "dev": [
+    0.747512,
+    0.747512,
+    0.747512,
+    0.747512
+   ],
+   "val": [
+    0.832843,
+    0.832843,
+    0.832843,
+    0.832843
+   ],
+   "validation": [
+    {
+     "mean": -0.024118,
+     "se": 0.044161,
+     "t": -0.5461,
+     "wins": 6,
+     "losses": 3
+    },
+    null,
+    {
+     "mean": -0.012381,
+     "se": 0.043846,
+     "t": -0.2824,
+     "wins": 7,
+     "losses": 2
+    }
+   ]
+  },
+  "random": {
+   "episodes": 228,
+   "promotions": 0,
+   "dev": [
+    0.747512,
+    0.747512,
+    0.747512,
+    0.747512
+   ],
+   "val": [
+    0.832843,
+    0.832843,
+    0.832843,
+    0.832843
+   ],
+   "validation": [
+    {
+     "mean": 0.0,
+     "se": 0.0,
+     "t": 0.0,
+     "wins": 0,
+     "losses": 0
+    },
+    {
+     "mean": 0.0,
+     "se": 0.0,
+     "t": 0.0,
+     "wins": 0,
+     "losses": 0
+    },
+    null
+   ]
+  },
+  "integrate_nomem": {
+   "episodes": 216,
+   "promotions": 1,
+   "dev": [
+    0.747512,
+    0.747512,
+    0.764011,
+    0.764011
+   ],
+   "val": [
+    0.832843,
+    0.832843,
+    0.847548,
+    0.847548
+   ],
+   "validation": [
+    {
+     "mean": -0.013899,
+     "se": 0.038382,
+     "t": -0.3621,
+     "wins": 4,
+     "losses": 6
+    },
+    {
+     "mean": 0.014705,
+     "se": 0.012378,
+     "t": 1.188,
+     "wins": 4,
+     "losses": 0
+    },
+    {
+     "mean": -0.032405,
+     "se": 0.045524,
+     "t": -0.7118,
+     "wins": 6,
+     "losses": 4
+    }
+   ]
+  }
+ },
+ "heldout": {
+  "A": {
+   "inherited": {
+    "episodes": 88,
+    "val": [
+     0.612603,
+     0.68613,
+     0.764492
+    ],
+    "promotions": 2
+   },
+   "fresh": {
+    "episodes": 80,
+    "val": [
+     0.612603,
+     0.612603,
+     0.71885
+    ],
+    "promotions": 1
+   }
+  },
+  "B": {
+   "inherited": {
+    "episodes": 80,
+    "val": [
+     0.676771,
+     0.728645,
+     0.728645
+    ],
+    "promotions": 1
+   },
+   "fresh": {
+    "episodes": 64,
+    "val": [
+     0.676771,
+     0.676771,
+     0.676771
+    ],
+    "promotions": 0
+   }
+  }
+ }
+}

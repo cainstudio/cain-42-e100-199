@@ -1,0 +1,73 @@
+{
+ "architectures": {
+  "adversarial_review": 0.9175,
+  "centralized": 0.915,
+  "dynamic": 0.9125,
+  "evidence_weighted": 0.9642,
+  "hierarchical": 0.9408,
+  "majority": 0.96,
+  "single": 0.915
+ },
+ "best_single": 0.915,
+ "best_team": 0.9642,
+ "byzantine_contained": true,
+ "byzantine_with_positive_weight": 0,
+ "g14_passed": true,
+ "g15_passed": true,
+ "limits": [
+  "synthetic binary task",
+  "workers are fixed detectors, not LLMs",
+  "one vote per worker per sample",
+  "Byzantine workers emit random labels"
+ ],
+ "n_byzantine": 3,
+ "n_workers": 12,
+ "repeats": 3,
+ "rounds_seed1": [
+  {
+   "accuracy": 0.925,
+   "architecture": "single",
+   "false_consensus": 0,
+   "votes": 4800
+  },
+  {
+   "accuracy": 0.96,
+   "architecture": "majority",
+   "false_consensus": 0,
+   "votes": 4800
+  },
+  {
+   "accuracy": 0.925,
+   "architecture": "centralized",
+   "false_consensus": 0,
+   "votes": 4800
+  },
+  {
+   "accuracy": 0.95,
+   "architecture": "hierarchical",
+   "false_consensus": 0,
+   "votes": 4800
+  },
+  {
+   "accuracy": 0.925,
+   "architecture": "adversarial_review",
+   "false_consensus": 0,
+   "votes": 4800
+  },
+  {
+   "accuracy": 0.965,
+   "architecture": "evidence_weighted",
+   "false_consensus": 0,
+   "votes": 4800
+  },
+  {
+   "accuracy": 0.9225,
+   "architecture": "dynamic",
+   "false_consensus": 0,
+   "votes": 4800
+  }
+ ],
+ "samples": 400,
+ "schema": "cain.e124.collective.v2",
+ "team_gain": 0.0492
+}

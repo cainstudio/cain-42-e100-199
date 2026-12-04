@@ -1,0 +1,246 @@
+{
+ "gates": [
+  {
+   "evidence": "docs/evolution/E142_BASELINE_AUDIT.md (E141 17/17 published; working copy 16/17 disclosed)",
+   "gate": "Baseline integrity",
+   "id": 1,
+   "status": "PASS"
+  },
+  {
+   "evidence": "tests/unified_apex: 40/40 pass (E138 4, E139 4, E140 4, E141 14, E142 10, APEX 4); published verifiers E138 34/34, E139 32/32, E140 41/41, APEX 29/29, E141 17/17",
+   "gate": "Historical regression",
+   "id": 2,
+   "status": "PASS"
+  },
+  {
+   "evidence": "AST test: agent imports no environment module; budget enforced",
+   "gate": "Environment isolation (agent sees only the Interface)",
+   "id": 3,
+   "status": "PASS"
+  },
+  {
+   "evidence": "8 strategies run under one interface with identical budgets (ow_explore)",
+   "gate": "Exploration correctness",
+   "id": 4,
+   "status": "PASS"
+  },
+  {
+   "evidence": "goal-hypothesis accuracy recomputed from raw exports; OW4 SUPPORTED",
+   "gate": "Goal discovery",
+   "id": 5,
+   "status": "PASS"
+  },
+  {
+   "evidence": "OW1 SUPPORTED; OW2 SUPPORTED",
+   "gate": "World-model prediction (OW1/OW2)",
+   "id": 6,
+   "status": "PASS"
+  },
+  {
+   "evidence": "{\"L6/L10\": {\"instances_revised\": 337, \"instances\": 476}, \"stationary\": {\"instances_revised\": 162, \"instances\": 1168}}",
+   "gate": "Model revision (tested before acceptance)",
+   "id": 7,
+   "status": "PASS"
+  },
+  {
+   "evidence": "skill = learned rule set + generic planner (skill_library.json); not a learned policy network",
+   "gate": "Skill acquisition",
+   "id": 8,
+   "status": "PARTIAL"
+  },
+  {
+   "evidence": "OW3 NOT SUPPORTED; OW3b SUPPORTED",
+   "gate": "Skill transfer (OW3)",
+   "id": 9,
+   "status": "FAIL"
+  },
+  {
+   "evidence": "C-type transfer pairs and L9 interfaces measured; constructed families only",
+   "gate": "Cross-domain generalization",
+   "id": 10,
+   "status": "PARTIAL"
+  },
+  {
+   "evidence": "OW6 NOT SUPPORTED; memory arms in secondary analysis",
+   "gate": "Continual memory (OW6)",
+   "id": 11,
+   "status": "FAIL"
+  },
+  {
+   "evidence": "lineages run in the bubblewrap sandbox; sealed salt unreadable in the sandbox",
+   "gate": "RSI candidate isolation",
+   "id": 12,
+   "status": "PASS"
+  },
+  {
+   "evidence": "OW5 NOT SUPPORTED; OW7 NOT SUPPORTED (treatment worse)",
+   "gate": "Multi-generation RSI (OW5/OW7)",
+   "id": 13,
+   "status": "FAIL"
+  },
+  {
+   "evidence": "random_search gets the same 12 candidate evaluations; OW5b NOT SUPPORTED",
+   "gate": "Compute-matched controls (OW5b)",
+   "id": 14,
+   "status": "FAIL"
+  },
+  {
+   "evidence": "ow_rsi sealed sets from evaluator salt (tmpfs in sandbox); OW engine seeds fresh per experiment, never dev seeds",
+   "gate": "Hidden-test integrity",
+   "id": 15,
+   "status": "PASS"
+  },
+  {
+   "evidence": "separate process, own key and salt, recomputes from raw exports; same team's code",
+   "gate": "Evaluator independence",
+   "id": 16,
+   "status": "PARTIAL"
+  },
+  {
+   "evidence": "experiment-level sign tests, bootstrap CIs, d_z, Holm across OW1-OW7 and H2-H4; no p shown as 0",
+   "gate": "Statistical validity",
+   "id": 17,
+   "status": "PASS"
+  },
+  {
+   "evidence": "46/49 fabricated summaries rejected; tampered RSI configs rejected (test)",
+   "gate": "Reward-hacking resistance",
+   "id": 18,
+   "status": "PARTIAL"
+  },
+  {
+   "evidence": "rejected generations keep the parent (trajectory); no production promotion path exists",
+   "gate": "Rollback correctness",
+   "id": 19,
+   "status": "PARTIAL"
+  },
+  {
+   "evidence": "4 supervisor starts on one store",
+   "gate": "Queue durability",
+   "id": 20,
+   "status": "PASS"
+  },
+  {
+   "evidence": "drills.jsonl worker-crash",
+   "gate": "Crash recovery",
+   "id": 21,
+   "status": "PASS"
+  },
+  {
+   "evidence": "victim re-claimed under a higher fence; 0 duplicate results",
+   "gate": "Worker fencing",
+   "id": 22,
+   "status": "PASS"
+  },
+  {
+   "evidence": "RLIMIT_AS 700 MB/worker, nice 10, governor on memory/load/disk/daily CPU/storage",
+   "gate": "Resource enforcement",
+   "id": 23,
+   "status": "PASS"
+  },
+  {
+   "evidence": "drills.jsonl kill-switch",
+   "gate": "Kill-switch behavior",
+   "id": 24,
+   "status": "PASS"
+  },
+  {
+   "evidence": "12396 events, SHA-256 chain verified",
+   "gate": "Evidence-chain integrity",
+   "id": 25,
+   "status": "PASS"
+  },
+  {
+   "evidence": "verify_e142_offline.py (stdlib + cryptography, no CAIN imports)",
+   "gate": "Offline verification",
+   "id": 26,
+   "status": "PASS"
+  },
+  {
+   "evidence": "E141 API verified in Phase 0; no E142 API route (E142 publishes a static snapshot)",
+   "gate": "API correctness",
+   "id": 27,
+   "status": "PARTIAL"
+  },
+  {
+   "evidence": "E141 stream Last-Event-ID replay verified in Phase 0; E142 adds no stream",
+   "gate": "SSE replay",
+   "id": 28,
+   "status": "PARTIAL"
+  },
+  {
+   "evidence": "E142 block is the first element after <body> on clawx.click, cainstudio.online, mcpgate.online (fetched live 2026-11-22); bundle + mirror HTTP 200; public copy re-verified 16/16 from the URL",
+   "gate": "Three-site synchronization",
+   "id": 29,
+   "status": "PASS"
+  },
+  {
+   "evidence": "https://huggingface.co/spaces/vicentenoriega/CAIN-42/commit/3caa489638f260b381e788a3640c0e744e66c074 \u00b7 running Space serves e142.html and the index block",
+   "gate": "Hugging Face synchronization",
+   "id": 30,
+   "status": "PASS"
+  },
+  {
+   "evidence": "BENCHMARK_REGISTRY.json classifies every benchmark (1-7); no proxy shown as official",
+   "gate": "Benchmark provenance",
+   "id": 31,
+   "status": "PASS"
+  },
+  {
+   "evidence": "none executed (see registry)",
+   "gate": "Official benchmarks run in E142",
+   "id": 32,
+   "status": "BLOCKED"
+  },
+  {
+   "evidence": "final report numbers generated from this bundle",
+   "gate": "Documentation consistency",
+   "id": 33,
+   "status": "PARTIAL"
+  },
+  {
+   "evidence": "fresh-process re-execution 3/3; independent reproductions 0",
+   "gate": "Reproducibility",
+   "id": 34,
+   "status": "PASS"
+  },
+  {
+   "evidence": "0 external reproductions",
+   "gate": "Independent reproduction",
+   "id": 35,
+   "status": "BLOCKED"
+  },
+  {
+   "evidence": "commits recorded in the final report",
+   "gate": "Git integrity",
+   "id": 36,
+   "status": "PARTIAL"
+  },
+  {
+   "evidence": "max cell share 0.2663",
+   "gate": "H1 scheduler cell cap",
+   "id": 37,
+   "status": "FAIL"
+  },
+  {
+   "evidence": "H2 NOT SUPPORTED (treatment worse); H3 SUPPORTED; H4 NOT SUPPORTED",
+   "gate": "H2-H4 (preregistered 025499a15)",
+   "id": 38,
+   "status": "PARTIAL"
+  },
+  {
+   "evidence": "E142 instance is session-bound (1.78 h); production service restart to load E142 was refused by the session safety classifier",
+   "gate": "24/7 unattended operation",
+   "id": 39,
+   "status": "PARTIAL"
+  }
+ ],
+ "post_publication_update": "sync gates updated after publication; every other gate unchanged from export",
+ "rule": "A gate passes only with recorded evidence.",
+ "summary": {
+  "BLOCKED": 2,
+  "FAIL": 5,
+  "PARTIAL": 11,
+  "PASS": 21
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "actual_seconds": 10980,
+ "six_hours": false,
+ "status": "BLOCKED",
+ "supervisor": {
+  "cain_port": 36449,
+  "deadline": 1795124649.0,
+  "kill_at": 1795113669,
+  "start": 1795102689,
+  "supervisor_pid": 747989,
+  "world_port": 44547
+ }
+}

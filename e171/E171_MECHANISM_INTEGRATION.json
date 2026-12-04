@@ -1,0 +1,62 @@
+{
+  "complementary_orthogonal_pairs": [
+    {
+      "a": "M_A_ard_multiscale",
+      "b": "M_B_crn_finalist_race",
+      "disjoint_keys": true
+    },
+    {
+      "a": "M_A_ard_multiscale",
+      "b": "M_C_trust_region",
+      "disjoint_keys": true
+    },
+    {
+      "a": "M_A_ard_multiscale",
+      "b": "M_D_high_noise_ts",
+      "disjoint_keys": true
+    },
+    {
+      "a": "M_B_crn_finalist_race",
+      "b": "M_C_trust_region",
+      "disjoint_keys": true
+    },
+    {
+      "a": "M_B_crn_finalist_race",
+      "b": "M_D_high_noise_ts",
+      "disjoint_keys": true
+    }
+  ],
+  "key_conflicts_detected": [
+    {
+      "a": "M_C_trust_region",
+      "b": "M_D_high_noise_ts",
+      "overlapping_keys": [
+        "acq",
+        "kappa"
+      ]
+    }
+  ],
+  "p2_dev_guided_integrated": {
+    "components": [
+      "M_A_ard_multiscale",
+      "M_B_crn_finalist_race"
+    ],
+    "source_sha256": "fd9eca17aca288036d8943e05cd65d7cf289c2198f45be67ea1758ed84252f08",
+    "uses_downstream_outcomes": true
+  },
+  "p2_eval_free_integrated": {
+    "components": [
+      "M_A_ard_multiscale",
+      "M_B_crn_finalist_race"
+    ],
+    "source_sha256": "fd9eca17aca288036d8943e05cd65d7cf289c2198f45be67ea1758ed84252f08",
+    "uses_downstream_outcomes": false
+  },
+  "parent_sha256": "4b94f1b41094d647d6866278ccc0d479ff16603761f47ed8137e064435d34251",
+  "pruned_harmful_or_conflicting": [
+    "M_D_high_noise_ts (removes space-filling design & conflicts on acq/kappa)"
+  ],
+  "schema": "cain42.e171.mechanism_integration.v1",
+  "source_disclosure": "WITHHELD_BLACK_BOX_IP_VAULT; SHA-256 commitments only",
+  "structural_checks_passed": true
+}

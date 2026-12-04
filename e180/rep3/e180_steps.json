@@ -1,0 +1,68 @@
+{
+ "label": "rep3",
+ "seed": 183,
+ "steps": [
+  {
+   "step": 1,
+   "solved_parent": 9,
+   "solved_child": 35,
+   "n": 48,
+   "wins": 26,
+   "losses": 0,
+   "p_one_sided": 1.4901161193847656e-08,
+   "supported": true
+  },
+  {
+   "step": 2,
+   "solved_parent": 35,
+   "solved_child": 35,
+   "n": 48,
+   "wins": 0,
+   "losses": 0,
+   "p_one_sided": 1.0,
+   "supported": false
+  },
+  {
+   "step": 3,
+   "solved_parent": 35,
+   "solved_child": 35,
+   "n": 48,
+   "wins": 0,
+   "losses": 0,
+   "p_one_sided": 1.0,
+   "supported": false
+  },
+  {
+   "step": 4,
+   "solved_parent": 35,
+   "solved_child": 35,
+   "n": 48,
+   "wins": 0,
+   "losses": 0,
+   "p_one_sided": 1.0,
+   "supported": false
+  },
+  {
+   "step": 5,
+   "solved_parent": 35,
+   "solved_child": 35,
+   "n": 48,
+   "wins": 0,
+   "losses": 0,
+   "p_one_sided": 1.0,
+   "supported": false
+  },
+  {
+   "step": 6,
+   "solved_parent": 35,
+   "solved_child": 35,
+   "n": 48,
+   "wins": 0,
+   "losses": 0,
+   "p_one_sided": 1.0,
+   "supported": false
+  }
+ ],
+ "consecutive_supported_steps": 1,
+ "elapsed_s": 2330.4
+}

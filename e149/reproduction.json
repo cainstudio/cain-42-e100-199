@@ -1,0 +1,15 @@
+{
+ "schema": "cain42.e149.reproduction.v1",
+ "host": "vultr",
+ "python": "3.14.4",
+ "numpy": "2.5.3",
+ "salt_sha256": "9de5d05a6cd83909c87fe462192b7b640fb23cf276a7b02567da224b548b7061",
+ "blocks_sha256": "21ad8d9f4765500e6cb5271744fbe5c16aff4da82812608e50a2356634786f38",
+ "identical_to_replica": false,
+ "wall_s": 81.6,
+ "code": "git archive 536ce69f16e46d326514b3fa9497206e619f6b64",
+ "at": "2026-11-22T19:27:03Z",
+ "identical_unsigned_content": true,
+ "host_role": "build host (cainstudio host), not the replica 45.76.169.191; both machines report hostname 'vultr'",
+ "note": "Preregistered G19 criterion is a byte-identical blocks.jsonl. Each run signs its blocks with a fresh Ed25519 key, so the files cannot be byte-identical by design (criterion mis-specified in the preregistration). Post-hoc check, labelled as such: block content with signatures removed."
+}

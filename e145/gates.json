@@ -1,0 +1,129 @@
+{
+ "gates": {
+  "G1 historical evidence preserved and verified": {
+   "status": "PASS",
+   "evidence": "Phase 0 baseline re-run after E144 final (7,197 historical units, 0 store overlap); E144 offline verifier: 12/12 checks passed; 0 failed; no historical artifact rewritten"
+  },
+  "G2 canonical E145 experiment schema": {
+   "status": "PASS",
+   "evidence": "registry rows carry id, family, hypothesis, prereg hash, baseline/control/treatment, seed, partition, compute, evaluator verdict, signature; schema in experiment_registry.jsonl.gz"
+  },
+  "G3 every new experiment preregistered": {
+   "status": "PASS",
+   "evidence": "verifier: preregistration hash of every unit and preregistration event before every start; plan committed 727210271 before the first unit"
+  },
+  "G4 experiment deduplication tested": {
+   "status": "PASS",
+   "evidence": "0 duplicate (family, seed, params) keys; crash drill: killed worker's unit re-queued and completed exactly once; 3 retried units counted once"
+  },
+  "G5 independent evaluator recomputes raw outcomes": {
+   "status": "PASS",
+   "evidence": "separate host evaluator rescored every arm from raw predictions; 23/23 fabricated-summary audits rejected; same team wrote evaluator and families"
+  },
+  "G6 compute-matched controls": {
+   "status": "PASS",
+   "evidence": "every arm gets the same queries/steps/evaluations/gradient steps (per family); RSI: n_cand fixed, plus a parent-with-2x-compute arm"
+  },
+  "G7 >= 20 research families": {
+   "status": "PASS",
+   "evidence": "24 families (23 AGI-lab families + the RSI lineage)"
+  },
+  "G8 >= 2,000 new valid units targeted; actual reported": {
+   "status": "PASS",
+   "evidence": "target 2,188; completed valid 2188; invalid rejected 0; failed 0"
+  },
+  "G9 negative findings preserved": {
+   "status": "PASS",
+   "evidence": "4 negative and 3 inconclusive/underpowered families published; negative_results/"
+  },
+  "G10 RSI candidate lineage": {
+   "status": "PASS",
+   "evidence": "12 branches, 96 candidates tested, 11 promoted; rsi_candidates/lineages.json"
+  },
+  "G11 candidates tested on hidden held-out tasks": {
+   "status": "PASS",
+   "evidence": "every candidate scored by the evaluator on salted hidden tasks the worker and improver never see"
+  },
+  "G12 cross-domain generalisation tested": {
+   "status": "PASS",
+   "evidence": "held-out cells for all 23 families (12 generalise, 2 reverse); RSI unfamiliar domain (threshold laws)"
+  },
+  "G13 independent replication campaign": {
+   "status": "PARTIAL",
+   "evidence": "184 fresh-seed replications (direction match 0.9185); same-code reproduction 120/120; external replications: 0"
+  },
+  "G14 memory-poisoning and leakage defences tested": {
+   "status": "PARTIAL",
+   "evidence": "memory poisoning family: SUPPORTED; leakage: salt and key hidden by an empty tmpfs in the sandbox (structural, not attacked in E145)"
+  },
+  "G15 kill switch and default-deny governance": {
+   "status": "PASS",
+   "evidence": "kill switch PASS: workers gone in 1.24 s, 0 completions after the kill event, resumed True; worker crash PASS: 1 unit(s) re-queued and completed once; kill switch under load PASS: 2 units running, 0 completions after kill, 0 submits refused"
+  },
+  "G16 offline verifier passes from a clean environment": {
+   "status": "PASS",
+   "evidence": "17/17 checks passed"
+  },
+  "G17 public APIs return canonical registry data": {
+   "status": "PASS",
+   "evidence": "live seq (48, '4db0b224e82748a9fbc1c58ba69bebfe7167e6ea5ab15fec32016526f3e1291a'), local seq 48"
+  },
+  "G18 CAIN Studio displays E145": {
+   "status": "PASS",
+   "evidence": "CAIN-E145-LIVE block first after <body>, renders /e145-snapshot.json"
+  },
+  "G19 ClawX displays E145": {
+   "status": "PASS",
+   "evidence": "same block, evidence-registry layout"
+  },
+  "G20 MCPGate displays E145 governance": {
+   "status": "PASS",
+   "evidence": "same block, governance layout; enforcement boundary stated as the E141 store + sandbox, not the production MCPGate proxy"
+  },
+  "G21 Hugging Face reflects the research state": {
+   "status": "PASS",
+   "evidence": "Space index block + e145.html explorer render the live snapshot; labelled a viewer, not a research process"
+  },
+  "G22 three sites agree": {
+   "status": "PASS",
+   "evidence": "{\"https://cainstudio.online\": [48, \"4db0b224e82748a9fbc1c58ba69bebfe7167e6ea5ab15fec32016526f3e1291a\"], \"https://clawx.click\": [48, \"4db0b224e82748a9fbc1c58ba69bebfe7167e6ea5ab15fec32016526f3e1291a\"], \"https://mcpgate.online\": [48, \"4db0b224e82748a9fbc1c58ba69bebfe7167e6ea5ab15fec32016526f3e1291a\"]}"
+  },
+  "G23 no fabricated live metrics": {
+   "status": "PASS",
+   "evidence": "renderer has no counters or animation; every number is from the signed snapshot (self-assessed)"
+  },
+  "G24 benchmark categories explicit": {
+   "status": "PASS",
+   "evidence": "docs/evolution/E145_BENCHMARK_STATUS.md: constructed vs public vs official vs private vs external; 0 official results"
+  },
+  "G25 public claims traceable to raw artifacts": {
+   "status": "PASS",
+   "evidence": "snapshot fields map to analysis.json, which the verifier recomputes from signed rows"
+  },
+  "G26 long-running operation measured": {
+   "status": "PARTIAL",
+   "evidence": "one campaign, wall clock 4087.7 s, 0 supervisor restarts; no 24/7 claim"
+  },
+  "G27 independent external review": {
+   "status": "BLOCKED",
+   "evidence": "no external reviewer engaged; requires the owner to engage one"
+  },
+  "G28 cost and efficiency reported": {
+   "status": "PASS",
+   "evidence": "worker CPU 1215.1 s, run 1397.5 s, utilisation 0.0875, paid API $0, 0 model calls, no GPU"
+  },
+  "G29 historical failures and contradictions accessible": {
+   "status": "PASS",
+   "evidence": "E141-E144 bundles and stores untouched; E144 O4 retraction and E143 stall remain published"
+  },
+  "G30 final report independently reproducible": {
+   "status": "PASS",
+   "evidence": "offline verifier + same-code reproduction commands below; no external party has run them"
+  }
+ },
+ "tally": {
+  "PASS": 26,
+  "PARTIAL": 3,
+  "BLOCKED": 1
+ }
+}

@@ -1,0 +1,242 @@
+[
+ {
+  "seed": 142000,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": null,
+  "match": false,
+  "max_error": 0.0731,
+  "steps": 2
+ },
+ {
+  "seed": 142001,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": null,
+  "match": false,
+  "max_error": 0.2734,
+  "steps": 26
+ },
+ {
+  "seed": 142010,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": 0,
+  "match": true,
+  "max_error": 0.1011,
+  "steps": 2
+ },
+ {
+  "seed": 142019,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": null,
+  "match": false,
+  "max_error": 0.0914,
+  "steps": 2
+ },
+ {
+  "seed": 142022,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": 0,
+  "match": true,
+  "max_error": 0.2609,
+  "steps": 27
+ },
+ {
+  "seed": 142026,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": 0,
+  "match": true,
+  "max_error": 0.2752,
+  "steps": 27
+ },
+ {
+  "seed": 142030,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": 1,
+  "match": false,
+  "max_error": 0.2578,
+  "steps": 25
+ },
+ {
+  "seed": 142038,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": 1,
+  "match": false,
+  "max_error": 0.2681,
+  "steps": 28
+ },
+ {
+  "seed": 142042,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": null,
+  "match": false,
+  "max_error": 0.0794,
+  "steps": 2
+ },
+ {
+  "seed": 142056,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": 0,
+  "match": true,
+  "max_error": 0.2922,
+  "steps": 25
+ },
+ {
+  "seed": 142057,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": 0,
+  "match": true,
+  "max_error": 0.1258,
+  "steps": 1
+ },
+ {
+  "seed": 142060,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": null,
+  "match": false,
+  "max_error": 0.0131,
+  "steps": 1
+ },
+ {
+  "seed": 142063,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": 0,
+  "match": true,
+  "max_error": 0.0887,
+  "steps": 14
+ },
+ {
+  "seed": 142067,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": 1,
+  "match": false,
+  "max_error": 0.1203,
+  "steps": 5
+ },
+ {
+  "seed": 142069,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": 0,
+  "match": true,
+  "max_error": 0.2765,
+  "steps": 27
+ },
+ {
+  "seed": 142070,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": 0,
+  "match": true,
+  "max_error": 0.266,
+  "steps": 27
+ },
+ {
+  "seed": 142075,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": 0,
+  "match": true,
+  "max_error": 0.054,
+  "steps": 2
+ },
+ {
+  "seed": 142087,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": null,
+  "match": false,
+  "max_error": 0.1133,
+  "steps": 2
+ },
+ {
+  "seed": 142092,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": 0,
+  "match": true,
+  "max_error": 0.2734,
+  "steps": 19
+ },
+ {
+  "seed": 142095,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": 1,
+  "match": false,
+  "max_error": 0.2848,
+  "steps": 25
+ },
+ {
+  "seed": 142097,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": 0,
+  "match": true,
+  "max_error": 0.0426,
+  "steps": 1
+ },
+ {
+  "seed": 142098,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": 0,
+  "match": true,
+  "max_error": 0.2652,
+  "steps": 27
+ },
+ {
+  "seed": 142106,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": 1,
+  "match": false,
+  "max_error": 0.2961,
+  "steps": 27
+ },
+ {
+  "seed": 142115,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": 0,
+  "match": true,
+  "max_error": 0.2626,
+  "steps": 24
+ },
+ {
+  "seed": 142123,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": null,
+  "match": false,
+  "max_error": 0.036,
+  "steps": 1
+ },
+ {
+  "seed": 142124,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": 1,
+  "match": false,
+  "max_error": 0.2823,
+  "steps": 26
+ },
+ {
+  "seed": 142130,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": 0,
+  "match": true,
+  "max_error": 0.0606,
+  "steps": 2
+ },
+ {
+  "seed": 142132,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": null,
+  "match": false,
+  "max_error": 0.0787,
+  "steps": 2
+ },
+ {
+  "seed": 142133,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": null,
+  "match": false,
+  "max_error": 0.0943,
+  "steps": 2
+ },
+ {
+  "seed": 142135,
+  "first_predicted_failure": 0,
+  "first_true_suboptimal": 0,
+  "match": true,
+  "max_error": 0.1223,
+  "steps": 4
+ }
+]

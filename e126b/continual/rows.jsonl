@@ -1,0 +1,864 @@
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 0, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 0, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 0, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 0, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 0, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 0, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 3, 3, 2, 1], "domain": 1, "domain_name": "cybersecurity", "episode": 0, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 9, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 0, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 0, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 2, 2, 2, 3, 1, 3], "domain": 1, "domain_name": "cybersecurity", "episode": 0, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 11, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 0, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 3, 1, 1, 2, 1, 3], "domain": 1, "domain_name": "cybersecurity", "episode": 0, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 11, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 0, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 0, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 0, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 0, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 0, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 0, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1, 2, 3, 2, 2, 1, 3, 3, 1, 3, 3, 3, 2, 2, 2, 3, 3, 3], "domain": 3, "domain_name": "mathematics", "episode": 0, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 1, 1, 1, 1, 3, 3, 1, 3, 3, 2, 1, 2, 2], "domain": 3, "domain_name": "mathematics", "episode": 0, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 3, 3, 2, 1, 3, 1, 3, 3, 1, 2, 1, 1, 1, 1, 3], "domain": 3, "domain_name": "mathematics", "episode": 0, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 2, 1, 1, 2, 1, 1, 2, 2, 3, 3, 2, 3, 2, 1, 3], "domain": 3, "domain_name": "mathematics", "episode": 0, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 3, 1, 2, 2, 2, 1, 2, 3, 2, 3, 2, 1, 1, 2, 3], "domain": 3, "domain_name": "mathematics", "episode": 0, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 2, 2, 3, 1, 1, 1, 2, 1, 1, 3, 3, 3, 3, 3, 3], "domain": 3, "domain_name": "mathematics", "episode": 0, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 1, 3, 3, 1, 3, 3, 3, 3, 3, 3, 1, 1, 1], "domain": 4, "domain_name": "data", "episode": 0, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 2, 3, 3, 3, 1, 1, 3, 3, 2, 1, 2, 3, 3], "domain": 4, "domain_name": "data", "episode": 0, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 1, 1, 2, 3, 3, 1, 3, 3, 1, 3, 1, 2, 3], "domain": 4, "domain_name": "data", "episode": 0, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 2, 1, 1, 1, 1, 1, 3, 2, 3, 1, 3, 1, 3], "domain": 4, "domain_name": "data", "episode": 0, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 1, 3, 2, 3, 3, 3, 3, 2, 1, 2, 3, 1, 2], "domain": 4, "domain_name": "data", "episode": 0, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 1, 3, 2, 2, 2, 1, 2, 3, 1, 3, 1, 2, 2], "domain": 4, "domain_name": "data", "episode": 0, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 0, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 0, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 0, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 0, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 0, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 0, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 1, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 1, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 1, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 1, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 1, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 1, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1, 3, 2, 2, 2, 3], "domain": 1, "domain_name": "cybersecurity", "episode": 1, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 9, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 1, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 2, 3, 1, 3], "domain": 1, "domain_name": "cybersecurity", "episode": 1, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 9, "success": 1}
+{"actions": [1, 2, 3, 1, 3, 1, 1, 2, 3], "domain": 1, "domain_name": "cybersecurity", "episode": 1, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 9, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 1, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 1, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 5, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 1, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 1, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 1, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 1, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 1, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 1, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1, 2, 3, 3, 2, 3, 2, 2, 2, 2, 2, 1, 1, 3, 1, 2, 3, 2], "domain": 3, "domain_name": "mathematics", "episode": 1, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 3, 2, 3, 2, 2, 2, 2, 2, 2, 1, 2, 3, 1], "domain": 3, "domain_name": "mathematics", "episode": 1, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 2, 3, 1, 2, 2, 1, 2, 3, 3, 3, 3, 3, 1, 1, 3], "domain": 3, "domain_name": "mathematics", "episode": 1, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 2, 3, 1, 3, 3, 1, 1, 1, 3, 1, 3, 1, 2, 1, 3], "domain": 3, "domain_name": "mathematics", "episode": 1, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 2, 1, 2, 2, 3, 3, 2, 3, 2, 1, 2, 2, 2, 1, 2], "domain": 3, "domain_name": "mathematics", "episode": 1, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 3, 1, 1, 3, 2, 3, 3, 1, 3, 1, 3, 2, 3, 2, 2], "domain": 3, "domain_name": "mathematics", "episode": 1, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 1, 3, 1, 1, 2, 2, 1, 3, 2, 2, 3, 1, 3], "domain": 4, "domain_name": "data", "episode": 1, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 1, 1, 3, 2, 1, 2, 3, 2, 2, 1, 3, 3, 2], "domain": 4, "domain_name": "data", "episode": 1, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 3, 2, 2, 1, 2, 1, 2, 1, 1, 3, 3, 1, 2], "domain": 4, "domain_name": "data", "episode": 1, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 1, 3, 3, 2, 2, 2, 2, 1, 3, 2, 1, 2, 3], "domain": 4, "domain_name": "data", "episode": 1, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 1, 2, 1, 1, 2, 3, 1, 3, 1, 1, 2, 1, 1], "domain": 4, "domain_name": "data", "episode": 1, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 1, 1, 1, 2, 3, 1, 2, 3, 1, 2, 1, 1, 2], "domain": 4, "domain_name": "data", "episode": 1, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 1, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 1, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 1, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 1, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 1, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 1, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 2, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 2, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 2, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 2, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 2, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 2, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 2, 1], "domain": 1, "domain_name": "cybersecurity", "episode": 2, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 7, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 2, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 2, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 2, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 1, 3, 3, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 2, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 9, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 2, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 5, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 2, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 2, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 2, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 2, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 2, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 2, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1, 2, 3, 2, 3, 2, 3, 2, 3, 1, 2, 1, 3, 1, 2, 2, 2, 3], "domain": 3, "domain_name": "mathematics", "episode": 2, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 2, 3, 1, 3, 2, 2, 2, 1, 1, 1, 2, 1, 2], "domain": 3, "domain_name": "mathematics", "episode": 2, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 2, 2, 3, 2, 3, 3, 1, 2, 2, 2, 1, 1, 3, 2, 3], "domain": 3, "domain_name": "mathematics", "episode": 2, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 3, 3, 2, 2, 2, 3, 3, 3, 1, 2, 2, 2, 1], "domain": 3, "domain_name": "mathematics", "episode": 2, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 3, 2, 2, 3, 2, 1, 1, 2, 3, 2, 2, 3, 2], "domain": 3, "domain_name": "mathematics", "episode": 2, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 1, 2, 1, 3, 3, 1, 3, 1, 2, 1, 3, 1, 1], "domain": 3, "domain_name": "mathematics", "episode": 2, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 2, 3, 1, 1, 1, 3, 2, 3, 3, 3, 1, 1, 3], "domain": 4, "domain_name": "data", "episode": 2, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 3, 1, 2, 3, 2, 2, 3, 1, 1, 3, 3, 3, 1], "domain": 4, "domain_name": "data", "episode": 2, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 3, 3, 2, 2, 1, 3, 2, 3, 3, 1, 3, 2, 3], "domain": 4, "domain_name": "data", "episode": 2, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 2, 3, 2, 2, 3, 2, 1, 2, 3, 2, 2, 2, 1], "domain": 4, "domain_name": "data", "episode": 2, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 1, 1, 3, 1, 2, 3, 1, 1, 1, 3, 3, 1, 1], "domain": 4, "domain_name": "data", "episode": 2, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 3, 2, 3, 3, 2, 1, 1, 3, 1, 3, 2, 3, 2], "domain": 4, "domain_name": "data", "episode": 2, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 2, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 2, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 2, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 2, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 2, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 2, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 3, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 3, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 3, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 3, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 3, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 3, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 3, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 3, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 3, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 3, 3, 1, 2, 1], "domain": 1, "domain_name": "cybersecurity", "episode": 3, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 9, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 1, 3, 1, 1, 1, 1, 2, 3], "domain": 1, "domain_name": "cybersecurity", "episode": 3, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 13, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 3, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 5, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 3, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 3, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 3, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 3, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 3, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 3, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1, 2, 3, 3, 2, 2, 1, 2, 1, 1, 3, 1, 3, 1, 2, 3, 2, 1], "domain": 3, "domain_name": "mathematics", "episode": 3, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 2, 3, 2, 2, 3, 1, 1, 1, 1, 1, 1, 3, 1, 2, 1], "domain": 3, "domain_name": "mathematics", "episode": 3, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 3, 2, 1, 1, 2, 2, 3, 1, 1, 2, 1, 2, 2, 2, 3], "domain": 3, "domain_name": "mathematics", "episode": 3, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 2, 1, 1, 3, 3, 2, 2, 2, 1, 1, 1, 3, 3, 1, 1], "domain": 3, "domain_name": "mathematics", "episode": 3, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 3, 2, 2, 1, 1, 1, 2, 3, 2, 2, 3, 2, 3, 3, 1], "domain": 3, "domain_name": "mathematics", "episode": 3, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 2, 2, 3, 1, 3, 2, 2, 3, 3, 1, 2, 2, 2, 1, 2], "domain": 3, "domain_name": "mathematics", "episode": 3, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 1, 3, 2, 2, 2, 1, 2, 3, 2, 3, 2, 3, 1], "domain": 4, "domain_name": "data", "episode": 3, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 1, 2, 2, 2, 2, 3, 3, 3, 3, 1, 1, 1, 2], "domain": 4, "domain_name": "data", "episode": 3, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 2, 2, 1, 1, 1, 2, 2, 1, 1, 1, 1, 3, 2], "domain": 4, "domain_name": "data", "episode": 3, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 1, 2, 1, 3, 1, 3, 3, 1, 3, 2, 2, 3, 2], "domain": 4, "domain_name": "data", "episode": 3, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 3, 2, 3, 3, 1, 1, 3, 1, 1, 2, 2, 1, 1], "domain": 4, "domain_name": "data", "episode": 3, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 2, 3, 1, 1, 3, 2, 1, 1, 2, 3, 2, 1, 3], "domain": 4, "domain_name": "data", "episode": 3, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 3, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 3, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 3, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 3, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 3, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 3, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 4, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 4, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 4, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 4, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 4, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 4, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 4, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 4, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 4, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 3, 2, 2, 2, 3], "domain": 1, "domain_name": "cybersecurity", "episode": 4, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 9, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 4, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 7, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 4, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 5, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 4, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 4, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 4, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 4, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 4, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 4, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 3, 1, 1, 3, 1, 3, 3, 1, 1, 1, 3, 2, 1], "domain": 3, "domain_name": "mathematics", "episode": 4, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 2, 2, 3, 3, 1, 2, 1, 1, 2, 2, 2, 2, 1, 2, 3], "domain": 3, "domain_name": "mathematics", "episode": 4, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 3, 3, 3, 1, 2, 3, 3, 2, 3, 1, 2, 3, 1, 1, 2], "domain": 3, "domain_name": "mathematics", "episode": 4, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 3, 3, 1, 3, 2, 1, 1, 3, 1, 3, 2, 1, 1, 1, 2], "domain": 3, "domain_name": "mathematics", "episode": 4, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 3, 2, 2, 2, 2, 2, 1, 3, 2, 1, 1, 3, 3, 1, 3], "domain": 3, "domain_name": "mathematics", "episode": 4, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 1, 2, 3, 3, 2, 1, 2, 2, 3, 2, 2, 2, 2], "domain": 3, "domain_name": "mathematics", "episode": 4, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 2, 1, 1, 1, 1, 2, 3, 3, 3, 3, 1, 2, 3], "domain": 4, "domain_name": "data", "episode": 4, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 3, 1, 1, 2, 3, 3, 3, 3, 3, 1, 1, 3, 2], "domain": 4, "domain_name": "data", "episode": 4, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 3, 1, 3, 1, 2, 3, 1, 3, 3, 1, 3, 2, 1], "domain": 4, "domain_name": "data", "episode": 4, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 1, 3, 3, 3, 1, 1, 3, 1, 3, 1, 3, 3, 1], "domain": 4, "domain_name": "data", "episode": 4, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 1, 1, 1, 3, 3, 1, 1, 3, 3, 3, 2, 2, 1], "domain": 4, "domain_name": "data", "episode": 4, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 1, 3, 3, 2, 3, 1, 2, 3, 1, 3, 1, 2, 1], "domain": 4, "domain_name": "data", "episode": 4, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 4, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 4, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 4, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 4, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 4, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 4, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 5, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 5, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 5, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 5, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 5, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 5, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1, 3, 2, 2, 2, 3], "domain": 1, "domain_name": "cybersecurity", "episode": 5, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 9, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 5, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 5, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 5, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 3, 3, 1, 1, 1, 2, 1], "domain": 1, "domain_name": "cybersecurity", "episode": 5, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 11, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 5, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 5, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 5, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 5, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 5, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 5, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 5, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 5, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 1, "success": 1}
+{"actions": [1, 2, 3, 3, 3, 1, 1, 2, 1, 1, 1, 3, 1, 2, 1, 3, 3, 3], "domain": 3, "domain_name": "mathematics", "episode": 5, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 1, 3, 2, 1, 3, 3, 2, 1, 2, 1, 2, 3, 1], "domain": 3, "domain_name": "mathematics", "episode": 5, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 2, 3, 1, 1, 3, 2, 2, 3, 1, 3, 1, 3, 1, 2, 3], "domain": 3, "domain_name": "mathematics", "episode": 5, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 3, 3, 2, 3, 2, 3, 3, 1, 2, 2, 3, 2, 1, 2, 2], "domain": 3, "domain_name": "mathematics", "episode": 5, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 3, 3, 3, 1, 2, 1, 2, 3, 2, 1, 3, 1, 3, 1, 3], "domain": 3, "domain_name": "mathematics", "episode": 5, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 1, 2, 1, 1, 3, 3, 3, 1, 3, 3, 3, 1, 2], "domain": 3, "domain_name": "mathematics", "episode": 5, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 2, 1, 1, 1, 2, 2, 1, 2, 2, 2, 3, 1, 3], "domain": 4, "domain_name": "data", "episode": 5, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 1, 3, 2, 1, 3, 1, 2, 1, 2, 3, 2, 3, 2], "domain": 4, "domain_name": "data", "episode": 5, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 1, 2, 1, 2, 1, 2, 3, 3, 3, 3, 1, 2, 2], "domain": 4, "domain_name": "data", "episode": 5, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 1, 3, 1, 3, 2, 1, 3, 2, 3, 3, 1, 3, 2], "domain": 4, "domain_name": "data", "episode": 5, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 3, 2, 2, 2, 2, 1, 3, 3, 3, 3, 2, 1, 2], "domain": 4, "domain_name": "data", "episode": 5, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 1, 3, 1, 1, 2, 3, 3, 1, 2, 2, 1, 1, 2], "domain": 4, "domain_name": "data", "episode": 5, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 18, "success": 0}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 5, "horizon": 18, "mode": "no_memory", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 5, "horizon": 18, "mode": "retrieval", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 5, "horizon": 18, "mode": "episodic", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 5, "horizon": 18, "mode": "semantic", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 5, "horizon": 18, "mode": "consolidated", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 5, "horizon": 18, "mode": "full", "phase": "acquisition", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 6, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 6, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 6, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 6, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 6, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 6, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 6, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 6, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 6, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 3, 1, 1], "domain": 1, "domain_name": "cybersecurity", "episode": 6, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 6, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 7, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 6, "horizon": 8, "mode": "full", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 6, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 6, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 6, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 6, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 6, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 6, "horizon": 8, "mode": "full", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1, 2, 3, 2, 1, 2, 1, 2], "domain": 3, "domain_name": "mathematics", "episode": 6, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 1, 1, 3], "domain": 3, "domain_name": "mathematics", "episode": 6, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 1, 3, 2, 2], "domain": 3, "domain_name": "mathematics", "episode": 6, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 1, 2, 3, 2], "domain": 3, "domain_name": "mathematics", "episode": 6, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 3, 2, 2, 3], "domain": 3, "domain_name": "mathematics", "episode": 6, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 3, 1, 3, 1], "domain": 3, "domain_name": "mathematics", "episode": 6, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 2, 1, 1], "domain": 4, "domain_name": "data", "episode": 6, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 2, 1, 1], "domain": 4, "domain_name": "data", "episode": 6, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 1, 2, 2], "domain": 4, "domain_name": "data", "episode": 6, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 3, 1, 3], "domain": 4, "domain_name": "data", "episode": 6, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 3, 3, 3], "domain": 4, "domain_name": "data", "episode": 6, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 2, 1, 1], "domain": 4, "domain_name": "data", "episode": 6, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 6, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 6, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 6, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 6, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 6, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 6, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 7, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 7, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 7, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 7, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 7, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 7, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 1, 1, 1], "domain": 1, "domain_name": "cybersecurity", "episode": 7, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 7, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 7, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 1, 1, 1], "domain": 1, "domain_name": "cybersecurity", "episode": 7, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 2, 1], "domain": 1, "domain_name": "cybersecurity", "episode": 7, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 7, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 7, "horizon": 8, "mode": "full", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 7, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 7, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 7, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 7, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 7, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 7, "horizon": 8, "mode": "full", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 3, 2, 1], "domain": 3, "domain_name": "mathematics", "episode": 7, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 3, 1, 1], "domain": 3, "domain_name": "mathematics", "episode": 7, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 2, 1, 1, 1], "domain": 3, "domain_name": "mathematics", "episode": 7, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 1, 1, 2, 3], "domain": 3, "domain_name": "mathematics", "episode": 7, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 3, 2, 1], "domain": 3, "domain_name": "mathematics", "episode": 7, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 3, 2, 3, 1], "domain": 3, "domain_name": "mathematics", "episode": 7, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 2, 2, 3], "domain": 4, "domain_name": "data", "episode": 7, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 3, 1, 1], "domain": 4, "domain_name": "data", "episode": 7, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 3, 2, 2], "domain": 4, "domain_name": "data", "episode": 7, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 1, 1, 2], "domain": 4, "domain_name": "data", "episode": 7, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 2, 2, 2], "domain": 4, "domain_name": "data", "episode": 7, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 2, 1, 2], "domain": 4, "domain_name": "data", "episode": 7, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 7, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 7, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 7, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 7, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 7, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 7, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 8, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 8, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 8, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 8, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 8, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 8, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 8, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 8, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 8, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 1, 3, 1], "domain": 1, "domain_name": "cybersecurity", "episode": 8, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 8, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 7, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 8, "horizon": 8, "mode": "full", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 8, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 8, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 8, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 8, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 8, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 8, "horizon": 8, "mode": "full", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1, 2, 3, 1, 2, 1, 3, 3], "domain": 3, "domain_name": "mathematics", "episode": 8, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 1, 2, 2, 3], "domain": 3, "domain_name": "mathematics", "episode": 8, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 3, 2, 2, 1], "domain": 3, "domain_name": "mathematics", "episode": 8, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 2, 1, 1, 3], "domain": 3, "domain_name": "mathematics", "episode": 8, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 3, 1, 2, 2], "domain": 3, "domain_name": "mathematics", "episode": 8, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 1, 3, 1, 2], "domain": 3, "domain_name": "mathematics", "episode": 8, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 2, 1, 2], "domain": 4, "domain_name": "data", "episode": 8, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 3, 2, 1], "domain": 4, "domain_name": "data", "episode": 8, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 2, 2, 2], "domain": 4, "domain_name": "data", "episode": 8, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 2, 1, 3], "domain": 4, "domain_name": "data", "episode": 8, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 1, 2, 3], "domain": 4, "domain_name": "data", "episode": 8, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 2, 2, 2], "domain": 4, "domain_name": "data", "episode": 8, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 8, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 8, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 8, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 8, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 8, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 8, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 9, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 9, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 9, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 9, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 9, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 9, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1, 3, 1, 3, 3], "domain": 1, "domain_name": "cybersecurity", "episode": 9, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 9, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 9, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 9, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 3, 3, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 9, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 7, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 9, "horizon": 8, "mode": "full", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 9, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 9, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 9, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 9, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 9, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 9, "horizon": 8, "mode": "full", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1, 2, 3, 2, 1, 3, 3, 2], "domain": 3, "domain_name": "mathematics", "episode": 9, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 3, 1, 3, 3], "domain": 3, "domain_name": "mathematics", "episode": 9, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 2, 1, 3, 3], "domain": 3, "domain_name": "mathematics", "episode": 9, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 1, 1, 2], "domain": 3, "domain_name": "mathematics", "episode": 9, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 1, 1, 2, 2], "domain": 3, "domain_name": "mathematics", "episode": 9, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 1, 2, 3, 3], "domain": 3, "domain_name": "mathematics", "episode": 9, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 3, 1, 2], "domain": 4, "domain_name": "data", "episode": 9, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 2, 1, 1], "domain": 4, "domain_name": "data", "episode": 9, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 3, 3, 3], "domain": 4, "domain_name": "data", "episode": 9, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 3, 1, 3], "domain": 4, "domain_name": "data", "episode": 9, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 2, 2, 1], "domain": 4, "domain_name": "data", "episode": 9, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 2, 1, 1], "domain": 4, "domain_name": "data", "episode": 9, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 9, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 9, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 9, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 9, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 9, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 9, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 10, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 10, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 10, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 10, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 10, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 10, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 2, 3, 1], "domain": 1, "domain_name": "cybersecurity", "episode": 10, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 10, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 10, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 2, 3, 1], "domain": 1, "domain_name": "cybersecurity", "episode": 10, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 2, 2, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 10, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 10, "horizon": 8, "mode": "full", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 10, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 10, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 10, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 10, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 10, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 10, "horizon": 8, "mode": "full", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1, 2, 3, 2, 3, 1, 3, 3], "domain": 3, "domain_name": "mathematics", "episode": 10, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 3, 1, 1, 3], "domain": 3, "domain_name": "mathematics", "episode": 10, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 1, 3, 1, 1], "domain": 3, "domain_name": "mathematics", "episode": 10, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 2, 2, 3, 3], "domain": 3, "domain_name": "mathematics", "episode": 10, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 1, 3, 3], "domain": 3, "domain_name": "mathematics", "episode": 10, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 1, 2, 3, 1], "domain": 3, "domain_name": "mathematics", "episode": 10, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 1, 2, 1], "domain": 4, "domain_name": "data", "episode": 10, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 1, 1, 1], "domain": 4, "domain_name": "data", "episode": 10, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 3, 1, 3], "domain": 4, "domain_name": "data", "episode": 10, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 1, 2, 1], "domain": 4, "domain_name": "data", "episode": 10, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 1, 2, 1], "domain": 4, "domain_name": "data", "episode": 10, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 1, 2, 1], "domain": 4, "domain_name": "data", "episode": 10, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 10, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 10, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 10, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 10, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 10, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 10, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 11, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 11, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 11, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 11, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 11, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 11, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 1, 1, 3], "domain": 1, "domain_name": "cybersecurity", "episode": 11, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 11, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 11, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 2, 1], "domain": 1, "domain_name": "cybersecurity", "episode": 11, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 7, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 11, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 11, "horizon": 8, "mode": "full", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 11, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 11, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 11, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 11, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 11, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 11, "horizon": 8, "mode": "full", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1, 2, 3, 3, 2, 1, 2, 1], "domain": 3, "domain_name": "mathematics", "episode": 11, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 3, 3, 3], "domain": 3, "domain_name": "mathematics", "episode": 11, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 3, 3, 1], "domain": 3, "domain_name": "mathematics", "episode": 11, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 3, 2, 3, 2], "domain": 3, "domain_name": "mathematics", "episode": 11, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 3, 1, 1, 2], "domain": 3, "domain_name": "mathematics", "episode": 11, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 3, 1, 1, 3], "domain": 3, "domain_name": "mathematics", "episode": 11, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 2, 1, 1], "domain": 4, "domain_name": "data", "episode": 11, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 1, 1, 1], "domain": 4, "domain_name": "data", "episode": 11, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 3, 1, 2], "domain": 4, "domain_name": "data", "episode": 11, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 3, 1, 2], "domain": 4, "domain_name": "data", "episode": 11, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 1, 3, 1], "domain": 4, "domain_name": "data", "episode": 11, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 2, 1, 1], "domain": 4, "domain_name": "data", "episode": 11, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 11, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 11, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 11, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 11, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 11, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 11, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 12, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 12, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 12, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 12, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 12, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 12, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 12, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 12, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 12, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 12, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 12, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 12, "horizon": 8, "mode": "full", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 12, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 12, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 12, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 12, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 12, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 12, "horizon": 8, "mode": "full", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1, 2, 3, 3, 2, 3, 3, 1], "domain": 3, "domain_name": "mathematics", "episode": 12, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 1, 3, 1, 2], "domain": 3, "domain_name": "mathematics", "episode": 12, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 2, 3, 3], "domain": 3, "domain_name": "mathematics", "episode": 12, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 1, 1, 3], "domain": 3, "domain_name": "mathematics", "episode": 12, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 3, 3, 2, 3], "domain": 3, "domain_name": "mathematics", "episode": 12, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 2, 1, 2, 1], "domain": 3, "domain_name": "mathematics", "episode": 12, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 3, 1, 2], "domain": 4, "domain_name": "data", "episode": 12, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 1, 3, 3], "domain": 4, "domain_name": "data", "episode": 12, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 3, 3, 3], "domain": 4, "domain_name": "data", "episode": 12, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 1, 1, 3], "domain": 4, "domain_name": "data", "episode": 12, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 1, 2, 2], "domain": 4, "domain_name": "data", "episode": 12, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 2, 1, 1], "domain": 4, "domain_name": "data", "episode": 12, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 12, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 12, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 12, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 12, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 12, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 12, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 13, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 13, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 13, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 13, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 13, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 13, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1, 3, 1, 1, 3], "domain": 1, "domain_name": "cybersecurity", "episode": 13, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 13, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 13, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 13, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 13, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 13, "horizon": 8, "mode": "full", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 13, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 13, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 13, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 13, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 13, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 13, "horizon": 8, "mode": "full", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1, 2, 3, 1, 2, 2, 3, 3], "domain": 3, "domain_name": "mathematics", "episode": 13, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 3, 2, 2, 2], "domain": 3, "domain_name": "mathematics", "episode": 13, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 1, 2, 2], "domain": 3, "domain_name": "mathematics", "episode": 13, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 3, 1, 3, 3], "domain": 3, "domain_name": "mathematics", "episode": 13, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 3, 1, 2], "domain": 3, "domain_name": "mathematics", "episode": 13, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 1, 1, 3, 2], "domain": 3, "domain_name": "mathematics", "episode": 13, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 1, 1, 1], "domain": 4, "domain_name": "data", "episode": 13, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 3, 3, 3], "domain": 4, "domain_name": "data", "episode": 13, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 2, 3, 2], "domain": 4, "domain_name": "data", "episode": 13, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 2, 1, 2], "domain": 4, "domain_name": "data", "episode": 13, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 3, 1, 1], "domain": 4, "domain_name": "data", "episode": 13, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 3, 1, 1], "domain": 4, "domain_name": "data", "episode": 13, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 13, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 13, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 13, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 13, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 13, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 13, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 14, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 14, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 14, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 14, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 14, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 14, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 3, 2, 1], "domain": 1, "domain_name": "cybersecurity", "episode": 14, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 14, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 14, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 14, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 14, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 7, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 14, "horizon": 8, "mode": "full", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 14, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 14, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 14, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 14, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 14, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 14, "horizon": 8, "mode": "full", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1, 2, 3, 3, 3, 2, 1, 3], "domain": 3, "domain_name": "mathematics", "episode": 14, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 2, 2, 2, 3], "domain": 3, "domain_name": "mathematics", "episode": 14, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 2, 2, 1], "domain": 3, "domain_name": "mathematics", "episode": 14, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 1, 1, 2], "domain": 3, "domain_name": "mathematics", "episode": 14, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 1, 3, 3], "domain": 3, "domain_name": "mathematics", "episode": 14, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 2, 1, 2], "domain": 3, "domain_name": "mathematics", "episode": 14, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 2, 1, 2], "domain": 4, "domain_name": "data", "episode": 14, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 1, 1, 1], "domain": 4, "domain_name": "data", "episode": 14, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 1, 3, 2], "domain": 4, "domain_name": "data", "episode": 14, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 2, 1, 2], "domain": 4, "domain_name": "data", "episode": 14, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 3, 2, 2], "domain": 4, "domain_name": "data", "episode": 14, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 2, 1, 1], "domain": 4, "domain_name": "data", "episode": 14, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 14, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 14, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 14, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 14, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 14, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 14, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 15, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 15, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 15, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 15, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 15, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 15, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1, 3, 1, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 15, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 15, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 15, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 3, 3, 1], "domain": 1, "domain_name": "cybersecurity", "episode": 15, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 2, 1], "domain": 1, "domain_name": "cybersecurity", "episode": 15, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 7, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 15, "horizon": 8, "mode": "full", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 15, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 15, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 15, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 15, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 15, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 15, "horizon": 8, "mode": "full", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1, 2, 3, 3, 3, 2, 2, 2], "domain": 3, "domain_name": "mathematics", "episode": 15, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 2, 3, 3, 3], "domain": 3, "domain_name": "mathematics", "episode": 15, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 1, 2, 3], "domain": 3, "domain_name": "mathematics", "episode": 15, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 2, 1, 3], "domain": 3, "domain_name": "mathematics", "episode": 15, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 2, 1, 1, 3], "domain": 3, "domain_name": "mathematics", "episode": 15, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 2, 1, 2, 3], "domain": 3, "domain_name": "mathematics", "episode": 15, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 2, 3, 1], "domain": 4, "domain_name": "data", "episode": 15, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 2, 2, 3], "domain": 4, "domain_name": "data", "episode": 15, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 1, 1, 2], "domain": 4, "domain_name": "data", "episode": 15, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 2, 3, 1], "domain": 4, "domain_name": "data", "episode": 15, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 1, 1, 3], "domain": 4, "domain_name": "data", "episode": 15, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 2, 1, 3], "domain": 4, "domain_name": "data", "episode": 15, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 15, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 15, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 15, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 15, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 15, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 15, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 16, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 16, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 16, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 16, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 16, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 16, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 3, 2, 1], "domain": 1, "domain_name": "cybersecurity", "episode": 16, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 16, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 16, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 16, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 16, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 16, "horizon": 8, "mode": "full", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 16, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 16, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 16, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 16, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 16, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 16, "horizon": 8, "mode": "full", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1, 2, 3, 1, 2, 1, 1, 2], "domain": 3, "domain_name": "mathematics", "episode": 16, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 2, 3, 1], "domain": 3, "domain_name": "mathematics", "episode": 16, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 1, 1, 2, 3], "domain": 3, "domain_name": "mathematics", "episode": 16, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 1, 3, 1, 3], "domain": 3, "domain_name": "mathematics", "episode": 16, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 1, 3, 3, 2], "domain": 3, "domain_name": "mathematics", "episode": 16, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 1, 3, 3, 1], "domain": 3, "domain_name": "mathematics", "episode": 16, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 2, 1, 3], "domain": 4, "domain_name": "data", "episode": 16, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 1, 3, 3], "domain": 4, "domain_name": "data", "episode": 16, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 3, 1, 2], "domain": 4, "domain_name": "data", "episode": 16, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 2, 1, 2], "domain": 4, "domain_name": "data", "episode": 16, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 2, 2, 3], "domain": 4, "domain_name": "data", "episode": 16, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 1, 1, 1], "domain": 4, "domain_name": "data", "episode": 16, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 16, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 16, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 16, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 16, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 16, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 16, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 17, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 17, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 17, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 17, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 17, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 17, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 17, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 17, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 17, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 2, 2, 1], "domain": 1, "domain_name": "cybersecurity", "episode": 17, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 1, 1, 1], "domain": 1, "domain_name": "cybersecurity", "episode": 17, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 17, "horizon": 8, "mode": "full", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 17, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 17, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 17, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 17, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 17, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 17, "horizon": 8, "mode": "full", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 1, 2, 2], "domain": 3, "domain_name": "mathematics", "episode": 17, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 2, 2, 3], "domain": 3, "domain_name": "mathematics", "episode": 17, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 3, 2, 1, 2], "domain": 3, "domain_name": "mathematics", "episode": 17, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 3, 1, 3, 3], "domain": 3, "domain_name": "mathematics", "episode": 17, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 3, 2, 3], "domain": 3, "domain_name": "mathematics", "episode": 17, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 1, 1, 2, 2], "domain": 3, "domain_name": "mathematics", "episode": 17, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 3, 1, 2], "domain": 4, "domain_name": "data", "episode": 17, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 2, 2, 1], "domain": 4, "domain_name": "data", "episode": 17, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 1, 2, 2], "domain": 4, "domain_name": "data", "episode": 17, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 3, 1, 3], "domain": 4, "domain_name": "data", "episode": 17, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 1, 2, 3], "domain": 4, "domain_name": "data", "episode": 17, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 1, 3, 3], "domain": 4, "domain_name": "data", "episode": 17, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 17, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 17, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 17, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 17, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 17, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 17, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 18, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 18, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 18, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 18, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 18, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 18, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 18, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 18, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 18, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 18, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 18, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 18, "horizon": 8, "mode": "full", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 18, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 18, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 18, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 18, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 18, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 18, "horizon": 8, "mode": "full", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1, 2, 3, 1, 2, 3, 1, 1], "domain": 3, "domain_name": "mathematics", "episode": 18, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 3, 3, 2, 2], "domain": 3, "domain_name": "mathematics", "episode": 18, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 3, 3, 1], "domain": 3, "domain_name": "mathematics", "episode": 18, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 2, 2, 2, 2], "domain": 3, "domain_name": "mathematics", "episode": 18, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 3, 1, 3], "domain": 3, "domain_name": "mathematics", "episode": 18, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 1, 1, 2, 3], "domain": 3, "domain_name": "mathematics", "episode": 18, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 2, 3, 3], "domain": 4, "domain_name": "data", "episode": 18, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 2, 3, 2], "domain": 4, "domain_name": "data", "episode": 18, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 3, 1, 2], "domain": 4, "domain_name": "data", "episode": 18, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 3, 1, 3], "domain": 4, "domain_name": "data", "episode": 18, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 2, 3, 3], "domain": 4, "domain_name": "data", "episode": 18, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 3, 1, 1], "domain": 4, "domain_name": "data", "episode": 18, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 18, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 18, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 18, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 18, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 18, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 18, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 19, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 19, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 19, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 19, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 19, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 19, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 3, 3, 1], "domain": 1, "domain_name": "cybersecurity", "episode": 19, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 19, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 19, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 2, 1], "domain": 1, "domain_name": "cybersecurity", "episode": 19, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 7, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 19, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 19, "horizon": 8, "mode": "full", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 19, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 19, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 19, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 19, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 19, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 19, "horizon": 8, "mode": "full", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1, 2, 3, 3, 2, 3, 3, 1], "domain": 3, "domain_name": "mathematics", "episode": 19, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 3, 3, 2, 3], "domain": 3, "domain_name": "mathematics", "episode": 19, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 3, 2, 3, 3], "domain": 3, "domain_name": "mathematics", "episode": 19, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 1, 3, 3, 1], "domain": 3, "domain_name": "mathematics", "episode": 19, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 1, 1, 2, 1], "domain": 3, "domain_name": "mathematics", "episode": 19, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 2, 1, 2, 3], "domain": 3, "domain_name": "mathematics", "episode": 19, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 3, 3, 1], "domain": 4, "domain_name": "data", "episode": 19, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 3, 2, 2], "domain": 4, "domain_name": "data", "episode": 19, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 2, 1, 3], "domain": 4, "domain_name": "data", "episode": 19, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 3, 2, 2], "domain": 4, "domain_name": "data", "episode": 19, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 2, 3, 3], "domain": 4, "domain_name": "data", "episode": 19, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 3, 2, 1], "domain": 4, "domain_name": "data", "episode": 19, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 19, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 19, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 19, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 19, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 19, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 19, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 20, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 20, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 20, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 20, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 20, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 20, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1, 3, 2, 2, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 20, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 20, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 20, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 20, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 2, 2, 1], "domain": 1, "domain_name": "cybersecurity", "episode": 20, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 20, "horizon": 8, "mode": "full", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 20, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 20, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 20, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 20, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 20, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 20, "horizon": 8, "mode": "full", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1, 2, 3, 3, 1, 1, 1, 1], "domain": 3, "domain_name": "mathematics", "episode": 20, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 3, 2, 1], "domain": 3, "domain_name": "mathematics", "episode": 20, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 1, 3, 3, 1], "domain": 3, "domain_name": "mathematics", "episode": 20, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 3, 2, 3, 3], "domain": 3, "domain_name": "mathematics", "episode": 20, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 2, 2, 1, 3], "domain": 3, "domain_name": "mathematics", "episode": 20, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 1, 2, 2], "domain": 3, "domain_name": "mathematics", "episode": 20, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 2, 1, 2], "domain": 4, "domain_name": "data", "episode": 20, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 3, 1, 2], "domain": 4, "domain_name": "data", "episode": 20, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 1, 2, 2], "domain": 4, "domain_name": "data", "episode": 20, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 2, 1, 1], "domain": 4, "domain_name": "data", "episode": 20, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 1, 2, 2], "domain": 4, "domain_name": "data", "episode": 20, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 2, 1, 1], "domain": 4, "domain_name": "data", "episode": 20, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 20, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 20, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 20, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 20, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 20, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 20, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 21, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 21, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 21, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 21, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 21, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 21, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1, 3, 2, 2, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 21, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 21, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 21, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 21, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 3, 1, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 21, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 21, "horizon": 8, "mode": "full", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 21, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 21, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 21, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 21, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 21, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 21, "horizon": 8, "mode": "full", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1, 2, 3, 3, 3, 3, 1, 1], "domain": 3, "domain_name": "mathematics", "episode": 21, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 2, 2, 2, 2], "domain": 3, "domain_name": "mathematics", "episode": 21, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 3, 1, 3, 1], "domain": 3, "domain_name": "mathematics", "episode": 21, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 2, 2, 3, 3], "domain": 3, "domain_name": "mathematics", "episode": 21, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 2, 2, 1, 2], "domain": 3, "domain_name": "mathematics", "episode": 21, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 3, 1, 2, 3], "domain": 3, "domain_name": "mathematics", "episode": 21, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 2, 1, 1], "domain": 4, "domain_name": "data", "episode": 21, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 1, 3, 2], "domain": 4, "domain_name": "data", "episode": 21, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 2, 3, 1], "domain": 4, "domain_name": "data", "episode": 21, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 1, 3, 2], "domain": 4, "domain_name": "data", "episode": 21, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 3, 1, 2], "domain": 4, "domain_name": "data", "episode": 21, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 2, 2, 3], "domain": 4, "domain_name": "data", "episode": 21, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 21, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 21, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 21, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 21, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 21, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 21, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 22, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 22, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 22, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 22, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 22, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 22, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 2, 1], "domain": 1, "domain_name": "cybersecurity", "episode": 22, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 7, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 22, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 22, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 3, 1, 3], "domain": 1, "domain_name": "cybersecurity", "episode": 22, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 22, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 22, "horizon": 8, "mode": "full", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 22, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 22, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 22, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 22, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 22, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 22, "horizon": 8, "mode": "full", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1, 2, 3, 1, 3, 1, 3, 2], "domain": 3, "domain_name": "mathematics", "episode": 22, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 2, 2, 1, 1], "domain": 3, "domain_name": "mathematics", "episode": 22, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 3, 1, 3, 3], "domain": 3, "domain_name": "mathematics", "episode": 22, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 1, 3, 3, 1], "domain": 3, "domain_name": "mathematics", "episode": 22, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 3, 3, 3], "domain": 3, "domain_name": "mathematics", "episode": 22, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 1, 1, 2, 1], "domain": 3, "domain_name": "mathematics", "episode": 22, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 2, 1, 3], "domain": 4, "domain_name": "data", "episode": 22, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 1, 3, 2], "domain": 4, "domain_name": "data", "episode": 22, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 1, 2, 3], "domain": 4, "domain_name": "data", "episode": 22, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 3, 1, 1], "domain": 4, "domain_name": "data", "episode": 22, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 2, 3, 3], "domain": 4, "domain_name": "data", "episode": 22, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 3, 2, 3], "domain": 4, "domain_name": "data", "episode": 22, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 22, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 22, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 22, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 22, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 22, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 22, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 23, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 23, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 23, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 23, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 23, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 3], "domain": 0, "domain_name": "software", "episode": 23, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 1, 1, 3], "domain": 1, "domain_name": "cybersecurity", "episode": 23, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 23, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 23, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1, 2, 3, 1, 1, 3, 3, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 23, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 3, 2, 1], "domain": 1, "domain_name": "cybersecurity", "episode": 23, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2], "domain": 1, "domain_name": "cybersecurity", "episode": 23, "horizon": 8, "mode": "full", "phase": "test", "steps": 5, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 23, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 23, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 23, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 23, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 23, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1], "domain": 2, "domain_name": "science", "episode": 23, "horizon": 8, "mode": "full", "phase": "test", "steps": 1, "success": 1}
+{"actions": [1, 2, 3, 2, 3, 1, 2, 2], "domain": 3, "domain_name": "mathematics", "episode": 23, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 2, 2, 2, 1], "domain": 3, "domain_name": "mathematics", "episode": 23, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 1, 2, 1, 3], "domain": 3, "domain_name": "mathematics", "episode": 23, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 1, 1, 1], "domain": 3, "domain_name": "mathematics", "episode": 23, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 3, 3, 2, 3, 3], "domain": 3, "domain_name": "mathematics", "episode": 23, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 2, 1, 1, 1, 2], "domain": 3, "domain_name": "mathematics", "episode": 23, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 2, 3, 1], "domain": 4, "domain_name": "data", "episode": 23, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 3, 1, 1, 2], "domain": 4, "domain_name": "data", "episode": 23, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 2, 1, 2], "domain": 4, "domain_name": "data", "episode": 23, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 1, 2, 2, 3], "domain": 4, "domain_name": "data", "episode": 23, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 1, 2, 2], "domain": 4, "domain_name": "data", "episode": 23, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1, 2, 3, 1, 1], "domain": 4, "domain_name": "data", "episode": 23, "horizon": 8, "mode": "full", "phase": "test", "steps": 8, "success": 0}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 23, "horizon": 8, "mode": "no_memory", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 23, "horizon": 8, "mode": "retrieval", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 23, "horizon": 8, "mode": "episodic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 23, "horizon": 8, "mode": "semantic", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 23, "horizon": 8, "mode": "consolidated", "phase": "test", "steps": 4, "success": 1}
+{"actions": [1, 2, 3, 1], "domain": 5, "domain_name": "business", "episode": 23, "horizon": 8, "mode": "full", "phase": "test", "steps": 4, "success": 1}

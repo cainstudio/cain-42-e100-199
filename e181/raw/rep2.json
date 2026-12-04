@@ -1,0 +1,677 @@
+[
+ {
+  "generation": 0,
+  "researcher": [],
+  "note": "P0"
+ },
+ {
+  "generation": 1,
+  "change": "add:lexicon",
+  "kind": "add",
+  "self_generated": false,
+  "researcher": [
+   "lexicon"
+  ],
+  "votes": 4,
+  "dev_records": [
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:lexicon",
+    "sel_gain": 0.05584491666666666,
+    "holdout_gain": 0.12586802777777778,
+    "evaluated": 8
+   },
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:lexicon",
+    "sel_gain": 0.11241319444444445,
+    "holdout_gain": 0.11414933333333334,
+    "evaluated": 8
+   },
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:lexicon",
+    "sel_gain": 0.140625,
+    "holdout_gain": 0.09664352777777778,
+    "evaluated": 8
+   },
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:lexicon",
+    "sel_gain": 0.1218171111111111,
+    "holdout_gain": 0.11038774999999999,
+    "evaluated": 8
+   },
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:halving",
+    "sel_gain": 0.2002315,
+    "holdout_gain": 0.2261284722222222,
+    "evaluated": 8
+   },
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:halving",
+    "sel_gain": 0.20732063888888888,
+    "holdout_gain": 0.2003761388888889,
+    "evaluated": 8
+   },
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:halving",
+    "sel_gain": 0.22120949999999998,
+    "holdout_gain": 0.15957758333333333,
+    "evaluated": 8
+   },
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:halving",
+    "sel_gain": 0.24131941666666668,
+    "holdout_gain": 0.2737268611111111,
+    "evaluated": 8
+   }
+  ],
+  "sealed_vs_parent": {
+   "task_level": {
+    "n": 576,
+    "mean_treat": 0.595049,
+    "mean_ctrl": 0.531386,
+    "mean_diff": 0.063664,
+    "ci95": [
+     0.055921,
+     0.071406
+    ],
+    "p_one_sided": 8.558858647319994e-49,
+    "wins": 377,
+    "losses": 115,
+    "ties": 84,
+    "p_sign": 7.307700230522998e-34,
+    "cohen_dz": 0.6715
+   },
+   "campaign_level": {
+    "n": 16,
+    "mean_treat": 0.063664,
+    "mean_ctrl": 0.0,
+    "mean_diff": 0.063664,
+    "ci95": [
+     0.056276,
+     0.071051
+    ],
+    "p_one_sided": 1.7963306548821697e-11,
+    "wins": 16,
+    "losses": 0,
+    "ties": 0,
+    "p_sign": 1.52587890625e-05,
+    "cohen_dz": 4.2227
+   },
+   "n_campaigns": 16,
+   "supported": true
+  },
+  "child_sources_sha256": {
+   "lexicon": "80c7bfa909d210522613f310cc9bc4620b93427d9b94721c80ea3e834408e352"
+  }
+ },
+ {
+  "generation": 2,
+  "change": "add:halving",
+  "kind": "add",
+  "self_generated": false,
+  "researcher": [
+   "halving",
+   "lexicon"
+  ],
+  "votes": 5,
+  "dev_records": [
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:halving",
+    "sel_gain": 0.14207175,
+    "holdout_gain": 0.02647572222222222,
+    "evaluated": 7
+   },
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:halving",
+    "sel_gain": 0.05584488888888888,
+    "holdout_gain": 0.1442418888888889,
+    "evaluated": 7
+   },
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:halving",
+    "sel_gain": 0.23958333333333334,
+    "holdout_gain": 0.061921305555555556,
+    "evaluated": 7
+   },
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:halving",
+    "sel_gain": 0.06539350000000001,
+    "holdout_gain": 0.1675346666666667,
+    "evaluated": 7
+   },
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:neg_scope",
+    "sel_gain": 0.17896411111111113,
+    "holdout_gain": 0.027054333333333336,
+    "evaluated": 7
+   },
+   {
+    "conclusion": "REJECTED_ON_HELDOUT",
+    "chosen": "add:neg_scope",
+    "evaluated": 7
+   },
+   {
+    "conclusion": "REJECTED_ON_HELDOUT",
+    "chosen": "add:neg_scope",
+    "evaluated": 7
+   },
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:halving",
+    "sel_gain": 0.1725983888888889,
+    "holdout_gain": 0.022858777777777776,
+    "evaluated": 7
+   }
+  ],
+  "sealed_vs_parent": {
+   "task_level": {
+    "n": 576,
+    "mean_treat": 0.692234,
+    "mean_ctrl": 0.574327,
+    "mean_diff": 0.117907,
+    "ci95": [
+     0.102358,
+     0.133456
+    ],
+    "p_one_sided": 8.019965339041234e-43,
+    "wins": 404,
+    "losses": 131,
+    "ties": 41,
+    "p_sign": 1.120206518954144e-33,
+    "cohen_dz": 0.6193
+   },
+   "campaign_level": {
+    "n": 16,
+    "mean_treat": 0.117907,
+    "mean_ctrl": 0.0,
+    "mean_diff": 0.117907,
+    "ci95": [
+     0.102987,
+     0.132827
+    ],
+    "p_one_sided": 6.164570934165143e-11,
+    "wins": 16,
+    "losses": 0,
+    "ties": 0,
+    "p_sign": 1.52587890625e-05,
+    "cohen_dz": 3.8723
+   },
+   "n_campaigns": 16,
+   "supported": true
+  },
+  "child_sources_sha256": {
+   "lexicon": "80c7bfa909d210522613f310cc9bc4620b93427d9b94721c80ea3e834408e352",
+   "halving": "755cedeb8bf48ca6b2e7acdeebf1f8398415cd1c5fa888381692afd438e21346"
+  }
+ },
+ {
+  "generation": 3,
+  "change": "add:neg_scope",
+  "kind": "add",
+  "self_generated": false,
+  "researcher": [
+   "halving",
+   "lexicon",
+   "neg_scope"
+  ],
+  "votes": 4,
+  "dev_records": [
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:neg_scope",
+    "sel_gain": 0.06250002777777779,
+    "holdout_gain": 0.031828694444444444,
+    "evaluated": 6
+   },
+   {
+    "conclusion": "REJECTED_ON_HELDOUT",
+    "chosen": "add:neg_scope",
+    "evaluated": 6
+   },
+   {
+    "conclusion": "REJECTED_ON_HELDOUT",
+    "chosen": "add:neg_scope",
+    "evaluated": 6
+   },
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:neg_scope",
+    "sel_gain": 0.1552372777777778,
+    "holdout_gain": 0.04673036111111111,
+    "evaluated": 6
+   },
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:neg_scope",
+    "sel_gain": 0.08796297222222221,
+    "holdout_gain": 0.09635419444444443,
+    "evaluated": 6
+   },
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:neg_scope",
+    "sel_gain": 0.16290513888888886,
+    "holdout_gain": 0.1296296388888889,
+    "evaluated": 6
+   },
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:shrink",
+    "sel_gain": 0.027777777777777776,
+    "holdout_gain": 0.011284722222222222,
+    "evaluated": 6
+   },
+   {
+    "conclusion": "REJECTED_ON_HELDOUT",
+    "chosen": "add:neg_scope",
+    "evaluated": 6
+   }
+  ],
+  "sealed_vs_parent": {
+   "task_level": {
+    "n": 576,
+    "mean_treat": 0.775844,
+    "mean_ctrl": 0.706095,
+    "mean_diff": 0.069749,
+    "ci95": [
+     0.051769,
+     0.087729
+    ],
+    "p_one_sided": 5.91000006626401e-14,
+    "wins": 167,
+    "losses": 106,
+    "ties": 303,
+    "p_sign": 0.00013363634949138203,
+    "cohen_dz": 0.3168
+   },
+   "campaign_level": {
+    "n": 16,
+    "mean_treat": 0.069749,
+    "mean_ctrl": 0.0,
+    "mean_diff": 0.069749,
+    "ci95": [
+     0.050991,
+     0.088508
+    ],
+    "p_one_sided": 1.3310681818913986e-06,
+    "wins": 15,
+    "losses": 1,
+    "ties": 0,
+    "p_sign": 0.0002593994140625,
+    "cohen_dz": 1.8219
+   },
+   "n_campaigns": 16,
+   "supported": true
+  },
+  "child_sources_sha256": {
+   "lexicon": "80c7bfa909d210522613f310cc9bc4620b93427d9b94721c80ea3e834408e352",
+   "halving": "755cedeb8bf48ca6b2e7acdeebf1f8398415cd1c5fa888381692afd438e21346",
+   "neg_scope": "7b0e136d85aa6738cb3be51bf69a92f303f4cf0936e689bb7c0ae3aec6ba3519"
+  }
+ },
+ {
+  "generation": 4,
+  "change": "add:shrink",
+  "kind": "add",
+  "self_generated": false,
+  "researcher": [
+   "halving",
+   "lexicon",
+   "neg_scope",
+   "shrink"
+  ],
+  "votes": 1,
+  "dev_records": [
+   {
+    "conclusion": "NO_IMPROVEMENT_FOUND",
+    "evaluated": 5
+   },
+   {
+    "conclusion": "REJECTED_ON_HELDOUT",
+    "chosen": "add:retraction",
+    "evaluated": 5
+   },
+   {
+    "conclusion": "REJECTED_ON_HELDOUT",
+    "chosen": "add:provenance",
+    "evaluated": 5
+   },
+   {
+    "conclusion": "REJECTED_ON_HELDOUT",
+    "chosen": "add:provenance",
+    "evaluated": 5
+   },
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:shrink",
+    "sel_gain": 0.020833333333333332,
+    "holdout_gain": 0.013888888888888888,
+    "evaluated": 5
+   },
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:retraction",
+    "sel_gain": 0.024305555555555556,
+    "holdout_gain": 0.0185185,
+    "evaluated": 5
+   },
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:provenance",
+    "sel_gain": 0.013020833333333334,
+    "holdout_gain": 0.028790500000000004,
+    "evaluated": 5
+   },
+   {
+    "conclusion": "REJECTED_ON_HELDOUT",
+    "chosen": "add:provenance",
+    "evaluated": 5
+   }
+  ],
+  "sealed_vs_parent": {
+   "task_level": {
+    "n": 576,
+    "mean_treat": 0.77452,
+    "mean_ctrl": 0.768667,
+    "mean_diff": 0.005853,
+    "ci95": [
+     0.003207,
+     0.008499
+    ],
+    "p_one_sided": 8.564222525926228e-06,
+    "wins": 41,
+    "losses": 9,
+    "ties": 526,
+    "p_sign": 2.8070500466270687e-06,
+    "cohen_dz": 0.1807
+   },
+   "campaign_level": {
+    "n": 16,
+    "mean_treat": 0.005853,
+    "mean_ctrl": 0.0,
+    "mean_diff": 0.005853,
+    "ci95": [
+     0.003925,
+     0.007781
+    ],
+    "p_one_sided": 1.3289484656934678e-05,
+    "wins": 14,
+    "losses": 1,
+    "ties": 1,
+    "p_sign": 0.00048828125,
+    "cohen_dz": 1.4878
+   },
+   "n_campaigns": 16,
+   "supported": true
+  },
+  "child_sources_sha256": {
+   "lexicon": "80c7bfa909d210522613f310cc9bc4620b93427d9b94721c80ea3e834408e352",
+   "halving": "755cedeb8bf48ca6b2e7acdeebf1f8398415cd1c5fa888381692afd438e21346",
+   "neg_scope": "7b0e136d85aa6738cb3be51bf69a92f303f4cf0936e689bb7c0ae3aec6ba3519",
+   "shrink": "230df33c053da194180cee9b764d9454daf978dfc3e7f4062f3418516a776cd1"
+  }
+ },
+ {
+  "generation": 5,
+  "change": "add:provenance",
+  "kind": "add",
+  "self_generated": false,
+  "researcher": [
+   "halving",
+   "lexicon",
+   "neg_scope",
+   "provenance",
+   "shrink"
+  ],
+  "votes": 2,
+  "dev_records": [
+   {
+    "conclusion": "REJECTED_ON_HELDOUT",
+    "chosen": "add:retraction",
+    "evaluated": 6
+   },
+   {
+    "conclusion": "REJECTED_ON_HELDOUT",
+    "chosen": "add:retraction",
+    "evaluated": 6
+   },
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:retraction",
+    "sel_gain": 0.012586805555555556,
+    "holdout_gain": 0.003472222222222222,
+    "evaluated": 6
+   },
+   {
+    "conclusion": "NO_IMPROVEMENT_FOUND",
+    "evaluated": 6
+   },
+   {
+    "conclusion": "REJECTED_ON_HELDOUT",
+    "chosen": "add:retraction",
+    "evaluated": 6
+   },
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:provenance",
+    "sel_gain": 0.038773166666666664,
+    "holdout_gain": 0.0023148055555555556,
+    "evaluated": 6
+   },
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:provenance",
+    "sel_gain": 0.033854166666666664,
+    "holdout_gain": 0.004340277777777778,
+    "evaluated": 6
+   },
+   {
+    "conclusion": "REJECTED_ON_HELDOUT",
+    "chosen": "add:provenance",
+    "evaluated": 6
+   }
+  ],
+  "sealed_vs_parent": {
+   "task_level": {
+    "n": 576,
+    "mean_treat": 0.778239,
+    "mean_ctrl": 0.773227,
+    "mean_diff": 0.005012,
+    "ci95": [
+     0.002773,
+     0.007251
+    ],
+    "p_one_sided": 6.824571294540582e-06,
+    "wins": 34,
+    "losses": 7,
+    "ties": 535,
+    "p_sign": 1.266040180780692e-05,
+    "cohen_dz": 0.1828
+   },
+   "campaign_level": {
+    "n": 16,
+    "mean_treat": 0.005012,
+    "mean_ctrl": 0.0,
+    "mean_diff": 0.005012,
+    "ci95": [
+     0.003212,
+     0.006812
+    ],
+    "p_one_sided": 3.3105702273495916e-05,
+    "wins": 16,
+    "losses": 0,
+    "ties": 0,
+    "p_sign": 1.52587890625e-05,
+    "cohen_dz": 1.3642
+   },
+   "n_campaigns": 16,
+   "supported": true
+  },
+  "child_sources_sha256": {
+   "lexicon": "80c7bfa909d210522613f310cc9bc4620b93427d9b94721c80ea3e834408e352",
+   "halving": "755cedeb8bf48ca6b2e7acdeebf1f8398415cd1c5fa888381692afd438e21346",
+   "neg_scope": "7b0e136d85aa6738cb3be51bf69a92f303f4cf0936e689bb7c0ae3aec6ba3519",
+   "shrink": "230df33c053da194180cee9b764d9454daf978dfc3e7f4062f3418516a776cd1",
+   "provenance": "a61a316b6aae20c1f474dffa0c80b9faf96c7460651ddf253d9dc5f63397128c"
+  }
+ },
+ {
+  "generation": 6,
+  "change": "add:retraction",
+  "kind": "add",
+  "self_generated": false,
+  "researcher": [
+   "halving",
+   "lexicon",
+   "neg_scope",
+   "provenance",
+   "retraction",
+   "shrink"
+  ],
+  "votes": 4,
+  "dev_records": [
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:retraction",
+    "sel_gain": 0.030381944444444444,
+    "holdout_gain": 0.00679975,
+    "evaluated": 5
+   },
+   {
+    "conclusion": "NO_IMPROVEMENT_FOUND",
+    "evaluated": 5
+   },
+   {
+    "conclusion": "REJECTED_ON_HELDOUT",
+    "chosen": "add:retraction",
+    "evaluated": 5
+   },
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:retraction",
+    "sel_gain": 0.029947916666666668,
+    "holdout_gain": 0.01707175,
+    "evaluated": 5
+   },
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:retraction",
+    "sel_gain": 0.016348361111111112,
+    "holdout_gain": 0.041956,
+    "evaluated": 5
+   },
+   {
+    "conclusion": "REJECTED_ON_HELDOUT",
+    "chosen": "add:retraction",
+    "evaluated": 5
+   },
+   {
+    "conclusion": "NO_IMPROVEMENT_FOUND",
+    "evaluated": 5
+   },
+   {
+    "conclusion": "ACCEPTED_ON_HELDOUT",
+    "chosen": "add:retraction",
+    "sel_gain": 0.0030381944444444445,
+    "holdout_gain": 0.016059027777777776,
+    "evaluated": 5
+   }
+  ],
+  "sealed_vs_parent": {
+   "task_level": {
+    "n": 576,
+    "mean_treat": 0.800391,
+    "mean_ctrl": 0.788621,
+    "mean_diff": 0.01177,
+    "ci95": [
+     0.007529,
+     0.016012
+    ],
+    "p_one_sided": 3.9758398014732e-08,
+    "wins": 66,
+    "losses": 3,
+    "ties": 507,
+    "p_sign": 9.28517516780164e-17,
+    "cohen_dz": 0.2266
+   },
+   "campaign_level": {
+    "n": 16,
+    "mean_treat": 0.01177,
+    "mean_ctrl": 0.0,
+    "mean_diff": 0.01177,
+    "ci95": [
+     0.007979,
+     0.015562
+    ],
+    "p_one_sided": 1.0434862531677038e-05,
+    "wins": 16,
+    "losses": 0,
+    "ties": 0,
+    "p_sign": 1.52587890625e-05,
+    "cohen_dz": 1.5213
+   },
+   "n_campaigns": 16,
+   "supported": true
+  },
+  "child_sources_sha256": {
+   "lexicon": "80c7bfa909d210522613f310cc9bc4620b93427d9b94721c80ea3e834408e352",
+   "halving": "755cedeb8bf48ca6b2e7acdeebf1f8398415cd1c5fa888381692afd438e21346",
+   "neg_scope": "7b0e136d85aa6738cb3be51bf69a92f303f4cf0936e689bb7c0ae3aec6ba3519",
+   "shrink": "230df33c053da194180cee9b764d9454daf978dfc3e7f4062f3418516a776cd1",
+   "provenance": "a61a316b6aae20c1f474dffa0c80b9faf96c7460651ddf253d9dc5f63397128c",
+   "retraction": "8a33094c5dcd17e30d676b136ec0ea28a32f1b1b154bb65f37fb84066783cec1"
+  }
+ },
+ {
+  "generation": 7,
+  "stopped": true,
+  "reason": "no development episode found an improvement on top of the parent",
+  "dev_records": [
+   {
+    "conclusion": "NO_IMPROVEMENT_FOUND",
+    "evaluated": 4
+   },
+   {
+    "conclusion": "NO_IMPROVEMENT_FOUND",
+    "evaluated": 4
+   },
+   {
+    "conclusion": "REJECTED_ON_HELDOUT",
+    "chosen": "rewrite:shrink->shrink~n0=0.125",
+    "evaluated": 4
+   },
+   {
+    "conclusion": "NO_IMPROVEMENT_FOUND",
+    "evaluated": 4
+   },
+   {
+    "conclusion": "NO_IMPROVEMENT_FOUND",
+    "evaluated": 4
+   },
+   {
+    "conclusion": "NO_IMPROVEMENT_FOUND",
+    "evaluated": 4
+   },
+   {
+    "conclusion": "NO_IMPROVEMENT_FOUND",
+    "evaluated": 4
+   },
+   {
+    "conclusion": "NO_IMPROVEMENT_FOUND",
+    "evaluated": 4
+   }
+  ]
+ }
+]

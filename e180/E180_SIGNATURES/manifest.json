@@ -1,0 +1,21 @@
+{
+  "file_count": 8,
+  "files": {
+    "E180_COMPOUNDING_RESULTS.json": "991660a86aed359607634f5745cd7d224bfaa77f4459740a27f07886a75270e9",
+    "E180_FINAL_REPORT.md": "1427deeea8dc48e787e2d946ff2052b057ff813c8ff13ad998e17216839c0315",
+    "E180_FRESH_SALT_REPLICATION.json": "948a7d6fd90c1800b44766991a5465b2a52789b5b9596a215a4d4d38f24bce9c",
+    "E180_IP_VAULT_LOCKDOWN.json": "b66fd2d84b69db3834be96e4f2aff16a9128b84fa7ec517e0ecd551716daf318",
+    "E180_NEGATIVE_RESULTS.md": "3a98ff4135a9d65a03df8af674f1baa8171ed7b47cf6765511964f381e4954ac",
+    "E180_OFFLINE_VERIFIER.py": "dbe7613a22f11eaf8877f118370fb64c6001070bb3780c060b56f5785d2fe579",
+    "E180_PREREGISTRATION.json": "9bb3692270b9d4c9704c3c1a38cffeb291ce64637687dfb53b0750e10211a67e",
+    "E180_PUBLICATION_AUDIT.json": "bbd4bc2379349f688369cbbbf39ec2e2a5db18fa0cc23122d893e5dbfdcf4c6d"
+  },
+  "generated_at": "2026-11-24T15:22:24Z",
+  "merkle_root": "e7937dda5b9734d96914f5ab765ab113715f3d997becd8d804bcc1b341959fee",
+  "preregistration_sha256": "8747bb1a059a07cb9c2d58539a1c32218bb644d0dc717a04beab6bc135fe9fef",
+  "pubkey_fingerprint": "5f1d135983f0b2e8",
+  "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAZeigio1RcITxwY1K1aMy88MXvWQSlGI54BcEd2UtI4M=\n-----END PUBLIC KEY-----\n",
+  "schema": "cain42.e180.manifest.v1",
+  "signature_b64": "+mmJ24vll1ik0CjZCL0hUcl1WryNfZJjheQodSWZQHfaAdOVpQ7FJOfBFQvUK4Mxh5NsBdCLR4HVySxojCUECg==",
+  "signature_disclaimer": "A valid signature proves bundle integrity, not general intelligence."
+}

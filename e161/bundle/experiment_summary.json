@@ -1,0 +1,78 @@
+{
+  "anthropic_api": {
+    "estimated_usd": 0.0,
+    "note": "100% $0.00 spend CAIN-native + vaulted G2_e159",
+    "ok_requests": 0
+  },
+  "generated_at": "2026-11-23T21:44:42Z",
+  "hypotheses_evaluated": {
+    "H1": {
+      "detail": "Full 10,560 CLADDER v1 (0 LLM, text-only): v1=0.5054 -> v3=0.8918 (9417/10560)",
+      "id": "H1",
+      "mean_diff": 0.38636,
+      "p_holm": 0.0,
+      "p_raw": 0.0,
+      "verdict": "SUPPORTED"
+    },
+    "H2": {
+      "detail": "Full CLADDER Rung 2+3 (N=7272, 0 LLM): 0.8593",
+      "id": "H2",
+      "mean_diff": 0.35932,
+      "p_holm": 0.0,
+      "p_raw": 0.0,
+      "verdict": "SUPPORTED"
+    },
+    "H3": {
+      "detail": "CLADDER v3 (0.8918) vs E160 v2 (0.8905): +98/-85",
+      "id": "H3",
+      "mean_diff": 0.00123,
+      "p_holm": 0.7501832447852436,
+      "p_raw": 0.1875458111963109,
+      "verdict": "INCONCLUSIVE"
+    },
+    "H4": {
+      "detail": "ARC-AGI-1/2 paired 240 (0 LLM): v2=4 -> v3=5/240",
+      "id": "H4",
+      "mean_diff": 1.0,
+      "p_holm": 1.0,
+      "p_raw": 0.5,
+      "verdict": "INCONCLUSIVE"
+    },
+    "H5": {
+      "detail": "Full ARC-AGI-1 Public Eval (400 puzzles, 0 LLM): v0=0 -> v3=15/400",
+      "id": "H5",
+      "mean_diff": 15.0,
+      "p_holm": 0.000152587890625,
+      "p_raw": 3.0517578125e-05,
+      "verdict": "SUPPORTED"
+    },
+    "H6": {
+      "detail": "Zero-shot unseen 2 domains (N=160 packing+realdata in bwrap): G2_e159 vs G0_code",
+      "id": "H6",
+      "mean_diff": -0.04208,
+      "p_holm": 1.0,
+      "p_raw": 0.8648733049589286,
+      "verdict": "FAILED"
+    },
+    "H7": {
+      "detail": "Fresh-salt OS subprocess replication (N=120 unseen in bwrap): \u0394=-0.0358, p=8.409e-01",
+      "id": "H7",
+      "mean_diff": -0.03581,
+      "p_holm": 1.0,
+      "p_raw": 0.840865587459592,
+      "verdict": "FAILED"
+    },
+    "H8": {
+      "detail": "Black-box zero-leak verifier + AES-256-GCM vault + 3-host offsite backup + 900-layout portal",
+      "id": "H8",
+      "mean_diff": 1.0,
+      "p_holm": 0.0,
+      "p_raw": 0.0,
+      "verdict": "SUPPORTED"
+    }
+  },
+  "preregistration_sha256": "09297f21d4d304cfc31134d32228cde411af4ff6431efd6d0e7289c15488489e",
+  "schema": "cain42.e161.experiment_summary.v1",
+  "supported_or_replicated": 4,
+  "wall_s": 971.6
+}

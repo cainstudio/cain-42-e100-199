@@ -1,0 +1,25 @@
+{
+ "schema": "cain.e125.mission.v1",
+ "at": "2026-11-21T14:33:21Z",
+ "target_seconds": 900,
+ "actual_seconds": 903.67,
+ "tasks_completed": 10197,
+ "productive_tasks": 8517,
+ "errors": 1680,
+ "restarts": 3,
+ "process_launches": 4,
+ "repeated_work": 0,
+ "journal_chain_valid": true,
+ "signatures_valid": true,
+ "head": "197ea546d18a6ccd96433a76d10b709374331738501cb556fe8b22dd7f9f6267",
+ "public_key": "d8c08fa44c180ea7aa9fb47f4016db822adf3b6b259ff059640f653ce4725c4f",
+ "checkpoints": 4,
+ "task_kinds": {
+  "stats": 5157,
+  "scan": 1680,
+  "solve": 1680,
+  "verify": 840,
+  "memory": 840
+ },
+ "note": "This is the longest safely supported run on one host, not a 24-hour claim. Elapsed time is real; productive work is the count of tasks with a recorded result."
+}

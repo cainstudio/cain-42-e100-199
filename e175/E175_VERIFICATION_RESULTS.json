@@ -1,0 +1,7 @@
+{
+ "schema": "cain42.e175.verification.v1",
+ "generated_at": "2026-11-24T13:15:19Z",
+ "returncode": 0,
+ "output": "{\"checks\": 62, \"passed\": 62, \"ok\": true}",
+ "passed": true
+}

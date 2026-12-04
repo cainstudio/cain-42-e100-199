@@ -1,0 +1,51 @@
+{
+ "test": "visitor flow: 32 sequential page loads in one persistent headless Chromium profile (chrome-headless-shell 1243), site=studio",
+ "run_at": "2026-11-22T11:3xZ",
+ "sequence": [
+  "L01",
+  "L27",
+  "L14",
+  "L11",
+  "L20",
+  "L26",
+  "L28",
+  "L30",
+  "L10",
+  "L13",
+  "L23",
+  "L29",
+  "L07",
+  "L17",
+  "L24",
+  "L08",
+  "L21",
+  "L02",
+  "L12",
+  "L18",
+  "L15",
+  "L06",
+  "L16",
+  "L04",
+  "L25",
+  "L05",
+  "L09",
+  "L19",
+  "L03",
+  "L22",
+  "L01",
+  "L13"
+ ],
+ "first_30_distinct": true,
+ "first_view": "L01",
+ "load_31_new_cycle": "L01",
+ "no_repeat_of_previous_view": true,
+ "deep_link": {
+  "url": "?e143view=memory",
+  "layout": "L11",
+  "expected": "L11"
+ },
+ "cookie_code_in_page": 0,
+ "not_tested_by_automation": [
+  "Reset and opt-out buttons (click handlers; code-reviewed only)"
+ ]
+}

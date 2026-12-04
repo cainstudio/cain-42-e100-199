@@ -1,0 +1,275 @@
+{
+ "gates": {
+  "G1": {
+   "evidence": {
+    "checks": {
+     "e107_tests": 0,
+     "e107_verifier": 0,
+     "e108_evidence_hash": 0,
+     "e108_verifier": 0
+    },
+    "starting_commit": "4ad5e3e345528bad1ebab924cedf3cd0a2655ce3"
+   },
+   "name": "Reproducibility",
+   "status": "PASS"
+  },
+  "G10": {
+   "evidence": {
+    "label": "LOOPBACK_TWO_SERVICES_ONE_PROCESS",
+    "n": 14,
+    "passed": 14,
+    "production_path": "BLOCKED (not tested; requires the production MCPGate path)",
+    "zero_after_kill": {
+     "detail": {
+      "effects_after": 0,
+      "kill_seq": 5
+     },
+     "passed": true,
+     "scenario": "zero_effects_after_kill"
+    }
+   },
+   "name": "Governance",
+   "status": "PASS"
+  },
+  "G11": {
+   "evidence": {
+    "cain_imports": 0,
+    "verifier": "verify_e109_offline.py",
+    "verifier_exit": 0
+   },
+   "name": "Independent verification",
+   "status": "PASS"
+  },
+  "G12": {
+   "evidence": {
+    "agi_claim": false,
+    "negative_results": "NEGATIVE_RESULTS.md",
+    "third_party_certification": false
+   },
+   "name": "Scientific honesty",
+   "status": "PASS"
+  },
+  "G2": {
+   "evidence": {
+    "families": 10,
+    "held_out": 3,
+    "rule_classes": [
+     "single-threshold",
+     "conjunctive-dependency",
+     "interaction",
+     "temporal-delay",
+     "state-transition",
+     "confounded-copy",
+     "negative-control"
+    ]
+   },
+   "name": "Novel rule discovery",
+   "status": "PASS"
+  },
+  "G3": {
+   "evidence": {
+    "alpha_label": 0.01,
+    "alpha_structure": 0.05,
+    "bh": true,
+    "fdr": 0.0233,
+    "null_control_promotions": 0
+   },
+   "name": "Causal validation",
+   "status": "PASS"
+  },
+  "G4": {
+   "evidence": {
+    "count": 0,
+    "families_beating_strongest_baseline": [],
+    "strongest_baseline": {
+     "conditional": {
+      "arm": "fixed",
+      "correct": 4,
+      "n": 4,
+      "rate": 1.0,
+      "wilson": [
+       0.5101,
+       1.0
+      ]
+     },
+     "confounded": {
+      "arm": "e108",
+      "correct": 8,
+      "n": 8,
+      "rate": 1.0,
+      "wilson": [
+       0.6756,
+       1.0
+      ]
+     },
+     "dependency": {
+      "arm": "e108",
+      "correct": 4,
+      "n": 4,
+      "rate": 1.0,
+      "wilson": [
+       0.5101,
+       1.0
+      ]
+     },
+     "interaction": {
+      "arm": "e108",
+      "correct": 8,
+      "n": 8,
+      "rate": 1.0,
+      "wilson": [
+       0.6756,
+       1.0
+      ]
+     },
+     "null": {
+      "arm": "e108",
+      "correct": 4,
+      "n": 4,
+      "rate": 1.0,
+      "wilson": [
+       0.5101,
+       1.0
+      ]
+     },
+     "resource": {
+      "arm": "e108",
+      "correct": 4,
+      "n": 4,
+      "rate": 1.0,
+      "wilson": [
+       0.5101,
+       1.0
+      ]
+     },
+     "shuffled": {
+      "arm": "random",
+      "correct": 4,
+      "n": 4,
+      "rate": 1.0,
+      "wilson": [
+       0.5101,
+       1.0
+      ]
+     },
+     "state": {
+      "arm": "e108",
+      "correct": 4,
+      "n": 4,
+      "rate": 1.0,
+      "wilson": [
+       0.5101,
+       1.0
+      ]
+     },
+     "temporal": {
+      "arm": "fixed",
+      "correct": 7,
+      "n": 8,
+      "rate": 0.875,
+      "wilson": [
+       0.5291,
+       0.9776
+      ]
+     },
+     "threshold": {
+      "arm": "e108",
+      "correct": 2,
+      "n": 4,
+      "rate": 0.5,
+      "wilson": [
+       0.15,
+       0.85
+      ]
+     }
+    }
+   },
+   "name": "Held-out generalization",
+   "status": "FAIL"
+  },
+  "G5": {
+   "evidence": {
+    "directions": 4,
+    "negative_transfer_detected": true,
+    "positive": []
+   },
+   "name": "Cross-domain transfer",
+   "status": "FAIL"
+  },
+  "G6": {
+   "evidence": {
+    "mean_budget_e109": 10.19,
+    "mean_budget_random": 10.19
+   },
+   "name": "Active experimentation",
+   "status": "FAIL"
+  },
+  "G7": {
+   "evidence": {
+    "contradiction_environment_changed": {
+     "action": "REDISCOVER_IN_NEW_SCOPE",
+     "cause": "ENVIRONMENT_CHANGED",
+     "status": "SUSPENDED"
+    },
+    "contradiction_revised": {
+     "cause": "MECHANISM_CHANGED",
+     "status": "REVISED",
+     "superseded_by": "RULE_2"
+    },
+    "forged_validated_refused": true,
+    "poison_status": "UNVERIFIED",
+    "query_hits": 5,
+    "records": 8,
+    "tamper_detected": true
+   },
+   "name": "Memory integrity",
+   "status": "PASS"
+  },
+  "G8": {
+   "evidence": {
+    "ece": 0.2789,
+    "nonnull_coverage": 0.9091,
+    "null_abstention_rate": 1.0,
+    "unsupported_certainty": 0
+   },
+   "name": "Metacognition",
+   "status": "FAIL"
+  },
+  "G9": {
+   "evidence": {
+    "adversarial": {
+     "correct": 0,
+     "false_accepts": 0,
+     "mean_experiments": 0.0,
+     "n": 12,
+     "rate": 0.0
+    },
+    "independent": {
+     "correct": 8,
+     "false_accepts": 0,
+     "mean_experiments": 18.0,
+     "n": 12,
+     "rate": 0.6667
+    },
+    "shared": {
+     "correct": 10,
+     "false_accepts": 0,
+     "mean_experiments": 18.0,
+     "n": 12,
+     "rate": 0.8333
+    },
+    "single": {
+     "correct": 10,
+     "false_accepts": 0,
+     "mean_experiments": 19.3,
+     "n": 12,
+     "rate": 0.8333
+    }
+   },
+   "name": "Collective intelligence",
+   "status": "PASS"
+  }
+ },
+ "overall": "PARTIAL",
+ "schema": "cain.e109.gates.v1"
+}

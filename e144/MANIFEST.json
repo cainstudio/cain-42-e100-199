@@ -1,0 +1,27 @@
+{
+ "evidence_pubkey": "48b1f57594c7ab964ce24b8c0ca7962615fee3606196d8b921fb15a16ac46904",
+ "files": {
+  "E144_ANALYSIS.json": "9a5a74cfc0b3a6c79c24da55706c5100a947f4e72e4de1e89082bf360e14108c",
+  "E144_GATES.json": "6bccb2ea798952f14dc56ed156749f695607ecb05b80ec89ea3c35504e684041",
+  "E144_PUBLIC_SNAPSHOT.json": "271f20771beec27a9d401135cd65cfcda841622e538f6b65fdc481e6bb986be8",
+  "H_ANALYSIS_CUTOFF.json": "3500445b0e6561dd7b2fb9a0f5541843180b3d6bbe555b5d55e4b1468b6c0172",
+  "REGRESSION.json": "27978f1c77a2ea0a8d1083aa828a74abfecc29a39656dd58b5b1c4ed238991e4",
+  "RESEARCH_AGENDA.json": "86345f447e308508c6fbb1495a43452d31f8850c688b4e7d6f921db0fe244841",
+  "campaign_start.txt": "f106b76465be41a526fede1f3902a7d40f442107ce7162347ddda000d4430726",
+  "engine_restarts.txt": "c4164f003afbbd909c6ff42073b3b390d666185a048c56c122d87f7b526b1213",
+  "evaluator_pubkey.txt": "f01099681bc4c11484bc885d8f211faa605a07104e15b1a6aa0c272af260451b",
+  "events.jsonl": "ee3ea0400529fdbe520f4fbebaf1418270694b663d41259c702dfccdf1ae3deb",
+  "evidence_pubkey.txt": "f01099681bc4c11484bc885d8f211faa605a07104e15b1a6aa0c272af260451b",
+  "experiments.jsonl": "06e05a649bb0f7b696f8999174f78f357037a8cfe0953cd53cfd7cba8411d262",
+  "organism/E144_MATH.json": "007baa23b72ed2b25e5212eccfd6a828a1b99dee16ca8707724844ff999fd859",
+  "organism/E144_ORGANISM.json": "fefc51fa90478a1863c135e888153041e1e46a24bd335f329bcb2046d01dd8df",
+  "organism/verify_e144_math.py": "c4d43be94fdd962af334df238268bc64a042716c0d0f1506b184745255b57411",
+  "organism/verify_e144_organism.py": "aa89566ad631b9830c83094489db7c1913aba1462815239d3b14c6af3f2e8ebc",
+  "prereg_commit.txt": "394a8f95558676bbd73d1f458af7dad2c08deaecca2d6fdfd4b30c9e9e13a834",
+  "raw_results.jsonl.gz": "fc03c18614195a60b7d7cbf25e325c868d5f83717370cd294617d91dc36130e6",
+  "verify_e144_offline.py": "86ba4e675cc33c4f03661b93af778253fa19e4e6187ed8261c48b5383874b1e2"
+ },
+ "generated_at": "2026-11-22T13:58:03Z",
+ "merkle_root": "78f1018ad9b2192d33ebc14b5ed108a109b0a05da61df450508d07ad2ea2f4be",
+ "signature": "9bc9ca9d897c1cec76ffdb676f8d9b54f3de3b7b938dc43fa54dc9b68746bf99e1244162ee2e6fe71466b5d887302024e77f609530fe9a652b6bd2270a9b800e"
+}

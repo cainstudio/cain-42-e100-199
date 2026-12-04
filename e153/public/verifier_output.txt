@@ -1,0 +1,34 @@
+PASS manifest file hashes match disk
+PASS Merkle root recomputes
+PASS manifest signature (Ed25519)
+PASS preregistration hash recomputes
+PASS preregistered before the confirmation salt existed
+PASS arm set (sources + library versions) frozen before the salt
+PASS confirmation rows bound to run and all signed  [4200/4200]
+PASS confirmation salt revealed matches its prior commitment
+PASS confirmation: every run authorized by MCPGate
+PASS replication rows bound to run and all signed  [1400/1400]
+PASS replication salt revealed matches its prior commitment
+PASS replication: every run authorized by MCPGate
+PASS H1 recomputed from signed rows (dense paired t)  [SUPPORTED dU=0.009343 p=1.332e-07]
+PASS H2 recomputed from signed rows (dense paired t)  [NOT_SUPPORTED dU=-0.000777 p=0.7021]
+PASS H5 recomputed from signed rows (dense paired t)  [NOT_SUPPORTED dU=-0.0024 p=0.9425]
+PASS H3_A1 recomputed from signed rows (dense paired t)  [NOT_SUPPORTED dU=-0.006693 p=0.9999]
+PASS H4_A1 recomputed from signed rows (dense paired t)  [NOT_SUPPORTED dU=-0.010991 p=0.9971]
+PASS H3_B2 recomputed from signed rows (dense paired t)  [NOT_SUPPORTED dU=0.00291 p=0.02229]
+PASS H4_B2 recomputed from signed rows (dense paired t)  [UNDERPOWERED dU=0.001165 p=0.3076]
+PASS H3_Con2 recomputed from signed rows (dense paired t)  [NOT_SUPPORTED dU=0.00265 p=0.0353]
+PASS H4_Con2 recomputed from signed rows (dense paired t)  [NOT_SUPPORTED dU=-0.000319 p=0.5496]
+PASS H3_Coff1 recomputed from signed rows (dense paired t)  [NOT_SUPPORTED dU=0.003427 p=0.00506]
+PASS H4_Coff1 recomputed from signed rows (dense paired t)  [UNDERPOWERED dU=3e-05 p=0.4957]
+PASS H3_Ccur1 recomputed from signed rows (dense paired t)  [UNDERPOWERED dU=0.00025 p=0.3789]
+PASS H4_Ccur1 recomputed from signed rows (dense paired t)  [UNDERPOWERED dU=0.00077 p=0.3336]
+PASS H10 recomputed from signed rows (dense paired t)  [SUPPORTED dU=0.005412 p=0.00356]
+PASS public snapshot cites this preregistration, promotion and status
+FAIL lineage: every generation starts from its actual parent; rejected generations keep the parent
+PASS self-improvement memory chains linked and signed
+PASS operator library chains linked and signed (code withheld)  [4 modules]
+PASS model spend within the preregistered cap  [$0.5765 over 302 calls]
+PASS no research-procedure or library source in the public bundle
+
+31/32 checks passed

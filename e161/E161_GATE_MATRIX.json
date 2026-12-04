@@ -1,0 +1,62 @@
+{
+  "counts": {
+    "FAIL": 0,
+    "PARTIAL": 4,
+    "PASS": 8,
+    "PENDING": 0
+  },
+  "gates": {
+    "G1": {
+      "detail": "Preregistration H1-H8 frozen before sealed/replication salt generation ($0.00 LLM spend).",
+      "status": "PASS"
+    },
+    "G10": {
+      "detail": "5 negative/inconclusive/blocked items published in negative_results.json; 7 official private leaderboards marked BLOCKED.",
+      "status": "PASS"
+    },
+    "G11": {
+      "detail": "Black-Box Core + AES-256-GCM IP Vault + 3-host offsite encrypted backup.",
+      "status": "PASS"
+    },
+    "G12": {
+      "detail": "All 4 public surfaces published + 900-layout live portal verified via Playwright desktop/mobile.",
+      "status": "PASS"
+    },
+    "G2": {
+      "detail": "Full 10,560 CLADDER v1 (0 LLM, text-only): v3=0.8918 (9417/10560) vs v1=0.5054 (p=0.00e+00).",
+      "status": "PASS"
+    },
+    "G3": {
+      "detail": "Full CLADDER Rung 2+3 (N=7272, 0 LLM): 0.8593 (p=0.00e+00).",
+      "status": "PASS"
+    },
+    "G4": {
+      "detail": "CLADDER v3 vs E160 v2 across 10,560 Qs: \u0394=+0.00123 (+98/-85, p=1.88e-01).",
+      "status": "PARTIAL"
+    },
+    "G5": {
+      "detail": "ARC-AGI-1/2 paired 240 (0 LLM): v2=4 -> v3=5/240 (p=5.00e-01).",
+      "status": "PARTIAL"
+    },
+    "G6": {
+      "detail": "Full ARC-AGI-1 Public Eval (400 puzzles, 0 LLM): v0=0 -> v3=15/400.",
+      "status": "PASS"
+    },
+    "G7": {
+      "detail": "Zero-shot unseen 2 domains (N=160 packing+realdata in bwrap): \u0394=-0.0421 (p=8.65e-01, FAILED).",
+      "status": "PARTIAL"
+    },
+    "G8": {
+      "detail": "Fresh-salt OS subprocess replication (N=120 unseen in bwrap): \u0394=-0.0358, p=8.41e-01, replicated=False (0 third-party reproductions).",
+      "status": "PARTIAL"
+    },
+    "G9": {
+      "detail": "Zero-CAIN-import verify_e161_offline.py passes 10/10 checks + 0 proprietary source leaks + 6/6 tamper rejection.",
+      "status": "PASS"
+    }
+  },
+  "generated_at": "2026-11-23T21:51:26Z",
+  "overall": "PARTIAL",
+  "promotion": "PARTIAL_FULLSCALE_BREAKTHROUGH; AGI NOT ESTABLISHED, RSI EXPERIMENTAL",
+  "schema": "cain42.e161.gate_matrix.v1"
+}

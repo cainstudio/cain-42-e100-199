@@ -1,0 +1,1 @@
+{"returncode": 0, "output": "PASS no_unlisted_files\nPASS file_hashes  [9]\nPASS merkle\nPASS signature\nPASS prereg_hash\nPASS salts\nPASS main_complete\nPASS main_statistics\nPASS rep_complete\nPASS rep_statistics\nPASS verdict  [CONDITIONAL_COMPOUNDING_SUPPORTED]\nPASS no_engine_source\n\n12/12 checks passed\n"}

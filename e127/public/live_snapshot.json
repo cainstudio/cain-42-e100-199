@@ -1,0 +1,177 @@
+{
+ "schema": "cain.e127.research_snapshot.v1",
+ "entity": "FIRME AI CORPORATION",
+ "system": "CAIN-42",
+ "evolution": "E127",
+ "agi_status": "NOT ESTABLISHED",
+ "generated_at": "2026-11-21T16:19:59Z",
+ "run_state": "RUNNING",
+ "metrics": {
+  "registered_agents": 100,
+  "configured_agents": 8,
+  "online_agents": 5,
+  "active_workers": 0,
+  "idle_workers": 5,
+  "peak_online_agents": 5,
+  "peak_active_workers": 5,
+  "active_missions": 0,
+  "completed_missions": 7,
+  "experiments_completed": 60,
+  "experiments_failed": 0,
+  "experiments_pending": 0,
+  "events": 132,
+  "evidence_bundles": 3,
+  "verified_evidence_bundles": 3,
+  "research_uptime_seconds": 89.94,
+  "governance_unauthorized": 0,
+  "governance_post_fence": 0,
+  "kill_switch_verified": true,
+  "compute_cpu_seconds_estimated": 449.7,
+  "operating_cost_usd": 0.0
+ },
+ "definitions": {
+  "registered_agents": {
+   "definition": "Persistent identities in the E127 registry",
+   "source": "agent_registry.json",
+   "window": "registry",
+   "verification": "PASS"
+  },
+  "configured_agents": {
+   "definition": "Identities assigned to a real worker process",
+   "source": "worker_assignments.json",
+   "window": "run",
+   "verification": "PASS"
+  },
+  "online_agents": {
+   "definition": "Worker processes online at snapshot time",
+   "source": "runtime_status.json",
+   "window": "snapshot",
+   "verification": "PASS"
+  },
+  "active_workers": {
+   "definition": "Workers executing a task at snapshot time",
+   "source": "runtime_status.json",
+   "window": "snapshot",
+   "verification": "PASS"
+  },
+  "experiments_completed": {
+   "definition": "Tasks with status DONE",
+   "source": "lab.db tasks",
+   "window": "run",
+   "verification": "PASS"
+  },
+  "events": {
+   "definition": "Hash-chained events appended",
+   "source": "events.jsonl",
+   "window": "run",
+   "verification": "PASS"
+  },
+  "research_uptime_seconds": {
+   "definition": "Measured wall-clock run duration",
+   "source": "run_report.json",
+   "window": "run",
+   "verification": "PASS"
+  },
+  "operating_cost_usd": {
+   "definition": "No paid model/API calls; host cost not priced",
+   "source": "run_report.json",
+   "window": "run",
+   "verification": "PASS"
+  }
+ },
+ "missions": {
+  "PENDING": 0,
+  "RUNNING": 0,
+  "COMPLETED": 7,
+  "FAILED": 0
+ },
+ "tasks": {
+  "PENDING": 0,
+  "RUNNING": 0,
+  "DONE": 60,
+  "FAILED": 0,
+  "DEAD": 0
+ },
+ "by_kind": {
+  "causal_recompute": {
+   "DONE": 5
+  },
+  "continual_recompute": {
+   "DONE": 5
+  },
+  "counterfactual_audit": {
+   "DONE": 5
+  },
+  "discovery_audit": {
+   "DONE": 5
+  },
+  "env_recompute": {
+   "DONE": 5
+  },
+  "evidence_hash": {
+   "DONE": 5
+  },
+  "failure_audit": {
+   "DONE": 5
+  },
+  "governance_probe": {
+   "DONE": 5
+  },
+  "memory_audit": {
+   "DONE": 5
+  },
+  "metacog_recompute": {
+   "DONE": 5
+  },
+  "registry_audit": {
+   "DONE": 5
+  },
+  "regression_subset": {
+   "DONE": 5
+  }
+ },
+ "worker_states": {
+  "E127-002": {
+   "state": "IDLE",
+   "task": null,
+   "at": 1795277937.1634197
+  },
+  "E127-004": {
+   "state": "IDLE",
+   "task": null,
+   "at": 1795277915.435415
+  },
+  "E127-003": {
+   "state": "IDLE",
+   "task": null,
+   "at": 1795277915.3015907
+  },
+  "E127-001": {
+   "state": "IDLE",
+   "task": null,
+   "at": 1795277937.1622849
+  },
+  "E127-005": {
+   "state": "IDLE",
+   "task": null,
+   "at": 1795277915.371861
+  }
+ },
+ "last_event": {
+  "agent": "E127-002",
+  "event_id": "evt-00000132",
+  "evidence": null,
+  "experiment": null,
+  "hash": "518e224e51e5560ce624d3982a3b8c4c932ce5830ce93172993f2faeae713383",
+  "mission": null,
+  "payload": {
+   "state": "ONLINE"
+  },
+  "prev": "8b709975fa6f2c3e9a022984f3d472e3423cc2eb514e5443eb66e696d56f75b7",
+  "seq": 132,
+  "type": "agent.online",
+  "utc": "2026-11-21T16:18:57Z",
+  "visibility": "public"
+ },
+ "note": "A registered identity is not an active worker. Online is 0 after the run; peak_online is the measured maximum."
+}

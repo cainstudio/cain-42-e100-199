@@ -1,0 +1,280 @@
+{
+ "E151": [
+  {
+   "arm": "D",
+   "generation": 1,
+   "accepted": false,
+   "champion": "D_g1_c15_72b2f456a2",
+   "child_only": 0,
+   "parent_only": 2,
+   "fp_child": 4,
+   "fp_parent": 10,
+   "retention": 0.8461538461538461,
+   "reason": "champion solved no problem the parent missed (child_only = 0); discovery-count gate requires child_only > parent_only"
+  },
+  {
+   "arm": "D",
+   "generation": 2,
+   "accepted": false,
+   "champion": "D_g2_c05_99d34feb94",
+   "child_only": 0,
+   "parent_only": 3,
+   "fp_child": 0,
+   "fp_parent": 13,
+   "retention": 0.625,
+   "reason": "champion solved no problem the parent missed (child_only = 0); discovery-count gate requires child_only > parent_only"
+  },
+  {
+   "arm": "D",
+   "generation": 3,
+   "accepted": false,
+   "champion": "D_g3_c03_3383f30f72",
+   "child_only": 0,
+   "parent_only": 4,
+   "fp_child": 1,
+   "fp_parent": 8,
+   "retention": 0.42857142857142855,
+   "reason": "champion solved no problem the parent missed (child_only = 0); discovery-count gate requires child_only > parent_only"
+  },
+  {
+   "arm": "D",
+   "generation": 4,
+   "accepted": false,
+   "champion": "D_g4_c08_f2e731b4a5",
+   "child_only": 0,
+   "parent_only": 3,
+   "fp_child": 3,
+   "fp_parent": 11,
+   "retention": 0.7857142857142857,
+   "reason": "champion solved no problem the parent missed (child_only = 0); discovery-count gate requires child_only > parent_only"
+  },
+  {
+   "arm": "E",
+   "generation": 1,
+   "accepted": false,
+   "champion": "E_g1_c27_9201b3a86a",
+   "child_only": 0,
+   "parent_only": 2,
+   "fp_child": 4,
+   "fp_parent": 10,
+   "retention": 0.8461538461538461,
+   "reason": "champion solved no problem the parent missed (child_only = 0); discovery-count gate requires child_only > parent_only"
+  },
+  {
+   "arm": "E",
+   "generation": 2,
+   "accepted": false,
+   "champion": "E_g2_c23_a15ec5adcf",
+   "child_only": 0,
+   "parent_only": 2,
+   "fp_child": 2,
+   "fp_parent": 13,
+   "retention": 0.75,
+   "reason": "champion solved no problem the parent missed (child_only = 0); discovery-count gate requires child_only > parent_only"
+  },
+  {
+   "arm": "E",
+   "generation": 3,
+   "accepted": false,
+   "champion": "E_g3_c07_929f94bc06",
+   "child_only": 0,
+   "parent_only": 3,
+   "fp_child": 3,
+   "fp_parent": 8,
+   "retention": 0.5714285714285714,
+   "reason": "champion solved no problem the parent missed (child_only = 0); discovery-count gate requires child_only > parent_only"
+  },
+  {
+   "arm": "E",
+   "generation": 4,
+   "accepted": false,
+   "champion": "E_g4_c00_c5254b199f",
+   "child_only": 0,
+   "parent_only": 3,
+   "fp_child": 3,
+   "fp_parent": 11,
+   "retention": 0.7857142857142857,
+   "reason": "champion solved no problem the parent missed (child_only = 0); discovery-count gate requires child_only > parent_only"
+  }
+ ],
+ "E152_development": [
+  {
+   "arm": "LF",
+   "generation": 1,
+   "accepted": true,
+   "champion": "LF_g1_c01_c1a5aa5dd0",
+   "selection": {
+    "n": 48,
+    "mean_dU": 0.002434,
+    "p_dense": 0.025075392874456374,
+    "a_only": 0,
+    "b_only": 0,
+    "rate_a": 0.125,
+    "rate_b": 0.125,
+    "fp_a": 3,
+    "fp_b": 8,
+    "retention": 1.0,
+    "baseline_solved": 6,
+    "research_a": 51456,
+    "research_b": 51456
+   }
+  },
+  {
+   "arm": "LF",
+   "generation": 2,
+   "accepted": false,
+   "champion": "LF_g2_c05_66ca83fd5d",
+   "selection": {
+    "n": 48,
+    "mean_dU": 0.004284,
+    "p_dense": 0.20891721895440718,
+    "a_only": 2,
+    "b_only": 3,
+    "rate_a": 0.1875,
+    "rate_b": 0.20833333333333334,
+    "fp_a": 1,
+    "fp_b": 5,
+    "retention": 0.7,
+    "baseline_solved": 10,
+    "research_a": 32768,
+    "research_b": 51456
+   }
+  },
+  {
+   "arm": "LF",
+   "generation": 3,
+   "accepted": false,
+   "champion": "LF_g3_c06_75365d28ab",
+   "selection": {
+    "n": 48,
+    "mean_dU": -0.002049,
+    "p_dense": 0.8987662531093519,
+    "a_only": 0,
+    "b_only": 0,
+    "rate_a": 0.10416666666666667,
+    "rate_b": 0.10416666666666667,
+    "fp_a": 4,
+    "fp_b": 5,
+    "retention": 1.0,
+    "baseline_solved": 5,
+    "research_a": 51456,
+    "research_b": 51456
+   }
+  },
+  {
+   "arm": "LV",
+   "generation": 1,
+   "accepted": false,
+   "champion": "LV_g1_c17_3e762b4dcb",
+   "selection": {
+    "n": 48,
+    "mean_dU": -0.002849,
+    "p_dense": 0.6726133269529255,
+    "a_only": 0,
+    "b_only": 6,
+    "rate_a": 0.0,
+    "rate_b": 0.125,
+    "fp_a": 0,
+    "fp_b": 8,
+    "retention": 0.0,
+    "baseline_solved": 6,
+    "research_a": 3072,
+    "research_b": 51456
+   }
+  },
+  {
+   "arm": "LV",
+   "generation": 2,
+   "accepted": false,
+   "champion": "LV_g2_c03_8b42260584",
+   "selection": {
+    "n": 48,
+    "mean_dU": -0.003129,
+    "p_dense": 0.649108488031115,
+    "a_only": 3,
+    "b_only": 4,
+    "rate_a": 0.1875,
+    "rate_b": 0.20833333333333334,
+    "fp_a": 5,
+    "fp_b": 10,
+    "retention": 0.6,
+    "baseline_solved": 10,
+    "research_a": 13040,
+    "research_b": 51456
+   }
+  },
+  {
+   "arm": "LV",
+   "generation": 3,
+   "accepted": false,
+   "champion": "LV_g3_c03_ff03304bd9",
+   "selection": {
+    "n": 48,
+    "mean_dU": 0.000864,
+    "p_dense": 0.3762617641106885,
+    "a_only": 0,
+    "b_only": 0,
+    "rate_a": 0.10416666666666667,
+    "rate_b": 0.10416666666666667,
+    "fp_a": 4,
+    "fp_b": 12,
+    "retention": 1.0,
+    "baseline_solved": 5,
+    "research_a": 51456,
+    "research_b": 51456
+   }
+  },
+  {
+   "arm": "N",
+   "generation": 1,
+   "accepted": false,
+   "champion": "N_g1_c05_9f1e13df29",
+   "selection": {
+    "n": 48,
+    "mean_dU": -0.00383,
+    "p_dense": 0.7326020644553124,
+    "a_only": 2,
+    "b_only": 6,
+    "rate_a": 0.041666666666666664,
+    "rate_b": 0.125,
+    "fp_a": 4,
+    "fp_b": 8,
+    "retention": 0.0,
+    "baseline_solved": 6,
+    "research_a": 11520,
+    "research_b": 51456
+   }
+  },
+  {
+   "arm": "N",
+   "generation": 2,
+   "accepted": false,
+   "champion": "N_g2_c16_a2a92d8608",
+   "selection": {
+    "n": 48,
+    "mean_dU": -0.001493,
+    "p_dense": 0.6071008332765536,
+    "a_only": 2,
+    "b_only": 3,
+    "rate_a": 0.1875,
+    "rate_b": 0.20833333333333334,
+    "fp_a": 10,
+    "fp_b": 10,
+    "retention": 0.7,
+    "baseline_solved": 10,
+    "research_a": 26280,
+    "research_b": 51456
+   }
+  }
+ ],
+ "diagnosis": [
+  "binary discovery counts on 4-6 problems tie most candidates (E151 G1: 19/29 tied at 2/6)",
+  "discoveries never improved over G0 in any E151 generation; gains, where present, were in false promotions or budget",
+  "about one third of E151 proposals were syntax/runtime failures; E152's repair loop reduced runtime crashes to 0 so far"
+ ],
+ "generated_at": "2026-11-23T07:29:31Z",
+ "status": {
+  "AGI": "NOT ESTABLISHED",
+  "RSI": "EXPERIMENTAL"
+ }
+}

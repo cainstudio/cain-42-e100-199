@@ -1,0 +1,88 @@
+{
+  "all_200": true,
+  "checks": [
+    {
+      "bytes": 1522940,
+      "sha256": "cca96b8ff4f2db05da4984c851c5bfb2add495af7f9212d60947673742995c23",
+      "status": 200,
+      "url": "https://cainstudio.online/"
+    },
+    {
+      "bytes": 525200,
+      "sha256": "bce35ca7ebca13653965f8e079325f7cef5156d1c93f4a77ea449f61658a87bb",
+      "status": 200,
+      "url": "https://clawx.click/"
+    },
+    {
+      "bytes": 590003,
+      "sha256": "fbfc40aa61c4d06182cd715f8338b194be55b09243b31465dbf99cb4bf49e8ea",
+      "status": 200,
+      "url": "https://mcpgate.online/"
+    },
+    {
+      "bytes": 23996,
+      "sha256": "99d24efd25fe18a4073fae6db4280395723d3b86c292b6fad3fb87240227d638",
+      "status": 200,
+      "url": "https://cainstudio.online/e147-snapshot.json"
+    },
+    {
+      "bytes": 23996,
+      "sha256": "99d24efd25fe18a4073fae6db4280395723d3b86c292b6fad3fb87240227d638",
+      "status": 200,
+      "url": "https://clawx.click/e147-snapshot.json"
+    },
+    {
+      "bytes": 23996,
+      "sha256": "99d24efd25fe18a4073fae6db4280395723d3b86c292b6fad3fb87240227d638",
+      "status": 200,
+      "url": "https://mcpgate.online/e147-snapshot.json"
+    },
+    {
+      "bytes": 115422,
+      "sha256": "d82088bc2f879465cc7084c5f95536543b05d8c34264bcd6991c8e1537da023a",
+      "status": 200,
+      "url": "https://cainstudio.online/agi-rsi-portal.json"
+    },
+    {
+      "bytes": 9233,
+      "sha256": "7a0f792865846b622411b45d5c8005d9e1c628a43ae7becbb6e34be1e1542745",
+      "status": 200,
+      "url": "https://clawx.click/cain-latest-evidence.json"
+    },
+    {
+      "bytes": 5591,
+      "sha256": "cfbbfd4afbff571b00f5052f97932824f2f4d260b7274cf0993cb6242bf85e20",
+      "status": 200,
+      "url": "https://cainstudio.online/rsi-record.json"
+    },
+    {
+      "bytes": 2017,
+      "sha256": "010e24a2b68c581ce384533798c95eb1d4e28edefdc0e911099ed21a0dbc88d5",
+      "status": 200,
+      "url": "https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/MANIFEST.json"
+    },
+    {
+      "bytes": 2017,
+      "sha256": "010e24a2b68c581ce384533798c95eb1d4e28edefdc0e911099ed21a0dbc88d5",
+      "status": 200,
+      "url": "https://cainstudio.online/proof/bundle/e147-diagnosing-proposer-2026-11-22/MANIFEST.json"
+    },
+    {
+      "bytes": 89698,
+      "sha256": "3a1504a85b61916b18e47957da2ff32e64268cadaeb6203ce06662d223bf5703",
+      "status": 200,
+      "url": "https://vicentenoriega-cain-42.static.hf.space/index.html"
+    },
+    {
+      "bytes": 9143,
+      "sha256": "bf3a6e2daf83788d56f2b1a4c4d2d694e8f3ae4b66c867091a938a94323b0ea6",
+      "status": 200,
+      "url": "https://vicentenoriega-cain-42.static.hf.space/latest-evidence.json"
+    }
+  ],
+  "e147_manifests_identical_clawx_studio": true,
+  "e147_snapshots_identical_across_3_sites": true,
+  "entity": "FIRME AI CORPORATION",
+  "generated_at": "2026-11-22T18:25:26Z",
+  "schema": "cain42.e148.public_deployment_audit.v1"
+}

@@ -1,0 +1,14 @@
+{
+ "source": "m-a-p/SuperGPQA (public, ungated; graduate-level, 285 disciplines), filter difficulty=hard AND discipline=Science; pool 3000; seed 177; 40 dev + 200 sealed",
+ "note": "SuperGPQA is NOT GPQA Diamond; GPQA Diamond is BLOCKED (gated dataset, account not authorised)",
+ "splits": {
+  "supergpqa_dev": {
+   "n": 40,
+   "sha256": "8ab75ebb24123e2ccd15498fc31eb74581b6f5ee0aca564eca88bb08ba6b561a"
+  },
+  "supergpqa_sealed": {
+   "n": 200,
+   "sha256": "06cadad94af14bcdaa46404ed129b333f9efb7ce7f26cacfb2ba5aa1d1d4f584"
+  }
+ }
+}

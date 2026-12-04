@@ -1,0 +1,40 @@
+{
+ "schema": "cain42.e178.preregistration.v1",
+ "evolution": "E178",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "written_at": "2026-11-24T14:04:47Z",
+ "question": "E177 lesson: on SuperGPQA, picking a process from 40 practice questions chose wrongly (kept direct 52.0%; step-by-step 57.5% and cross-check 58.5% on sealed). Does a significance-gated selection rule on a larger practice set choose a process that beats the original on fresh sealed questions?",
+ "data": {
+  "source": "m-a-p/SuperGPQA hard Science, excluding all 240 E177 questions; pool 3970; seed 178",
+  "splits": {
+   "dev": {
+    "n": 120,
+    "sha256": "4feb06e59fc94612341bb5f3b1d0a4d323b53da1711b7cd5417c82d351f2c9bc"
+   },
+   "sealed": {
+    "n": 200,
+    "sha256": "218d4c805883765abe95f3195abed5fe57bf3a5a8bae17582feb20da4a698859"
+   }
+  },
+  "sizing": "trimmed to 120 dev / 200 sealed before any model call, to fit the remaining API budget"
+ },
+ "processes": {
+  "theta0": "direct",
+  "candidate": "cot (step-by-step)"
+ },
+ "model": "claude-haiku-5-5",
+ "api_ceiling_usd": 0.45,
+ "rules": {
+  "gated": "switch to cot iff dev accuracy(cot) > dev accuracy(direct) AND one-sided exact sign-test p < 0.05 on the paired dev questions; else keep direct",
+  "naive": "higher dev accuracy (the E177 rule)"
+ },
+ "hypotheses": {
+  "H1": "sealed accuracy(gated choice) - sealed accuracy(direct), paired, 200 questions; SUPPORTED iff mean > 0, 95% CI > 0, one-sided p < 0.05; NOT_TESTABLE if the gated rule keeps direct",
+  "H2": "descriptive: sealed accuracy of the gated vs the naive rule's choice"
+ },
+ "disclosures": [
+  "Only two processes are compared (budget).",
+  "Public benchmark; may be in training data.",
+  "Same team; no external review."
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "schema": "cain42.e177.swe-pilot-addendum.v1",
+ "written_at": "2026-11-24T13:59:26Z",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "label": "PILOT on a 24-task sympy subset of SWE-bench Verified \u2014 NOT a full SWE-bench Verified run and not comparable to leaderboard entries",
+ "data": {
+  "file": "data/swe_pilot.json",
+  "sha256": "7e1de8467720ec0e06eafff0fd723cbb10000c1c44366a7c7cd4a6831215f285",
+  "dev": 8,
+  "sealed": 16
+ },
+ "harness": "official swebench 5.0.2 run_evaluation, dataset SWE-bench/SWE-bench_Verified, fresh containers, FAIL_TO_PASS and PASS_TO_PASS must pass; validated with the gold patch on sympy__sympy-23262 (resolved)",
+ "agent_visibility": "issue text + repository at base_commit only; no hidden tests, test_patch, reference patch or network in evaluation",
+ "space": {
+  "localize": [
+   "model",
+   "grep"
+  ],
+  "second": [
+   "none",
+   "review"
+  ]
+ },
+ "theta0": {
+  "localize": "model",
+  "second": "none"
+ },
+ "arms": [
+  "B1_theta0",
+  "B2_theta_star (selected on dev by official-harness resolution)",
+  "B3_compute_matched (seeded random other process)"
+ ],
+ "hypothesis": "H_swe: B2 - B1 resolved rate on 16 sealed tasks (descriptive; expected UNDERPOWERED at n=16)",
+ "model": "claude-haiku-5-5",
+ "call_cap": 3
+}

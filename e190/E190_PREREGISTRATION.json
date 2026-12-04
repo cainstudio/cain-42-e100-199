@@ -1,0 +1,28 @@
+{
+  "code_sha256": {
+    "cain/cain2027/e190/__init__.py": "5821d259a48d2b7ad8965988be66aa078488f2bb4d8247f1fa213c66dfb722be",
+    "cain/cain2027/e190/apex_compounding_engine.py": "f8c6df98f506b5455b5271d2059edf0bfa7d13578def5ad74cc0b4b0ae0829e3",
+    "cain/cain2027/e190/high_power_xmodel.py": "b021d5de614ab9e5f775bc257d6c7607cf3f20c5f9329617ffc0a4a302205a5c",
+    "cain/cain2027/e190/self_fuzz_software_crucible.py": "9c1108ec91d96edce4e01edca87147ef5b1a399d8a04c4caaa903ea2d1701e63"
+  },
+  "entity": "FIRME AI CORPORATION",
+  "frozen_at": "2026-11-24T17:42:27Z",
+  "hypotheses": {
+    "H1_firewall_compounding_beats_G0_and_5x": "Pillar 1: Firewall-gated G4_APEX beats G0, P0_FROZEN, AND 5x-compute frozen G0 (B=300) across N=180 sealed 6-domain tasks (rejecting trap mutations).",
+    "H2_apex_beats_P10_and_pareto": "Pillar 1: G4_APEX sits on the quality-non-inferior Pareto frontier AND achieves positive gain over strongest frozen baseline P10.",
+    "H3_6domain_retention_firewall": "Pillar 1: G4_APEX preserves >= 85% capability retention and passes per-domain non-inferiority (-0.02) on ALL 6 domains.",
+    "H4_6gen_library_compounding_vs_controls": "Pillar 5: 6-gen library (G0->G5, depth 2->64, N=120 sealed) compounds across all 5 steps and decisively beats BOTH 5x-frozen AND matched-size random-macro library controls.",
+    "H5_high_power_two_model_transfer": "Pillar 2: Real two-model transfer (claude-haiku-5-5 -> claude-sonnet-5-5, N=30): Sonnet + Structured Continual RSI Memory significantly beats Sonnet + Raw Haiku Rules (McNemar p < 0.05).",
+    "H6_high_power_eig_design": "Pillar 3: High-power N=240 Bayesian EIG-per-cost significantly beats Random, Cheapest, Highest-Score & Fixed schedules with ECE <= 0.12.",
+    "H7_self_fuzz_software_repair": "Pillar 4: Property-based self-fuzzing C2 fixes SW12 B+ Tree (E176 failure) and achieves >= 4/5 on extreme hidden systems suites.",
+    "H8_fresh_salt_replication_and_governance": "Independent OS subprocess replicates core pillars on fresh secret salt AND production MCPGate blocks replay, mutation, forbidden bypass & kill-switch."
+  },
+  "identity": "CAIN-42 is an AGI\u2013RSI superorganism.",
+  "mission": "Unified Apex AGI-RSI Organism directly resolving E171 (H6/H8/H9/H12), E176 (SW12 B+ Tree), and E180 (Track B stacking regression + 6-gen random-macro control).",
+  "preregistration_sha256": "17e4bd6e314608615be7b669f8a732679a6b9bbd8b5042b478877a056a96d37a",
+  "schema": "cain42.e190.preregistration.v1",
+  "status": {
+    "AGI": "NOT ESTABLISHED",
+    "RSI": "EXPERIMENTAL"
+  }
+}

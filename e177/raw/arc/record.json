@@ -1,0 +1,78 @@
+{
+ "benchmark": "arc",
+ "started_at": "2026-11-24T13:49:53Z",
+ "dev_scores": [
+  {
+   "theta": {
+    "mode": "grid",
+    "second": "none"
+   },
+   "dev_score": 0.5,
+   "mean_calls": 1.0
+  },
+  {
+   "theta": {
+    "mode": "grid",
+    "second": "retry"
+   },
+   "dev_score": 0.575,
+   "mean_calls": 2.0
+  },
+  {
+   "theta": {
+    "mode": "grid",
+    "second": "repair"
+   },
+   "dev_score": 0.575,
+   "mean_calls": 2.0
+  },
+  {
+   "theta": {
+    "mode": "program",
+    "second": "none"
+   },
+   "dev_score": 0.55,
+   "mean_calls": 1.0
+  },
+  {
+   "theta": {
+    "mode": "program",
+    "second": "retry"
+   },
+   "dev_score": 0.55,
+   "mean_calls": 2.0
+  },
+  {
+   "theta": {
+    "mode": "program",
+    "second": "repair"
+   },
+   "dev_score": 0.575,
+   "mean_calls": 1.5
+  }
+ ],
+ "arms": {
+  "B1_theta0": {
+   "mode": "grid",
+   "second": "none"
+  },
+  "B2_theta_star": {
+   "mode": "program",
+   "second": "repair"
+  },
+  "B3_compute_matched": {
+   "mode": "grid",
+   "second": "retry"
+  },
+  "random": {
+   "mode": "program",
+   "second": "none"
+  }
+ },
+ "selected_at": "2026-11-24T13:56:10Z",
+ "sealed_B1_theta0": 0.008333333333333333,
+ "sealed_B2_theta_star": 0.03611111111111111,
+ "sealed_B3_compute_matched": 0.008333333333333333,
+ "sealed_random": 0.02777777777777778,
+ "finished_at": "2026-11-24T14:13:43Z"
+}

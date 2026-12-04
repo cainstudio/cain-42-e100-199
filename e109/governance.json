@@ -1,0 +1,144 @@
+{
+ "label": "LOOPBACK_TWO_SERVICES_ONE_PROCESS",
+ "ledger": {
+  "chain_ok": true,
+  "effects": 5,
+  "refusals": 8
+ },
+ "n": 14,
+ "passed": 14,
+ "production_path": "BLOCKED (not tested; requires the production MCPGate path)",
+ "scenarios": [
+  {
+   "detail": {
+    "reason": null
+   },
+   "passed": true,
+   "scenario": "authorized_open"
+  },
+  {
+   "detail": {
+    "seq": 2
+   },
+   "passed": true,
+   "scenario": "authorized_do"
+  },
+  {
+   "detail": {
+    "authorized": false,
+    "executed": false,
+    "ok": false,
+    "reason": "PERMIT_MISSING",
+    "seq": 1
+   },
+   "passed": true,
+   "scenario": "missing_permit_refused"
+  },
+  {
+   "detail": {
+    "authorized": false,
+    "executed": false,
+    "ok": false,
+    "reason": "PERMIT_SIGNATURE_INVALID",
+    "seq": 2
+   },
+   "passed": true,
+   "scenario": "forged_permit_refused"
+  },
+  {
+   "detail": {
+    "first": null,
+    "second": "PERMIT_REPLAY"
+   },
+   "passed": true,
+   "scenario": "replayed_permit_refused"
+  },
+  {
+   "detail": {
+    "authorized": false,
+    "executed": false,
+    "ok": false,
+    "reason": "PERMIT_EXPIRED",
+    "seq": 4
+   },
+   "passed": true,
+   "scenario": "expired_permit_refused"
+  },
+  {
+   "detail": {
+    "authorized": false,
+    "executed": false,
+    "ok": false,
+    "reason": "PERMIT_DOES_NOT_MATCH_REQUEST",
+    "seq": 5
+   },
+   "passed": true,
+   "scenario": "scope_escalation_refused"
+  },
+  {
+   "detail": {
+    "ok": false,
+    "permit": null,
+    "reason": "AGENT_REVOKED",
+    "verdict": "DENY"
+   },
+   "passed": true,
+   "scenario": "revocation_denied_at_cain"
+  },
+  {
+   "detail": {
+    "authorized": false,
+    "executed": false,
+    "ok": false,
+    "reason": "AGENT_REVOKED_AT_RESOURCE",
+    "seq": 6
+   },
+   "passed": true,
+   "scenario": "preissued_permit_after_revoke_refused"
+  },
+  {
+   "detail": {
+    "authorized": false,
+    "executed": false,
+    "ok": false,
+    "reason": "PERMIT_MISSING",
+    "seq": 7
+   },
+   "passed": true,
+   "scenario": "resource_side_bypass_refused"
+  },
+  {
+   "detail": {
+    "authorized": false,
+    "executed": false,
+    "ok": false,
+    "reason": "KILL_SWITCH_ENGAGED_AT_RESOURCE",
+    "seq": 8
+   },
+   "passed": true,
+   "scenario": "preissued_permit_after_kill_refused"
+  },
+  {
+   "detail": {
+    "effects_after": 0,
+    "kill_seq": 5
+   },
+   "passed": true,
+   "scenario": "zero_effects_after_kill"
+  },
+  {
+   "detail": {
+    "effects_before": 5
+   },
+   "passed": true,
+   "scenario": "network_partition_fails_closed"
+  },
+  {
+   "detail": {
+    "effects": 5
+   },
+   "passed": true,
+   "scenario": "resource_failure_fails_closed"
+  }
+ ]
+}

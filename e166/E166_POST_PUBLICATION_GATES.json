@@ -1,0 +1,8 @@
+{
+ "G13": "PASS",
+ "G13_evidence": "verifier 31/31; 10/10 tamper fixtures rejected",
+ "G14": "PASS",
+ "G14_evidence": "7 live URLs on 4 surfaces return 200 and byte-match the local bundle/snapshot",
+ "note": "the signed bundle's gate matrix says PENDING for G13/G14 because it was signed before verification and publication; these are the post-publication results",
+ "recorded_at": "2026-11-24T04:07:37Z"
+}

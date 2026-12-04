@@ -1,0 +1,146 @@
+{
+ "generated_at": "2026-12-04T17:34:42Z",
+ "live_checksum": "8af9cc56e54fd356183143e4db50db46b9786ad38c4dd91d149cc96342c1263c",
+ "ok": true,
+ "receipts": [
+  {
+   "agent": "INGEST",
+   "at": "2026-12-04T17:34:42Z",
+   "detail": {
+    "files": {
+     "leaderboard": "59e3491c9a3558fa4481cbf26fe1dc85ac30fbe967c9ed1178fdb6ae24bc920c",
+     "predictions": "ee6944713e97d0723d70c58e1e26dfda7fc7354ac744ca3e64ea69f88f354bfd",
+     "results": "32b93f9dd6d3710a35e59c19400997a86367de5996c1e0a5f6c32de04611e141"
+    },
+    "leaderboard_rows": 136,
+    "predictions": 500,
+    "tasks": 500
+   },
+   "hash": "bf9570bbca0c4d4d57fa6793ebd6c97f361fd3de58fa084bc3b427a2fa68ae41",
+   "ms": 26.1,
+   "ok": true,
+   "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+   "seq": 1
+  },
+  {
+   "agent": "NORMALIZE",
+   "at": "2026-12-04T17:34:42Z",
+   "detail": {
+    "cain": "CAIN-42 (cain-anthropic-e124; 257/500 evaluated)",
+    "competitors": 136
+   },
+   "hash": "dc8202c99ddbd28c10c0bd4dc29a28094b73e7ab9e8cd330b357be42022d7586",
+   "ms": 27.8,
+   "ok": true,
+   "prev": "bf9570bbca0c4d4d57fa6793ebd6c97f361fd3de58fa084bc3b427a2fa68ae41",
+   "seq": 2
+  },
+  {
+   "agent": "SCORE",
+   "at": "2026-12-04T17:34:42Z",
+   "detail": {
+    "nonempty_patches": 53,
+    "rate": 0.514,
+    "resolved": 257,
+    "wilson95": [
+     0.4703,
+     0.5575
+    ]
+   },
+   "hash": "d288381f0fc41a962c1ddf9b1ec426d4396eb465cd8987098270e8926a366c74",
+   "ms": 27.8,
+   "ok": true,
+   "prev": "dc8202c99ddbd28c10c0bd4dc29a28094b73e7ab9e8cd330b357be42022d7586",
+   "seq": 3
+  },
+  {
+   "agent": "RANK",
+   "at": "2026-12-04T17:34:42Z",
+   "detail": {
+    "next_above": {
+     "rate": 0.516,
+     "resolved": 258,
+     "submission": "20250805_openhands-Qwen3-Coder-30B-A3B-Instruct",
+     "tasks_to_overtake": 2
+    },
+    "of": 136,
+    "rank": 75
+   },
+   "hash": "b28e62c337ba828ec71f6eb31aa26400d9c0b4ca35e72031b72e3b0145f682bd",
+   "ms": 28.7,
+   "ok": true,
+   "prev": "d288381f0fc41a962c1ddf9b1ec426d4396eb465cd8987098270e8926a366c74",
+   "seq": 4
+  },
+  {
+   "agent": "TRAJECTORY",
+   "at": "2026-12-04T17:34:42Z",
+   "detail": {
+    "delta": {
+     "hours_elapsed": 0.084,
+     "rank_delta": 0,
+     "resolved_delta": 0,
+     "since": "2026-12-04T17:29:40Z"
+    },
+    "points": 3968
+   },
+   "hash": "140609f8a8de508eb9f3271e768c8351425a208eafa16b3285c9404e50cbf3fd",
+   "ms": 79.5,
+   "ok": true,
+   "prev": "b28e62c337ba828ec71f6eb31aa26400d9c0b4ca35e72031b72e3b0145f682bd",
+   "seq": 5
+  },
+  {
+   "agent": "PUBLISH",
+   "at": "2026-12-04T17:34:42Z",
+   "detail": {
+    "bytes": 198231,
+    "checksum": "f1a5f23da7a0f58bef8c67e1d7f07e23d17871e84546565a1fc4b9f236d20616",
+    "live": "platform-gateway/frontend/rank-live.json"
+   },
+   "hash": "c2b07df93e2330e61eb44bbd491cd2e5adbe3b3c38ae7688ed7917e6b3536a64",
+   "ms": 94.2,
+   "ok": true,
+   "prev": "140609f8a8de508eb9f3271e768c8351425a208eafa16b3285c9404e50cbf3fd",
+   "seq": 6
+  },
+  {
+   "agent": "VERIFY",
+   "at": "2026-12-04T17:34:42Z",
+   "detail": {
+    "checks": {
+     "all_seven_agents_in_feed": true,
+     "checksum_matches": true,
+     "competitor_count_matches": true,
+     "final_checksum_matches": true,
+     "no_agi_claim": true,
+     "rank_recomputed_matches": true,
+     "rate_matches": true,
+     "task_count_is_500": true
+    },
+    "passed": 8,
+    "total": 8
+   },
+   "hash": "869ac588d2b304d05fd924b75bcc51d33584a8d7b7a6524de2067ff9426b03f3",
+   "ms": 101.4,
+   "ok": true,
+   "prev": "c2b07df93e2330e61eb44bbd491cd2e5adbe3b3c38ae7688ed7917e6b3536a64",
+   "seq": 7
+  }
+ ],
+ "source_files_sha256": {
+  "leaderboard": "59e3491c9a3558fa4481cbf26fe1dc85ac30fbe967c9ed1178fdb6ae24bc920c",
+  "predictions": "ee6944713e97d0723d70c58e1e26dfda7fc7354ac744ca3e64ea69f88f354bfd",
+  "results": "32b93f9dd6d3710a35e59c19400997a86367de5996c1e0a5f6c32de04611e141"
+ },
+ "verify": {
+  "all_seven_agents_in_feed": true,
+  "checksum_matches": true,
+  "competitor_count_matches": true,
+  "final_checksum_matches": true,
+  "no_agi_claim": true,
+  "rank_recomputed_matches": true,
+  "rate_matches": true,
+  "task_count_is_500": true
+ }
+}

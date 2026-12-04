@@ -1,0 +1,17 @@
+{
+  "checkpoints_before_sigkill": 4,
+  "checkpoints_total": 8,
+  "crash_recovery_passed": true,
+  "cumulative_work_time_s": 6.147,
+  "duplicate_jobs_executed": 0,
+  "generated_at": "2026-11-24T12:21:46Z",
+  "jobs_completed_after_resume": 8,
+  "jobs_completed_before_sigkill": 4,
+  "schema": "cain42.e171.long_horizon_results.v1",
+  "sigkill_injected_pid": 2425893,
+  "soak_24h_or_48h_e171_run": "NOT_RUN_SEPARATELY (existing 48h multi-region soak cain-mr-03 observed read-only; never conflated with crash-recovery drill)",
+  "storage_engine": "SQLite WAL",
+  "total_jobs_queued": 8,
+  "uninterrupted_uptime_segment1_s": 3.128,
+  "uninterrupted_uptime_segment2_s": 3.019
+}

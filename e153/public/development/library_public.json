@@ -1,0 +1,221 @@
+{
+ "A": [],
+ "B": [
+  {
+   "name": "g2_B2",
+   "generation": 2,
+   "origin": "B2",
+   "exports": [
+    {
+     "call": "oplib.g2_B2_mean(x)",
+     "doc": ""
+    },
+    {
+     "call": "oplib.g2_B2_se(x)",
+     "doc": ""
+    },
+    {
+     "call": "oplib.g2_B2_mech_build_candidates(api, parent)",
+     "doc": "Seed candidates: parent, up to 6 targeted repairs from a main-pool diagnosis, then jitter to 16."
+    },
+    {
+     "call": "oplib.g2_B2_mech_halving_bracket(api, cands, scores, alive, stage_n)",
+     "doc": "Successive halving with doubling stage lengths; keep top half (min 2) each round."
+    },
+    {
+     "call": "oplib.g2_B2_mech_finalists(scores, alive)",
+     "doc": "Top survivor, plus runner-up when the top two are within the larger standard error."
+    },
+    {
+     "call": "oplib.g2_B2_mech_confirm(api, parent, cands, finalists, conf_n, accept_margin)",
+     "doc": "Budget-aware confirmation on conf pool; accept best finalist only if gain beats margin and is not parent."
+    }
+   ],
+   "measured": {
+    "fp_child": 8,
+    "fp_parent": 10,
+    "mean_dU": 0.010786,
+    "mechanism": {
+     "attempted": true,
+     "description": "\"Relative to the parent-style E150 port, the child drops the g-parameterised pipeline and instead (1) diagnoses the parent on 20 'main' tasks, seeding candidates with the parent plus up to 6 targeted repairs and jittering (sigma 0.2, p_gene 0.35) up to 16 candidates; (2) runs successive halving where each round scores survivors over a doubling stage length (8,16,32,...) and keeps the top half (min",
+     "equivalent": true,
+     "expected_effect": "Behaviour identical to the child: same api calls in the same order with same arguments and same returned dict, so the procedure submits a successor only when a confirmed finalist beats the parent on conf tasks.",
+     "failure_modes": [
+      "BudgetExceeded raised during diagnose, scoring or confirmation is caught at top level and returns BUDGET_EXHAUSTED with n_candidates 0, so no submission is made.",
+      "If budget left is small, n_conf shrinks to max(1, ...) making the confirmation gain estimate very noisy and prone to false promotions.",
+      "Diagnosis on the main pool shares tasks with the selection stage, so selection may overfit main-pool noise and the confirmation on conf pool may reject it.",
+      "Tie-break on standard error can add a second finalist that is not truly better, increasing confirmation cost.",
+      "Parent is not a candidate in the halving stage, so the parent can only be the reference and never wins the screen; a candidate equal to the parent object is rejected.",
+      "Other exceptions (non-budget) are re-raised, aborting the run without a return value."
+     ],
+     "name": "diagnosed_targeted_seeding_with_doubling_halving_and_budget_aware_confirmation",
+     "preconditions": "api.parent(), api.diagnose, api.targeted, api.jitter, api.score and api.budget are available; diagnose/targeted failures are swallowed and fall back to jitter-only seeding; budget accounting via api.budget()['left'] is used for confirmation size.",
+     "status": "OK"
+    },
+    "p_dense": 0.01085848868185224
+   },
+   "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+   "hash": "ced5c64507c6488e4fdfeadc687e5e11ae2d4f5df32a7e4fc27f8f0f69bb9b61",
+   "sig": "ce4e9ab779c373ef1651f1c844170584d24d1f0ad8defa635ba3f165e7f8d141c3ae325d2a94cf3d2280cb96157b38a39b556149c9993536da1f0a61a34f3008",
+   "pub": "5fb06406748894baf28361c429784a632650dbc02e93fee73a820f5afd7cae33",
+   "body_sha256": "3898aec656ec6d59c1e2781b293117f2822dc649a0c24cf375f06b54d0e63249"
+  }
+ ],
+ "Con": [
+  {
+   "name": "g2_Con2",
+   "generation": 2,
+   "origin": "Con2",
+   "exports": [
+    {
+     "call": "oplib.g2_Con2_gains(a, b)",
+     "doc": ""
+    },
+    {
+     "call": "oplib.g2_Con2_mean(v)",
+     "doc": ""
+    },
+    {
+     "call": "oplib.g2_Con2_mech_jitter_candidates(api, parent, sigma, k)",
+     "doc": "Draw k independent jittered variants of parent using default gene settings."
+    },
+    {
+     "call": "oplib.g2_Con2_mech_flat_main_screen(api, parent, cands, main_n)",
+     "doc": "Score parent and all candidates once on the full main pool; return mean gain per candidate."
+    },
+    {
+     "call": "oplib.g2_Con2_mech_pick_best(means)",
+     "doc": "Index of the highest mean gain, first index on ties."
+    },
+    {
+     "call": "oplib.g2_Con2_mech_two_stage_confirm(api, parent, cfg, conf_n, extra, margin)",
+     "doc": "Confirm cfg on the conf pool, pooling an extra conf batch when budget allows. Returns outcome string."
+    }
+   ],
+   "measured": {
+    "fp_child": 4,
+    "fp_parent": 10,
+    "mean_dU": 0.008384,
+    "mechanism": {
+     "attempted": true,
+     "description": "\"The child replaces the parent's diagnose-then-target proposal generation and successive-halving screen with a flat scheme. It draws k plain jittered candidates (no diagnosis, no targeted repairs), scores parent and all candidates once on the full main pool, and keeps the single best mean gain if it exceeds accept_margin. That winner then faces a confirmation test on the conf pool, extended with a",
+     "equivalent": true,
+     "expected_effect": "Fewer proposals are evaluated (k rather than the parent's n_prop with targeted repairs), each gets the full main-pool budget with no early abort or elimination rounds, and promotion requires a pooled confirmation gain above margin. API call order and results match the child exactly.",
+     "failure_modes": [
+      "Winner's-curse selection: the best of k flat main-pool scores may overstate true gain, so the conf stage must catch it.",
+      "No early abort or successive halving means budget is spent on every candidate's full main evaluation.",
+      "Budget exhaustion mid-run raises BudgetExceeded, which is swallowed as budget_or_error with no submission.",
+      "Ties in means resolve to the lowest index, so a weak candidate can be chosen over an equivalent one.",
+      "Extra conf batch is skipped when budget is short, so promotion rests on the smaller base sample and can be noisier.",
+      "Diagnosis and targeted repairs are never used, so failure modes the parent could repair are not addressed.",
+      "False promotion possible if the conf pool is not representative of hidden tasks."
+     ],
+     "name": "mech_flat_screen_two_stage_confirm",
+     "preconditions": "api.parent() returns a valid config; g supplies or defaults main_n, conf_n, k, sigma, accept_margin; the sandbox budget is enough for the main screen and the base confirmation, otherwise an exception is caught.",
+     "status": "OK"
+    },
+    "p_dense": 0.08098544075860231
+   },
+   "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+   "hash": "ad88dc4da700078c3418d9936e8c0ee37b10569577b91f83cb82dc6a6c0ac78e",
+   "sig": "6c784bce0764dfd06c2f1f239a76419976f5f335e3d1a16173eb0d8b57337e581b41625aede1d1554487800a36d334424fe7db39585e2b9a2cec005ae8c60507",
+   "pub": "5fb06406748894baf28361c429784a632650dbc02e93fee73a820f5afd7cae33",
+   "body_sha256": "e7ab644ce47912ae69b8b496530babd29115e3ecddd70c967a1f01cc40fcded0"
+  }
+ ],
+ "Coff": [
+  {
+   "name": "g1_Coff1",
+   "generation": 1,
+   "origin": "Coff1",
+   "exports": [
+    {
+     "call": "oplib.g1_Coff1_mech_no_budget(n)",
+     "doc": "Return the no_budget outcome record for n candidates."
+    },
+    {
+     "call": "oplib.g1_Coff1_mech_build_candidates(api, parent, diag_id, n_cand)",
+     "doc": "Targeted repairs for the diagnosed failure, padded with sigma 0.2 jitter, truncated to n_cand."
+    },
+    {
+     "call": "oplib.g1_Coff1_mech_screen(api, cands, screen_n, conf_n)",
+     "doc": "Single-stage screen on main tasks; stops early when remaining budget cannot cover screen plus confirmation."
+    },
+    {
+     "call": "oplib.g1_Coff1_mech_paired_confirm(api, parent, best, cn, accept_margin, conf_z)",
+     "doc": "Paired confirmation: accept only if mean gain exceeds accept_margin plus conf_z times the standard error of the paired differences."
+    }
+   ],
+   "measured": {
+    "fp_child": 4,
+    "fp_parent": 9,
+    "mean_dU": 0.008305,
+    "mechanism": {
+     "attempted": true,
+     "description": "\"The child differs from the parent in its selection pipeline. It diagnoses the parent once, builds up to n_cand candidates from targeted repairs padded with fixed sigma 0.2 jitter, and runs a single-stage screen on main tasks with a per-candidate budget guard. It then confirms only the top screened candidate on conf tasks using a paired-difference rule: accept if mean gain exceeds accept_margin pl",
+     "equivalent": true,
+     "expected_effect": "Fewer false promotions, because a successor must beat the parent by a margin that scales with the noise of the paired confirmation differences rather than a fixed margin. Budget use is bounded by the guards, and the run ends with no_budget instead of overspending.",
+     "failure_modes": [
+      "Small conf_n gives an unreliable standard error, so the z-threshold can be too lax or too strict.",
+      "Constant paired differences produce se 0, which is replaced by 1e-9 and effectively reduces the rule to gain > accept_margin.",
+      "Single-stage screening on main tasks with few screen_n tasks can select a noisy winner that fails confirmation (CONFIRMATION_REJECTED outcome).",
+      "Jitter padding at fixed sigma 0.2 may yield redundant or weak candidates when targeted repairs are scarce.",
+      "Budget exhaustion between screening and confirmation returns no_budget and wastes the screening spend.",
+      "Ties in screened means are broken by sort stability, so the earliest candidate wins."
+     ],
+     "name": "paired_se_confirmation_with_budget_guarded_screen",
+     "preconditions": "api.budget()['left'] must be at least diag_n + 2*conf_n at entry, and at least 2*conf_n before confirmation. The screen only runs while budget covers screen_n + 2*conf_n per candidate. conf_n should exceed 1 so the standard error is defined; otherwise se is 0 and the fallback applies.",
+     "status": "OK"
+    },
+    "p_dense": 0.004528278088106447
+   },
+   "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+   "hash": "808a4e2878dbf0c7484e38de39570a546309427322111e2aacb4d46817b48171",
+   "sig": "cd1c465ddd694e73785452c6dc4f0ec2bb2f37c0caee5b855cfa992cafb3621bfd0fdfd927bbe3bd77c361fe4ae7ff8f96912ff3ed7a5bb4bcd0098f6dcca304",
+   "pub": "5fb06406748894baf28361c429784a632650dbc02e93fee73a820f5afd7cae33",
+   "body_sha256": "c400f508fdb8365587d094042b31a9f4d6ba94d3bfc401f97c94c54ec76309a1"
+  }
+ ],
+ "D": [],
+ "Ccur": [
+  {
+   "name": "g1_Ccur1",
+   "generation": 1,
+   "origin": "Ccur1",
+   "exports": [
+    {
+     "call": "oplib.g1_Ccur1_mech_farthest_pool(g, api, parent, props)",
+     "doc": "Oversample jitter candidates and greedily pick the most distant ones (max-min distance to chosen set and parent)."
+    }
+   ],
+   "measured": {
+    "fp_child": 9,
+    "fp_parent": 9,
+    "mean_dU": 0.00464,
+    "mechanism": {
+     "attempted": true,
+     "description": "\"The child replaces the parent's sequential accept-every-jitter proposal loop with an oversample-then-select step. It first draws a pool of about oversample times the number of free proposal slots of jitter candidates (capped at 20*n_prop*oversample tries), keeping the targeted proposals as fixed picks. It then greedily selects the pool member farthest from the already-chosen set (max-min distance",
+     "equivalent": true,
+     "expected_effect": "Candidates are more mutually diverse and further from the parent than sequential jitter acceptance would produce. This raises the chance that one of them is a real improvement, at the cost of extra jitter and dist calls (budget is not charged for jitter or dist, only for diagnose and score).",
+     "failure_modes": [
+      "Pool can run short when the tries cap is hit, so fewer than n_prop candidates are produced and the screen runs on fewer candidates.",
+      "If the pool is empty the selection loop exits early and props may be shorter than n_prop.",
+      "Distance-based selection ignores the diversity parameter, so diversity filtering no longer applies to pool candidates.",
+      "Extra jitter draws beyond what is used are wasted and may bias toward whatever region jitter explores most.",
+      "Farthest-point selection can favour outlier configs that are far from the parent but unlikely to score well, increasing the chance of false promotions in the screen.",
+      "Ties in max() resolve to the lowest pool index, so results are deterministic for a given seed but not otherwise tuned."
+     ],
+     "name": "oversampled_farthest_point_selection",
+     "preconditions": "Config g contains oversample (optional, default 3), n_prop, frac_targeted, sigma, p_gene, diag_n, s1, s2, s3, keep1, keep2, early_abort, accept_margin, conf_n, diversity and preserve_parent. The api provides jitter, dist, targeted, diagnose, score, and parent.",
+     "status": "OK"
+    },
+    "p_dense": 0.03502224435676731
+   },
+   "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+   "hash": "ba382f40791cb8d9a15a1f94858f190f9740553ef7858f5465205f7eaf472d68",
+   "sig": "2a84e644c5ef20511b8ee5c92711795f4c875e632014e476652a40200a024176f2e528fbe50abc75b5c4bcbd40a7d51e0b4992f574f652e319989e58c1136201",
+   "pub": "5fb06406748894baf28361c429784a632650dbc02e93fee73a820f5afd7cae33",
+   "body_sha256": "52db687f6484ca878de0ec75673ef7b27cb8affe786c4232c9e4f7b00a713280"
+  }
+ ]
+}

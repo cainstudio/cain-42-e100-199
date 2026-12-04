@@ -1,0 +1,715 @@
+[
+ {
+  "id": "SGPQA-4f5215482ab3",
+  "field": "Biology",
+  "question": "The absence of horns trait D is dominant over the presence of horns trait d, and the heterozygous combination of red hair R and white hair r results in chestnut color. If a homozygous hornless white cow mates with a horned red bull, how will the offspring of the F1 generation mating with the horned red bull parent appear in terms of traits and proportions?",
+  "choices": [
+   "Horned red : horned white : polled chestnut : horned chestnut = 1:1:1:1",
+   "Horned white : horned chestnut : polled red : polled chestnut = 1:1:1:1",
+   "Horned red : polled chestnut : horned white : polled red = 1:1:1:1",
+   "Polled white : polled chestnut : horned red : horned white = 1:1:1:1",
+   "Horned white : horned chestnut : polled chestnut : polled red = 1:1:1:1",
+   "Horned red : polled white : polled chestnut : horned chestnut = 1:1:1:1",
+   "Polled red : horned chestnut : polled white : horned red = 1:1:1:1",
+   "Polled white : horned red : polled red : horned chestnut = 1:1:1:1",
+   "Polled white : horned chestnut : polled red : horned white = 1:1:1:1",
+   "Polled red : polled chestnut : horned red : horned chestnut = 1:1:1:1"
+  ],
+  "answer": 9
+ },
+ {
+  "id": "SGPQA-0b88c830f6db",
+  "field": "Physics",
+  "question": "Consider the homonuclear diatomic molecule $^{14} \\mathrm{N}_{2}$. Given that the nuclear spin of nitrogen is $I=1$, attempt to derive the intensity ratio of two adjacent rotational spectral lines in the nitrogen molecule spectrum is___.",
+  "choices": [
+   "$$\n8 : 5\n$$",
+   "$$\n7 : 5\n$$",
+   "$$\n9 : 4\n$$",
+   "$$\n3 : 2\n$$",
+   "$$\n4 : 3\n$$",
+   "$$\n6 : 1\n$$",
+   "$$\n5 : 3\n$$",
+   "$$\n1 : 2\n$$",
+   "$$\n3 : 1\n$$",
+   "$$\n2 : 1\n$$"
+  ],
+  "answer": 9
+ },
+ {
+  "id": "SGPQA-fb19834f93df",
+  "field": "Physics",
+  "question": "If the velocity of an $e^-$ in the K shell of hydrogen atom is measured with an error of 10%, the uncertainty in its position measurement would be (velocity of electron in K-shell=$2.18\\times 10^6\\,m/s$)",
+  "choices": [
+   "$$>10 A^0$$",
+   "$$2.6\\times 10^{-2} A^0$$",
+   "2.5 \\times 10^{-2} A^0",
+   "$$1 A^0$$",
+   "2.6 \\times 10^{-3} A^0",
+   "$$2.7 A^0$$",
+   "2.9 \\times 10^{-2} A^0",
+   "2.7 \\times 10^{-2} A^0",
+   "2.4 \\times 10^{-2} A^0",
+   "2.8 \\times 10^{-2} A^0"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "SGPQA-73570a7d3fad",
+  "field": "Physics",
+  "question": "Two homogeneous cylinders made of the same material rotate about their own axes at the same angular velocity \\cyrchar\\cyromega. What is the ratio between their kinetic energies if the radius of one cylinder is twice the radius of the other?",
+  "choices": [
+   "1:1",
+   "1:8",
+   "1:16",
+   "1:4",
+   "8:1",
+   "2:1",
+   "16:1",
+   "4:1",
+   "1:2"
+  ],
+  "answer": 6
+ },
+ {
+  "id": "SGPQA-7b3ef87e0db2",
+  "field": "Mathematics",
+  "question": "We now define an algorithm: The definition of a(n) is the n-th Fourier coefficient of the Eisenstein series E_10(q) (alternate convention E_5(q)) for the modular form with weight 10. Given the input x_list (a series of values): [7, 8, 9, 10, 11, 12, 13, 14, 15, 16], determine the corresponding output sequence y_list.",
+  "choices": [
+   "[-10653351512, -35502821640, -102284205672, -264515760412, -622498190688, -1364917062432, -2799587834736, -5465169838656, -10149567696576, -18177444679944]",
+   "[-10653352512, -35502821640, -102284205672, -264515760432, -622498190688, -1364917062432, -2799587834736, -5465169838656, -10149567696576, -18177444679944]",
+   "[-10653352552, -35502821640, -102284205672, -264515760432, -622498190688, -1364917062432, -2799587834736, -5465169838656, -10149567692576, -18177444679944]",
+   "[-10653352512, -35502821640, -102284205672, -264515760432, -622498190688, -1364917062432, -2799587834736, -5465169838656, -10149567696576, -18177444649944]",
+   "[-10653352612, -35502821640, -102284205672, -264515760432, -622498190688, -1364917062432, -2799587834736, -5465169838656, -10149567696576, -18177444679944]",
+   "[-10653352512, -35502821640, -102284205672, -264515760432, -622498190688, -1364917062432, -2799587834736, -5465169838656, -10149567696576, -18177444678944]",
+   "[-10653352012, -35502821640, -102284205652, -264515760432, -622498190688, -1364917062432, -2799587834736, -5465169838656, -10149567696576, -18177444679944]",
+   "[-10653352112, -35502821340, -102284205672, -264515760432, -622498190688, -1364917062432, -2799587834736, -5465169838656, -10149567696576, -18177444679944]",
+   "[-10653352512, -35502821640, -102284205672, -264515730432, -622498190688, -1364917062432, -2799587834736, -5465169818656, -10149567696576, -18177444679944]",
+   "[-10653352512, -35502821640, -102284205672, -264515760432, -622498170688, -1364917062432, -2799587834736, -5465169838656, -10149567696576, -18177444679944]"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "SGPQA-2615afe8c9bb",
+  "field": "Chemistry",
+  "question": "1 molal aqueous solution of an electrolyte $AB_{2}$  is 80% ionized into  $A^{+2}$  and $B^{-}$  ions.  The boiling point of the solution at 1 atm is: \n$[K_{b(H_{2}O)}= 0.5Kg mol^{-1}]$",
+  "choices": [
+   "274.3 K",
+   "374.3 K",
+   "273.5 K",
+   "273.3 K",
+   "273.8 K",
+   "375.3 K",
+   "275.3 K",
+   "374.5 K",
+   "100.5 K",
+   "373.5 K"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "SGPQA-ed8072d1e3d1",
+  "field": "Mathematics",
+  "question": "Let $f(x) = 1 / (1 + x^{2})$. On the interval $-5 \\leq x \\leq 5$, with $n = 10$, estimate the error between the values of $I_{h}(x)$ at the midpoint of each node and $f(x)$ as _____.",
+  "choices": [
+   "$$\n\\mid R_{1} ( x ) \\mid\\leq\\frac{1} {2} \\, h^{3}\n$$",
+   "$$\n\\mid R_{1} ( x ) \\mid\\leq\\frac{1} {8} \\, h^{3}\n$$",
+   "$$\n\\mid R_{1} ( x ) \\mid\\geq\\frac{1} {4} \\, h^{3}\n$$",
+   "$$\n\\mid R_{1} ( x ) \\mid\\leq\\frac{1} {3} \\, h^{2}\n$$",
+   "$$\n\\mid R_{1} ( x ) \\mid\\geq\\frac{1} {5} \\, h^{2}\n$$",
+   "$$\n\\mid R_{1} ( x ) \\mid\\geq\\frac{1} {2} \\, h^{2}\n$$",
+   "$$\n\\mid R_{1} ( x ) \\mid\\leq\\frac{1} {10} \\, h^{2}\n$$",
+   "$$\n\\mid R_{1} ( x ) \\mid\\leq\\frac{1} {4} \\, h^{2}\n$$",
+   "$$\n\\mid R_{1} ( x ) \\mid\\leq\\frac{1} {6} \\, h^{4}\n$$",
+   "$$\n\\mid R_{1} ( x ) \\mid\\geq\\frac{1} {3} \\, h^{5}\n$$"
+  ],
+  "answer": 7
+ },
+ {
+  "id": "SGPQA-42b7b89703f4",
+  "field": "Physics",
+  "question": "White light with a wavelength range of 4000Å-7000Å is incident perpendicularly on a grating. In its diffraction spectrum, what is the wavelength range of the overlap between the second-order spectrum and the third-order spectrum?",
+  "choices": [
+   "4000Å - 6000Å",
+   "5000Å - 6500Å",
+   "4000Å - 5000Å",
+   "3000Å - 4500Å",
+   "4500Å - 7000Å",
+   "3500Å - 5000Å",
+   "4667Å - 7000Å",
+   "6000Å - 7000Å",
+   "6000Å - 6667Å",
+   "4000Å - 4667Å"
+  ],
+  "answer": 9
+ },
+ {
+  "id": "SGPQA-8ff1833985f3",
+  "field": "Physics",
+  "question": "A point particle of mass 0.1 kg is executing SHM with amplitude of 0.1 m. When the particle passes through the mean position, its kinetic energy is $8\\times { 10 }^{ -3 }\\quad J$. If the initial phase of oscillation is $4\\mathring { 5 } $, the equ. of motion of this particle is",
+  "choices": [
+   "y=0.1sin\\left( 4T+\\frac { \\pi }{ 2 } \\right)",
+   "y=0.1sin\\left( 4T+\\frac { \\pi }{ 3 } \\right)",
+   "y=0.1sin\\left( 3T+\\frac { \\pi }{ 5 } \\right)",
+   "y=0.1sin\\left( 2T+\\frac { \\pi }{ 4 } \\right)",
+   "y=0.1sin\\left( 3T+\\frac { \\pi }{ 3 } \\right)",
+   "$$y=0.4sin\\left( 6T+\\frac { \\pi }{ 4 } \\right) $$",
+   "y=0.1sin\\left( 4T+\\frac { \\pi }{ 5 } \\right)",
+   "$$y=0.1sin\\left( 3T+\\frac { \\pi }{ 4 } \\right) $$",
+   "$$y=0.1sin\\left( 4T+\\frac { \\pi }{ 4 } \\right) $$"
+  ],
+  "answer": 7
+ },
+ {
+  "id": "SGPQA-4e9782698d25",
+  "field": "Mathematics",
+  "question": "For the following exercises, find the polar equation of the conic with focus\nat the origin and the given eccentricity and directrix.\nDirectrix: \\(x=-\\frac{1}{4} ; \\quad e=\\frac{7}{2}\\)",
+  "choices": [
+   "r = \\frac{7/8}{1 + (7/2)\\cos\\theta}",
+   "r = \\frac{7/8}{1 + (7/3)\\cos\\theta}",
+   "r = \\frac{7/8}{1 - (7/4)\\sin\\theta}",
+   "r = \\frac{7/8}{1 - (7/3)\\cos\\theta}",
+   "r = \\frac{7/8}{1 - (7/4)\\cos\\theta}",
+   "r = \\frac{7/8}{1 - (7/3)\\sin\\theta}",
+   "r = \\frac{7/8}{1 + (7/2)\\sin\\theta}",
+   "r = \\frac{7/8}{1 + (7/4)\\cos\\theta}",
+   "r = \\frac{7/8}{1 - (7/2)\\cos\\theta}",
+   "r = \\frac{7/8}{1 - (7/2)\\sin\\theta}"
+  ],
+  "answer": 8
+ },
+ {
+  "id": "SGPQA-756896245b86",
+  "field": "Chemistry",
+  "question": "For the reaction in euilibrium :$2NOBr(g)$$\\rightleftharpoons$$2NO(g)+Br_{2}(g)$ if $P_{br2}$=p/9 at equilibrium and Pis the total pressure.The ratio $K_{p}/P$ is equal to-",
+  "choices": [
+   "$$\\frac{1}{9}$$",
+   "$$\\frac{1}{45}$$",
+   "$$\\frac{1}{81}$$",
+   "$$\\frac{1}{36}$$",
+   "$$\\frac{1}{72}$$",
+   "$$\\frac{1}{18}$$",
+   "$$\\frac{1}{54}$$",
+   "$$\\frac{1}{27}$$",
+   "$$\\frac{1}{24}$$",
+   "$$\\frac{1}{25}$$"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "SGPQA-e4d48cd71e37",
+  "field": "Physics",
+  "question": "At a certain moment, there are $N$ molecules of oxygen that have just collided with other molecules. How much time will pass before half of them have not collided with other molecules?\n( Assume that the oxygen molecules move at an average speed, the temperature of the oxygen is 300 K, and the mean free path of the oxygen molecules is 2.0 cm at the given pressure. )",
+  "choices": [
+   "$$\n=5. \\ 7 \\times1 0^{-5} \\ \\mathrm{s}\n$$",
+   "$$\n=4. \\ 8 \\times1 0^{-5} \\ \\mathrm{s}\n$$",
+   "$$\n=2. \\ 7 \\times1 0^{-5} \\ \\mathrm{s}\n$$",
+   "$$\n=3. \\ 5 \\times1 0^{-5} \\ \\mathrm{s}\n$$",
+   "$$\n=1. \\ 0 \\times1 0^{-5} \\ \\mathrm{s}\n$$",
+   "$$\n=2. \\ 1 \\times1 0^{-5} \\ \\mathrm{s}\n$$",
+   "$$\n=1. \\ 8 \\times1 0^{-5} \\ \\mathrm{s}\n$$",
+   "$$\n=2. \\ 2 \\times1 0^{-5} \\ \\mathrm{s}\n$$",
+   "$$\n3. \\ 1 \\times1 0^{-5} \\ \\mathrm{s}\n$$",
+   "$$\n=4. \\ 5 \\times1 0^{-5} \\ \\mathrm{s}\n$$"
+  ],
+  "answer": 8
+ },
+ {
+  "id": "SGPQA-f59322a8376a",
+  "field": "Chemistry",
+  "question": "For the reactions:\n$2NOCl(g)\\rightleftharpoons 2NO(g)+{ Cl }_{ 2 }(g)$, $\\Delta { H }^{ o }=18kcal$ and $\\Delta { S }^{ o }=30 cal/K$ at 300 K. The equilibrium constant ${ K }_{ P }^{ o }$ of the reaction at 300 K is",
+  "choices": [
+   "$${ e }^{ 10 }$$",
+   "$${ e }^{ -13 }$$",
+   "$${ e }^{ 12 }$$",
+   "$${ e }^{ -10 }$$",
+   "$${ e }^{ 15 }$$",
+   "$${ e }^{ 18 }$$",
+   "$${ e }^{ -12 }$$",
+   "$${ e }^{ -15 }$$",
+   "$${ e }^{ -18 }$$"
+  ],
+  "answer": 4
+ },
+ {
+  "id": "SGPQA-d28968dc66c6",
+  "field": "Mathematics",
+  "question": "In a certain type of food, a specific flavoring agent is added, and its content per unit of food is $x \\text{ g}$. Through statistical investigations, a preference function is obtained as follows:\n$$\nf(x) = \\begin{cases}\n\\frac{x}{2} \\mathrm{e}^{\\left(1-\\frac{x}{10}\\right)} & \\quad 0 \\leq x \\leq 100 \\\\\n0 & \\quad \\text{otherwise}\n\\end{cases}\n$$\nIf there are no specific restrictions on $x$, the optimal amount to add should be the maximum value of $f(x)$, namely\n$$\nx^{*} = 10 \\text{ (g)}\n$$\nHowever, as $x$ increases, production costs rise, leading to higher prices, which in turn reduce profits. Therefore, $x$ needs to be limited. Suppose the restriction is a set $\\mathrm{F}$:\n$$\nA(x) = \\begin{cases}\n1 & \\quad \\text{when } 0 \\leq x \\leq 1 \\\\\n\\frac{1}{1+(x-1)^{2}} & \\quad \\text{when } 1 < x \\leq 100\n\\end{cases}\n$$\nHow can the optimal amount be determined using the symmetric type $\\mathrm{F}$ planning method?",
+  "choices": [
+   "$$ 0.9(g) $$",
+   "$$ 12.4(g) $$",
+   "$$ 3.3(g) $$",
+   "$$ 18.5(g) $$",
+   "$$ 9.8(g) $$",
+   "$$ 7.2(g) $$",
+   "$$\n2.1(g)\n$$",
+   "$$ 15.0(g) $$",
+   "$$ 5.5(g) $$",
+   "$$ 42.0(g) $$"
+  ],
+  "answer": 6
+ },
+ {
+  "id": "SGPQA-923d9b0d8f1e",
+  "field": "Physics",
+  "question": "An electron flying in vacuum into a uniform magnetic field of $  B = 128\\pi  \\times 10^-4 T $ at a right angle to the magnetic field moves in a circle of radius $  R = 2cm $. The potential difference which accelerated the electron before it enters  the magnetic field is V, Find V. Take $ m = 9.1  \\times  10^31 kg $ & $ e = 1.6  \\times 10^{-19 }C $  :-",
+  "choices": [
+   "$$ 78 kV $$",
+   "$$ 14 kV $$",
+   "$$14.3 kV$$",
+   "$$14.1 kV$$",
+   "$$ 57.6 kV $$",
+   "$$14.6 kV$$",
+   "$$ 25kV $$",
+   "$$14.5 kV$$",
+   "$$14.2 kV$$",
+   "$$14.4 kV$$"
+  ],
+  "answer": 8
+ },
+ {
+  "id": "SGPQA-cd310c047db7",
+  "field": "Mathematics",
+  "question": "We now define an algorithm: The definition of a(n) is the number of partitions of n of the form a_1*b_1^2 + a_2*b_2^2 + ...; number of semisimple rings with p^n elements for any prime p. Given the input x_list (a series of values): [36, 37, 38, 39, 40, 41, 42, 43, 44, 45], determine the corresponding output sequence y_list.",
+  "choices": [
+   "[53442, 65943, 81423, 100036, 122991, 150481, 184149, 224448, 273617, 332290]",
+   "[53447, 65943, 81422, 100034, 122990, 150482, 184150, 224450, 273613, 332292]",
+   "[53448, 65940, 81425, 100035, 122989, 150479, 184151, 224447, 273616, 332289]",
+   "[53443, 65944, 81424, 100030, 122988, 150480, 184148, 224447, 273614, 332289]",
+   "[53449, 65945, 81420, 100036, 122988, 150478, 184152, 224446, 273617, 332288]",
+   "[53446, 65942, 81423, 100033, 122991, 150481, 184149, 224449, 273614, 332291]",
+   "[53440, 65944, 81421, 100031, 122993, 150483, 184147, 224451, 273612, 332293]",
+   "[53441, 65939, 81419, 100029, 122987, 150477, 184153, 224445, 273618, 332287]",
+   "[58346, 66542, 82523, 100133, 123091, 151481, 185149, 225449, 274614, 333291]",
+   "[53445, 65941, 81424, 100032, 122992, 150480, 184148, 224448, 273615, 332290]"
+  ],
+  "answer": 5
+ },
+ {
+  "id": "SGPQA-8760f984946a",
+  "field": "Physics",
+  "question": "Two infinitely long parallel wires carry currents of magnitude $I_1$ and $I_2$ and are at a distance $4$ cm apart. The magnitude of the net magnetic field is found to reach a non-zero minimum value between the two wires and $1$ cm away from the first wire. The ratio of the two currents and their mutual direction is?",
+  "choices": [
+   "$\\displaystyle\\dfrac{I_2}{I_1}=3$, parallel",
+   "\\(\\displaystyle\\dfrac{I_2}{I_1}=24\\), antiparallel",
+   "\\(\\displaystyle\\dfrac{I_2}{I_1}=25\\), antiparallel",
+   "$\\displaystyle\\dfrac{I_2}{I_1}=9$, parallel",
+   "$\\displaystyle\\dfrac{I_2}{I_1}=3$, antiparallel",
+   "\\(\\displaystyle\\dfrac{I_2}{I_1}=27\\), antiparallel",
+   "$\\displaystyle\\dfrac{I_2}{I_1}=27$, parallel",
+   "\\(\\displaystyle\\dfrac{I_2}{I_1}=27\\), parallel",
+   "\\(\\displaystyle\\dfrac{I_2}{I_1}=8\\), antiparallel",
+   "$\\displaystyle\\dfrac{I_2}{I_1}=9$, antiparallel"
+  ],
+  "answer": 9
+ },
+ {
+  "id": "SGPQA-227a34c66387",
+  "field": "Physics",
+  "question": "At room temperature, the effective density of states in the valence band $N_{\\tau}=1.04 \\times 10^{19} / \\mathrm{cm}^{3}$. A $\\mathbf{p}$-type semiconductor has an acceptor density $N_{A}=1.04 \\times 10^{16} / \\mathrm{cm}^{3}$, the bandgap energy of the semiconductor $E_{\\mathrm{g}} = 1.12 \\mathrm{eV}$, electron affinity $X=3.4 \\mathrm{eV}$. At room temperature, the work function measured is $W=3.9 \\mathrm{eV}$. What is the surface potential $V_{\\mathrm{s}}$ of this semiconductor?",
+  "choices": [
+   "$$\n1. 0 ( e V )\n$$",
+   "$$\n0. 2 ( e V )\n$$",
+   "$$\n0. 5 ( e V )\n$$",
+   "$$\n0. 6 ( e V )\n$$",
+   "$$\n0. 3 ( e V )\n$$",
+   "$$\n1. 1 ( e V )\n$$",
+   "$$\n0. 7 ( e V )\n$$",
+   "$$\n0. 8 ( e V )\n$$",
+   "$$\n0. 4 ( e V )\n$$",
+   "$$\n0. 9 ( e V )\n$$"
+  ],
+  "answer": 8
+ },
+ {
+  "id": "SGPQA-967783cfc2ae",
+  "field": "Chemistry",
+  "question": "Given the following information\n$${ A }^{ - }(g)\\rightarrow { A }^{ 2+ }(g)+{ 3e }^{ - }\\quad \\quad \\triangle { H }_{ 1 }=\\quad 1400\\quad kJ{ mol }^{ -1 }$$\n$${ A }(g)\\rightarrow { A }^{ 2+ }(aq)+{ 2e }^{ - }\\quad \\quad \\triangle { H }_{ 2 }=\\quad 700\\quad kJ{ mol }^{ -1 }$$\n$$\\quad \\quad \\triangle { H }_{ e.g }\\left[ { A }^{ + }(g) \\right] =\\quad -350\\quad kJ{ mol }^{ -1 }$$\nwhere $\\quad \\quad \\triangle { H }_{ e.g. }$ is electron gain enthalpy.\n$\\left( { I.E }_{ 1 }+{ I.E }_{ 2 } \\right) $ for A(g) = 950 kJ ${ mol }^{ -1 }$ \nThe value of ${ \\triangle H }_{ e.g }$ of ${ A }^{ 2+ }$ (g) in kJ ${ mol }^{ -1 }$ is",
+  "choices": [
+   "+600",
+   "+500",
+   "+700",
+   "-650",
+   "+650",
+   "+550",
+   "-500",
+   "-700",
+   "+750",
+   "-600"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "SGPQA-774f27846281",
+  "field": "Mathematics",
+  "question": "$8$ friends meet at a restaurant. Each friend shakes hands with exactly $2$ other people. Let $N$ be the number of possible lists of pairs of friends that shook hands with each other. Find $N \\mod{1000}$ .",
+  "choices": [
+   "503",
+   "509",
+   "510",
+   "504",
+   "501",
+   "506",
+   "512",
+   "505",
+   "508",
+   "507"
+  ],
+  "answer": 9
+ },
+ {
+  "id": "SGPQA-0fc034fb52e8",
+  "field": "Chemistry",
+  "question": "An acid-base indicator has $K_{a} = 3.0 \\times 10^{-5}$. The acid form of the indicator is red and the basic form is blue. The $[H^{+}]$ required to change the indicator from $75$% blue to $75$% red is",
+  "choices": [
+   "$$8 \\times 10^{-5}$$",
+   "1.1 \\times 10^{-5}",
+   "$$1 \\times 10^{-5}$$",
+   "7 \\times 10^{-5}",
+   "$$9 \\times 10^{-5}$$",
+   "$$3.33 \\times 10^{-5}$$",
+   "3.01 \\times 10^{-5}",
+   "1.2 \\times 10^{-4}",
+   "2.99 \\times 10^{-5}",
+   "6 \\times 10^{-5}"
+  ],
+  "answer": 4
+ },
+ {
+  "id": "SGPQA-dbf352790b75",
+  "field": "Physics",
+  "question": "When sunlight is perpendicular to the Earth's surface, each square meter of the ground receives solar power at 1.35 kW. It is known that the current mass of the sun is $2.0 \\times 10^{30} \\mathrm{kg}$. If this mass is converted into solar energy according to Einstein's mass-energy equivalence formula $E=mc^{2}$ and is radiated outward at the current power, how many years can the sun sustain by consuming one percent of its current mass?",
+  "choices": [
+   "$$\n1. 8 \\times1 0^{1 1}\n$$",
+   "$$\n2. 2 \\times1 0^{1 1}\n$$",
+   "$$\n2. 5 \\times1 0^{1 1}\n$$",
+   "$$\n4. 7 \\times1 0^{1 1}\n$$",
+   "$$\n0. 6 \\times1 0^{1 1}\n$$",
+   "$$\n1. 5 \\times1 0^{1 1}\n$$",
+   "$$\n3. 3 \\times1 0^{1 1}\n$$",
+   "$$\n1. 0 \\times1 0^{1 1}\n$$",
+   "$$\n1. 2 \\times1 0^{1 1}\n$$",
+   "$$\n3. 9 \\times1 0^{1 1}\n$$"
+  ],
+  "answer": 5
+ },
+ {
+  "id": "SGPQA-f4cec09ef54d",
+  "field": "Mathematics",
+  "question": "Find the value of the integral\n$$\n\\int_{0}^{2 \\pi} \\frac{\\mathrm{d}x}{\\left(2+\\sqrt{3} \\cos x\\right)^2}\n$$",
+  "choices": [
+   "$$\n0\n$$",
+   "$$\n\\pi^2\n$$",
+   "$$\n3 \\pi\n$$",
+   "$$\n12 \\pi\n$$",
+   "$$\n4 \\pi\n$$",
+   "$$\n6 \\pi\n$$",
+   "$$\n8 \\pi\n$$",
+   "$$\n\\pi\n$$",
+   "$$\n2 \\pi\n$$",
+   "$$\n10 \\pi\n$$"
+  ],
+  "answer": 4
+ },
+ {
+  "id": "SGPQA-7a0691c6f047",
+  "field": "Chemistry",
+  "question": "Dissociation equilibrium constants for the triprotic acid arsenic acid $\\mathrm{H_{3}AsO}_{4}$ are $K_{1}=5.5 \\times 10^{-3}$, $K_{2}=1.7 \\times 10^{-7}$, $K_{3}=5.1 \\times 10^{-12}$. What initial concentration of $\\mathrm{H}_{3}\\mathrm{AsO}_{4}$ is required to achieve $c \\, (\\mathrm{AsO}_{4}^{3-}) = 4.0 \\times 10^{-17} \\, \\mathrm{mol \\cdot dm}^{-3}$?",
+  "choices": [
+   "$$\n4. 4 9 \\ \\mathrm{m o l} \\cdot\\mathrm{d m}^{-3}\n$$",
+   "$$\n0. 0 7 \\ \\mathrm{m o l} \\cdot\\mathrm{d m}^{-3}\n$$",
+   "$$\n0. 1 1 \\ \\mathrm{m o l} \\cdot\\mathrm{d m}^{-3}\n$$",
+   "$$\n1. 0 2 \\ \\mathrm{m o l} \\cdot\\mathrm{d m}^{-3}\n$$",
+   "$$\n3. 5 7 \\ \\mathrm{m o l} \\cdot\\mathrm{d m}^{-3}\n$$",
+   "$$\n0. 2 9 \\ \\mathrm{m o l} \\cdot\\mathrm{d m}^{-3}\n$$",
+   "$$\n2. 3 4 \\ \\mathrm{m o l} \\cdot\\mathrm{d m}^{-3}\n$$",
+   "$$\n0. 4 5 \\ \\mathrm{m o l} \\cdot\\mathrm{d m}^{-3}\n$$",
+   "$$\n5. 1 3 \\ \\mathrm{m o l} \\cdot\\mathrm{d m}^{-3}\n$$",
+   "$$\n0. 0 8 \\ \\mathrm{m o l} \\cdot\\mathrm{d m}^{-3}\n$$"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "SGPQA-1e997c2b0c03",
+  "field": "Mathematics",
+  "question": "Regular tetrahedron $ABCD$ has side length $6$ . Let $\\ell$ be the line passing through the midpoints of $\\overline{AB}$ and $\\overline{CD}$ . The tetrahedron is rotated about $\\ell$ ; let $\\mathcal{S}$ be the intersection of all the rotated tetrahedra. The square of the volume of $\\mathcal{S}$ can be expressed as $\\tfrac{m}{n} \\pi^2$ , where $m$ and $n$ are relatively prime positive integers. Find $m + n$ .",
+  "choices": [
+   "89",
+   "101",
+   "103",
+   "97",
+   "95",
+   "99",
+   "91",
+   "107",
+   "93"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "SGPQA-49d8b3947efa",
+  "field": "Chemistry",
+  "question": "Given:$NaCl(s) + aq\\longrightarrow Na^{ \\oplus } (aq) + Cl^{ \\ominus }$     $\\Delta H = 3.9 kJ$$Na^{ \\oplus } (g) + Cl^{ \\ominus } (g)\\longrightarrow NaCl(s)\\,\\,\\,\\,\\Delta H = -788 kJ$$Cl^{ \\ominus } (g) +aq\\longrightarrow Cl^{ \\ominus } (aq)\\,\\,\\,\\,\\Delta H = -394.1 kJ$Then the enthalpy of hydration of $Na^{ \\oplus }$ ions is :",
+  "choices": [
+   "-630.0 kJ",
+   "-395.0 kJ",
+   "-634.1 kJ",
+   "-393.1 kJ",
+   "-780.0 kJ",
+   "-635.0 kJ",
+   "-960.0 kJ",
+   "-620.0 kJ",
+   "-390.0 kJ",
+   "-629.1 kJ"
+  ],
+  "answer": 8
+ },
+ {
+  "id": "SGPQA-29371f379fbb",
+  "field": "Physics",
+  "question": "Given that the wavenumber of the incident light is $200000 \\, \\mathrm{cm}^{-1}$, try to calculate the possible wavenumbers of the scattered lines produced during Raman scattering in the HCl molecule. It is known that the vibrational frequency of the HCl molecule is $9 \\times 10^{13} \\, \\mathrm{Hz}$, and the rotational constant $B$ is $10.59 \\, \\mathrm{cm}^{-1}$ is___.",
+  "choices": [
+   "$$\n\\left[ 1 8 0 0 0 \\pm( 8 \\,+\\, 2 n ) \\, \\times\\, 1 0. 5 9 \\right] \\mathrm{c m}^{-1}\n$$\n$$\n[ 1 5 0 0 0 \\pm\\, ( 5 \\,+\\, 6 n ) \\, \\times\\, 1 0. 5 9 ] \\mathrm{c m}^{-1}\n$$\n$$\n[ 2 4 0 0 0 \\pm( 9+3 n ) \\times1 0. 5 9 ] \\mathrm{c m}^{-1}\n$$",
+   "$$\n\\left[ 2 1 5 0 0 \\pm( 7 \\,+\\, 4 n ) \\, \\times\\, 1 0. 5 9 \\right] \\mathrm{c m}^{-1}\n$$\n$$\n[ 2 6 0 0 0 \\pm\\, ( 8 \\,+\\, 2 n ) \\, \\times\\, 1 0. 5 9 ] \\mathrm{c m}^{-1}\n$$\n$$\n[ 1 9 0 0 0 \\pm( 6+5 n ) \\times1 0. 5 9 ] \\mathrm{c m}^{-1}\n$$",
+   "$$\n\\left[ 1 9 8 0 0 \\pm( 5 \\,+\\, 8 n ) \\, \\times\\, 1 0. 5 9 \\right] \\mathrm{c m}^{-1}\n$$\n$$\n[ 2 0 7 0 0 \\pm\\, ( 9 \\,+\\, 2 n ) \\, \\times\\, 1 0. 5 9 ] \\mathrm{c m}^{-1}\n$$\n$$\n[ 1 8 5 0 0 \\pm( 6+3 n ) \\times1 0. 5 9 ] \\mathrm{c m}^{-1}\n$$",
+   "$$\n\\left[ 2 5 0 0 0 \\pm( 9 \\,+\\, 2 n ) \\, \\times\\, 1 0. 5 9 \\right] \\mathrm{c m}^{-1}\n$$\n$$\n[ 1 7 5 0 0 \\pm\\, ( 6 \\,+\\, 3 n ) \\, \\times\\, 1 0. 5 9 ] \\mathrm{c m}^{-1}\n$$\n$$\n[ 2 1 0 0 0 \\pm( 7+4 n ) \\times1 0. 5 9 ] \\mathrm{c m}^{-1}\n$$",
+   "$$\n\\left[ 2 0 5 0 0 \\pm( 5 \\,+\\, 2 n ) \\, \\times\\, 1 0. 5 9 \\right] \\mathrm{c m}^{-1}\n$$\n$$\n[ 1 9 0 0 0 \\pm\\, ( 7 \\,+\\, 3 n ) \\, \\times\\, 1 0. 5 9 ] \\mathrm{c m}^{-1}\n$$\n$$\n[ 1 8 0 0 0 \\pm( 8+3 n ) \\times1 0. 5 9 ] \\mathrm{c m}^{-1}\n$$",
+   "$$\n\\left[ 2 1 8 0 0 \\pm( 6 \\,+\\, 3 n ) \\, \\times\\, 1 0. 5 9 \\right] \\mathrm{c m}^{-1}\n$$\n$$\n[ 2 4 5 0 0 \\pm\\, ( 7 \\,+\\, 3 n ) \\, \\times\\, 1 0. 5 9 ] \\mathrm{c m}^{-1}\n$$\n$$\n[ 1 5 8 0 0 \\pm( 5+6 n ) \\times1 0. 5 9 ] \\mathrm{c m}^{-1}\n$$",
+   "$$\n\\left[ 2 3 5 0 0 \\pm( 5 \\,+\\, 7 n ) \\, \\times\\, 1 0. 5 9 \\right] \\mathrm{c m}^{-1}\n$$\n$$\n[ 2 0 8 0 0 \\pm\\, ( 6 \\,+\\, 5 n ) \\, \\times\\, 1 0. 5 9 ] \\mathrm{c m}^{-1}\n$$\n$$\n[ 1 6 0 0 0 \\pm( 9+2 n ) \\times1 0. 5 9 ] \\mathrm{c m}^{-1}\n$$",
+   "$$\n\\left[ 2 0 0 0 0 \\pm( 6 \\,+\\, 4 n ) \\, \\times\\, 1 0. 5 9 \\right] \\mathrm{c m}^{-1}\n$$\n$$\n[ 2 3 0 0 0 \\pm\\, ( 6 \\,+\\, 4 n ) \\, \\times\\, 1 0. 5 9 ] \\mathrm{c m}^{-1}\n$$\n$$\n[ 1 7 0 0 0 \\pm( 6+4 n ) \\times1 0. 5 9 ] \\mathrm{c m}^{-1}\n$$",
+   "$$\n\\left[ 2 2 0 0 0 \\pm( 8 \\,+\\, 5 n ) \\, \\times\\, 1 0. 5 9 \\right] \\mathrm{c m}^{-1}\n$$\n$$\n[ 2 2 5 0 0 \\pm\\, ( 5 \\,+\\, 4 n ) \\, \\times\\, 1 0. 5 9 ] \\mathrm{c m}^{-1}\n$$\n$$\n[ 1 7 5 0 0 \\pm( 7+2 n ) \\times1 0. 5 9 ] \\mathrm{c m}^{-1}\n$$",
+   "$$\n\\left[ 1 9 5 0 0 \\pm( 6 \\,+\\, 3 n ) \\, \\times\\, 1 0. 5 9 \\right] \\mathrm{c m}^{-1}\n$$\n$$\n[ 2 1 0 0 0 \\pm\\, ( 7 \\,+\\, 2 n ) \\, \\times\\, 1 0. 5 9 ] \\mathrm{c m}^{-1}\n$$\n$$\n[ 1 6 5 0 0 \\pm( 5+4 n ) \\times1 0. 5 9 ] \\mathrm{c m}^{-1}\n$$"
+  ],
+  "answer": 7
+ },
+ {
+  "id": "SGPQA-b965b17c0949",
+  "field": "Physics",
+  "question": "Calculate the energy carried away by the neutrino in the decay process $\\pi^{+} \\to \\mu^{+} + \\nu_{\\mu}$ within the rest frame of the $\\pi$. The relevant masses are $m_{\\pi} c^{2} = 139 \\, \\mathrm{MeV}$, $m_{\\mu} c^{2} = 106 \\, \\mathrm{MeV}$, and $m_{\\nu} \\sim 0$. Also consider the case when the $\\pi$ is flying with an energy of 10 GeV. What are the maximum and minimum energy values of the muon in these decays?",
+  "choices": [
+   "$$\n2 8. 0 \\mathrm{~ M e V} : 9. 5 \\mathrm{~ G e V} : 5. 6 \\mathrm{~ G e V}.\n$$",
+   "$$\n3 9. 7 \\mathrm{~ M e V} : 1 3 \\mathrm{~ G e V} : 8. 3 \\mathrm{~ G e V}.\n$$",
+   "$$\n3 7. 2 \\mathrm{~ M e V} : 1 2 \\mathrm{~ G e V} : 7. 5 \\mathrm{~ G e V}.\n$$",
+   "$$\n5 1. 3 \\mathrm{~ M e V} : 1 1 \\mathrm{~ G e V} : 7. 9 \\mathrm{~ G e V}.\n$$",
+   "$$\n3 3. 6 \\mathrm{~ M e V} : 9. 2 \\mathrm{~ G e V} : 6. 0 \\mathrm{~ G e V}.\n$$",
+   "$$\n2 9. 8 \\mathrm{~ M e V} : 1 0 \\mathrm{~ G e V} : 5. 7 \\mathrm{~ G e V}.\n$$",
+   "$$\n4 2. 4 \\mathrm{~ M e V} : 9. 8 \\mathrm{~ G e V} : 6. 1 \\mathrm{~ G e V}.\n$$",
+   "$$\n4 6. 2 \\mathrm{~ M e V} : 1 2 \\mathrm{~ G e V} : 7. 0 \\mathrm{~ G e V}.\n$$",
+   "$$\n4 4. 8 \\mathrm{~ M e V} : 1 0 \\mathrm{~ G e V} : 7. 2 \\mathrm{~ G e V}.\n$$",
+   "$$\n2 5. 1 \\mathrm{~ M e V} : 8. 7 \\mathrm{~ G e V} : 5. 4 \\mathrm{~ G e V}.\n$$"
+  ],
+  "answer": 5
+ },
+ {
+  "id": "SGPQA-d374b988121d",
+  "field": "Mathematics",
+  "question": "Find $I=\\int_{0}^\\pi \\int_{0}^{4 \\cdot \\sin\\left(\\theta\\right)} \\frac{ 4 }{ \\sqrt{16-r^2} } \\cdot r \\, d r \\, d \\theta$.",
+  "choices": [
+   "16 * (pi - 1/2)",
+   "16 * (pi - 1)",
+   "16 * (pi - 2)",
+   "32 * (pi / 2 - 1)",
+   "16 * (pi / 2 - 2)",
+   "16 * (pi / 2 - 1)",
+   "16 * (pi - 3/2)"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "SGPQA-d9f3da47d508",
+  "field": "Astronomy",
+  "question": "For the galaxy NGC 5585, the quantity $2 v_{r} / \\operatorname{s i n} i=2 1 8 \\operatorname{k m} s^{-1}$ ,and its apparent $H$ magnitude is $H=9. 5 5$ (already corrected for extinction). Use the Tully-Fisher method to determine what is the distance to this galaxy ?",
+  "choices": [
+   "$$\n7. 9 3 \\mathrm{~ M p c}\n$$",
+   "$$\n8. 3 2 \\mathrm{~ M p c}\n$$",
+   "$$\n5. 7 4 \\mathrm{~ M p c}\n$$",
+   "$$\n7. 3 1 \\mathrm{~ M p c}\n$$",
+   "$$\n9. 2 0 \\mathrm{~ M p c}\n$$",
+   "$$\n6. 8 7 \\mathrm{~ M p c}\n$$",
+   "$$\n9. 6 5 \\mathrm{~ M p c}\n$$",
+   "$$\n8. 9 8 \\mathrm{~ M p c}\n$$",
+   "$$\n5. 9 0 \\mathrm{~ M p c}\n$$",
+   "$$\n6. 5 2 \\mathrm{~ M p c}\n$$"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "SGPQA-7a26d5dc74ad",
+  "field": "Astronomy",
+  "question": "A solid sphere of uniform density and radius $4$ units is located with its centre at the origin O of coordinates. Two spheres of equal radii $1$ unit, with their centres at A$(-2, 0, 0)$ and B$(2, 0, 0)$, respectively, are taken out of the solid leaving behind spherical cavities as shown in the figure. Then.",
+  "choices": [
+   "The gravitational potential is the same at all points on the circle $y^2+z^2=1$",
+   "The gravitational force due to this object at the origin is zero",
+   "The gravitational potential is the same at all points on the circle $y^2+z^2=8$",
+   "The gravitational potential is the same at all the points of circle $y^2+z^2=36$",
+   "The gravitational force at point $B(2, 0, 0)$ is zero",
+   "The gravitational potential is the same at all points on the circle $y^2+z^2=9$",
+   "The gravitational potential is the same at all points on the circle $y^2+z^2=4$",
+   "The gravitational potential is the same at all points on the circle $y^2+z^2=6$",
+   "The gravitational potential is the same at all points on the circle $y^2+z^2=16$",
+   "The gravitational potential is the same at all points on the circle $y^2+z^2=12$"
+  ],
+  "answer": 6
+ },
+ {
+  "id": "SGPQA-89cc3f497b40",
+  "field": "Mathematics",
+  "question": "We now define an algorithm: The definition of a(n) is the coordination sequence for the 2D periodic tiling 3.6.3.6, representing the number of vertices at distance n from a given vertex in a specified planar net structure. This sequence also corresponds to the spherical growth function for a certain reflection group in the Euclidean plane. Given the input x_list (a series of values): [47, 48, 49, 50, 51, 52, 53, 54, 55, 56], determine the corresponding output sequence y_list.",
+  "choices": [
+   "[186, 242, 204, 244, 200, 254, 218, 272, 216, 282]",
+   "[186, 234, 200, 246, 206, 260, 212, 268, 222, 272]",
+   "[192, 236, 200, 246, 208, 256, 212, 268, 220, 276]",
+   "[190, 236, 198, 250, 206, 262, 216, 270, 220, 274]",
+   "[194, 234, 194, 252, 202, 262, 210, 270, 218, 274]",
+   "[188, 240, 196, 250, 204, 260, 216, 266, 224, 280]",
+   "[192, 238, 196, 248, 204, 256, 214, 266, 222, 270]",
+   "[188, 230, 202, 254, 210, 264, 212, 272, 224, 276]",
+   "[190, 238, 198, 248, 206, 258, 214, 268, 222, 278]",
+   "[192, 240, 194, 248, 202, 258, 214, 270, 218, 278]"
+  ],
+  "answer": 8
+ },
+ {
+  "id": "SGPQA-67081e8e114b",
+  "field": "Mathematics",
+  "question": "Assume a positive integer $H$ can be represented as the sum of $j$ consecutive positive integers: \\[ H = n + (n+1) + (n+2) + \\cdots + (n+j-1) \\] for $j=2017$ and for no other $j>1$. Among all such positive integers $H$, determine the smallest positive integer $n$ that appears in any of these representations.",
+  "choices": [
+   "\\boxed{15}",
+   "\\boxed{11}",
+   "\\boxed{12}",
+   "\\boxed{10}",
+   "\\boxed{13}",
+   "\\boxed{17}",
+   "\\boxed{18}",
+   "\\boxed{14}",
+   "\\boxed{19}",
+   "\\boxed{16}"
+  ],
+  "answer": 9
+ },
+ {
+  "id": "SGPQA-2e1738795281",
+  "field": "Mathematics",
+  "question": "Compute the integral:\n$$\n\\int \\frac{ 1 }{ (x+4) \\cdot \\sqrt{x^2+2 \\cdot x+5} } \\, dx\n$$",
+  "choices": [
+   "C + \\frac{1}{\\sqrt{13}} \\cdot \\ln\\left(\\sqrt{13} - 4 - x - \\sqrt{x^2 + 2 \\cdot x + 5}\\right) - \\frac{1}{\\sqrt{13}} \\cdot \\ln\\left(4 + \\sqrt{13} + x + \\sqrt{x^2 + 2 \\cdot x + 5}\\right)",
+   "C + \\frac{1}{\\sqrt{13}} \\cdot \\ln\\left(\\sqrt{13} + 4 - x + \\sqrt{x^2 + 2 \\cdot x + 5}\\right) - \\frac{1}{\\sqrt{13}} \\cdot \\ln\\left(4 - \\sqrt{13} - x + \\sqrt{x^2 + 2 \\cdot x + 5}\\right)",
+   "C + \\frac{1}{\\sqrt{13}} \\cdot \\ln\\left(\\sqrt{13} - 4 + x - \\sqrt{x^2 + 2 \\cdot x + 5}\\right) - \\frac{1}{\\sqrt{13}} \\cdot \\ln\\left(4 + \\sqrt{13} - x - \\sqrt{x^2 + 2 \\cdot x + 5}\\right)",
+   "C + \\frac{1}{\\sqrt{13}} \\cdot \\ln\\left(\\sqrt{13} + 4 + x - \\sqrt{x^2 + 2 \\cdot x + 5}\\right) - \\frac{1}{\\sqrt{13}} \\cdot \\ln\\left(4 - \\sqrt{13} - x + \\sqrt{x^2 + 2 \\cdot x + 5}\\right)",
+   "C + \\frac{1}{\\sqrt{13}} \\cdot \\ln\\left(\\sqrt{13} + 4 - x - \\sqrt{x^2 + 2 \\cdot x + 5}\\right) - \\frac{1}{\\sqrt{13}} \\cdot \\ln\\left(4 - \\sqrt{13} + x + \\sqrt{x^2 + 2 \\cdot x + 5}\\right)",
+   "C + \\frac{1}{\\sqrt{13}} \\cdot \\ln\\left(\\sqrt{13} - 4 - x + \\sqrt{x^2 + 2 \\cdot x + 5}\\right) - \\frac{1}{\\sqrt{13}} \\cdot \\ln\\left(4 + \\sqrt{13} - x - \\sqrt{x^2 + 2 \\cdot x + 5}\\right)",
+   "C + \\frac{1}{\\sqrt{13}} \\cdot \\ln\\left(\\sqrt{13} - 4 + x - \\sqrt{x^2 + 2 \\cdot x + 5}\\right) - \\frac{1}{\\sqrt{13}} \\cdot \\ln\\left(4 + \\sqrt{13} - x + \\sqrt{x^2 + 2 \\cdot x + 5}\\right)",
+   "C + \\frac{1}{\\sqrt{13}} \\cdot \\ln\\left(\\sqrt{13} - 4 - x + \\sqrt{x^2 + 2 \\cdot x + 5}\\right) - \\frac{1}{\\sqrt{13}} \\cdot \\ln\\left(4 + \\sqrt{13} + x - \\sqrt{x^2 + 2 \\cdot x + 5}\\right)",
+   "C + \\frac{1}{\\sqrt{13}} \\cdot \\ln\\left(\\sqrt{13} + 4 + x + \\sqrt{x^2 + 2 \\cdot x + 5}\\right) - \\frac{1}{\\sqrt{13}} \\cdot \\ln\\left(4 - \\sqrt{13} - x - \\sqrt{x^2 + 2 \\cdot x + 5}\\right)",
+   "C + \\frac{1}{\\sqrt{13}} \\cdot \\ln\\left(\\sqrt{13} - 4 + x + \\sqrt{x^2 + 2 \\cdot x + 5}\\right) - \\frac{1}{\\sqrt{13}} \\cdot \\ln\\left(4 + \\sqrt{13} - x - \\sqrt{x^2 + 2 \\cdot x + 5}\\right)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "SGPQA-3bb46c5e1e78",
+  "field": "Mathematics",
+  "question": "Let $G$ be a non-abelian finite group. Let $c ( G )$ be the number of conjugacy classes in $G$ Define $\\overline{{{c}}} ( G ) :=c ( G ) / | G |, \\, ( | G |=\\mathrm{C a r d} ( G ) )$ . Suppose that there exists a prime number $p$ and an element $x \\in G$ such that the cardinality of the conjugacy class of $x$ is divisible by $p$ . Find a good/sharp upper bound for $\\overline{{{c}}} ( G )$ .",
+  "choices": [
+   "$$\n| S | \\leq1-{\\frac{( | G |+| Z |+p )} {2}}\n$$",
+   "$$\n| S | \\geq1+{\\frac{( | G |-| Z |/p )} {2}}\n$$",
+   "$$\n| S | \\leq1+{\\frac{( | G |-| Z |-p )} {2}}\n$$",
+   "$$\n| S | \\geq1-{\\frac{( | G |-| Z |+p )} {2}}\n$$",
+   "$$\n| S | \\geq1+{\\frac{( | G |+| Z |/p )} {2}}\n$$",
+   "$$\n| S | \\geq1+{\\frac{( | G |+| Z |-p )} {2}}\n$$",
+   "$$\n| S | = 1+{\\frac{( | G |-| Z |-2p )} {2}}\n$$",
+   "$$\n| S | \\leq1+{\\frac{( | G |+p-| Z | )} {2}}\n$$",
+   "$$\n| S | \\leq1+{\\frac{( | G |+| Z |-p^2 )} {2}}\n$$",
+   "$$\n| S | \\leq1+{\\frac{( | G |-2| Z |-p )} {2}}\n$$"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "SGPQA-47b41c825c87",
+  "field": "Physics",
+  "question": "Add 0.242 g of benzoyl peroxide to 1000 mL of methyl methacrylate and polymerize at 60°C. After 1.5 hours of reaction, 30 g of polymer is obtained, with a number average molecular weight measured at 831,500. It is known that the half-life of benzoyl peroxide at 60°C is 48 hours, with an initiation efficiency $f = 0.8$, $C_{\\mathrm{I}} = 0.02$, and $C_{\\mathrm{M}} = 0.1 \\times 10^{-4}$. The density of methyl methacrylate is $0.93 \\ \\mathrm{g \\cdot cm}^{-3}$. The relative molecular weight of benzoyl peroxide is 242. What is the proportion of disproportionation termination and coupling termination?",
+  "choices": [
+   "$15.0\\%,84.5\\%$",
+   "$14.7\\%,85.3\\%$",
+   "$12.7\\%,87.3\\%$",
+   "$85.9\\%,14.1\\%$",
+   "$18.3\\%,81.7\\%$",
+   "$11.9\\%,88.1\\%$",
+   "$10.8\\%,89.2\\%$",
+   "$16.2\\%,83.8\\%$",
+   "$17.5\\%,82.5\\%$",
+   "$13.5\\%,86.0\\%$"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "SGPQA-8152cb30d5e4",
+  "field": "Physics",
+  "question": "The concentration of methyl methacrylate $( \\mathbf{M}_{1} )$ is 5 mol· $\\mathbf{L}^{-1}$, and the concentration of 5-ethyl-2-vinylpyridine is 1 mol· $\\mathbf{L}^{-1}$. The reactivity ratios are $r_{1}=\\! 0.40, r_{2} \\!=\\! 0.69$. What is the molar ratio of the two monomers when the composition of the copolymer is the same as the monomer composition?",
+  "choices": [
+   "$\\frac{4}{9}$",
+   "$\\frac{21}{34}$",
+   "$\\frac{8}{15}$",
+   "$\\frac{19}{35}$",
+   "$\\frac{25}{41}$",
+   "$\\frac{17}{33}$",
+   "$\\frac{12}{23}$",
+   "$\\frac{5}{7}$",
+   "$\\frac{6}{13}$",
+   "$\\frac{29}{56}$"
+  ],
+  "answer": 5
+ },
+ {
+  "id": "SGPQA-d6851d0a7e23",
+  "field": "Physics",
+  "question": "A non-relativistic particle with mass $m$ and charge $q$ moves in an electromagnetic field $B = \\nabla \\times A$. Define the mechanical momentum operator:\n$$\nL = \\frac{1}{2} \\left( \\boldsymbol{r} \\times m \\boldsymbol{v} - m \\boldsymbol{v} \\times \\boldsymbol{r} \\right)\n$$\nwith $\\boldsymbol{v}$ as the (mechanical) velocity operator. Find $\\frac{\\mathrm{d} L}{\\mathrm{d} t}$.",
+  "choices": [
+   "$$\n\\frac{1}{2} \\left[ \\boldsymbol{a} \\times\\boldsymbol{v}-\\boldsymbol{v} \\times\\boldsymbol{a} \\right]\n$$",
+   "$$\n\\frac{1}{2} \\left[ \\boldsymbol{r} \\times\\boldsymbol{B}-\\boldsymbol{B} \\times\\boldsymbol{r} \\right]\n$$",
+   "$$\n\\frac{1}{2} \\left[ \\boldsymbol{p} \\times\\boldsymbol{F}-\\boldsymbol{F} \\times\\boldsymbol{p} \\right]\n$$",
+   "$$\n\\frac{1}{2} \\left[ \\boldsymbol{r} \\times\\boldsymbol{p}-\\boldsymbol{p} \\times\\boldsymbol{r} \\right]\n$$",
+   "$$\n\\frac{1}{2} \\left[ \\boldsymbol{a} \\times\\boldsymbol{p}-\\boldsymbol{p} \\times\\boldsymbol{a} \\right]\n$$",
+   "$$\n\\frac{1}{2} \\left[ \\boldsymbol{v} \\times\\boldsymbol{F}-\\boldsymbol{F} \\times\\boldsymbol{v} \\right]\n$$",
+   "$$\n\\frac{1}{2} \\left[ m\\boldsymbol{v} \\times\\boldsymbol{F}-\\boldsymbol{F} \\times m\\boldsymbol{v} \\right]\n$$",
+   "$$\n\\frac{1}{2} \\left[ m\\boldsymbol{a} \\times\\boldsymbol{B}-\\boldsymbol{B} \\times m\\boldsymbol{a} \\right]\n$$",
+   "$$\n\\frac{1}{2} \\left[ \\boldsymbol{r} \\times m\\boldsymbol{a} - m\\boldsymbol{a} \\times \\boldsymbol{r} \\right]\n$$",
+   "$$\n\\frac{1} {2} \\left[ \\boldsymbol{r} \\times\\boldsymbol{F}-\\boldsymbol{F} \\times\\boldsymbol{r} \\right]\n$$"
+  ],
+  "answer": 9
+ },
+ {
+  "id": "SGPQA-b67b2e3fffa4",
+  "field": "Mathematics",
+  "question": "Let ` alpha, beta ` be two non-zero orthogonal column vectors in ` R^n `, and ` A = alpha beta^T `. Then ` A ` ( )",
+  "choices": [
+   "may not necessarily be diagonalizable;",
+   "may not be diagonalizable under certain conditions;",
+   "may be diagonalizable if and only if alpha and beta are linearly dependent;",
+   "must be diagonalizable;",
+   "may be diagonalizable if and only if alpha and beta are orthogonal;",
+   "may be diagonalizable under certain conditions;",
+   "must not be diagonalizable;",
+   "may be diagonalizable under specific conditions;",
+   "none of the above.",
+   "may be diagonalizable if and only if alpha and beta are linearly independent;"
+  ],
+  "answer": 6
+ },
+ {
+  "id": "SGPQA-82a54ba5be6e",
+  "field": "Physics",
+  "question": "A wire is tightly wound into a circular loop with a total of 100 turns. The radius of the loop is 5 cm. When the loop rotates about its vertical diameter at a speed of $500 \\, \\operatorname{r} / \\operatorname{min}$, the measured terminal voltage of the wire is 1.5 mV (RMS). What is the horizontal component of the Earth's magnetic field induction?",
+  "choices": [
+   "$$\n4. 6 5 \\times1 0^{-5} \\mathrm{T}\n$$",
+   "$$\n5. 7 3 \\times1 0^{-5} \\mathrm{T}\n$$",
+   "$$\n4. 9 8 \\times1 0^{-5} \\mathrm{T}\n$$",
+   "$$\n6. 1 4 \\times1 0^{-5} \\mathrm{T}\n$$",
+   "$$\n5. 4 9 \\times1 0^{-5} \\mathrm{T}\n$$",
+   "$$\n4. 7 2 \\times1 0^{-5} \\mathrm{T}\n$$",
+   "$$\n6. 0 9 \\times1 0^{-5} \\mathrm{T}\n$$",
+   "$$\n5. 8 0 \\times1 0^{-5} \\mathrm{T}\n$$",
+   "$$\n5. 2 3 \\times1 0^{-5} \\mathrm{T}\n$$",
+   "$$\n5. 1 6 \\times1 0^{-5} \\mathrm{T}\n$$"
+  ],
+  "answer": 9
+ }
+]

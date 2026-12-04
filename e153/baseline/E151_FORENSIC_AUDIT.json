@@ -1,0 +1,26 @@
+{
+ "preregistration_hash": "9248c6b537b529a744467a5ad0824e2154d155192f92b1bf59d0c8ddae66a268",
+ "development_finished_at": "2026-11-23T06:15:21Z",
+ "proposals": 256,
+ "candidates": 255,
+ "behaviour_classes": {
+  "INVALID": 26,
+  "ALGORITHM_CHANGE": 178,
+  "INVALID_RUNTIME": 34,
+  "REJECTED_SECURITY": 4,
+  "NON_BEHAVIOURAL": 13
+ },
+ "accepted_generations": 0,
+ "rejected_generations": 8,
+ "final_parents": {
+  "D": "G0",
+  "E": "G0"
+ },
+ "sealed_confirmation": "RUNNING since 2026-11-23T06:15Z (D_final and E_final identical to G0 -> code-level tests NOT_TESTABLE)",
+ "finding": "0 of 8 generations accepted; in every generation the best candidate solved no selection problem the parent missed",
+ "generated_at": "2026-11-23T07:29:31Z",
+ "status": {
+  "AGI": "NOT ESTABLISHED",
+  "RSI": "EXPERIMENTAL"
+ }
+}

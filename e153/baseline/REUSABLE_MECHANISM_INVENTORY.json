@@ -1,0 +1,21 @@
+{
+ "reusable_modules": 0,
+ "library_modules_E152": {
+  "LF": 0,
+  "LV": 0
+ },
+ "candidate_mechanisms": [
+  {
+   "id": "M-LF1-split-half-confirmation",
+   "origin": "E152 LF1",
+   "status": "inline in research(); not extracted (library only extracts helper functions)",
+   "measured": "false promotions 3 vs 8 (dev selection)"
+  }
+ ],
+ "bottleneck": "mechanisms accepted inline are never packaged as invocable modules, so the library cannot grow and reuse (H3) cannot be tested",
+ "generated_at": "2026-11-23T07:29:31Z",
+ "status": {
+  "AGI": "NOT ESTABLISHED",
+  "RSI": "EXPERIMENTAL"
+ }
+}

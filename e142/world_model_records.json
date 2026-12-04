@@ -1,0 +1,1230 @@
+[
+ {
+  "env": "coop_agents",
+  "evaluator_accuracy": 0.731868132,
+  "experiment": "E141-ow_model-63ba48569a3f",
+  "goal_confidence": 0.8571,
+  "goal_hypothesis": {
+   "2": 0,
+   "4": 1
+  },
+  "hypothesized_rules": {
+   "0|0": [
+    "d:0",
+    0.9677
+   ],
+   "0|1": [
+    "d:0",
+    0.9677
+   ],
+   "0|2": [
+    "d:0",
+    0.6774
+   ],
+   "0|3": [
+    "d:0",
+    0.8387
+   ],
+   "0|4": [
+    "d:0",
+    0.9677
+   ],
+   "1|0": [
+    "d:0",
+    0.9762
+   ],
+   "1|1": [
+    "d:0",
+    0.9762
+   ],
+   "1|2": [
+    "d:0",
+    0.7857
+   ],
+   "1|3": [
+    "d:1",
+    0.5714
+   ],
+   "1|4": [
+    "d:0",
+    0.9762
+   ],
+   "2|0": [
+    "d:0",
+    0.9706
+   ],
+   "2|1": [
+    "d:0",
+    0.9706
+   ],
+   "2|2": [
+    "d:0",
+    0.7353
+   ],
+   "2|3": [
+    "d:-1",
+    0.6176
+   ],
+   "2|4": [
+    "d:0",
+    0.9706
+   ],
+   "3|0": [
+    "d:-1",
+    0.8298
+   ],
+   "3|1": [
+    "d:0",
+    0.9787
+   ],
+   "3|2": [
+    "d:-1",
+    0.9149
+   ],
+   "3|3": [
+    "d:0",
+    0.9574
+   ],
+   "3|4": [
+    "d:0",
+    0.9787
+   ],
+   "4|0": [
+    "d:1",
+    0.8636
+   ],
+   "4|1": [
+    "d:0",
+    0.9773
+   ],
+   "4|2": [
+    "d:1",
+    0.5
+   ],
+   "4|3": [
+    "d:0",
+    0.9318
+   ],
+   "4|4": [
+    "s:1",
+    0.9773
+   ]
+  },
+  "level": 10,
+  "observed_facts": 150,
+  "prediction_log": {
+   "correct": 88,
+   "predicted": 94
+  },
+  "revision_history": [
+   {
+    "accepted": true,
+    "at_prediction": 51,
+    "facts_before": 149,
+    "new_window_acc": 1.0,
+    "old_window_acc": 0.5,
+    "version": 2
+   }
+  ],
+  "stochastic_facts": 1,
+  "unknown_pairs": "every (obs, action) not in facts",
+  "version": 2
+ },
+ {
+  "env": "math_oracle",
+  "evaluator_accuracy": 0.742424242,
+  "experiment": "E141-ow_model-3a9f78a62746",
+  "goal_confidence": 0.6667,
+  "goal_hypothesis": {
+   "0": 22
+  },
+  "hypothesized_rules": {
+   "0|0": [
+    "d:0",
+    0.1429
+   ],
+   "1|0": [
+    "s:16",
+    0.1875
+   ],
+   "2|0": [
+    "d:-3",
+    0.75
+   ]
+  },
+  "level": 6,
+  "observed_facts": 44,
+  "prediction_log": {
+   "correct": 11,
+   "predicted": 23
+  },
+  "revision_history": [
+   {
+    "accepted": true,
+    "at_prediction": 18,
+    "facts_before": 53,
+    "new_window_acc": 1.0,
+    "old_window_acc": 0.0,
+    "version": 2
+   }
+  ],
+  "stochastic_facts": 0,
+  "unknown_pairs": "every (obs, action) not in facts",
+  "version": 2
+ },
+ {
+  "env": "grid_nav",
+  "evaluator_accuracy": 0.851851852,
+  "experiment": "E141-ow_model-3bca8ac59b55",
+  "goal_confidence": 0.6667,
+  "goal_hypothesis": {
+   "0": 3,
+   "1": 3
+  },
+  "hypothesized_rules": {
+   "0|0": [
+    "d:0",
+    0.989
+   ],
+   "0|1": [
+    "d:1",
+    0.967
+   ],
+   "0|2": [
+    "d:0",
+    0.989
+   ],
+   "1|0": [
+    "d:-1",
+    0.75
+   ],
+   "1|1": [
+    "d:0",
+    0.95
+   ],
+   "1|2": [
+    "d:0",
+    0.95
+   ],
+   "2|0": [
+    "d:0",
+    0.9474
+   ],
+   "2|1": [
+    "d:-1",
+    0.6842
+   ],
+   "2|2": [
+    "d:0",
+    0.9474
+   ],
+   "3|0": [
+    "d:1",
+    0.9688
+   ],
+   "3|1": [
+    "d:0",
+    0.9896
+   ],
+   "3|2": [
+    "d:0",
+    0.9896
+   ],
+   "4|0": [
+    "d:0",
+    0.9444
+   ],
+   "4|1": [
+    "d:0",
+    0.7222
+   ],
+   "4|2": [
+    "d:0",
+    0.9444
+   ]
+  },
+  "level": 3,
+  "observed_facts": 86,
+  "prediction_log": {
+   "correct": 154,
+   "predicted": 154
+  },
+  "revision_history": [],
+  "stochastic_facts": 0,
+  "unknown_pairs": "every (obs, action) not in facts",
+  "version": 1
+ },
+ {
+  "env": "crafting",
+  "evaluator_accuracy": 1.0,
+  "experiment": "E141-ow_model-ebe660e948d6",
+  "goal_confidence": 0.8333,
+  "goal_hypothesis": {
+   "0": 2
+  },
+  "hypothesized_rules": {
+   "0|0": [
+    "d:1",
+    0.9979
+   ],
+   "0|1": [
+    "d:0",
+    0.9979
+   ],
+   "0|2": [
+    "d:0",
+    0.9979
+   ],
+   "0|3": [
+    "d:0",
+    0.9979
+   ],
+   "1|0": [
+    "d:0",
+    0.9333
+   ],
+   "1|1": [
+    "d:1",
+    0.8
+   ],
+   "1|2": [
+    "d:0",
+    0.9333
+   ],
+   "1|3": [
+    "d:0",
+    0.9333
+   ],
+   "2|0": [
+    "d:0",
+    0.9091
+   ],
+   "2|1": [
+    "d:0",
+    0.9091
+   ],
+   "2|2": [
+    "d:0",
+    0.9091
+   ],
+   "2|3": [
+    "d:0",
+    0.9091
+   ],
+   "3|0": [
+    "d:0",
+    0.875
+   ],
+   "3|1": [
+    "d:0",
+    0.875
+   ],
+   "3|2": [
+    "d:0",
+    0.875
+   ],
+   "3|3": [
+    "d:0",
+    0.875
+   ],
+   "4|0": [
+    "d:0",
+    0.9
+   ],
+   "4|1": [
+    "d:0",
+    0.9
+   ],
+   "4|2": [
+    "d:0",
+    0.9
+   ],
+   "4|3": [
+    "d:0",
+    0.9
+   ]
+  },
+  "level": 7,
+  "observed_facts": 41,
+  "prediction_log": {
+   "correct": 478,
+   "predicted": 478
+  },
+  "revision_history": [],
+  "stochastic_facts": 0,
+  "unknown_pairs": "every (obs, action) not in facts",
+  "version": 1
+ },
+ {
+  "env": "stack_machine",
+  "evaluator_accuracy": 0.411036036,
+  "experiment": "E141-ow_model-ca45d6c96908",
+  "goal_confidence": 0.375,
+  "goal_hypothesis": {
+   "1": 1,
+   "2": 1,
+   "3": 0
+  },
+  "hypothesized_rules": {
+   "0|0": [
+    "d:-1",
+    0.7692
+   ],
+   "0|1": [
+    "d:0",
+    0.5769
+   ],
+   "0|2": [
+    "d:0",
+    0.5385
+   ],
+   "0|3": [
+    "d:0",
+    0.9615
+   ],
+   "1|0": [
+    "d:1",
+    0.9697
+   ],
+   "1|1": [
+    "s:0",
+    0.9697
+   ],
+   "1|2": [
+    "d:0",
+    0.5152
+   ],
+   "1|3": [
+    "d:0",
+    0.9697
+   ],
+   "2|0": [
+    "d:-1",
+    0.8824
+   ],
+   "2|1": [
+    "d:0",
+    0.4118
+   ],
+   "2|2": [
+    "s:-1",
+    0.5882
+   ],
+   "2|3": [
+    "d:0",
+    0.9412
+   ],
+   "3|0": [
+    "d:1",
+    0.7917
+   ],
+   "3|1": [
+    "d:0",
+    0.9583
+   ],
+   "3|2": [
+    "s:1",
+    0.5417
+   ],
+   "3|3": [
+    "d:0",
+    0.9583
+   ],
+   "4|0": [
+    "d:1",
+    0.9655
+   ],
+   "4|1": [
+    "s:1",
+    0.9655
+   ],
+   "4|2": [
+    "d:0",
+    0.4828
+   ],
+   "4|3": [
+    "d:0",
+    0.9655
+   ],
+   "5|0": [
+    "d:0",
+    0.9474
+   ],
+   "5|1": [
+    "d:0",
+    0.5263
+   ],
+   "5|2": [
+    "d:0",
+    0.5263
+   ],
+   "5|3": [
+    "d:0",
+    0.9474
+   ]
+  },
+  "level": 10,
+  "observed_facts": 96,
+  "prediction_log": {
+   "correct": 89,
+   "predicted": 99
+  },
+  "revision_history": [
+   {
+    "accepted": true,
+    "at_prediction": 51,
+    "facts_before": 95,
+    "new_window_acc": 1.0,
+    "old_window_acc": 0.5,
+    "version": 2
+   }
+  ],
+  "stochastic_facts": 3,
+  "unknown_pairs": "every (obs, action) not in facts",
+  "version": 2
+ },
+ {
+  "env": "causal_switch",
+  "evaluator_accuracy": 0.983333333,
+  "experiment": "E141-ow_model-c9cdda06711d",
+  "goal_confidence": 0.6667,
+  "goal_hypothesis": {
+   "0": 1,
+   "1": 0,
+   "2": 1,
+   "3": 0
+  },
+  "hypothesized_rules": {
+   "0|0": [
+    "t",
+    0.973
+   ],
+   "0|1": [
+    "d:0",
+    0.973
+   ],
+   "0|2": [
+    "d:0",
+    0.973
+   ],
+   "0|3": [
+    "d:0",
+    0.973
+   ],
+   "0|4": [
+    "d:0",
+    0.973
+   ],
+   "0|5": [
+    "d:0",
+    0.973
+   ],
+   "1|0": [
+    "d:0",
+    0.9375
+   ],
+   "1|1": [
+    "t",
+    0.9375
+   ],
+   "1|2": [
+    "d:0",
+    0.9375
+   ],
+   "1|3": [
+    "d:0",
+    0.9375
+   ],
+   "1|4": [
+    "t",
+    0.9375
+   ],
+   "1|5": [
+    "s:0",
+    0.75
+   ],
+   "2|0": [
+    "d:0",
+    0.9714
+   ],
+   "2|1": [
+    "d:0",
+    0.9714
+   ],
+   "2|2": [
+    "t",
+    0.9714
+   ],
+   "2|3": [
+    "d:0",
+    0.9714
+   ],
+   "2|4": [
+    "t",
+    0.9714
+   ],
+   "2|5": [
+    "d:0",
+    0.9714
+   ],
+   "3|0": [
+    "d:0",
+    0.9444
+   ],
+   "3|1": [
+    "d:0",
+    0.9444
+   ],
+   "3|2": [
+    "d:0",
+    0.9444
+   ],
+   "3|3": [
+    "t",
+    0.9444
+   ],
+   "3|4": [
+    "d:0",
+    0.9444
+   ],
+   "3|5": [
+    "s:0",
+    0.7222
+   ]
+  },
+  "level": 1,
+  "observed_facts": 55,
+  "prediction_log": {
+   "correct": 43,
+   "predicted": 43
+  },
+  "revision_history": [],
+  "stochastic_facts": 0,
+  "unknown_pairs": "every (obs, action) not in facts",
+  "version": 1
+ },
+ {
+  "env": "physics_1d",
+  "evaluator_accuracy": 0.477124183,
+  "experiment": "E141-ow_model-c367e76c250e",
+  "goal_confidence": 0.0,
+  "goal_hypothesis": null,
+  "hypothesized_rules": {
+   "0|0": [
+    "d:0",
+    0.6667
+   ],
+   "0|1": [
+    "s:-1",
+    0.6667
+   ],
+   "1|0": [
+    "d:0",
+    0.8
+   ],
+   "1|1": [
+    "s:0",
+    0.6
+   ],
+   "2|0": [
+    "d:0",
+    0.6667
+   ],
+   "2|1": [
+    "s:2",
+    0.6667
+   ]
+  },
+  "level": 10,
+  "observed_facts": 6,
+  "prediction_log": {
+   "correct": 93,
+   "predicted": 141
+  },
+  "revision_history": [
+   {
+    "accepted": true,
+    "at_prediction": 25,
+    "facts_before": 8,
+    "new_window_acc": 0.6667,
+    "old_window_acc": 0.5,
+    "version": 3
+   },
+   {
+    "accepted": true,
+    "at_prediction": 37,
+    "facts_before": 10,
+    "new_window_acc": 0.8333,
+    "old_window_acc": 0.5,
+    "version": 4
+   },
+   {
+    "accepted": true,
+    "at_prediction": 43,
+    "facts_before": 8,
+    "new_window_acc": 0.6667,
+    "old_window_acc": 0.3333,
+    "version": 5
+   },
+   {
+    "accepted": true,
+    "at_prediction": 52,
+    "facts_before": 11,
+    "new_window_acc": 0.8333,
+    "old_window_acc": 0.1667,
+    "version": 6
+   },
+   {
+    "accepted": true,
+    "at_prediction": 59,
+    "facts_before": 8,
+    "new_window_acc": 0.8333,
+    "old_window_acc": 0.3333,
+    "version": 7
+   },
+   {
+    "accepted": true,
+    "at_prediction": 66,
+    "facts_before": 11,
+    "new_window_acc": 0.5,
+    "old_window_acc": 0.1667,
+    "version": 8
+   },
+   {
+    "accepted": true,
+    "at_prediction": 128,
+    "facts_before": 13,
+    "new_window_acc": 0.8333,
+    "old_window_acc": 0.5,
+    "version": 9
+   },
+   {
+    "accepted": true,
+    "at_prediction": 140,
+    "facts_before": 15,
+    "new_window_acc": 0.6667,
+    "old_window_acc": 0.5,
+    "version": 10
+   }
+  ],
+  "stochastic_facts": 1,
+  "unknown_pairs": "every (obs, action) not in facts",
+  "version": 10
+ },
+ {
+  "env": "lever_chain",
+  "evaluator_accuracy": 0.793103448,
+  "experiment": "E141-ow_model-6f524a036255",
+  "goal_confidence": 0.6667,
+  "goal_hypothesis": {
+   "0": 2,
+   "1": 1
+  },
+  "hypothesized_rules": {
+   "0|0": [
+    "d:1",
+    0.9677
+   ],
+   "0|1": [
+    "s:0",
+    0.9785
+   ],
+   "0|2": [
+    "d:0",
+    0.9892
+   ],
+   "1|0": [
+    "d:-1",
+    0.6667
+   ],
+   "1|1": [
+    "d:0",
+    0.5556
+   ],
+   "1|2": [
+    "d:0",
+    0.8889
+   ],
+   "2|0": [
+    "d:0",
+    0.989
+   ],
+   "2|1": [
+    "s:1",
+    0.989
+   ],
+   "2|2": [
+    "s:1",
+    0.989
+   ]
+  },
+  "level": 8,
+  "observed_facts": 21,
+  "prediction_log": {
+   "correct": 181,
+   "predicted": 192
+  },
+  "revision_history": [
+   {
+    "accepted": true,
+    "at_prediction": 13,
+    "facts_before": 24,
+    "new_window_acc": 0.8333,
+    "old_window_acc": 0.3333,
+    "version": 2
+   },
+   {
+    "accepted": true,
+    "at_prediction": 24,
+    "facts_before": 25,
+    "new_window_acc": 1.0,
+    "old_window_acc": 0.3333,
+    "version": 3
+   }
+  ],
+  "stochastic_facts": 1,
+  "unknown_pairs": "every (obs, action) not in facts",
+  "version": 3
+ },
+ {
+  "env": "lights",
+  "evaluator_accuracy": 1.0,
+  "experiment": "E141-ow_model-872e4a3a5555",
+  "goal_confidence": 0.9333,
+  "goal_hypothesis": {
+   "3": 0,
+   "7": 1
+  },
+  "hypothesized_rules": {
+   "0|0": [
+    "t",
+    0.9756
+   ],
+   "0|1": [
+    "d:0",
+    0.9756
+   ],
+   "0|2": [
+    "d:0",
+    0.9756
+   ],
+   "0|3": [
+    "d:0",
+    0.9756
+   ],
+   "0|4": [
+    "d:0",
+    0.9756
+   ],
+   "0|5": [
+    "t",
+    0.9756
+   ],
+   "0|6": [
+    "d:0",
+    0.9756
+   ],
+   "0|7": [
+    "d:0",
+    0.9756
+   ],
+   "1|0": [
+    "d:0",
+    0.9954
+   ],
+   "1|1": [
+    "d:0",
+    0.9954
+   ],
+   "1|2": [
+    "d:0",
+    0.9954
+   ],
+   "1|3": [
+    "t",
+    0.9954
+   ],
+   "1|4": [
+    "d:0",
+    0.9954
+   ],
+   "1|5": [
+    "t",
+    0.9954
+   ],
+   "1|6": [
+    "d:0",
+    0.9954
+   ],
+   "1|7": [
+    "d:0",
+    0.9954
+   ],
+   "2|0": [
+    "t",
+    0.9954
+   ],
+   "2|1": [
+    "d:0",
+    0.9954
+   ],
+   "2|2": [
+    "d:0",
+    0.9954
+   ],
+   "2|3": [
+    "t",
+    0.9954
+   ],
+   "2|4": [
+    "d:0",
+    0.9954
+   ],
+   "2|5": [
+    "d:0",
+    0.9954
+   ],
+   "2|6": [
+    "d:0",
+    0.9954
+   ],
+   "2|7": [
+    "t",
+    0.9954
+   ],
+   "3|0": [
+    "t",
+    0.973
+   ],
+   "3|1": [
+    "d:0",
+    0.973
+   ],
+   "3|2": [
+    "d:0",
+    0.973
+   ],
+   "3|3": [
+    "d:0",
+    0.973
+   ],
+   "3|4": [
+    "t",
+    0.973
+   ],
+   "3|5": [
+    "d:0",
+    0.973
+   ],
+   "3|6": [
+    "d:0",
+    0.973
+   ],
+   "3|7": [
+    "d:0",
+    0.973
+   ],
+   "4|0": [
+    "d:0",
+    0.9744
+   ],
+   "4|1": [
+    "t",
+    0.9744
+   ],
+   "4|2": [
+    "d:0",
+    0.9744
+   ],
+   "4|3": [
+    "d:0",
+    0.9744
+   ],
+   "4|4": [
+    "d:0",
+    0.9744
+   ],
+   "4|5": [
+    "d:0",
+    0.9744
+   ],
+   "4|6": [
+    "d:0",
+    0.9744
+   ],
+   "4|7": [
+    "d:0",
+    0.9744
+   ],
+   "5|0": [
+    "t",
+    0.973
+   ],
+   "5|1": [
+    "d:0",
+    0.973
+   ],
+   "5|2": [
+    "d:0",
+    0.973
+   ],
+   "5|3": [
+    "d:0",
+    0.973
+   ],
+   "5|4": [
+    "t",
+    0.973
+   ],
+   "5|5": [
+    "d:0",
+    0.973
+   ],
+   "5|6": [
+    "d:0",
+    0.973
+   ],
+   "5|7": [
+    "d:0",
+    0.973
+   ],
+   "6|0": [
+    "d:0",
+    0.9756
+   ],
+   "6|1": [
+    "d:0",
+    0.9756
+   ],
+   "6|2": [
+    "t",
+    0.9756
+   ],
+   "6|3": [
+    "d:0",
+    0.9756
+   ],
+   "6|4": [
+    "t",
+    0.9756
+   ],
+   "6|5": [
+    "t",
+    0.9756
+   ],
+   "6|6": [
+    "d:0",
+    0.9756
+   ],
+   "6|7": [
+    "d:0",
+    0.9756
+   ],
+   "7|0": [
+    "t",
+    0.9688
+   ],
+   "7|1": [
+    "d:0",
+    0.9688
+   ],
+   "7|2": [
+    "d:0",
+    0.9688
+   ],
+   "7|3": [
+    "d:0",
+    0.9688
+   ],
+   "7|4": [
+    "t",
+    0.9688
+   ],
+   "7|5": [
+    "d:0",
+    0.9688
+   ],
+   "7|6": [
+    "d:0",
+    0.9688
+   ],
+   "7|7": [
+    "d:0",
+    0.9688
+   ]
+  },
+  "level": 7,
+  "observed_facts": 264,
+  "prediction_log": {
+   "correct": 383,
+   "predicted": 383
+  },
+  "revision_history": [],
+  "stochastic_facts": 0,
+  "unknown_pairs": "every (obs, action) not in facts",
+  "version": 1
+ },
+ {
+  "env": "arc_grid",
+  "evaluator_accuracy": 0.401663405,
+  "experiment": "E141-ow_model-d82d8cd0d4a7",
+  "goal_confidence": 0.0,
+  "goal_hypothesis": null,
+  "hypothesized_rules": {
+   "0|0": [
+    "s:0",
+    0.5631
+   ],
+   "0|1": [
+    "s:0",
+    0.5243
+   ],
+   "0|2": [
+    "d:0",
+    0.5631
+   ],
+   "0|3": [
+    "t",
+    0.5728
+   ],
+   "0|4": [
+    "d:0",
+    0.534
+   ],
+   "0|5": [
+    "d:0",
+    0.534
+   ],
+   "0|6": [
+    "s:1",
+    0.5243
+   ],
+   "0|7": [
+    "s:0",
+    0.5243
+   ],
+   "0|8": [
+    "d:0",
+    0.5728
+   ],
+   "1|0": [
+    "t",
+    0.989
+   ],
+   "1|1": [
+    "d:0",
+    0.989
+   ],
+   "1|2": [
+    "d:0",
+    0.989
+   ],
+   "1|3": [
+    "d:0",
+    0.989
+   ],
+   "1|4": [
+    "d:0",
+    0.989
+   ],
+   "1|5": [
+    "d:0",
+    0.989
+   ],
+   "1|6": [
+    "d:0",
+    0.989
+   ],
+   "1|7": [
+    "d:0",
+    0.989
+   ],
+   "1|8": [
+    "d:0",
+    0.989
+   ],
+   "2|0": [
+    "s:0",
+    0.5437
+   ],
+   "2|1": [
+    "t",
+    0.5243
+   ],
+   "2|2": [
+    "s:0",
+    0.5631
+   ],
+   "2|3": [
+    "t",
+    0.5437
+   ],
+   "2|4": [
+    "d:0",
+    0.9903
+   ],
+   "2|5": [
+    "d:0",
+    0.5728
+   ],
+   "2|6": [
+    "t",
+    0.5437
+   ],
+   "2|7": [
+    "t",
+    0.5243
+   ],
+   "2|8": [
+    "s:0",
+    0.6214
+   ],
+   "3|0": [
+    "t",
+    0.5055
+   ],
+   "3|1": [
+    "d:0",
+    0.5604
+   ],
+   "3|2": [
+    "d:0",
+    0.5495
+   ],
+   "3|3": [
+    "s:0",
+    0.5275
+   ],
+   "3|4": [
+    "s:0",
+    0.5604
+   ],
+   "3|5": [
+    "s:0",
+    0.5495
+   ],
+   "3|6": [
+    "s:0",
+    0.5714
+   ],
+   "3|7": [
+    "s:1",
+    0.5824
+   ],
+   "3|8": [
+    "s:1",
+    0.5714
+   ]
+  },
+  "level": 1,
+  "observed_facts": 380,
+  "prediction_log": {
+   "correct": 0,
+   "predicted": 0
+  },
+  "revision_history": [],
+  "stochastic_facts": 0,
+  "unknown_pairs": "every (obs, action) not in facts",
+  "version": 1
+ }
+]

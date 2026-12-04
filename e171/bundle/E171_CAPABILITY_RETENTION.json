@@ -1,0 +1,150 @@
+{
+  "acquisition_vs_forgetting": {
+    "acquired_new_total": 46,
+    "forgotten_lost_total": 6,
+    "net_task_change": 40,
+    "parent_solved_total": 44,
+    "retained_total": 38,
+    "retention_rate": 0.8636
+  },
+  "all_6_domains": {
+    "ci95": [
+      0.17499,
+      0.36079
+    ],
+    "losses": 25,
+    "mean_diff": 0.26789,
+    "n": 120,
+    "p_one_sided_t": 5.528653751865226e-08,
+    "ties": 13,
+    "wins": 82
+  },
+  "causal_registry_anchors": "3/3",
+  "firewall_blocks": [],
+  "non_inferiority_margin": -0.02,
+  "per_domain": {
+    "control": {
+      "acquired_new": 11,
+      "candidate_mean": 0.97594,
+      "ci95": [
+        0.12863,
+        0.30717
+      ],
+      "forgotten_lost": 0,
+      "mean_diff": 0.2179,
+      "n": 20,
+      "non_inferior_pass": true,
+      "p_non_inferior": 2.418647818633398e-05,
+      "p_superior": 6.445645242289209e-05,
+      "parent_mean": 0.75804,
+      "parent_solved": 9,
+      "retained": 9,
+      "unseen_transfer_domain": false
+    },
+    "filtering": {
+      "acquired_new": 13,
+      "candidate_mean": 0.84962,
+      "ci95": [
+        0.06959,
+        0.64099
+      ],
+      "forgotten_lost": 1,
+      "mean_diff": 0.35529,
+      "n": 20,
+      "non_inferior_pass": true,
+      "p_non_inferior": 0.009281731649583755,
+      "p_superior": 0.012397322098186019,
+      "parent_mean": 0.49433,
+      "parent_solved": 4,
+      "retained": 3,
+      "unseen_transfer_domain": false
+    },
+    "inventory": {
+      "acquired_new": 7,
+      "candidate_mean": 0.83048,
+      "ci95": [
+        0.08946,
+        0.36337
+      ],
+      "forgotten_lost": 0,
+      "mean_diff": 0.22641,
+      "n": 20,
+      "non_inferior_pass": true,
+      "p_non_inferior": 0.001127848134903353,
+      "p_superior": 0.0021535804355096795,
+      "parent_mean": 0.60406,
+      "parent_solved": 7,
+      "retained": 7,
+      "unseen_transfer_domain": false
+    },
+    "packing": {
+      "acquired_new": 4,
+      "candidate_mean": 0.77615,
+      "ci95": [
+        -0.08736,
+        0.54651
+      ],
+      "forgotten_lost": 1,
+      "mean_diff": 0.22957,
+      "n": 20,
+      "non_inferior_pass": true,
+      "p_non_inferior": 0.06961132036112853,
+      "p_superior": 0.08594326672290674,
+      "parent_mean": 0.54658,
+      "parent_solved": 9,
+      "retained": 8,
+      "unseen_transfer_domain": true
+    },
+    "realdata": {
+      "acquired_new": 5,
+      "candidate_mean": 0.39531,
+      "ci95": [
+        0.16628,
+        0.74693
+      ],
+      "forgotten_lost": 1,
+      "mean_diff": 0.4566,
+      "n": 20,
+      "non_inferior_pass": true,
+      "p_non_inferior": 0.0022661011106899216,
+      "p_superior": 0.003064513845459192,
+      "parent_mean": -0.06129,
+      "parent_solved": 2,
+      "retained": 1,
+      "unseen_transfer_domain": true
+    },
+    "scheduling": {
+      "acquired_new": 6,
+      "candidate_mean": 0.86614,
+      "ci95": [
+        -0.0089,
+        0.25199
+      ],
+      "forgotten_lost": 3,
+      "mean_diff": 0.12155,
+      "n": 20,
+      "non_inferior_pass": true,
+      "p_non_inferior": 0.02337701354799309,
+      "p_superior": 0.04177798254048156,
+      "parent_mean": 0.74459,
+      "parent_solved": 13,
+      "retained": 10,
+      "unseen_transfer_domain": false
+    }
+  },
+  "schema": "cain42.e171.capability_retention.v1",
+  "solve_threshold": 0.8,
+  "transfer_firewall_passed": true,
+  "unseen_2_domains_transfer": {
+    "ci95": [
+      0.12798,
+      0.55819
+    ],
+    "losses": 14,
+    "mean_diff": 0.34309,
+    "n": 40,
+    "p_one_sided_t": 0.0016697842904802346,
+    "ties": 3,
+    "wins": 23
+  }
+}

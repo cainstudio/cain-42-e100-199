@@ -1,0 +1,74 @@
+{
+  "generated_at": "2026-11-23T21:44:40Z",
+  "note": "Independent OS subprocess on fresh salt (same host/team; 0 external third-party reproductions).",
+  "pid": 2321143,
+  "replicated": false,
+  "replication_salt_sha256": "96b0c03b84c98115c19878a609e9ce7418697124cb6c1de5377f2974df47bea1",
+  "result": {
+    "champion_name": "G2_e159_vaulted",
+    "champion_sha256": "f5483549d7a70cc3ec6c72dc5b4e04458f60b56b9dfeeb70bdd8a9e5a9634e39",
+    "combined_vs_G0": {
+      "ci95": [
+        -0.10585,
+        0.03422
+      ],
+      "mean_ctrl": 0.61484,
+      "mean_diff": -0.03581,
+      "mean_treat": 0.57903,
+      "n": 120,
+      "p_one_sided_t": 0.840865587459592,
+      "p_one_sided_wilcoxon": 0.8590061617653478,
+      "valid_ctrl": 120,
+      "valid_treat": 120
+    },
+    "g0_sha256": "9b529d5ef9204fd1af53025543357b22e91f9dedfb36ee5805954c3bda2d4d4f",
+    "n_per_domain": 60,
+    "n_total": 120,
+    "per_domain": {
+      "packing": {
+        "ci95": [
+          -0.0867,
+          0.0526
+        ],
+        "err_champ": null,
+        "err_g0": null,
+        "mean_ctrl": 0.81432,
+        "mean_diff": -0.01705,
+        "mean_treat": 0.79727,
+        "n": 60,
+        "p_one_sided_t": 0.6834161198549904,
+        "p_one_sided_wilcoxon": 0.6991834259078107,
+        "unseen_domain": true,
+        "valid_ctrl": 60,
+        "valid_treat": 60
+      },
+      "realdata": {
+        "ci95": [
+          -0.1766,
+          0.06745
+        ],
+        "err_champ": null,
+        "err_g0": null,
+        "mean_ctrl": 0.41537,
+        "mean_diff": -0.05458,
+        "mean_treat": 0.36079,
+        "n": 60,
+        "p_one_sided_t": 0.8078771710332342,
+        "p_one_sided_wilcoxon": 0.8482793314118598,
+        "unseen_domain": true,
+        "valid_ctrl": 60,
+        "valid_treat": 60
+      }
+    },
+    "sandbox": "MCPGate + bwrap --unshare-all + AST guard",
+    "schema": "cain42.e161.unseen_code_transfer.v1",
+    "source_disclosure": "WITHHELD_BLACK_BOX_IP_VAULT; SHA-256 commitments only",
+    "tag": "replication",
+    "unseen_domains": [
+      "packing",
+      "realdata"
+    ],
+    "wall_s": 164.64
+  },
+  "schema": "cain42.e161.independent_replication.v1"
+}

@@ -1,0 +1,4 @@
+{
+ "returncode": 0,
+ "output": "PASS manifest_file_hashes  [15 files, 0 mismatched]\nPASS no_unlisted_files\nPASS merkle_root\nPASS ed25519_signature  [c13f86892a35c29b]\nPASS no_research_source_published\nPASS preregistration_hash\nPASS salt_matches_commitment\nPASS fresh_salt_matches_commitment\nPASS theta_star_is_the_selected_policy  [theta* meta-dev +0.0778, theta0 +0.0082, 25 policies scored]\nPASS rows_rescored_from_answer_key  [40320 meta-test + 20160 replication rows, 0 mismatches]\nPASS oracle_budget_respected  [0 violations]\nPASS research_budget_respected  [every episode <= 1152 evaluation task-runs (diagnosis + selection + held-out)]\nPASS recomputed_H1  [+0.06724 n 1440 p 1.85e-96]\nPASS recomputed_H2  [+0.05522 n 1440 p 3.46e-75]\nPASS recomputed_H5  [+0.07728 n 720 p 1.25e-64]\nPASS holm_recomputed\n\n16/16 checks passed\n"
+}

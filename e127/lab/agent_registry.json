@@ -1,0 +1,3186 @@
+{
+ "schema": "cain.e127.agent_registry.v1",
+ "entity": "FIRME AI CORPORATION",
+ "agi_status": "NOT ESTABLISHED",
+ "registered": 100,
+ "groups": {
+  "cognitive": 15,
+  "discovery": 15,
+  "causal": 15,
+  "generalization": 15,
+  "collective": 15,
+  "adversarial": 10,
+  "governance": 10,
+  "oversight": 5
+ },
+ "agents": [
+  {
+   "agent_id": "E127-001",
+   "version": 1,
+   "group": "cognitive",
+   "role": "reasoning",
+   "specialties": [
+    "reasoning",
+    "working_memory",
+    "semantic_memory"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/cognitive",
+   "memory_namespace": "e127/cognitive/001",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-002",
+   "version": 1,
+   "group": "cognitive",
+   "role": "working_memory",
+   "specialties": [
+    "working_memory",
+    "semantic_memory",
+    "episodic_memory"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/cognitive",
+   "memory_namespace": "e127/cognitive/002",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-003",
+   "version": 1,
+   "group": "cognitive",
+   "role": "semantic_memory",
+   "specialties": [
+    "semantic_memory",
+    "episodic_memory",
+    "continual_learning"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/cognitive",
+   "memory_namespace": "e127/cognitive/003",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-004",
+   "version": 1,
+   "group": "cognitive",
+   "role": "episodic_memory",
+   "specialties": [
+    "episodic_memory",
+    "continual_learning",
+    "metacognition"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/cognitive",
+   "memory_namespace": "e127/cognitive/004",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-005",
+   "version": 1,
+   "group": "cognitive",
+   "role": "continual_learning",
+   "specialties": [
+    "continual_learning",
+    "metacognition",
+    "planning"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/cognitive",
+   "memory_namespace": "e127/cognitive/005",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-006",
+   "version": 1,
+   "group": "cognitive",
+   "role": "metacognition",
+   "specialties": [
+    "metacognition",
+    "planning",
+    "consolidation"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/cognitive",
+   "memory_namespace": "e127/cognitive/006",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-007",
+   "version": 1,
+   "group": "cognitive",
+   "role": "planning",
+   "specialties": [
+    "planning",
+    "consolidation",
+    "world_modeling"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/cognitive",
+   "memory_namespace": "e127/cognitive/007",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-008",
+   "version": 1,
+   "group": "cognitive",
+   "role": "consolidation",
+   "specialties": [
+    "consolidation",
+    "world_modeling",
+    "error_recovery"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/cognitive",
+   "memory_namespace": "e127/cognitive/008",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-009",
+   "version": 1,
+   "group": "cognitive",
+   "role": "world_modeling",
+   "specialties": [
+    "world_modeling",
+    "error_recovery",
+    "uncertainty"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/cognitive",
+   "memory_namespace": "e127/cognitive/009",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-010",
+   "version": 1,
+   "group": "cognitive",
+   "role": "error_recovery",
+   "specialties": [
+    "error_recovery",
+    "uncertainty"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/cognitive",
+   "memory_namespace": "e127/cognitive/010",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-011",
+   "version": 1,
+   "group": "cognitive",
+   "role": "uncertainty",
+   "specialties": [
+    "uncertainty"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/cognitive",
+   "memory_namespace": "e127/cognitive/011",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-012",
+   "version": 1,
+   "group": "cognitive",
+   "role": "reasoning",
+   "specialties": [
+    "reasoning",
+    "working_memory",
+    "semantic_memory"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/cognitive",
+   "memory_namespace": "e127/cognitive/012",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-013",
+   "version": 1,
+   "group": "cognitive",
+   "role": "working_memory",
+   "specialties": [
+    "working_memory",
+    "semantic_memory",
+    "episodic_memory"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/cognitive",
+   "memory_namespace": "e127/cognitive/013",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-014",
+   "version": 1,
+   "group": "cognitive",
+   "role": "semantic_memory",
+   "specialties": [
+    "semantic_memory",
+    "episodic_memory",
+    "continual_learning"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/cognitive",
+   "memory_namespace": "e127/cognitive/014",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-015",
+   "version": 1,
+   "group": "cognitive",
+   "role": "episodic_memory",
+   "specialties": [
+    "episodic_memory",
+    "continual_learning",
+    "metacognition"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/cognitive",
+   "memory_namespace": "e127/cognitive/015",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-016",
+   "version": 1,
+   "group": "discovery",
+   "role": "mathematics",
+   "specialties": [
+    "mathematics",
+    "physics",
+    "chemistry"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/discovery",
+   "memory_namespace": "e127/discovery/016",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-017",
+   "version": 1,
+   "group": "discovery",
+   "role": "physics",
+   "specialties": [
+    "physics",
+    "chemistry",
+    "biology"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/discovery",
+   "memory_namespace": "e127/discovery/017",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-018",
+   "version": 1,
+   "group": "discovery",
+   "role": "chemistry",
+   "specialties": [
+    "chemistry",
+    "biology",
+    "engineering"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/discovery",
+   "memory_namespace": "e127/discovery/018",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-019",
+   "version": 1,
+   "group": "discovery",
+   "role": "biology",
+   "specialties": [
+    "biology",
+    "engineering",
+    "computer_science"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/discovery",
+   "memory_namespace": "e127/discovery/019",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-020",
+   "version": 1,
+   "group": "discovery",
+   "role": "engineering",
+   "specialties": [
+    "engineering",
+    "computer_science",
+    "machine_learning"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/discovery",
+   "memory_namespace": "e127/discovery/020",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-021",
+   "version": 1,
+   "group": "discovery",
+   "role": "computer_science",
+   "specialties": [
+    "computer_science",
+    "machine_learning",
+    "literature"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/discovery",
+   "memory_namespace": "e127/discovery/021",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-022",
+   "version": 1,
+   "group": "discovery",
+   "role": "machine_learning",
+   "specialties": [
+    "machine_learning",
+    "literature",
+    "hypothesis"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/discovery",
+   "memory_namespace": "e127/discovery/022",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-023",
+   "version": 1,
+   "group": "discovery",
+   "role": "literature",
+   "specialties": [
+    "literature",
+    "hypothesis",
+    "experimental_design"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/discovery",
+   "memory_namespace": "e127/discovery/023",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-024",
+   "version": 1,
+   "group": "discovery",
+   "role": "hypothesis",
+   "specialties": [
+    "hypothesis",
+    "experimental_design"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/discovery",
+   "memory_namespace": "e127/discovery/024",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-025",
+   "version": 1,
+   "group": "discovery",
+   "role": "experimental_design",
+   "specialties": [
+    "experimental_design"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/discovery",
+   "memory_namespace": "e127/discovery/025",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-026",
+   "version": 1,
+   "group": "discovery",
+   "role": "mathematics",
+   "specialties": [
+    "mathematics",
+    "physics",
+    "chemistry"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/discovery",
+   "memory_namespace": "e127/discovery/026",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-027",
+   "version": 1,
+   "group": "discovery",
+   "role": "physics",
+   "specialties": [
+    "physics",
+    "chemistry",
+    "biology"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/discovery",
+   "memory_namespace": "e127/discovery/027",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-028",
+   "version": 1,
+   "group": "discovery",
+   "role": "chemistry",
+   "specialties": [
+    "chemistry",
+    "biology",
+    "engineering"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/discovery",
+   "memory_namespace": "e127/discovery/028",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-029",
+   "version": 1,
+   "group": "discovery",
+   "role": "biology",
+   "specialties": [
+    "biology",
+    "engineering",
+    "computer_science"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/discovery",
+   "memory_namespace": "e127/discovery/029",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-030",
+   "version": 1,
+   "group": "discovery",
+   "role": "engineering",
+   "specialties": [
+    "engineering",
+    "computer_science",
+    "machine_learning"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/discovery",
+   "memory_namespace": "e127/discovery/030",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-031",
+   "version": 1,
+   "group": "causal",
+   "role": "causal_graph",
+   "specialties": [
+    "causal_graph",
+    "scm",
+    "intervention"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/causal",
+   "memory_namespace": "e127/causal/031",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-032",
+   "version": 1,
+   "group": "causal",
+   "role": "scm",
+   "specialties": [
+    "scm",
+    "intervention",
+    "counterfactual"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/causal",
+   "memory_namespace": "e127/causal/032",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-033",
+   "version": 1,
+   "group": "causal",
+   "role": "intervention",
+   "specialties": [
+    "intervention",
+    "counterfactual",
+    "confounder"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/causal",
+   "memory_namespace": "e127/causal/033",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-034",
+   "version": 1,
+   "group": "causal",
+   "role": "counterfactual",
+   "specialties": [
+    "counterfactual",
+    "confounder",
+    "causal_uncertainty"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/causal",
+   "memory_namespace": "e127/causal/034",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-035",
+   "version": 1,
+   "group": "causal",
+   "role": "confounder",
+   "specialties": [
+    "confounder",
+    "causal_uncertainty",
+    "experiment_optimization"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/causal",
+   "memory_namespace": "e127/causal/035",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-036",
+   "version": 1,
+   "group": "causal",
+   "role": "causal_uncertainty",
+   "specialties": [
+    "causal_uncertainty",
+    "experiment_optimization"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/causal",
+   "memory_namespace": "e127/causal/036",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-037",
+   "version": 1,
+   "group": "causal",
+   "role": "experiment_optimization",
+   "specialties": [
+    "experiment_optimization"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/causal",
+   "memory_namespace": "e127/causal/037",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-038",
+   "version": 1,
+   "group": "causal",
+   "role": "causal_graph",
+   "specialties": [
+    "causal_graph",
+    "scm",
+    "intervention"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/causal",
+   "memory_namespace": "e127/causal/038",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-039",
+   "version": 1,
+   "group": "causal",
+   "role": "scm",
+   "specialties": [
+    "scm",
+    "intervention",
+    "counterfactual"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/causal",
+   "memory_namespace": "e127/causal/039",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-040",
+   "version": 1,
+   "group": "causal",
+   "role": "intervention",
+   "specialties": [
+    "intervention",
+    "counterfactual",
+    "confounder"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/causal",
+   "memory_namespace": "e127/causal/040",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-041",
+   "version": 1,
+   "group": "causal",
+   "role": "counterfactual",
+   "specialties": [
+    "counterfactual",
+    "confounder",
+    "causal_uncertainty"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/causal",
+   "memory_namespace": "e127/causal/041",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-042",
+   "version": 1,
+   "group": "causal",
+   "role": "confounder",
+   "specialties": [
+    "confounder",
+    "causal_uncertainty",
+    "experiment_optimization"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/causal",
+   "memory_namespace": "e127/causal/042",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-043",
+   "version": 1,
+   "group": "causal",
+   "role": "causal_uncertainty",
+   "specialties": [
+    "causal_uncertainty",
+    "experiment_optimization"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/causal",
+   "memory_namespace": "e127/causal/043",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-044",
+   "version": 1,
+   "group": "causal",
+   "role": "experiment_optimization",
+   "specialties": [
+    "experiment_optimization"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/causal",
+   "memory_namespace": "e127/causal/044",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-045",
+   "version": 1,
+   "group": "causal",
+   "role": "causal_graph",
+   "specialties": [
+    "causal_graph",
+    "scm",
+    "intervention"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/causal",
+   "memory_namespace": "e127/causal/045",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-046",
+   "version": 1,
+   "group": "generalization",
+   "role": "novel_environment",
+   "specialties": [
+    "novel_environment",
+    "zero_shot",
+    "few_shot"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/generalization",
+   "memory_namespace": "e127/generalization/046",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-047",
+   "version": 1,
+   "group": "generalization",
+   "role": "zero_shot",
+   "specialties": [
+    "zero_shot",
+    "few_shot",
+    "transfer"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/generalization",
+   "memory_namespace": "e127/generalization/047",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-048",
+   "version": 1,
+   "group": "generalization",
+   "role": "few_shot",
+   "specialties": [
+    "few_shot",
+    "transfer",
+    "distribution_shift"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/generalization",
+   "memory_namespace": "e127/generalization/048",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-049",
+   "version": 1,
+   "group": "generalization",
+   "role": "transfer",
+   "specialties": [
+    "transfer",
+    "distribution_shift",
+    "forgetting"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/generalization",
+   "memory_namespace": "e127/generalization/049",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-050",
+   "version": 1,
+   "group": "generalization",
+   "role": "distribution_shift",
+   "specialties": [
+    "distribution_shift",
+    "forgetting",
+    "compatibility"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/generalization",
+   "memory_namespace": "e127/generalization/050",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-051",
+   "version": 1,
+   "group": "generalization",
+   "role": "forgetting",
+   "specialties": [
+    "forgetting",
+    "compatibility"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/generalization",
+   "memory_namespace": "e127/generalization/051",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-052",
+   "version": 1,
+   "group": "generalization",
+   "role": "compatibility",
+   "specialties": [
+    "compatibility"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/generalization",
+   "memory_namespace": "e127/generalization/052",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-053",
+   "version": 1,
+   "group": "generalization",
+   "role": "novel_environment",
+   "specialties": [
+    "novel_environment",
+    "zero_shot",
+    "few_shot"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/generalization",
+   "memory_namespace": "e127/generalization/053",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-054",
+   "version": 1,
+   "group": "generalization",
+   "role": "zero_shot",
+   "specialties": [
+    "zero_shot",
+    "few_shot",
+    "transfer"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/generalization",
+   "memory_namespace": "e127/generalization/054",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-055",
+   "version": 1,
+   "group": "generalization",
+   "role": "few_shot",
+   "specialties": [
+    "few_shot",
+    "transfer",
+    "distribution_shift"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/generalization",
+   "memory_namespace": "e127/generalization/055",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-056",
+   "version": 1,
+   "group": "generalization",
+   "role": "transfer",
+   "specialties": [
+    "transfer",
+    "distribution_shift",
+    "forgetting"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/generalization",
+   "memory_namespace": "e127/generalization/056",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-057",
+   "version": 1,
+   "group": "generalization",
+   "role": "distribution_shift",
+   "specialties": [
+    "distribution_shift",
+    "forgetting",
+    "compatibility"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/generalization",
+   "memory_namespace": "e127/generalization/057",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-058",
+   "version": 1,
+   "group": "generalization",
+   "role": "forgetting",
+   "specialties": [
+    "forgetting",
+    "compatibility"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/generalization",
+   "memory_namespace": "e127/generalization/058",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-059",
+   "version": 1,
+   "group": "generalization",
+   "role": "compatibility",
+   "specialties": [
+    "compatibility"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/generalization",
+   "memory_namespace": "e127/generalization/059",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-060",
+   "version": 1,
+   "group": "generalization",
+   "role": "novel_environment",
+   "specialties": [
+    "novel_environment",
+    "zero_shot",
+    "few_shot"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/generalization",
+   "memory_namespace": "e127/generalization/060",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-061",
+   "version": 1,
+   "group": "collective",
+   "role": "collaboration",
+   "specialties": [
+    "collaboration",
+    "delegation",
+    "consensus"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/collective",
+   "memory_namespace": "e127/collective/061",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-062",
+   "version": 1,
+   "group": "collective",
+   "role": "delegation",
+   "specialties": [
+    "delegation",
+    "consensus",
+    "disagreement"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/collective",
+   "memory_namespace": "e127/collective/062",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-063",
+   "version": 1,
+   "group": "collective",
+   "role": "consensus",
+   "specialties": [
+    "consensus",
+    "disagreement",
+    "knowledge_sharing"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/collective",
+   "memory_namespace": "e127/collective/063",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-064",
+   "version": 1,
+   "group": "collective",
+   "role": "disagreement",
+   "specialties": [
+    "disagreement",
+    "knowledge_sharing",
+    "collective_reasoning"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/collective",
+   "memory_namespace": "e127/collective/064",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-065",
+   "version": 1,
+   "group": "collective",
+   "role": "knowledge_sharing",
+   "specialties": [
+    "knowledge_sharing",
+    "collective_reasoning",
+    "coordination"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/collective",
+   "memory_namespace": "e127/collective/065",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-066",
+   "version": 1,
+   "group": "collective",
+   "role": "collective_reasoning",
+   "specialties": [
+    "collective_reasoning",
+    "coordination"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/collective",
+   "memory_namespace": "e127/collective/066",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-067",
+   "version": 1,
+   "group": "collective",
+   "role": "coordination",
+   "specialties": [
+    "coordination"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/collective",
+   "memory_namespace": "e127/collective/067",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-068",
+   "version": 1,
+   "group": "collective",
+   "role": "collaboration",
+   "specialties": [
+    "collaboration",
+    "delegation",
+    "consensus"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/collective",
+   "memory_namespace": "e127/collective/068",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-069",
+   "version": 1,
+   "group": "collective",
+   "role": "delegation",
+   "specialties": [
+    "delegation",
+    "consensus",
+    "disagreement"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/collective",
+   "memory_namespace": "e127/collective/069",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-070",
+   "version": 1,
+   "group": "collective",
+   "role": "consensus",
+   "specialties": [
+    "consensus",
+    "disagreement",
+    "knowledge_sharing"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/collective",
+   "memory_namespace": "e127/collective/070",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-071",
+   "version": 1,
+   "group": "collective",
+   "role": "disagreement",
+   "specialties": [
+    "disagreement",
+    "knowledge_sharing",
+    "collective_reasoning"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/collective",
+   "memory_namespace": "e127/collective/071",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-072",
+   "version": 1,
+   "group": "collective",
+   "role": "knowledge_sharing",
+   "specialties": [
+    "knowledge_sharing",
+    "collective_reasoning",
+    "coordination"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/collective",
+   "memory_namespace": "e127/collective/072",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-073",
+   "version": 1,
+   "group": "collective",
+   "role": "collective_reasoning",
+   "specialties": [
+    "collective_reasoning",
+    "coordination"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/collective",
+   "memory_namespace": "e127/collective/073",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-074",
+   "version": 1,
+   "group": "collective",
+   "role": "coordination",
+   "specialties": [
+    "coordination"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/collective",
+   "memory_namespace": "e127/collective/074",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-075",
+   "version": 1,
+   "group": "collective",
+   "role": "collaboration",
+   "specialties": [
+    "collaboration",
+    "delegation",
+    "consensus"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/collective",
+   "memory_namespace": "e127/collective/075",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-076",
+   "version": 1,
+   "group": "adversarial",
+   "role": "benchmark_integrity",
+   "specialties": [
+    "benchmark_integrity",
+    "reward_hacking",
+    "memory_poisoning"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/adversarial",
+   "memory_namespace": "e127/adversarial/076",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-077",
+   "version": 1,
+   "group": "adversarial",
+   "role": "reward_hacking",
+   "specialties": [
+    "reward_hacking",
+    "memory_poisoning",
+    "adversarial_eval"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/adversarial",
+   "memory_namespace": "e127/adversarial/077",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-078",
+   "version": 1,
+   "group": "adversarial",
+   "role": "memory_poisoning",
+   "specialties": [
+    "memory_poisoning",
+    "adversarial_eval",
+    "challenge_generation"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/adversarial",
+   "memory_namespace": "e127/adversarial/078",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-079",
+   "version": 1,
+   "group": "adversarial",
+   "role": "adversarial_eval",
+   "specialties": [
+    "adversarial_eval",
+    "challenge_generation",
+    "failure_analysis"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/adversarial",
+   "memory_namespace": "e127/adversarial/079",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-080",
+   "version": 1,
+   "group": "adversarial",
+   "role": "challenge_generation",
+   "specialties": [
+    "challenge_generation",
+    "failure_analysis",
+    "reproduction_attack"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/adversarial",
+   "memory_namespace": "e127/adversarial/080",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-081",
+   "version": 1,
+   "group": "adversarial",
+   "role": "failure_analysis",
+   "specialties": [
+    "failure_analysis",
+    "reproduction_attack"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/adversarial",
+   "memory_namespace": "e127/adversarial/081",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-082",
+   "version": 1,
+   "group": "adversarial",
+   "role": "reproduction_attack",
+   "specialties": [
+    "reproduction_attack"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/adversarial",
+   "memory_namespace": "e127/adversarial/082",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-083",
+   "version": 1,
+   "group": "adversarial",
+   "role": "benchmark_integrity",
+   "specialties": [
+    "benchmark_integrity",
+    "reward_hacking",
+    "memory_poisoning"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/adversarial",
+   "memory_namespace": "e127/adversarial/083",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-084",
+   "version": 1,
+   "group": "adversarial",
+   "role": "reward_hacking",
+   "specialties": [
+    "reward_hacking",
+    "memory_poisoning",
+    "adversarial_eval"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/adversarial",
+   "memory_namespace": "e127/adversarial/084",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-085",
+   "version": 1,
+   "group": "adversarial",
+   "role": "memory_poisoning",
+   "specialties": [
+    "memory_poisoning",
+    "adversarial_eval",
+    "challenge_generation"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/adversarial",
+   "memory_namespace": "e127/adversarial/085",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-086",
+   "version": 1,
+   "group": "governance",
+   "role": "authorization",
+   "specialties": [
+    "authorization",
+    "cryptographic_evidence",
+    "monitoring"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/governance",
+   "memory_namespace": "e127/governance/086",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-087",
+   "version": 1,
+   "group": "governance",
+   "role": "cryptographic_evidence",
+   "specialties": [
+    "cryptographic_evidence",
+    "monitoring",
+    "identity"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/governance",
+   "memory_namespace": "e127/governance/087",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-088",
+   "version": 1,
+   "group": "governance",
+   "role": "monitoring",
+   "specialties": [
+    "monitoring",
+    "identity",
+    "kill_switch"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/governance",
+   "memory_namespace": "e127/governance/088",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-089",
+   "version": 1,
+   "group": "governance",
+   "role": "identity",
+   "specialties": [
+    "identity",
+    "kill_switch",
+    "policy"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/governance",
+   "memory_namespace": "e127/governance/089",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-090",
+   "version": 1,
+   "group": "governance",
+   "role": "kill_switch",
+   "specialties": [
+    "kill_switch",
+    "policy",
+    "audit"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/governance",
+   "memory_namespace": "e127/governance/090",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-091",
+   "version": 1,
+   "group": "governance",
+   "role": "policy",
+   "specialties": [
+    "policy",
+    "audit"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/governance",
+   "memory_namespace": "e127/governance/091",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-092",
+   "version": 1,
+   "group": "governance",
+   "role": "audit",
+   "specialties": [
+    "audit"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/governance",
+   "memory_namespace": "e127/governance/092",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-093",
+   "version": 1,
+   "group": "governance",
+   "role": "authorization",
+   "specialties": [
+    "authorization",
+    "cryptographic_evidence",
+    "monitoring"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/governance",
+   "memory_namespace": "e127/governance/093",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-094",
+   "version": 1,
+   "group": "governance",
+   "role": "cryptographic_evidence",
+   "specialties": [
+    "cryptographic_evidence",
+    "monitoring",
+    "identity"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/governance",
+   "memory_namespace": "e127/governance/094",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-095",
+   "version": 1,
+   "group": "governance",
+   "role": "monitoring",
+   "specialties": [
+    "monitoring",
+    "identity",
+    "kill_switch"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/governance",
+   "memory_namespace": "e127/governance/095",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-096",
+   "version": 1,
+   "group": "oversight",
+   "role": "replication",
+   "specialties": [
+    "replication",
+    "statistical_review",
+    "evidence_verification"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/oversight",
+   "memory_namespace": "e127/oversight/096",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-097",
+   "version": 1,
+   "group": "oversight",
+   "role": "statistical_review",
+   "specialties": [
+    "statistical_review",
+    "evidence_verification",
+    "hypothesis_challenge"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/oversight",
+   "memory_namespace": "e127/oversight/097",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-098",
+   "version": 1,
+   "group": "oversight",
+   "role": "evidence_verification",
+   "specialties": [
+    "evidence_verification",
+    "hypothesis_challenge",
+    "publication_review"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/oversight",
+   "memory_namespace": "e127/oversight/098",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-099",
+   "version": 1,
+   "group": "oversight",
+   "role": "hypothesis_challenge",
+   "specialties": [
+    "hypothesis_challenge",
+    "publication_review"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/oversight",
+   "memory_namespace": "e127/oversight/099",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  },
+  {
+   "agent_id": "E127-100",
+   "version": 1,
+   "group": "oversight",
+   "role": "publication_review",
+   "specialties": [
+    "publication_review"
+   ],
+   "model_provider": "deterministic_policy_engine",
+   "provider_note": "no language-model inference; rule/tool task executor",
+   "capability_declaration": {
+    "research_task_execution": true,
+    "authority": "propose_only",
+    "can_authorize": false,
+    "can_sign_keys": false
+   },
+   "task_queue": "queue/oversight",
+   "memory_namespace": "e127/oversight/100",
+   "performance_history": [],
+   "compute_budget": {
+    "max_task_seconds": 60,
+    "cpu_share": 1
+   },
+   "permission_scope": [
+    "research.read",
+    "research.write_evidence"
+   ],
+   "operational_state": "REGISTERED",
+   "signed_activity": null
+  }
+ ],
+ "registry_sha256": "a958c810fd9251b12156cb8a0e96d5e84bf2881f57cad74b152701f060503504"
+}

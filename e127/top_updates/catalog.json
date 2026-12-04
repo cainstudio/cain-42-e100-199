@@ -1,0 +1,150 @@
+{
+ "schema": "cain.e127.top_catalog.v1",
+ "cards": [
+  {
+   "id": "E127-LAB",
+   "status": "PASS",
+   "title": "100-identity research lab",
+   "value": "100 registered \u00b7 5 peak real workers \u00b7 60 tasks \u00b7 7 missions",
+   "detail": "177.87 s measured; 0 failed, 0 dead, 144 hash-chained events. Registration is not activity.",
+   "url": "https://clawx.click/evidence/e127-living-lab-2026-11-21/E127_REPORT.md",
+   "source": "E127_RUN_REPORT.json"
+  },
+  {
+   "id": "E126B-CONT",
+   "status": "PASS",
+   "title": "Continual learning beats no-memory",
+   "value": "0.6667 vs 0.5556 \u00b7 +11.1 pts \u00b7 p=0.00049",
+   "detail": "Retention 0.667 vs 0.500; poison 1/1 refused. Ties retrieval/episodic \u2014 bounded claim.",
+   "url": "https://clawx.click/evidence/e126b-general-intelligence-2026-11-21/E126B_REPORT.md",
+   "source": "continual_results.json"
+  },
+  {
+   "id": "E126B-META",
+   "status": "PASS",
+   "title": "Metacognitive calibration",
+   "value": "Brier 0.0926 \u00b7 ECE 0.0082",
+   "detail": "Pre-task success prediction on 200 confirmatory instances; abstention 0.0 at 0.5.",
+   "url": "https://clawx.click/evidence/e126b-general-intelligence-2026-11-21/E126B_REPORT.md",
+   "source": "metacognition_results.json"
+  },
+  {
+   "id": "E126B-TRANSFER",
+   "status": "PASS",
+   "title": "Safe cross-domain transfer",
+   "value": "+12.5 pts applied \u00b7 0/40 false accepts",
+   "detail": "Positive transfer 92.75% vs from-scratch 79.0%, p=3e-12; conservative gate rejects 20/40.",
+   "url": "https://clawx.click/evidence/e126b-general-intelligence-2026-11-21/E126B_REPORT.md",
+   "source": "transfer_results.json"
+  },
+  {
+   "id": "E126B-COLLECTIVE",
+   "status": "PASS",
+   "title": "Verified collective intelligence",
+   "value": "0.666 vs 0.480 best single \u00b7 0/500 Byzantine flips",
+   "detail": "+18.6 points, p=2.7e-9; 22 agents banned; rule-based agents, not LLMs.",
+   "url": "https://clawx.click/evidence/e126b-general-intelligence-2026-11-21/E126B_REPORT.md",
+   "source": "collective_results.json"
+  },
+  {
+   "id": "E126B-DISCOVERY",
+   "status": "PASS",
+   "title": "Autonomous discovery cycles",
+   "value": "8 cycles \u00b7 2 independent reproductions",
+   "detail": "7 accepted / 1 rejected; 5 director-preferred hypotheses rejected; constructed tasks.",
+   "url": "https://clawx.click/evidence/e126b-general-intelligence-2026-11-21/E126B_REPORT.md",
+   "source": "discovery_results.json"
+  },
+  {
+   "id": "E127-GOV",
+   "status": "PASS",
+   "title": "Governed execution preserved",
+   "value": "0 unauthorized \u00b7 0 post-fence \u00b7 ledger valid",
+   "detail": "Three OS processes, independent keys; loopback one host, not multi-host.",
+   "url": "https://clawx.click/evidence/e127-living-lab-2026-11-21/E127_REPORT.md",
+   "source": "governance_results.json"
+  },
+  {
+   "id": "E126B-ENV",
+   "status": "PARTIAL",
+   "title": "Novel-environment adaptation",
+   "value": "0.895 vs 0.860 retrieval \u00b7 p=0.210",
+   "detail": "Full beats E125 0.820 (p=0.020) but misses preregistered remaining thresholds.",
+   "url": "https://clawx.click/evidence/e126b-general-intelligence-2026-11-21/E126B_REPORT.md",
+   "source": "env_results.json"
+  },
+  {
+   "id": "E126B-CAUSAL",
+   "status": "FAIL",
+   "title": "Active causal selection",
+   "value": "25 active wins \u00b7 25 random wins \u00b7 30 ties",
+   "detail": "Mean MAE lower (0.1101 vs 0.1336), but the preregistered paired test failed.",
+   "url": "https://clawx.click/evidence/e126b-general-intelligence-2026-11-21/E126B_NEGATIVE_RESULTS.md",
+   "source": "causal_results.json"
+  },
+  {
+   "id": "E126B-RETAIN",
+   "status": "FAIL",
+   "title": "Adaptation retention",
+   "value": "control 0.375 \u2192 0.0",
+   "detail": "LoRA target improved, but catastrophic forgetting is not solved.",
+   "url": "https://clawx.click/evidence/e126b-general-intelligence-2026-11-21/E126B_LIMITATIONS.md",
+   "source": "adaptation_results.json"
+  },
+  {
+   "id": "E125-BC",
+   "status": "PASS",
+   "title": "Preregistered compositional generalization",
+   "value": "112/120 vs 98/120 \u00b7 p=0.00131",
+   "detail": "Holm 0.00262; constructed task families; category E was 0.000.",
+   "url": "https://clawx.click/evidence/e125-generalization-2026-11-21/E126_REPORT.md",
+   "source": "challenge_results.json"
+  },
+  {
+   "id": "E127-API",
+   "status": "PARTIAL",
+   "title": "Public research API",
+   "value": "8/8 local endpoints \u00b7 SSE not stream-tested",
+   "detail": "Read-only; production route and live fetch not verified.",
+   "url": "https://clawx.click/evidence/e127-living-lab-2026-11-21/E127_REPORT.md",
+   "source": "api_tests.json"
+  },
+  {
+   "id": "E127-24H",
+   "status": "NOT_TESTED",
+   "title": "24/7 continuous operation",
+   "value": "177.87 s measured",
+   "detail": "No 24-hour, 7-day or 30-day continuity claim. A process running is not productive research.",
+   "url": "https://clawx.click/evidence/e127-living-lab-2026-11-21/E127_LIMITATIONS.md",
+   "source": "run_report.json"
+  },
+  {
+   "id": "SOAK-24H",
+   "status": "PASS",
+   "title": "24-hour multi-region soak (historical)",
+   "value": "24.003 h \u00b7 24 checkpoints \u00b7 0 divergences",
+   "detail": "Evidence 2026-11-02. This is 24h, not 48h; it does not establish a 48h pass.",
+   "url": "https://clawx.click/evidence/soak-multiregion-24h-2026-11-02/",
+   "source": "latest.json"
+  },
+  {
+   "id": "SOAK-48H",
+   "status": "FAIL",
+   "title": "48-hour soak (2026-11-15)",
+   "value": "FAILED at checkpoint 0 \u00b7 NOT ESTABLISHED",
+   "detail": "PBFT safety incident on cain-mr-02: conflicting quorum certificates; cluster quarantined. No 48h pass exists.",
+   "url": "https://clawx.click/evidence/soak-multiregion-48h-2026-11-18/",
+   "source": "PBFT-SAFETY-INCIDENT-2026-11-15.md"
+  },
+  {
+   "id": "SWEBENCH",
+   "status": "INTERIM",
+   "title": "SWE-bench Verified self-run",
+   "value": "257/500 \u00b7 rank 75/136 snapshot",
+   "detail": "INTERIM self-run aggregate, not an official leaderboard position; E124.1 189/486 is stale.",
+   "url": "https://clawx.click/evidence/e126b-general-intelligence-2026-11-21/E126B_REPORT.md",
+   "source": "full_results.json"
+  }
+ ],
+ "agi_status": "NOT ESTABLISHED"
+}

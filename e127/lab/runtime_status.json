@@ -1,0 +1,38 @@
+{
+ "workers": {
+  "E127-002": {
+   "state": "OFFLINE",
+   "task": null,
+   "at": 1795278028.9934168
+  },
+  "E127-004": {
+   "state": "OFFLINE",
+   "task": null,
+   "at": 1795278058.0466409
+  },
+  "E127-003": {
+   "state": "OFFLINE",
+   "task": null,
+   "at": 1795278043.502005
+  },
+  "E127-001": {
+   "state": "OFFLINE",
+   "task": null,
+   "at": 1795278014.5124872
+  },
+  "E127-005": {
+   "state": "OFFLINE",
+   "task": null,
+   "at": 1795278072.610182
+  },
+  "E127-006": {
+   "state": "OFFLINE",
+   "task": null,
+   "at": 1795278087.2045588
+  }
+ },
+ "online": 0,
+ "active": 0,
+ "idle": 0,
+ "failed": 0
+}

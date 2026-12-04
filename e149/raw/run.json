@@ -1,0 +1,26 @@
+{
+ "schema": "cain42.e149.run.v1",
+ "preregistration_hash": "8dffc1370c622b494879d639bbea94c02447ac8bb7dcaa63328a1d87aa8730b0",
+ "salt_sha256": "9de5d05a6cd83909c87fe462192b7b640fb23cf276a7b02567da224b548b7061",
+ "salt_hex_revealed_after_signing": "c34e297c90e9d38c49f074b6eeb9387d5a7c6faaa899819d1e87cc0514dfcaa2",
+ "evaluator_pubkey_ed25519": "50ddcf5a0be2feb36db29e5aff799f96ad0214a1229b39f5e0af9ea2a79c3b3c",
+ "host": "vultr",
+ "uid": 65534,
+ "user": "nobody",
+ "python": "3.14.4",
+ "numpy": "2.5.3",
+ "workers": 2,
+ "blocks": 384,
+ "wall_s": 202.49,
+ "parent_cpu_s": 0.47,
+ "blocks_sha256": "c3368b99a04f7b1542c98fc3ab1449fa1cc8ec00c886f9def66ee0986cdba405",
+ "finished_at": "2026-11-22T19:18:59Z",
+ "arms": [
+  "candidate",
+  "p_both",
+  "p_stop",
+  "p_temper",
+  "parent"
+ ],
+ "signature": "8ef1a00178653fb2c5ac78ea23545be1f869f20fedb4b72deb3657c14aabfa6dd11fe9d68115076e6b37749433d7c287451c7c08d50befc00a4bcdecf12f6106"
+}

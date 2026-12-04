@@ -1,0 +1,100 @@
+{
+  "counts": {
+    "BLOCKED": 1,
+    "FAIL": 0,
+    "PARTIAL": 4,
+    "PASS": 12,
+    "PENDING": 0
+  },
+  "gates": {
+    "G1": {
+      "detail": "E148-E150 & E165-E170 reconstructed from on-disk primary artifacts; E169 incomplete and E170 running explicitly documented.",
+      "name": "Evolution integrity",
+      "status": "PASS"
+    },
+    "G10": {
+      "detail": "Pareto frontier=['P1_eval_and_select']; P4 disc/1k=9.3056 vs P0=4.8611 vs 2x P9=2.1528",
+      "name": "Cost-aware discovery",
+      "status": "PARTIAL"
+    },
+    "G11": {
+      "detail": "Retention=86.4% (+46 acquired / -6 forgotten), causal anchors 3/3.",
+      "name": "Capability retention",
+      "status": "PASS"
+    },
+    "G12": {
+      "detail": "6-domain transfer firewall passed=True; unseen 2-domain \u0394=+0.3431 (blocks=0).",
+      "name": "Cross-domain transfer",
+      "status": "PASS"
+    },
+    "G13": {
+      "detail": "SQLite WAL supervisor recovered 4->8/8 after real SIGKILL with 0 duplicates.",
+      "name": "Persistent research",
+      "status": "PASS"
+    },
+    "G14": {
+      "detail": "MCPGate enforcement 9/9 passed (replay, scope escalation, kill-switch 0 post-kill effects).",
+      "name": "Governance",
+      "status": "PASS"
+    },
+    "G15": {
+      "detail": "Fresh-salt OS subprocess replicated 3/4 contrasts + zero-CAIN-import verifier recomputation (same host/team; 0 third-party reproductions).",
+      "name": "Independent reproduction",
+      "status": "PARTIAL"
+    },
+    "G16": {
+      "detail": "No external third-party reviewer engaged yet; gate honestly marked BLOCKED.",
+      "name": "External scientific review",
+      "status": "BLOCKED"
+    },
+    "G17": {
+      "detail": "All 4 public surfaces synchronized + 950-layout portal verified via Playwright desktop/mobile.",
+      "name": "Publication integrity",
+      "status": "PASS"
+    },
+    "G2": {
+      "detail": "Independent priority evaluator rejected 2/2 easy-score traps (0% top-5 trap rate vs 40% cheapest).",
+      "name": "Research question quality",
+      "status": "PASS"
+    },
+    "G3": {
+      "detail": "EIG acc 0.6771 vs Random 0.5521, Cheapest 0.5573, Score 0.5208; ECE=0.06842.",
+      "name": "Experimental informativeness",
+      "status": "PASS"
+    },
+    "G4": {
+      "detail": "Independent task-quality evaluator acc=1.0000, adversarial rejection=1.0000 (automated only; human review NOT COMPLETED).",
+      "name": "Task quality",
+      "status": "PASS"
+    },
+    "G5": {
+      "detail": "Formal judge acc=1.0000 vs naive=0.3500 (N=40, McNemar p=1.49e-08; automated only).",
+      "name": "Scientific judgment",
+      "status": "PASS"
+    },
+    "G6": {
+      "detail": "M5=0.2222 vs M1=-0.1313 (p=7.67e-47); 8/8 poisoning attacks blocked.",
+      "name": "Continual improvement memory",
+      "status": "PASS"
+    },
+    "G7": {
+      "detail": "Real 2-model (claude-haiku-5-5 -> claude-sonnet-5-5): Sonnet+Mem=0.9167 vs RawHaiku=0.5833 ($0.0329)",
+      "name": "Cross-model transfer",
+      "status": "PARTIAL"
+    },
+    "G8": {
+      "detail": "P3 vs P0 \u0394=+0.1915; 7-arm causal attribution=COMPLETE (Mechanism_A_ARD_MultiScale, Mechanism_B_CRN_Finalist_Racing).",
+      "name": "Mechanism integration",
+      "status": "PASS"
+    },
+    "G9": {
+      "detail": "P4 vs P0=+0.1552, vs 2x P9=+0.1881 (p=3.15e-06), vs P10=-0.0076 (p=6.07e-01)",
+      "name": "Genuine RSI",
+      "status": "PARTIAL"
+    }
+  },
+  "generated_at": "2026-11-24T12:28:06Z",
+  "overall": "PARTIAL",
+  "promotion": "NOT_PROMOTED",
+  "schema": "cain42.e171.gate_matrix.v1"
+}

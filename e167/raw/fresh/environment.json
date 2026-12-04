@@ -1,0 +1,8 @@
+{
+ "commit": "d27ef693db9e8eaa8f4858ba6b9a00781eae2705",
+ "clean_dir": "/tmp/e167-fresh-bsy0kf3o",
+ "separate_process": true,
+ "same_host": true,
+ "api_ledger_shared_with_main_run": true,
+ "exit": 0
+}

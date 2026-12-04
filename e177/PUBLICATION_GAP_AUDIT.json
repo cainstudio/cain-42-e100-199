@@ -1,0 +1,9 @@
+{
+ "generated_at": "2026-11-24T13:42:39Z",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "homepage_swebench_note": "the spec mentions an old 'SWE-bench #136' vs '#75' result; to be audited against the homepage in the publication phase",
+ "missing_before_e177": [
+  "no cainstudio.online/e177.html",
+  "no external-benchmark scoreboard across studies"
+ ]
+}

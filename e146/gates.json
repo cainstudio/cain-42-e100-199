@@ -1,0 +1,56 @@
+{
+ "gates": {
+  "G1 preregistered before any unit": {
+   "status": "PASS",
+   "evidence": "plan committed a3fbe36ad; verifier: every preregistration event precedes its start"
+  },
+  "G2 all 408 units complete, none invalid": {
+   "status": "PASS",
+   "evidence": "408/408 valid, 0 failed, 5/5 fabricated audits rejected"
+  },
+  "G3 promotion decisions follow the preregistered rule": {
+   "status": "PASS",
+   "evidence": "verifier recomputes criteria (a)-(c) from signed scores for every generation; (d) from the signed verdict"
+  },
+  "G4 H1 tested (RSI improves the agent)": {
+   "status": "PASS",
+   "evidence": "H1 INCONCLUSIVE (tested; outcome reported either way)"
+  },
+  "G5 compute and selection controls reported": {
+   "status": "PASS",
+   "evidence": "2x-compute parent and unscreened random child on every generation"
+  },
+  "G6 transfer checked on an unfamiliar domain": {
+   "status": "PASS",
+   "evidence": "H1d mean unfamiliar gain -0.00459"
+  },
+  "G7 re-tests with both fixes, Holm across 5": {
+   "status": "PASS",
+   "evidence": "e146_bestarm: SUPPORTED, e146_causal_intervene: SUPPORTED, e146_hidden_goal: SUPPORTED, e146_hypothesis: SUPPORTED, e146_revision: SUPPORTED"
+  },
+  "G8 offline verifier from a clean copy": {
+   "status": "PASS",
+   "evidence": "19/19 checks passed"
+  },
+  "G9 same-code reproduction": {
+   "status": "PASS",
+   "evidence": "60/60"
+  },
+  "G10 three sites + HF show one E146 snapshot": {
+   "status": "PASS",
+   "evidence": "{\"https://cainstudio.online\": [10, \"84b92137d1f30f4f0713736bdd7099c777acb573bd6c4e6837cbacdec2eac138\"], \"https://clawx.click\": [10, \"84b92137d1f30f4f0713736bdd7"
+  },
+  "G11 public bundle equals local": {
+   "status": "PASS",
+   "evidence": "MANIFEST.json byte-identical on clawx.click and cainstudio.online"
+  },
+  "G12 outside check": {
+   "status": "BLOCKED",
+   "evidence": "reviewer kit published (REVIEWER_KIT.md); no outside party has run it yet"
+  }
+ },
+ "tally": {
+  "PASS": 11,
+  "BLOCKED": 1
+ }
+}

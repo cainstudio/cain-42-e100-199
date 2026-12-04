@@ -1,0 +1,18 @@
+{
+ "schema": "cain.e127.top_evidence_state.v1",
+ "seq": 6952,
+ "last_update": "2026-12-04T17:37:26Z",
+ "next_update": "2026-12-04T17:41:26Z",
+ "target_updates_per_day": 360,
+ "interval_seconds": 240,
+ "mode": "REFRESH",
+ "cards": [
+  "E145-SCALE",
+  "E146-RETESTS",
+  "APEX-CAUSAL",
+  "E147-RSI",
+  "E146-RSI",
+  "RSI-METHOD"
+ ],
+ "agi_status": "NOT ESTABLISHED"
+}

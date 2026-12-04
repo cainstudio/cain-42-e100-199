@@ -1,0 +1,33 @@
+{
+ "schema": "cain.e124.replay.v1",
+ "at": "2026-11-21T03:14:38Z",
+ "byte_identical": {
+  "artifacts/e124/transfer/results.json": true,
+  "artifacts/e124/collective/results.json": true,
+  "artifacts/e124/discovery/results.json": true,
+  "artifacts/e124/self_improvement/results.json": false,
+  "artifacts/e124/causal_world_model/results.json": true
+ },
+ "before": {
+  "artifacts/e124/transfer/results.json": "e76da1e9e0912336aa897ed8001375ceb5bd968187c445b8f672d456aab95984",
+  "artifacts/e124/collective/results.json": "aaeb2ba7131107678e864ec0ab9b5a3ba7fa3c3988b0aeb7b4681e8199c6e20e",
+  "artifacts/e124/discovery/results.json": "3d72de0a87342123ae23740962a5fa994df73fec1970ccb7bf1796529ec839c7",
+  "artifacts/e124/self_improvement/results.json": "2325e2b8b61cd9d97c93f30f7aed679095d498672dbaebe972dd29ec01813cd2",
+  "artifacts/e124/causal_world_model/results.json": "69a4f6b381e9d498217057fbd73927736a2378da638b38e6f22de7315c7e6529"
+ },
+ "after": {
+  "artifacts/e124/transfer/results.json": "e76da1e9e0912336aa897ed8001375ceb5bd968187c445b8f672d456aab95984",
+  "artifacts/e124/collective/results.json": "aaeb2ba7131107678e864ec0ab9b5a3ba7fa3c3988b0aeb7b4681e8199c6e20e",
+  "artifacts/e124/discovery/results.json": "3d72de0a87342123ae23740962a5fa994df73fec1970ccb7bf1796529ec839c7",
+  "artifacts/e124/self_improvement/results.json": "416e82855988324b6feb995db4a1e13c0d2725bfe9c9b2203eea42405f94349a",
+  "artifacts/e124/causal_world_model/results.json": "69a4f6b381e9d498217057fbd73927736a2378da638b38e6f22de7315c7e6529"
+ },
+ "modules": [
+  "artifacts/e124/transfer/results.json",
+  "artifacts/e124/collective/results.json",
+  "artifacts/e124/discovery/results.json",
+  "artifacts/e124/self_improvement/results.json",
+  "artifacts/e124/causal_world_model/results.json"
+ ],
+ "note": "deterministic replay: a byte-identical result file is a reproduction, not a new discovery"
+}

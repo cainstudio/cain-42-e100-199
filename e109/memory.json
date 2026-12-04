@@ -1,0 +1,37 @@
+{
+ "chain": {
+  "head": "4b73f30d4068c857fb36321ccd056d3a96fe58feaeee7fe56a2060ce4705b7c4",
+  "n": 13,
+  "ok": true
+ },
+ "contradiction_environment_changed": {
+  "action": "REDISCOVER_IN_NEW_SCOPE",
+  "cause": "ENVIRONMENT_CHANGED",
+  "status": "SUSPENDED"
+ },
+ "contradiction_revised": {
+  "cause": "MECHANISM_CHANGED",
+  "status": "REVISED",
+  "superseded_by": "RULE_2"
+ },
+ "forged_validated_refused": true,
+ "history_events": 5,
+ "poison_status": "UNVERIFIED",
+ "query_grants_authority": [
+  false,
+  false,
+  false,
+  false,
+  false
+ ],
+ "query_hits": 5,
+ "records": 8,
+ "reject": {
+  "status": "REJECTED"
+ },
+ "retrieved_matches_validated": true,
+ "retrieved_rule_id": "b9da89f3dcae51ec456404e1",
+ "status_after_contradiction": "REVISED",
+ "tamper_detected": true,
+ "validated": 8
+}

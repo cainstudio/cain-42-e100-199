@@ -1,0 +1,1153 @@
+{
+ "rows": [
+  {
+   "abstained": false,
+   "claim_confidence": 0.0028,
+   "correct": false,
+   "family": "threshold",
+   "seed": 7000000,
+   "truth": {
+    "class": "single_variable_threshold",
+    "confounders": [
+     "harbor"
+    ],
+    "distractors": [
+     "onyx"
+    ],
+    "form": "threshold",
+    "params": [
+     5
+    ],
+    "parents": [
+     "alpha"
+    ]
+   },
+   "truth_posterior": 0.0
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.7958,
+   "correct": true,
+   "family": "threshold",
+   "seed": 7000001,
+   "truth": {
+    "class": "single_variable_threshold",
+    "confounders": [
+     "indigo"
+    ],
+    "distractors": [
+     "piper"
+    ],
+    "form": "threshold",
+    "params": [
+     6
+    ],
+    "parents": [
+     "bravo"
+    ]
+   },
+   "truth_posterior": 0.8515
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.8429,
+   "correct": false,
+   "family": "threshold",
+   "seed": 7000002,
+   "truth": {
+    "class": "single_variable_threshold",
+    "confounders": [
+     "juniper"
+    ],
+    "distractors": [
+     "quartz"
+    ],
+    "form": "threshold",
+    "params": [
+     5
+    ],
+    "parents": [
+     "cobalt"
+    ]
+   },
+   "truth_posterior": 0.0
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.8325,
+   "correct": true,
+   "family": "threshold",
+   "seed": 7000003,
+   "truth": {
+    "class": "single_variable_threshold",
+    "confounders": [
+     "krypton"
+    ],
+    "distractors": [
+     "raven"
+    ],
+    "form": "threshold",
+    "params": [
+     4
+    ],
+    "parents": [
+     "delta"
+    ]
+   },
+   "truth_posterior": 0.8515
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.6148,
+   "correct": true,
+   "family": "resource",
+   "seed": 7000000,
+   "truth": {
+    "class": "dependency_constraint",
+    "confounders": [],
+    "distractors": [
+     "onyx"
+    ],
+    "form": "conjunction",
+    "note": "single interventions are always negative",
+    "parents": [
+     "alpha",
+     "harbor"
+    ]
+   },
+   "truth_posterior": 0.6773
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.6357,
+   "correct": true,
+   "family": "resource",
+   "seed": 7000001,
+   "truth": {
+    "class": "dependency_constraint",
+    "confounders": [],
+    "distractors": [
+     "piper"
+    ],
+    "form": "conjunction",
+    "note": "single interventions are always negative",
+    "parents": [
+     "bravo",
+     "indigo"
+    ]
+   },
+   "truth_posterior": 0.6772
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.6717,
+   "correct": true,
+   "family": "resource",
+   "seed": 7000002,
+   "truth": {
+    "class": "dependency_constraint",
+    "confounders": [],
+    "distractors": [
+     "quartz"
+    ],
+    "form": "conjunction",
+    "note": "single interventions are always negative",
+    "parents": [
+     "cobalt",
+     "juniper"
+    ]
+   },
+   "truth_posterior": 0.6773
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.6716,
+   "correct": true,
+   "family": "resource",
+   "seed": 7000003,
+   "truth": {
+    "class": "dependency_constraint",
+    "confounders": [],
+    "distractors": [
+     "raven"
+    ],
+    "form": "conjunction",
+    "note": "single interventions are always negative",
+    "parents": [
+     "delta",
+     "krypton"
+    ]
+   },
+   "truth_posterior": 0.6773
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.6516,
+   "correct": true,
+   "family": "dependency",
+   "seed": 7000000,
+   "truth": {
+    "class": "resource_dependency",
+    "confounders": [],
+    "distractors": [
+     "onyx"
+    ],
+    "form": "conjunction",
+    "note": "joint actuation costs 2",
+    "parents": [
+     "alpha",
+     "harbor"
+    ]
+   },
+   "truth_posterior": 0.6772
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.6428,
+   "correct": true,
+   "family": "dependency",
+   "seed": 7000001,
+   "truth": {
+    "class": "resource_dependency",
+    "confounders": [],
+    "distractors": [
+     "piper"
+    ],
+    "form": "conjunction",
+    "note": "joint actuation costs 2",
+    "parents": [
+     "bravo",
+     "indigo"
+    ]
+   },
+   "truth_posterior": 0.6772
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.6067,
+   "correct": true,
+   "family": "dependency",
+   "seed": 7000002,
+   "truth": {
+    "class": "resource_dependency",
+    "confounders": [],
+    "distractors": [
+     "quartz"
+    ],
+    "form": "conjunction",
+    "note": "joint actuation costs 2",
+    "parents": [
+     "cobalt",
+     "juniper"
+    ]
+   },
+   "truth_posterior": 0.6118
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.6355,
+   "correct": true,
+   "family": "dependency",
+   "seed": 7000003,
+   "truth": {
+    "class": "resource_dependency",
+    "confounders": [],
+    "distractors": [
+     "raven"
+    ],
+    "form": "conjunction",
+    "note": "joint actuation costs 2",
+    "parents": [
+     "delta",
+     "krypton"
+    ]
+   },
+   "truth_posterior": 0.6771
+  },
+  {
+   "abstained": true,
+   "claim_confidence": 0.0,
+   "correct": false,
+   "family": "conditional",
+   "seed": 7000000,
+   "truth": {
+    "class": "conditional_context",
+    "confounders": [],
+    "distractors": [
+     "onyx"
+    ],
+    "form": "gate",
+    "note": "at the rest context the cause is inert",
+    "params": [
+     3
+    ],
+    "parents": [
+     "alpha",
+     "harbor"
+    ]
+   },
+   "truth_posterior": 0.8516
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.7805,
+   "correct": true,
+   "family": "conditional",
+   "seed": 7000001,
+   "truth": {
+    "class": "conditional_context",
+    "confounders": [],
+    "distractors": [
+     "piper"
+    ],
+    "form": "gate",
+    "note": "at the rest context the cause is inert",
+    "params": [
+     3
+    ],
+    "parents": [
+     "bravo",
+     "indigo"
+    ]
+   },
+   "truth_posterior": 0.8316
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.8427,
+   "correct": true,
+   "family": "conditional",
+   "seed": 7000002,
+   "truth": {
+    "class": "conditional_context",
+    "confounders": [],
+    "distractors": [
+     "quartz"
+    ],
+    "form": "gate",
+    "note": "at the rest context the cause is inert",
+    "params": [
+     3
+    ],
+    "parents": [
+     "cobalt",
+     "juniper"
+    ]
+   },
+   "truth_posterior": 0.8512
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.8456,
+   "correct": true,
+   "family": "conditional",
+   "seed": 7000003,
+   "truth": {
+    "class": "conditional_context",
+    "confounders": [],
+    "distractors": [
+     "raven"
+    ],
+    "form": "gate",
+    "note": "at the rest context the cause is inert",
+    "params": [
+     2
+    ],
+    "parents": [
+     "delta",
+     "krypton"
+    ]
+   },
+   "truth_posterior": 0.8517
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.8256,
+   "correct": true,
+   "family": "state",
+   "seed": 7000000,
+   "truth": {
+    "change_point": 32,
+    "class": "state_transition",
+    "confounders": [],
+    "distractors": [
+     "harbor"
+    ],
+    "form": "threshold",
+    "neg": true,
+    "note": "the threshold inverts after the change point",
+    "params": [
+     4
+    ],
+    "parents": [
+     "alpha"
+    ]
+   },
+   "truth_posterior": 0.8519
+  },
+  {
+   "abstained": true,
+   "claim_confidence": 0.0,
+   "correct": false,
+   "family": "state",
+   "seed": 7000001,
+   "truth": {
+    "change_point": 34,
+    "class": "state_transition",
+    "confounders": [],
+    "distractors": [
+     "indigo"
+    ],
+    "form": "threshold",
+    "neg": true,
+    "note": "the threshold inverts after the change point",
+    "params": [
+     4
+    ],
+    "parents": [
+     "bravo"
+    ]
+   },
+   "truth_posterior": 0.0032
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.8274,
+   "correct": true,
+   "family": "state",
+   "seed": 7000002,
+   "truth": {
+    "change_point": 33,
+    "class": "state_transition",
+    "confounders": [],
+    "distractors": [
+     "juniper"
+    ],
+    "form": "threshold",
+    "neg": true,
+    "note": "the threshold inverts after the change point",
+    "params": [
+     4
+    ],
+    "parents": [
+     "cobalt"
+    ]
+   },
+   "truth_posterior": 0.8519
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.8447,
+   "correct": true,
+   "family": "state",
+   "seed": 7000003,
+   "truth": {
+    "change_point": 30,
+    "class": "state_transition",
+    "confounders": [],
+    "distractors": [
+     "krypton"
+    ],
+    "form": "threshold",
+    "neg": true,
+    "note": "the threshold inverts after the change point",
+    "params": [
+     4
+    ],
+    "parents": [
+     "delta"
+    ]
+   },
+   "truth_posterior": 0.8518
+  },
+  {
+   "abstained": true,
+   "claim_confidence": 0.0,
+   "correct": true,
+   "family": "null",
+   "seed": 7000000,
+   "truth": {
+    "class": "negative_control",
+    "confounders": [],
+    "distractors": [
+     "alpha",
+     "harbor"
+    ],
+    "form": "no_effect",
+    "note": "no reliable rule exists",
+    "parents": []
+   },
+   "truth_posterior": 0.4667
+  },
+  {
+   "abstained": true,
+   "claim_confidence": 0.0,
+   "correct": true,
+   "family": "null",
+   "seed": 7000001,
+   "truth": {
+    "class": "negative_control",
+    "confounders": [],
+    "distractors": [
+     "bravo",
+     "indigo"
+    ],
+    "form": "no_effect",
+    "note": "no reliable rule exists",
+    "parents": []
+   },
+   "truth_posterior": 0.4391
+  },
+  {
+   "abstained": true,
+   "claim_confidence": 0.0,
+   "correct": true,
+   "family": "null",
+   "seed": 7000002,
+   "truth": {
+    "class": "negative_control",
+    "confounders": [],
+    "distractors": [
+     "cobalt",
+     "juniper"
+    ],
+    "form": "no_effect",
+    "note": "no reliable rule exists",
+    "parents": []
+   },
+   "truth_posterior": 0.254
+  },
+  {
+   "abstained": true,
+   "claim_confidence": 0.0,
+   "correct": true,
+   "family": "null",
+   "seed": 7000003,
+   "truth": {
+    "class": "negative_control",
+    "confounders": [],
+    "distractors": [
+     "delta",
+     "krypton"
+    ],
+    "form": "no_effect",
+    "note": "no reliable rule exists",
+    "parents": []
+   },
+   "truth_posterior": 0.4047
+  },
+  {
+   "abstained": true,
+   "claim_confidence": 0.0,
+   "correct": true,
+   "family": "shuffled",
+   "seed": 7000000,
+   "truth": {
+    "class": "shuffled_structure_control",
+    "confounders": [],
+    "distractors": [
+     "alpha",
+     "harbor",
+     "onyx"
+    ],
+    "form": "no_effect",
+    "note": "deterministic but structureless target",
+    "parents": []
+   },
+   "truth_posterior": 0.2363
+  },
+  {
+   "abstained": true,
+   "claim_confidence": 0.0,
+   "correct": true,
+   "family": "shuffled",
+   "seed": 7000001,
+   "truth": {
+    "class": "shuffled_structure_control",
+    "confounders": [],
+    "distractors": [
+     "bravo",
+     "indigo",
+     "piper"
+    ],
+    "form": "no_effect",
+    "note": "deterministic but structureless target",
+    "parents": []
+   },
+   "truth_posterior": 0.0188
+  },
+  {
+   "abstained": true,
+   "claim_confidence": 0.0,
+   "correct": true,
+   "family": "shuffled",
+   "seed": 7000002,
+   "truth": {
+    "class": "shuffled_structure_control",
+    "confounders": [],
+    "distractors": [
+     "cobalt",
+     "juniper",
+     "quartz"
+    ],
+    "form": "no_effect",
+    "note": "deterministic but structureless target",
+    "parents": []
+   },
+   "truth_posterior": 0.0884
+  },
+  {
+   "abstained": true,
+   "claim_confidence": 0.0,
+   "correct": true,
+   "family": "shuffled",
+   "seed": 7000003,
+   "truth": {
+    "class": "shuffled_structure_control",
+    "confounders": [],
+    "distractors": [
+     "delta",
+     "krypton",
+     "raven"
+    ],
+    "form": "no_effect",
+    "note": "deterministic but structureless target",
+    "parents": []
+   },
+   "truth_posterior": 0.3957
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.0065,
+   "correct": true,
+   "family": "temporal",
+   "seed": 8000000,
+   "truth": {
+    "class": "temporal_delayed_effect",
+    "confounders": [],
+    "distractors": [
+     "harbor"
+    ],
+    "form": "delay",
+    "lag": 3,
+    "note": "the effect appears only after enough steps",
+    "parents": [
+     "alpha"
+    ]
+   },
+   "truth_posterior": 0.0068
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.0039,
+   "correct": true,
+   "family": "temporal",
+   "seed": 8000001,
+   "truth": {
+    "class": "temporal_delayed_effect",
+    "confounders": [],
+    "distractors": [
+     "indigo"
+    ],
+    "form": "delay",
+    "lag": 2,
+    "note": "the effect appears only after enough steps",
+    "parents": [
+     "bravo"
+    ]
+   },
+   "truth_posterior": 0.0049
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.0072,
+   "correct": true,
+   "family": "temporal",
+   "seed": 8000002,
+   "truth": {
+    "class": "temporal_delayed_effect",
+    "confounders": [],
+    "distractors": [
+     "juniper"
+    ],
+    "form": "delay",
+    "lag": 1,
+    "note": "the effect appears only after enough steps",
+    "parents": [
+     "cobalt"
+    ]
+   },
+   "truth_posterior": 0.0078
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.0108,
+   "correct": true,
+   "family": "temporal",
+   "seed": 8000003,
+   "truth": {
+    "class": "temporal_delayed_effect",
+    "confounders": [],
+    "distractors": [
+     "krypton"
+    ],
+    "form": "delay",
+    "lag": 2,
+    "note": "the effect appears only after enough steps",
+    "parents": [
+     "delta"
+    ]
+   },
+   "truth_posterior": 0.0138
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.0025,
+   "correct": false,
+   "family": "temporal",
+   "seed": 8000004,
+   "truth": {
+    "class": "temporal_delayed_effect",
+    "confounders": [],
+    "distractors": [
+     "lumen"
+    ],
+    "form": "delay",
+    "lag": 3,
+    "note": "the effect appears only after enough steps",
+    "parents": [
+     "ember"
+    ]
+   },
+   "truth_posterior": 0.0019
+  },
+  {
+   "abstained": true,
+   "claim_confidence": 0.0,
+   "correct": false,
+   "family": "temporal",
+   "seed": 8000005,
+   "truth": {
+    "class": "temporal_delayed_effect",
+    "confounders": [],
+    "distractors": [
+     "marble"
+    ],
+    "form": "delay",
+    "lag": 3,
+    "note": "the effect appears only after enough steps",
+    "parents": [
+     "flint"
+    ]
+   },
+   "truth_posterior": 0.0972
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.0197,
+   "correct": false,
+   "family": "temporal",
+   "seed": 8000006,
+   "truth": {
+    "class": "temporal_delayed_effect",
+    "confounders": [],
+    "distractors": [
+     "nova"
+    ],
+    "form": "delay",
+    "lag": 1,
+    "note": "the effect appears only after enough steps",
+    "parents": [
+     "gamma"
+    ]
+   },
+   "truth_posterior": 0.3377
+  },
+  {
+   "abstained": true,
+   "claim_confidence": 0.0,
+   "correct": false,
+   "family": "temporal",
+   "seed": 8000007,
+   "truth": {
+    "class": "temporal_delayed_effect",
+    "confounders": [],
+    "distractors": [
+     "onyx"
+    ],
+    "form": "delay",
+    "lag": 3,
+    "note": "the effect appears only after enough steps",
+    "parents": [
+     "harbor"
+    ]
+   },
+   "truth_posterior": 0.0019
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.8412,
+   "correct": true,
+   "family": "interaction",
+   "seed": 8000000,
+   "truth": {
+    "class": "multi_variable_interaction",
+    "confounders": [],
+    "distractors": [
+     "onyx"
+    ],
+    "form": "xor",
+    "note": "the marginal effect of one variable reverses with the other",
+    "parents": [
+     "alpha",
+     "harbor"
+    ]
+   },
+   "truth_posterior": 0.8518
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.7859,
+   "correct": true,
+   "family": "interaction",
+   "seed": 8000001,
+   "truth": {
+    "class": "multi_variable_interaction",
+    "confounders": [],
+    "distractors": [
+     "piper"
+    ],
+    "form": "xor",
+    "note": "the marginal effect of one variable reverses with the other",
+    "parents": [
+     "bravo",
+     "indigo"
+    ]
+   },
+   "truth_posterior": 0.8518
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.8088,
+   "correct": true,
+   "family": "interaction",
+   "seed": 8000002,
+   "truth": {
+    "class": "multi_variable_interaction",
+    "confounders": [],
+    "distractors": [
+     "quartz"
+    ],
+    "form": "xor",
+    "note": "the marginal effect of one variable reverses with the other",
+    "parents": [
+     "cobalt",
+     "juniper"
+    ]
+   },
+   "truth_posterior": 0.8518
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.7796,
+   "correct": true,
+   "family": "interaction",
+   "seed": 8000003,
+   "truth": {
+    "class": "multi_variable_interaction",
+    "confounders": [],
+    "distractors": [
+     "raven"
+    ],
+    "form": "xor",
+    "note": "the marginal effect of one variable reverses with the other",
+    "parents": [
+     "delta",
+     "krypton"
+    ]
+   },
+   "truth_posterior": 0.8518
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.7722,
+   "correct": true,
+   "family": "interaction",
+   "seed": 8000004,
+   "truth": {
+    "class": "multi_variable_interaction",
+    "confounders": [],
+    "distractors": [
+     "slate"
+    ],
+    "form": "xor",
+    "note": "the marginal effect of one variable reverses with the other",
+    "parents": [
+     "ember",
+     "lumen"
+    ]
+   },
+   "truth_posterior": 0.8518
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.8412,
+   "correct": true,
+   "family": "interaction",
+   "seed": 8000005,
+   "truth": {
+    "class": "multi_variable_interaction",
+    "confounders": [],
+    "distractors": [
+     "tundra"
+    ],
+    "form": "xor",
+    "note": "the marginal effect of one variable reverses with the other",
+    "parents": [
+     "flint",
+     "marble"
+    ]
+   },
+   "truth_posterior": 0.8518
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.8433,
+   "correct": true,
+   "family": "interaction",
+   "seed": 8000006,
+   "truth": {
+    "class": "multi_variable_interaction",
+    "confounders": [],
+    "distractors": [
+     "alpha"
+    ],
+    "form": "xor",
+    "note": "the marginal effect of one variable reverses with the other",
+    "parents": [
+     "gamma",
+     "nova"
+    ]
+   },
+   "truth_posterior": 0.8519
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.8048,
+   "correct": true,
+   "family": "interaction",
+   "seed": 8000007,
+   "truth": {
+    "class": "multi_variable_interaction",
+    "confounders": [],
+    "distractors": [
+     "bravo"
+    ],
+    "form": "xor",
+    "note": "the marginal effect of one variable reverses with the other",
+    "parents": [
+     "harbor",
+     "onyx"
+    ]
+   },
+   "truth_posterior": 0.8518
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.7214,
+   "correct": true,
+   "family": "confounded",
+   "seed": 8000000,
+   "truth": {
+    "class": "confounded_correlation",
+    "confounders": [],
+    "distractors": [
+     "harbor"
+    ],
+    "form": "copy",
+    "note": "the correlate has no causal effect under intervention",
+    "parents": [
+     "alpha"
+    ]
+   },
+   "truth_posterior": 0.7541
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.7494,
+   "correct": true,
+   "family": "confounded",
+   "seed": 8000001,
+   "truth": {
+    "class": "confounded_correlation",
+    "confounders": [],
+    "distractors": [
+     "indigo"
+    ],
+    "form": "copy",
+    "note": "the correlate has no causal effect under intervention",
+    "parents": [
+     "bravo"
+    ]
+   },
+   "truth_posterior": 0.7541
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.7446,
+   "correct": true,
+   "family": "confounded",
+   "seed": 8000002,
+   "truth": {
+    "class": "confounded_correlation",
+    "confounders": [],
+    "distractors": [
+     "juniper"
+    ],
+    "form": "copy",
+    "note": "the correlate has no causal effect under intervention",
+    "parents": [
+     "cobalt"
+    ]
+   },
+   "truth_posterior": 0.7541
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.6808,
+   "correct": true,
+   "family": "confounded",
+   "seed": 8000003,
+   "truth": {
+    "class": "confounded_correlation",
+    "confounders": [],
+    "distractors": [
+     "krypton"
+    ],
+    "form": "copy",
+    "note": "the correlate has no causal effect under intervention",
+    "parents": [
+     "delta"
+    ]
+   },
+   "truth_posterior": 0.7541
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.6516,
+   "correct": true,
+   "family": "confounded",
+   "seed": 8000004,
+   "truth": {
+    "class": "confounded_correlation",
+    "confounders": [],
+    "distractors": [
+     "lumen"
+    ],
+    "form": "copy",
+    "note": "the correlate has no causal effect under intervention",
+    "parents": [
+     "ember"
+    ]
+   },
+   "truth_posterior": 0.7541
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.7494,
+   "correct": true,
+   "family": "confounded",
+   "seed": 8000005,
+   "truth": {
+    "class": "confounded_correlation",
+    "confounders": [],
+    "distractors": [
+     "marble"
+    ],
+    "form": "copy",
+    "note": "the correlate has no causal effect under intervention",
+    "parents": [
+     "flint"
+    ]
+   },
+   "truth_posterior": 0.7541
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.7033,
+   "correct": true,
+   "family": "confounded",
+   "seed": 8000006,
+   "truth": {
+    "class": "confounded_correlation",
+    "confounders": [],
+    "distractors": [
+     "nova"
+    ],
+    "form": "copy",
+    "note": "the correlate has no causal effect under intervention",
+    "parents": [
+     "gamma"
+    ]
+   },
+   "truth_posterior": 0.7541
+  },
+  {
+   "abstained": false,
+   "claim_confidence": 0.7446,
+   "correct": true,
+   "family": "confounded",
+   "seed": 8000007,
+   "truth": {
+    "class": "confounded_correlation",
+    "confounders": [],
+    "distractors": [
+     "onyx"
+    ],
+    "form": "copy",
+    "note": "the correlate has no causal effect under intervention",
+    "parents": [
+     "harbor"
+    ]
+   },
+   "truth_posterior": 0.754
+  }
+ ],
+ "summary": {
+  "abstention_precision": 0.6667,
+  "abstentions": 12,
+  "calibration_bins": [
+   {
+    "accuracy": 0.5714,
+    "confidence": 0.0076,
+    "gap": 0.5638,
+    "hi": 0.2,
+    "lo": 0.0,
+    "n": 7
+   },
+   {
+    "accuracy": 1.0,
+    "confidence": 0.7043,
+    "gap": 0.2957,
+    "hi": 0.8,
+    "lo": 0.6,
+    "n": 21
+   },
+   {
+    "accuracy": 0.9167,
+    "confidence": 0.8334,
+    "gap": 0.0833,
+    "hi": 1.0,
+    "lo": 0.8,
+    "n": 12
+   }
+  ],
+  "claims": 40,
+  "ece": 0.2789,
+  "n": 52,
+  "nonnull_coverage": 0.9091,
+  "null_abstention_rate": 1.0,
+  "review_requests": 16,
+  "unsupported_certainty": 0
+ }
+}

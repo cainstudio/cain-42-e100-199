@@ -1,0 +1,7 @@
+{
+ "schema": "cain42.e175.signatures.v1",
+ "pubkey_ed25519": "f300c22829b58c961ac5cc0a69aa2a7f1bbd47f51f1d66d43090418e2ab2a3d9",
+ "pubkey_fingerprint": "f300c22829b58c96",
+ "signature": "fbd233f911ac4a5385334157d0ee8defb5f62749f5be689931a237cf0a23cfd9fd4d0abf98d763e8a952cfec658294a969b8fd2855ebc042acd7ac0679a41402",
+ "key_note": "self-generated for E175 (integrity, not third-party identity)"
+}

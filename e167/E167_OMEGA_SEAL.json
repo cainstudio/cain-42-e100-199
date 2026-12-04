@@ -1,0 +1,10 @@
+{
+ "status": "SEALED",
+ "seal_label": "OMEGA-000000114",
+ "seal_number": 114,
+ "verdict": "ALLOWED",
+ "sealed_at": "2026-11-24T05:54:49Z",
+ "bound_to": "ba6a8678ac66859c26b92c08b63a5cafaf0d719f9d9d8166fa695e0894b85d5a",
+ "verifier_at_sealing": "verify_e167_offline.py: exit 0 \u00b7 24/24 checks passed",
+ "honesty": "A seal certifies re-verification at sealing time, not the scientific claims."
+}

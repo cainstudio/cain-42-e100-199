@@ -1,0 +1,14 @@
+[
+ {
+  "at": "2026-11-24T13:51:50Z",
+  "benchmark": "SuperGPQA",
+  "deviation": "Scaffold defect found during DEVELOPMENT (before any sealed evaluation): the direct-answer process had a 300-token cap, so 43/80 dev answers were truncated before the ANSWER line and scored wrong, which would have handicapped the baseline and inflated any gain. Fixed: direct cap 1500 tokens (others 3000) and more tolerant answer-line parsing, applied to every process. The first run's rows are kept in raw/supergpqa_invalid_run1 and are not used. ARC-AGI-2 is unaffected (different solver). A second launch reused cached truncated responses (the response cache key did not include the token cap); it was stopped and its rows kept in raw/supergpqa_invalid_run2. The valid run uses a fresh response cache.",
+  "sealed_results_seen": false
+ },
+ {
+  "at": "2026-11-24T14:19:19Z",
+  "benchmark": "SWE-bench Verified pilot",
+  "deviation": "The E177 $3.00 API ceiling was reached ($2.976 settled; 120 calls refused by the budget guard) during the SWE pilot's sealed phase. The sealed B1 arm therefore produced 16 empty patches (no model output), which is NOT a 0% result. The pilot was stopped; its sealed phase is BLOCKED (budget). Dev results (all four processes 5/8 resolved by the official harness) remain valid. Rows with split sealed:B1_theta0 are marked invalid.",
+  "sealed_results_seen": false
+ }
+]

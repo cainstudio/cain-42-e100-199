@@ -1,0 +1,189 @@
+{
+  "all_four_consistent": true,
+  "browser_rendered_audit": {
+    "checked_at": "2026-11-24T15:21:08Z",
+    "engine": "Playwright Chromium headless",
+    "ok": true,
+    "pages": {
+      "cainstudio_e180": {
+        "desktop": {
+          "has_1100": true,
+          "has_ch": true,
+          "has_comp": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        },
+        "mobile": {
+          "has_1100": true,
+          "has_ch": true,
+          "has_comp": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        }
+      },
+      "cainstudio_home": {
+        "desktop": {
+          "has_1100": true,
+          "has_ch": true,
+          "has_comp": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        },
+        "mobile": {
+          "has_1100": true,
+          "has_ch": true,
+          "has_comp": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        }
+      },
+      "clawx_e180": {
+        "desktop": {
+          "has_1100": true,
+          "has_ch": true,
+          "has_comp": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        },
+        "mobile": {
+          "has_1100": true,
+          "has_ch": true,
+          "has_comp": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        }
+      },
+      "clawx_home": {
+        "desktop": {
+          "has_1100": true,
+          "has_ch": true,
+          "has_comp": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        },
+        "mobile": {
+          "has_1100": true,
+          "has_ch": true,
+          "has_comp": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        }
+      },
+      "huggingface_space": {
+        "desktop": {
+          "has_1100": true,
+          "has_ch": true,
+          "has_comp": false,
+          "has_merkle": true,
+          "ok": false,
+          "status": 200
+        }
+      },
+      "mcpgate_e180": {
+        "desktop": {
+          "has_1100": true,
+          "has_ch": true,
+          "has_comp": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        },
+        "mobile": {
+          "has_1100": true,
+          "has_ch": true,
+          "has_comp": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        }
+      },
+      "mcpgate_home": {
+        "desktop": {
+          "has_1100": true,
+          "has_ch": true,
+          "has_comp": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        },
+        "mobile": {
+          "has_1100": true,
+          "has_ch": true,
+          "has_comp": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        }
+      }
+    }
+  },
+  "chapters_total": 32,
+  "generated_at": "2026-11-24T15:22:09Z",
+  "manifest_merkle_root": "e49140009b0e7cc43779c59b5930196d595076b35b1394ca54e7d92163d07038",
+  "portal_1100_verified": true,
+  "schema": "cain42.e180.public_publication_audit.v1",
+  "surfaces": {
+    "cainstudio": {
+      "https://cainstudio.online/e180-snapshot.json": {
+        "ok": true,
+        "sha256": "67a53d47d6d1c3b0d8976b735630282dec08884c46922e4fc860154214038cc9",
+        "status": 200
+      },
+      "https://cainstudio.online/e180.html": {
+        "ok": true,
+        "sha256": "7080ed8543500600ac22416bafd8ce12f95b4d78a4db0bd9ecda94109224ec86",
+        "status": 200
+      },
+      "https://cainstudio.online/proof/bundle/e180-multigeneration-compounding-rsi-2026-11-24/E180_SIGNATURES/manifest.json": {
+        "ok": true,
+        "sha256": "96b5d5f7ad07f8a9cb76972203a56d1b27ca317675d99fd7027212ccbfcc2e5e",
+        "status": 200
+      },
+      "parity": true
+    },
+    "clawx": {
+      "https://clawx.click/e180-snapshot.json": {
+        "ok": true,
+        "sha256": "67a53d47d6d1c3b0d8976b735630282dec08884c46922e4fc860154214038cc9",
+        "status": 200
+      },
+      "https://clawx.click/e180.html": {
+        "ok": true,
+        "sha256": "07778608886f98598b54b89decfa46b392d597398cb36022fe3021ab9127c382",
+        "status": 200
+      },
+      "https://clawx.click/evidence/e180-multigeneration-compounding-rsi-2026-11-24/E180_SIGNATURES/manifest.json": {
+        "ok": true,
+        "sha256": "96b5d5f7ad07f8a9cb76972203a56d1b27ca317675d99fd7027212ccbfcc2e5e",
+        "status": 200
+      },
+      "parity": true
+    },
+    "huggingface": {
+      "commit": "https://huggingface.co/spaces/vicentenoriega/CAIN-42/commit/85220f395dc3dc077885031d020fb9fdeb653bf6",
+      "ok": true,
+      "space": "https://huggingface.co/spaces/vicentenoriega/CAIN-42"
+    },
+    "mcpgate": {
+      "https://mcpgate.online/e180-snapshot.json": {
+        "ok": true,
+        "sha256": "67a53d47d6d1c3b0d8976b735630282dec08884c46922e4fc860154214038cc9",
+        "status": 200
+      },
+      "https://mcpgate.online/e180.html": {
+        "ok": true,
+        "sha256": "74ffba17777e72d62fe6800b637fe86c58a127e6edfcee3c98ac6e611982335e",
+        "status": 200
+      },
+      "parity": true
+    }
+  }
+}

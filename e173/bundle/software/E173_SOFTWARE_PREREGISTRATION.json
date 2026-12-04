@@ -1,0 +1,48 @@
+{
+ "schema": "cain42.e173.software-addendum.v1",
+ "written_at": "2026-11-24T12:40:38Z",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "why": "Owner request: extremely advanced software problems to solve and fix. HumanEval is saturated (both processes 100% on sealed), so harder real benchmarks are needed.",
+ "data": {
+  "fetched_at": "2026-11-24T12:32:30Z",
+  "sources": {
+   "APPS": "codeparrot/apps (Hendrycks et al. 2021), test split, difficulty=competition, stdin/stdout problems, up to 25 hidden tests each, seed 173",
+   "HumanEvalFix": "bigcode/humanevalpack python (Muennighoff et al. 2023): 164 human-written bugs injected into HumanEval solutions"
+  },
+  "splits": {
+   "apps_competition": {
+    "n": 60,
+    "sha256": "39ded5b2963c125562a9c81baf61c097a11f65d494aba8b987f146c4770cd984"
+   },
+   "humanevalfix": {
+    "n": 164,
+    "sha256": "8875058dc50fe3aea2cbd6d6b657c513844bf280df629d8f1224efc361dbc550"
+   }
+  },
+  "apps_validity_rule": "pool of 289 competition-level stdin problems shuffled with seed 173; kept the first 60 whose official reference solution (any of the first 3) passes the E173 sandbox harness; 96 tried; decided before any model call"
+ },
+ "processes": {
+  "theta0": {
+   "plan": "direct",
+   "second": "none"
+  },
+  "theta_star": {
+   "plan": "plan_first",
+   "second": "none"
+  },
+  "theta_star_source": "artifacts/e173/raw/code_selection.json (selected on HumanEval development problems before any APPS/HumanEvalFix problem was solved)",
+  "code_selection_sha256": "20e1cefbb7f03716f3a8880c03ec17b47391f9aedcdfe1cefce41d721a766641"
+ },
+ "hypotheses": {
+  "H6_apps": "self-selected minus original pass rate on 60 APPS competition-level problems (all hidden tests must pass)",
+  "H7_fix": "self-selected minus original repair rate on 164 HumanEvalFix bugs (official tests)"
+ },
+ "decision_rule": "SUPPORTED iff mean > 0, 95% CI > 0, Holm p < 0.05 over H6, H7; exact McNemar reported",
+ "model": "claude-haiku-5-5",
+ "call_cap_per_problem": 2,
+ "disclosures": [
+  "Public benchmarks; may be in training data.",
+  "APPS problems kept only if an official reference solution passes our sandbox harness.",
+  "Strategies were selected on HumanEval, an easier benchmark; this tests whether the selection transfers to harder problems."
+ ]
+}

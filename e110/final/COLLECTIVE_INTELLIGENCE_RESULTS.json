@@ -1,0 +1,573 @@
+{
+ "A_identical_rows_across_team_sizes": {
+  "101": true,
+  "102": true,
+  "105": true
+ },
+ "A_matched_compute": [
+  {
+   "coordination_overhead_s": 0.07,
+   "distinct_pids": 1,
+   "duplicates": 0,
+   "experiments": 40,
+   "family": 101,
+   "gate": {
+    "feature": [
+     "col",
+     3
+    ],
+    "p_value": 0.872,
+    "usable": false,
+    "worlds": 10
+   },
+   "lost": 0,
+   "max_worker_busy_s": 69.67,
+   "rows_sha256": "57fe141d30a7655d90f8fec99c4a0aaf016b2f65d524255d47df8f67dd40eae6",
+   "sum_busy_s": 69.67,
+   "wall_s": 69.74,
+   "workers": 1
+  },
+  {
+   "coordination_overhead_s": 0.07,
+   "distinct_pids": 4,
+   "duplicates": 0,
+   "experiments": 40,
+   "family": 101,
+   "gate": {
+    "feature": [
+     "col",
+     3
+    ],
+    "p_value": 0.879,
+    "usable": false,
+    "worlds": 10
+   },
+   "lost": 0,
+   "max_worker_busy_s": 37.44,
+   "rows_sha256": "57fe141d30a7655d90f8fec99c4a0aaf016b2f65d524255d47df8f67dd40eae6",
+   "sum_busy_s": 124.36,
+   "wall_s": 37.51,
+   "workers": 4
+  },
+  {
+   "coordination_overhead_s": 0.1,
+   "distinct_pids": 8,
+   "duplicates": 0,
+   "experiments": 40,
+   "family": 101,
+   "gate": {
+    "feature": [
+     "col",
+     3
+    ],
+    "p_value": 0.865,
+    "usable": false,
+    "worlds": 10
+   },
+   "lost": 0,
+   "max_worker_busy_s": 32.92,
+   "rows_sha256": "57fe141d30a7655d90f8fec99c4a0aaf016b2f65d524255d47df8f67dd40eae6",
+   "sum_busy_s": 194.08,
+   "wall_s": 33.02,
+   "workers": 8
+  },
+  {
+   "coordination_overhead_s": 0.17,
+   "distinct_pids": 16,
+   "duplicates": 0,
+   "experiments": 40,
+   "family": 101,
+   "gate": {
+    "feature": [
+     "col",
+     3
+    ],
+    "p_value": 0.863,
+    "usable": false,
+    "worlds": 10
+   },
+   "lost": 0,
+   "max_worker_busy_s": 26.52,
+   "rows_sha256": "57fe141d30a7655d90f8fec99c4a0aaf016b2f65d524255d47df8f67dd40eae6",
+   "sum_busy_s": 250.41,
+   "wall_s": 26.69,
+   "workers": 16
+  },
+  {
+   "coordination_overhead_s": 0.53,
+   "distinct_pids": 32,
+   "duplicates": 0,
+   "experiments": 40,
+   "family": 101,
+   "gate": {
+    "feature": [
+     "col",
+     3
+    ],
+    "p_value": 0.873,
+    "usable": false,
+    "worlds": 10
+   },
+   "lost": 0,
+   "max_worker_busy_s": 28.07,
+   "rows_sha256": "57fe141d30a7655d90f8fec99c4a0aaf016b2f65d524255d47df8f67dd40eae6",
+   "sum_busy_s": 376.55,
+   "wall_s": 28.6,
+   "workers": 32
+  },
+  {
+   "coordination_overhead_s": 0.03,
+   "distinct_pids": 1,
+   "duplicates": 0,
+   "experiments": 40,
+   "family": 102,
+   "gate": {
+    "feature": [
+     "col",
+     0
+    ],
+    "p_value": 0.001,
+    "usable": true,
+    "worlds": 21
+   },
+   "lost": 0,
+   "max_worker_busy_s": 126.67,
+   "rows_sha256": "e6a04be32b9073e6871e08e0a4829b900d5ee29bbfc051afc91af43a29db40e3",
+   "sum_busy_s": 126.67,
+   "wall_s": 126.71,
+   "workers": 1
+  },
+  {
+   "coordination_overhead_s": 0.06,
+   "distinct_pids": 4,
+   "duplicates": 0,
+   "experiments": 40,
+   "family": 102,
+   "gate": {
+    "feature": [
+     "col",
+     0
+    ],
+    "p_value": 0.001,
+    "usable": true,
+    "worlds": 21
+   },
+   "lost": 0,
+   "max_worker_busy_s": 52.14,
+   "rows_sha256": "e6a04be32b9073e6871e08e0a4829b900d5ee29bbfc051afc91af43a29db40e3",
+   "sum_busy_s": 176.36,
+   "wall_s": 52.2,
+   "workers": 4
+  },
+  {
+   "coordination_overhead_s": 0.19,
+   "distinct_pids": 8,
+   "duplicates": 0,
+   "experiments": 40,
+   "family": 102,
+   "gate": {
+    "feature": [
+     "col",
+     0
+    ],
+    "p_value": 0.001,
+    "usable": true,
+    "worlds": 21
+   },
+   "lost": 0,
+   "max_worker_busy_s": 42.9,
+   "rows_sha256": "e6a04be32b9073e6871e08e0a4829b900d5ee29bbfc051afc91af43a29db40e3",
+   "sum_busy_s": 258.15,
+   "wall_s": 43.09,
+   "workers": 8
+  },
+  {
+   "coordination_overhead_s": 0.35,
+   "distinct_pids": 16,
+   "duplicates": 0,
+   "experiments": 40,
+   "family": 102,
+   "gate": {
+    "feature": [
+     "col",
+     0
+    ],
+    "p_value": 0.001,
+    "usable": true,
+    "worlds": 21
+   },
+   "lost": 0,
+   "max_worker_busy_s": 36.67,
+   "rows_sha256": "e6a04be32b9073e6871e08e0a4829b900d5ee29bbfc051afc91af43a29db40e3",
+   "sum_busy_s": 369.0,
+   "wall_s": 37.02,
+   "workers": 16
+  },
+  {
+   "coordination_overhead_s": 0.35,
+   "distinct_pids": 32,
+   "duplicates": 0,
+   "experiments": 40,
+   "family": 102,
+   "gate": {
+    "feature": [
+     "col",
+     0
+    ],
+    "p_value": 0.001,
+    "usable": true,
+    "worlds": 21
+   },
+   "lost": 0,
+   "max_worker_busy_s": 36.56,
+   "rows_sha256": "e6a04be32b9073e6871e08e0a4829b900d5ee29bbfc051afc91af43a29db40e3",
+   "sum_busy_s": 704.6,
+   "wall_s": 36.91,
+   "workers": 32
+  },
+  {
+   "coordination_overhead_s": 0.03,
+   "distinct_pids": 1,
+   "duplicates": 0,
+   "experiments": 40,
+   "family": 105,
+   "gate": {
+    "feature": [
+     "bcol",
+     -1
+    ],
+    "p_value": 0.001,
+    "usable": true,
+    "worlds": 10
+   },
+   "lost": 0,
+   "max_worker_busy_s": 112.13,
+   "rows_sha256": "5de9ba67d2c7d950a39b8e8e123f0f2668610e32fd2a593f923ce870feadfc82",
+   "sum_busy_s": 112.13,
+   "wall_s": 112.16,
+   "workers": 1
+  },
+  {
+   "coordination_overhead_s": 0.07,
+   "distinct_pids": 4,
+   "duplicates": 0,
+   "experiments": 40,
+   "family": 105,
+   "gate": {
+    "feature": [
+     "bcol",
+     -1
+    ],
+    "p_value": 0.001,
+    "usable": true,
+    "worlds": 10
+   },
+   "lost": 0,
+   "max_worker_busy_s": 42.16,
+   "rows_sha256": "5de9ba67d2c7d950a39b8e8e123f0f2668610e32fd2a593f923ce870feadfc82",
+   "sum_busy_s": 125.61,
+   "wall_s": 42.23,
+   "workers": 4
+  },
+  {
+   "coordination_overhead_s": 0.07,
+   "distinct_pids": 8,
+   "duplicates": 0,
+   "experiments": 40,
+   "family": 105,
+   "gate": {
+    "feature": [
+     "bcol",
+     -1
+    ],
+    "p_value": 0.001,
+    "usable": true,
+    "worlds": 10
+   },
+   "lost": 0,
+   "max_worker_busy_s": 29.31,
+   "rows_sha256": "5de9ba67d2c7d950a39b8e8e123f0f2668610e32fd2a593f923ce870feadfc82",
+   "sum_busy_s": 173.35,
+   "wall_s": 29.38,
+   "workers": 8
+  },
+  {
+   "coordination_overhead_s": 0.15,
+   "distinct_pids": 16,
+   "duplicates": 0,
+   "experiments": 40,
+   "family": 105,
+   "gate": {
+    "feature": [
+     "bcol",
+     -1
+    ],
+    "p_value": 0.001,
+    "usable": true,
+    "worlds": 10
+   },
+   "lost": 0,
+   "max_worker_busy_s": 27.35,
+   "rows_sha256": "5de9ba67d2c7d950a39b8e8e123f0f2668610e32fd2a593f923ce870feadfc82",
+   "sum_busy_s": 295.14,
+   "wall_s": 27.5,
+   "workers": 16
+  },
+  {
+   "coordination_overhead_s": 0.31,
+   "distinct_pids": 32,
+   "duplicates": 0,
+   "experiments": 40,
+   "family": 105,
+   "gate": {
+    "feature": [
+     "bcol",
+     -1
+    ],
+    "p_value": 0.001,
+    "usable": true,
+    "worlds": 10
+   },
+   "lost": 0,
+   "max_worker_busy_s": 29.07,
+   "rows_sha256": "5de9ba67d2c7d950a39b8e8e123f0f2668610e32fd2a593f923ce870feadfc82",
+   "sum_busy_s": 430.3,
+   "wall_s": 29.38,
+   "workers": 32
+  }
+ ],
+ "B_matched_wallclock": [
+  {
+   "correct": true,
+   "deadline_s": 90.0,
+   "experiments": 16,
+   "family": 101,
+   "gate": {
+    "feature": null,
+    "p_value": null,
+    "usable": false,
+    "worlds": 4
+   },
+   "used_rows": 4,
+   "wall_s": 96.44,
+   "workers": 1
+  },
+  {
+   "correct": true,
+   "deadline_s": 90.0,
+   "experiments": 77,
+   "family": 101,
+   "gate": {
+    "feature": [
+     "row",
+     0
+    ],
+    "p_value": 0.088,
+    "usable": false,
+    "worlds": 37
+   },
+   "used_rows": 37,
+   "wall_s": 100.31,
+   "workers": 4
+  },
+  {
+   "correct": true,
+   "deadline_s": 90.0,
+   "experiments": 54,
+   "family": 101,
+   "gate": {
+    "feature": [
+     "srow",
+     -1
+    ],
+    "p_value": 0.243,
+    "usable": false,
+    "worlds": 23
+   },
+   "used_rows": 23,
+   "wall_s": 99.44,
+   "workers": 8
+  },
+  {
+   "correct": true,
+   "deadline_s": 90.0,
+   "experiments": 64,
+   "family": 101,
+   "gate": {
+    "feature": [
+     "srow",
+     -1
+    ],
+    "p_value": 0.078,
+    "usable": false,
+    "worlds": 25
+   },
+   "used_rows": 25,
+   "wall_s": 103.71,
+   "workers": 16
+  },
+  {
+   "correct": true,
+   "deadline_s": 90.0,
+   "experiments": 111,
+   "family": 101,
+   "gate": {
+    "feature": [
+     "bcol",
+     -5
+    ],
+    "p_value": 0.276,
+    "usable": false,
+    "worlds": 53
+   },
+   "used_rows": 53,
+   "wall_s": 122.84,
+   "workers": 32
+  },
+  {
+   "correct": true,
+   "deadline_s": 90.0,
+   "experiments": 20,
+   "family": 102,
+   "gate": {
+    "feature": [
+     "col",
+     0
+    ],
+    "p_value": 0.001,
+    "usable": true,
+    "worlds": 13
+   },
+   "used_rows": 13,
+   "wall_s": 91.1,
+   "workers": 1
+  },
+  {
+   "correct": true,
+   "deadline_s": 90.0,
+   "experiments": 70,
+   "family": 102,
+   "gate": {
+    "feature": [
+     "col",
+     0
+    ],
+    "p_value": 0.001,
+    "usable": true,
+    "worlds": 41
+   },
+   "used_rows": 41,
+   "wall_s": 97.73,
+   "workers": 4
+  },
+  {
+   "correct": true,
+   "deadline_s": 90.0,
+   "experiments": 58,
+   "family": 102,
+   "gate": {
+    "feature": [
+     "col",
+     0
+    ],
+    "p_value": 0.001,
+    "usable": true,
+    "worlds": 38
+   },
+   "used_rows": 38,
+   "wall_s": 99.06,
+   "workers": 8
+  },
+  {
+   "correct": true,
+   "deadline_s": 90.0,
+   "experiments": 70,
+   "family": 102,
+   "gate": {
+    "feature": [
+     "col",
+     0
+    ],
+    "p_value": 0.001,
+    "usable": true,
+    "worlds": 40
+   },
+   "used_rows": 40,
+   "wall_s": 101.76,
+   "workers": 16
+  },
+  {
+   "correct": true,
+   "deadline_s": 90.0,
+   "experiments": 74,
+   "family": 102,
+   "gate": {
+    "feature": [
+     "col",
+     0
+    ],
+    "p_value": 0.001,
+    "usable": true,
+    "worlds": 42
+   },
+   "used_rows": 42,
+   "wall_s": 121.13,
+   "workers": 32
+  }
+ ],
+ "C_byzantine": [
+  {
+   "byzantine_worker": 3,
+   "fabricated_rows": 1,
+   "family": 101,
+   "no_verification": {
+    "false_discovery": false,
+    "gate": {
+     "feature": [
+      "row",
+      1
+     ],
+     "p_value": 0.905,
+     "usable": false,
+     "worlds": 14
+    }
+   },
+   "recomputation": {
+    "false_discovery": false,
+    "gate": {
+     "feature": [
+      "row",
+      1
+     ],
+     "p_value": 0.789,
+     "usable": false,
+     "worlds": 13
+    },
+    "rejected": 1,
+    "rejected_all_fabricated": true,
+    "team_wall_s": 51.2,
+    "verification_s": 37.2
+   },
+   "workers": 8
+  }
+ ],
+ "budget_B": 40,
+ "deadline_s": 90.0,
+ "families": {
+  "101": "uniform (no rule: must stay OFF)",
+  "102": "edge",
+  "105": "barrier_adj"
+ },
+ "generated_at": "2026-11-19T16:41:38Z",
+ "host_cpus": 8,
+ "schema": "cain.e110.collective.v1",
+ "seed0": 2000000,
+ "teams": [
+  1,
+  4,
+  8,
+  16,
+  32
+ ],
+ "unit": "E108 practice experiment (deterministic)"
+}

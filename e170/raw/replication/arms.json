@@ -1,0 +1,29 @@
+{
+ "theta0": {
+  "order": "predicted",
+  "compose": "greedy_all",
+  "dev_margin": 0.0,
+  "domain_floor": -0.02,
+  "hold_rule": "superiority",
+  "composite_slots": 1,
+  "explanation_discount": "harmonic"
+ },
+ "theta_star": {
+  "order": "predicted",
+  "compose": "greedy_all",
+  "dev_margin": 0.0,
+  "domain_floor": -0.02,
+  "hold_rule": "superiority",
+  "composite_slots": 1,
+  "explanation_discount": "harmonic"
+ },
+ "theta_random": {
+  "order": "diagnosis_flat",
+  "compose": "none",
+  "dev_margin": 0.01,
+  "domain_floor": 0.0,
+  "hold_rule": "superiority",
+  "composite_slots": 2,
+  "explanation_discount": "harmonic"
+ }
+}

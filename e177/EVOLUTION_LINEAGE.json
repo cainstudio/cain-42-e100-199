@@ -1,0 +1,174 @@
+{
+ "generated_at": "2026-11-24T13:41:50Z",
+ "lineage": [
+  {
+   "evolution": "E170",
+   "artifacts_dir": true,
+   "coordination": "Claimed 2026-11-24 by the Claude Code session (evolution-79): `cain/cain2027/e170/**`, `scripts/evolution170/**`, `tests/test_e170*.py`,",
+   "public_snapshot": true,
+   "snapshot_title": "E170 \u2014 Improving the improvement process",
+   "snapshot_verdicts": {
+    "H0_process_changed": "NOT_SUPPORTED",
+    "H1": "NOT_TESTABLE_THETA_UNCHANGED",
+    "H2": "NOT_TESTABLE_THETA_UNCHANGED",
+    "H3": "PASS",
+    "H4": "PASS",
+    "H5": "NOT_TESTABLE_THETA_UNCHANGED"
+   },
+   "omega_seal": "OMEGA-000000122",
+   "verifier_runs": [
+    {
+     "verifier": "artifacts/e170/bundle/verify_e170_offline.py",
+     "returncode": 0,
+     "tail": "16/16 checks passed"
+    }
+   ]
+  },
+  {
+   "evolution": "E171",
+   "artifacts_dir": true,
+   "coordination": null,
+   "public_snapshot": true,
+   "snapshot_title": null,
+   "snapshot_verdicts": null,
+   "omega_seal": null,
+   "verifier_runs": [
+    {
+     "verifier": "artifacts/e171/E171_OFFLINE_VERIFIER.py",
+     "returncode": 1,
+     "tail": "OVERALL: FAIL"
+    },
+    {
+     "verifier": "artifacts/e171/bundle/E171_OFFLINE_VERIFIER.py",
+     "returncode": 0,
+     "tail": "OVERALL: PASS"
+    }
+   ]
+  },
+  {
+   "evolution": "E172",
+   "artifacts_dir": true,
+   "coordination": "Claimed 2026-11-24 by the Claude Code session (evolution-79): `cain/cain2027/e172/**`, `scripts/evolution172/**`, `artifacts/e172/**`,",
+   "public_snapshot": true,
+   "snapshot_title": "E172 \u2014 Improving the improvement process",
+   "snapshot_verdicts": {
+    "H0_process_changed": "SUPPORTED",
+    "H1": "SUPPORTED",
+    "H2": "SUPPORTED",
+    "H3": "PASS",
+    "H4": "PASS",
+    "H5": "SUPPORTED"
+   },
+   "omega_seal": "OMEGA-000000123",
+   "verifier_runs": [
+    {
+     "verifier": "artifacts/e172/bundle/verify_e172_offline.py",
+     "returncode": 0,
+     "tail": "16/16 checks passed"
+    }
+   ]
+  },
+  {
+   "evolution": "E173",
+   "artifacts_dir": true,
+   "coordination": "Claimed 2026-11-24 by the Claude Code session (evolution-79): `cain/cain2027/e173/**`, `scripts/evolution173/**`, `artifacts/e173/**`,",
+   "public_snapshot": true,
+   "snapshot_title": "E173 \u2014 Self-improvement on real benchmarks (MATH, HumanEval)",
+   "snapshot_verdicts": {
+    "H0_math": "SUPPORTED",
+    "H0_code": "SUPPORTED",
+    "H1": "SUPPORTED",
+    "H2": "NOT_SUPPORTED",
+    "H3_math": "NOT_SUPPORTED",
+    "H3_code": "NOT_SUPPORTED",
+    "H4_math": "SUPPORTED",
+    "H4_code": "NOT_SUPPORTED",
+    "H5_aime": "SUPPORTED",
+    "H6_apps": "NOT_SUPPORTED",
+    "H7_fix": "NOT_SUPPORTED"
+   },
+   "omega_seal": "OMEGA-000000126",
+   "verifier_runs": [
+    {
+     "verifier": "artifacts/e173/bundle/verify_e173_offline.py",
+     "returncode": 0,
+     "tail": "25/25 checks passed"
+    }
+   ]
+  },
+  {
+   "evolution": "E174",
+   "artifacts_dir": true,
+   "coordination": "Claimed 2026-11-24 by the Claude Code session (evolution-79): `cain/cain2027/e174/**`, `scripts/evolution174/**`, `artifacts/e174/**`, `*/evidence/e174-*`, `*/proof/bundle/e174-*`, `*/e174-snapshot.js",
+   "public_snapshot": true,
+   "snapshot_title": "E174 \u2014 Self-improvement on harder real benchmarks",
+   "snapshot_verdicts": {
+    "H0_math": "SUPPORTED",
+    "H0_code": "SUPPORTED",
+    "H1": "SUPPORTED",
+    "H2": "SUPPORTED",
+    "H3_math": "SUPPORTED",
+    "H3_code": "SUPPORTED",
+    "H4_math": "SUPPORTED"
+   },
+   "omega_seal": "OMEGA-000000128",
+   "verifier_runs": [
+    {
+     "verifier": "artifacts/e174/E174_OFFLINE_VERIFIER.py",
+     "returncode": 1,
+     "tail": "[PASS] ed25519_signature: fp=d1a2fc71b8774fdf"
+    },
+    {
+     "verifier": "artifacts/e174/bundle/verify_e174_offline.py",
+     "returncode": 0,
+     "tail": "16/16 checks passed"
+    }
+   ]
+  },
+  {
+   "evolution": "E175",
+   "artifacts_dir": true,
+   "coordination": "Claimed 2026-11-24 by the OpenCode session (evolution-79): `cain/cain2027/e175/**`, `scripts/evolution175/**`,",
+   "public_snapshot": true,
+   "snapshot_title": "E175 \u2014 Advanced software and mathematics under independent tests",
+   "snapshot_verdicts": {
+    "H1": "SUPPORTED",
+    "H2": "SUPPORTED",
+    "H3": "SUPPORTED (no hidden failures to publish; public tests shown to the actor)"
+   },
+   "omega_seal": null,
+   "verifier_runs": [
+    {
+     "verifier": "artifacts/e175/bundle/verify_e175_offline.py",
+     "returncode": 0,
+     "tail": "{\"checks\": 62, \"passed\": 62, \"ok\": true}"
+    }
+   ]
+  },
+  {
+   "evolution": "E176",
+   "artifacts_dir": true,
+   "coordination": null,
+   "public_snapshot": true,
+   "snapshot_title": null,
+   "snapshot_verdicts": null,
+   "omega_seal": null,
+   "verifier_runs": [
+    {
+     "verifier": "artifacts/e176/E176_OFFLINE_VERIFIER.py",
+     "returncode": 1,
+     "tail": "OVERALL: FAIL"
+    },
+    {
+     "verifier": "artifacts/e176/bundle/E176_OFFLINE_VERIFIER.py",
+     "returncode": 0,
+     "tail": "OVERALL: PASS"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "E174 label collision: the Claude Code session's 'harder benchmarks' study is the published E174 (OMEGA-000000128); another session's uncommitted 'Crucible' study used the same folder (see artifacts/e174/E174_NAME_COLLISION.md) and its results later appear as E176.",
+  "E175 and E176 belong to other sessions; E177 does not modify their artifacts."
+ ]
+}

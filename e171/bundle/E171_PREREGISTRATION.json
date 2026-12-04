@@ -1,0 +1,69 @@
+{
+  "arms": [
+    "P0_frozen",
+    "P1_eval_and_select",
+    "P2_explore_integrate_eval_free",
+    "P3_memory_guided_integrated",
+    "P4_integrated_judgment_organism",
+    "P5_RANDOM",
+    "P6_CHEAPEST",
+    "P7_HIGHEST_SCORE",
+    "P8_FIXED_SCHEDULE",
+    "P9_frozen_2x_compute",
+    "P10_best_frozen_equal_compute"
+  ],
+  "based_on_stage_a_bottlenecks_sha256": "dc3f37fd315f6febd8441fd20be40d0c52bb9c222a841ad9cc9018615b17d822",
+  "code_sha256": {
+    "__init__.py": "34f6a79009dccf7019dbe9aa910b7a49d19f01da4ab0c8bf31a54a0f48121838",
+    "capability_retention.py": "84355185443a447c25f1d2852e40607bea0c626b7ea46919ff0a3769c78ea4de",
+    "causal_attribution.py": "e8e48c3e0da89bba9f4fddb490dbc8d16fe45df6b54605264ccea4c119141b14",
+    "cost_aware_discovery.py": "8e2137cf658ac946d6f15177460064ccdb18d8f96bb99b013f10437e2854e949",
+    "cross_model_transfer.py": "6413a2c7a3e17072e2b8af4f31552125d3a19320fc62eab5a88d19b2f8f89145",
+    "experimental_design_engine.py": "7a7e9ebfd3bab98f7ab063884882dbbb4aeaf2f5bb347ec4a12e682a07fce334",
+    "hypothesis_competition.py": "1c85fededbe0fd3a33df8dd362d96dc0b802e601ad05a31ea4ebadcc7a68128d",
+    "independent_evaluator.py": "5eef0afd7983033b61a6c70e0bcdc1c9a8a8984df5c99f61d523f2cb4cf90310",
+    "information_gain.py": "7cb662abe7bb2df97ae6a67622d16d1e7ebdb11b8bded47091be24865cbba20e",
+    "mechanism_explorer.py": "93ed262b2ba40906465e94f3f99410d75126c257b0e5e40212c093debf3e539c",
+    "mechanism_integrator.py": "4a49a885f390798a76d03689c44bdfa84808647783c4a2667ab34776205042ad",
+    "memory_provenance.py": "e793c0c632d1c605b9c28a45d3576b2cdec1703057f9347dd27ff74471d31c04",
+    "persistent_supervisor.py": "21f474dbec2e357dd3f16c025b272842c2ec4bd20248f2fb3abb3bc1c786ab9b",
+    "promotion_gate.py": "c2790dc303038457571d0773c7ea861c18710c08270b72bf6a840f6b18c074b8",
+    "research_graph.py": "f2c8ec983785d57c77869a616ba94d3b059027cb72cd64b559485d648067fe0a",
+    "scientific_judgment.py": "2f260fce7873d406c4d4ca02fd3952e52187880ae73520411f45772b0600495d",
+    "scientific_question_engine.py": "a9b75cb9390e8ebfeef1b30971c7cf03c9d8a3aeceb80cb58f523ac2cbb05f02",
+    "self_improvement_memory.py": "6387467cf22c9ffdfbdb968905f425c65df14c923ac55b753e5c5e1c27a95534",
+    "task_quality_evaluator.py": "3f0390025930bcc6c72570b2b7750360e1bdf018bbc5a0aa3e521ee68b054409"
+  },
+  "config": {
+    "anthropic_budget_cap_usd": 1.5,
+    "budget_per_task": 60,
+    "dev_tasks_per_dom": 6,
+    "exp_design_budget_cost": 5.5,
+    "exp_design_trials_per_case": 32,
+    "memory_campaigns": 48,
+    "repl_tasks_per_dom": 12,
+    "sealed_tasks_per_dom": 20
+  },
+  "entity": "FIRME AI CORPORATION",
+  "frozen_at": "2026-11-24T12:16:15Z",
+  "honest_disclosures": [
+    "External third-party scientific review is NOT COMPLETED and Gate G16 is explicitly marked BLOCKED.",
+    "E170 is actively running in a separate session and is observed read-only without interference.",
+    "Constructed research tasks + real two-model Anthropic calls (claude-haiku-5-5 vs claude-sonnet-5-5) on same host."
+  ],
+  "identity": "CAIN-42 is an AGI\u2013RSI superorganism.",
+  "multiplicity_correction": "Holm-Bonferroni across H1-H12 (alpha = 0.05)",
+  "non_inferiority_margin": -0.02,
+  "preregistration_sha256": "0692ff929950d2c206d108178bde5184029218beee95f7f1fe4a1cd1d7dd8b81",
+  "salt_commitments": {
+    "replication_salt_sha256": "c2e4dd8494186f6433e07e77821caa52468f5250aac794fc32c4146de478cdb3",
+    "sealed_salt_sha256": "d242c8222ad6a6ee876884823fee04abcd3a194b3edad566bfd16196602651f6"
+  },
+  "schema": "cain42.e171.preregistration.v1",
+  "source_commit": "2c5ae43749ce0d2c451a965a72527d45077bb636",
+  "status": {
+    "AGI": "NOT ESTABLISHED",
+    "RSI": "EXPERIMENTAL"
+  },
+  "stopping_rule": "Fixed N across all arms; zero interim peeks at sealed/replication rows."
+}

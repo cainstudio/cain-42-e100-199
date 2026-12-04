@@ -1,0 +1,213 @@
+{
+ "schema": "cain.e125.forensic.metric_lineage.v1",
+ "generated_at": "2026-11-21T13:45:00Z",
+ "entity": "FIRME AI CORPORATION",
+ "system": "CAIN-42",
+ "scope": "E124 and its E125-A/E126/E127-A/E127-B descendants",
+ "repository": "/root/cain-studio-platform",
+ "head_at_audit": "466c73b9f (before E125); E125 freeze commit be3494d96413bfd29f3f63ce621733cd2972ec19",
+ "branches_and_worktrees": [
+  {"path": "/root/cain-e124", "commit": "2dee32731", "branch": "evolution-124", "note": "thin E124 branch"},
+  {"path": "/root/cain-e124-open-world", "commit": "48aab80e3", "branch": "evolution-124-open-world", "note": "capability engine, mission, LoRA, transfer, discovery, collective, self-improvement, CWM"},
+  {"path": "/root/cain-e124-persistent-open-world", "commit": "93c8332e1", "branch": "evolution-124-persistent-open-world", "note": "persistent open-world variant"},
+  {"path": "/root/cain-studio-platform", "commit": "466c73b9f", "branch": "evolution-79", "note": "main working tree; branch name is historical, content is E124-E128"}
+ ],
+ "commit_ancestry": [
+  {"commit": "15dde64bb", "claim": "E124 first $20, 23 official resolves, rank 136->131"},
+  {"commit": "48aab80e3", "claim": "E124 deploy save, 111/500 official resolves, rank 127"},
+  {"commit": "2c89deb1c", "claim": "E111-E124 evidence panel"},
+  {"commit": "5ba528289", "claim": "E124/E125/E126 12-hour mission PASSED + replication"},
+  {"commit": "42364d0fb", "claim": "E127-A cross-validation positive on never-used variants"},
+  {"commit": "55c77c8a6", "claim": "E127-B correction: gain dissolved under compute-matched control"}
+ ],
+ "metrics": [
+  {
+   "id": "M01",
+   "metric": "E124 capability acquisition full accuracy",
+   "value": 0.9786,
+   "numerator": 274,
+   "denominator": 280,
+   "source": "clawx-site/evidence/e124-live-2026-11-20/e124-capability.json",
+   "method": "56 families, 8 paradigms, 5 sealed instances/family, constructed generator; full arm",
+   "reproduced_from_clean_checkout": "PARTIAL: engine is present in cain/e124_open_world; replay of four sibling artifacts is byte-identical, self-improvement is not",
+   "status": "SUPERSEDED_AS_A_GENERALIZATION_CLAIM"
+  },
+  {
+   "id": "M02",
+   "metric": "E124 compute-matched arm accuracy",
+   "value": 0.6536,
+   "denominator": 280,
+   "source": "same",
+   "status": "CONFIRMED_IN_FILE"
+  },
+  {
+   "id": "M03",
+   "metric": "E125-A fresh-variant full accuracy",
+   "value": 0.855,
+   "denominator": 200,
+   "source": "artifacts/e125/heldout_families/results.json (note: this is the earlier E125-A experiment, distinct from this E125 build)",
+   "method": "40 families on variants 10-14, same 8 paradigms, same primitive library, fresh data seeds",
+   "status": "NEGATIVE_REPLICATION"
+  },
+  {
+   "id": "M04",
+   "metric": "E125-A compute-matched accuracy",
+   "value": 0.925,
+   "denominator": 200,
+   "source": "same",
+   "mcnemar": {"full_only": 6, "control_only": 20, "p_exact_two_sided": 0.009355306625366211},
+   "status": "NEGATIVE_REPLICATION"
+  },
+  {
+   "id": "M05",
+   "metric": "E127-A sealed cv_filter accuracy",
+   "value": 0.995,
+   "denominator": 200,
+   "source": "artifacts/e127/cv_selection/results.json",
+   "status": "EXPLAINED_BY_COMPUTE"
+  },
+  {
+   "id": "M06",
+   "metric": "E127-B sealed cv_filter_full accuracy",
+   "value": 0.98,
+   "denominator": 200,
+   "source": "artifacts/e127b/compute_matched/results.json",
+   "status": "NOT_BETTER_THAN_COMPUTE_MATCHED"
+  },
+  {
+   "id": "M07",
+   "metric": "E127-B sealed compute-matched-full accuracy",
+   "value": 0.975,
+   "denominator": 200,
+   "source": "same",
+   "mcnemar": {"cv_only": 2, "cm_only": 1, "p_exact_two_sided": 1.0},
+   "verdict": "GAIN_WAS_COMPUTE"
+  },
+  {
+   "id": "M08",
+   "metric": "E124 self-improvement candidates promoted",
+   "value": 0,
+   "denominator": 30,
+   "source": "artifacts/e124/self_improvement/results.json",
+   "baseline_sealed_accuracy": 0.975,
+   "status": "NONE_PROMOTED"
+  },
+  {
+   "id": "M09",
+   "metric": "E124 LoRA held-out accuracy before/after",
+   "value": 0.0,
+   "numerator": 0,
+   "denominator": 40,
+   "source": "artifacts/e124/neural/results.json",
+   "detail": "adapter tensors 16, adapter sha256 8c149c24..., loss 2.1755 -> 1.9227, 160 steps, heldout predictions all 1",
+   "status": "FAILED_EXPERIMENT_PRESERVED"
+  },
+  {
+   "id": "M10",
+   "metric": "E124 causal decision gain (active - passive)",
+   "value": 0.0026,
+   "source": "artifacts/e124/causal_world_model/results.json",
+   "detail": "active 0.4453 vs passive 0.4427, 768 decisions, 12 worlds",
+   "status": "SMALL_BUT_POSITIVE"
+  },
+  {
+   "id": "M11",
+   "metric": "E124 collective best team - best single",
+   "value": 0.0492,
+   "source": "artifacts/e124/collective/results.json",
+   "detail": "evidence_weighted 0.9642 vs single 0.915, 12 workers, 3 Byzantine, synthetic binary task",
+   "status": "SURVIVES_IN_FILE_BUT_NOT_COMPUTE_MATCHED"
+  },
+  {
+   "id": "M12",
+   "metric": "E124 12-hour mission elapsed",
+   "value": 43210.59,
+   "unit": "seconds",
+   "source": "artifacts/e124/mission_12h/status.json",
+   "detail": "COMPLETED, 2142 cycles, 2136 useful, 0 failed, 214 checkpoints, journal_verified true, head 84f6d6ee...",
+   "status": "ELAPSED_TIME_CONFIRMED; DIVERSE_PRODUCTIVE_CONTENT_NOT_INDEPENDENTLY_ASSESSED"
+  },
+  {
+   "id": "M13",
+   "metric": "SWE-bench Verified resolved (E124.1 evidence snapshot)",
+   "value": 189,
+   "numerator": 189,
+   "denominator": 486,
+   "source": "clawx-site/evidence/e124-1-2026-11-21/evidence.json",
+   "timestamp": "2026-11-21T05:14:53Z",
+   "status": "STALE_SNAPSHOT"
+  },
+  {
+   "id": "M14",
+   "metric": "SWE-bench Verified resolved (current aggregate)",
+   "value": 257,
+   "numerator": 257,
+   "denominator": 500,
+   "source": "artifacts/e124/swebench/full_results.json and artifacts/e124/rank/last_run.json",
+   "detail": "89 official report files, 279 report-level resolutions, 257 unique IDs; 0 IDs outside full_results; rank 75/136 in the public table snapshot",
+   "status": "CURRENT_AGGREGATE"
+  }
+ ],
+ "discrepancies": [
+  {
+   "id": "D01",
+   "issue": "E124 full arm 0.9786 did not replicate on E125-A fresh variants (0.855 vs 0.925).",
+   "resolution": "The E125-A variants were new data seeds and new parameter draws for the SAME eight mechanisms and the SAME primitive library. That tests interpolation, not a new mechanism. The E124 headline was within-grammar performance. E127-B then showed the apparent recovery was compute. E125 therefore introduces irreducible depth-3 rules and separate A-E novelty categories.",
+   "status": "RESOLVED"
+  },
+  {
+   "id": "D02",
+   "issue": "Why did E125-A find 85.5% vs 92.5% for the compute-matched control?",
+   "resolution": "Selection variance: several depth-2 hypotheses fit the 12 training rows exactly; fixed-order search retained a spurious one, while the random-order control happened to retain a better one. The paired difference is real in that run (6 vs 20, p=0.0094) but it is a property of the search order, not of mechanism understanding.",
+   "status": "RESOLVED"
+  },
+  {
+   "id": "D03",
+   "issue": "Were E124 held-out examples genuinely unseen mechanisms?",
+   "resolution": "No. They were fresh instances from the same eight paradigms and primitive library. E125 separates A (new examples), B (new combinations), C (new irreducible rules), D (new primitives), E (new environments).",
+   "status": "RESOLVED"
+  },
+  {
+   "id": "D04",
+   "issue": "Why did E124 promote 0 of 30 self-improvement candidates?",
+   "resolution": "Baseline sealed accuracy was 0.975. Every candidate that gained on one slice lost on the regression or canary slice; the promotion rule required a held-out gain and all governance stages. Zero promotion is the correct outcome, not a bug. The run did not show that self-improvement is impossible; it showed none of these 30 knobs cleared the bar.",
+   "status": "RESOLVED"
+  },
+  {
+   "id": "D05",
+   "issue": "Why did the E124 LoRA change weights but not improve held-out performance?",
+   "resolution": "The evaluation asked a 0.5B CPU model for multi-digit arithmetic in a raw continuation format; before and after, every answer was the token '1'. Training loss moved 2.1755 -> 1.9227 over 160 steps. This is an evaluation-format and capacity failure, not evidence that parameter updates cannot help. E125 uses a representable lexicon task, proves the weight change, and separates LoRA from full fine-tuning.",
+   "status": "RESOLVED_BY_E125_ADAPTATION"
+  },
+  {
+   "id": "D06",
+   "issue": "Why was the E124 causal decision gain only 0.0026?",
+   "resolution": "The active policy barely differed from passive (0.4453 vs 0.4427) under a discrete two-cause world with 64 steps. The information value of the intervention was small in that design. E125 uses Markov-equivalent graph pairs where passive observation cannot orient the edge; active vs passive is +12.5 points (p=0.0018), while active vs random is 0.0.",
+   "status": "RESOLVED_WITH_A_LARGER_EFFECT_BUT_ACTIVE_NOT_BETTER_THAN_RANDOM"
+  },
+  {
+   "id": "D07",
+   "issue": "Does the 0.0492 collective advantage survive stronger compute-matched controls?",
+   "resolution": "UNRESOLVED for E124: the original run did not match total inference budget or independent evaluation. E125's own collective uses paired agents at 12 calls/task and finds dynamic 0.70 vs best single 0.483 (+21.7 points, p=6.5e-8); this does not retroactively validate E124's 0.0492.",
+   "status": "UNRESOLVED_FOR_E124"
+  },
+  {
+   "id": "D08",
+   "issue": "Is the 12-hour mission reconciled across homepage, proof center, E123 gate matrix, and signed bundle?",
+   "resolution": "E123's gate matrix says G11 BLOCKED because that page was written before the E124 run. E124's signed status says COMPLETED at 43,210.59 s with a valid journal. Both can be true at different times, but the public pages do not carry the timestamp distinction. The elapsed time is supported; 'useful' is the engine's own counter and the mission content is repetitive capability induction, not a 12-hour diverse research mission. Marked PARTIAL for productive diversity.",
+   "status": "PARTIALLY_RESOLVED"
+  },
+  {
+   "id": "D09",
+   "issue": "Why do public SWE-bench counts differ (189/486 vs 257/500 vs rank 110 vs 75)?",
+   "resolution": "E124.1 evidence.json is a 05:14:53Z snapshot (189 resolved, 486 evaluated, rank 110). Later official report files raised the aggregate to 257 unique resolved / 500 evaluated, rank 75. The full_results union matches the official report union exactly (257; 0 IDs outside). The 189 figure is a stale snapshot, not a contradiction of the raw reports. It must be labelled historical.",
+   "status": "RESOLVED_AS_STALE_SNAPSHOT"
+  },
+  {
+   "id": "D10",
+   "issue": "Are the E124 published results reproducible from a clean checkout?",
+   "resolution": "A replay on 2026-11-21 found transfer, collective, discovery and causal results byte-identical; self-improvement was NOT byte-identical (artifacts/e124/replay_2026-11-21/replay.json). The capability challenge was not rerun from a clean checkout in that replay. E125 ships a standalone verifier that recomputes its own numbers from raw rows.",
+   "status": "PARTIALLY_REPRODUCIBLE"
+  }
+ ]
+}

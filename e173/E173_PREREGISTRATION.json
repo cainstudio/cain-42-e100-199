@@ -1,0 +1,112 @@
+{
+ "schema": "cain42.e173.preregistration.v1",
+ "evolution": "E173",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "written_at": "2026-11-24T12:26:13Z",
+ "question": "On REAL public benchmarks (MATH competition maths, HumanEval code), does the solving process the organism selects for itself on development problems beat its original naive process on sealed problems it never used, and does that replicate?",
+ "data": {
+  "fetched_at": "2026-11-24T12:24:17Z",
+  "sources": {
+   "MATH": "EleutherAI/hendrycks_math (Hendrycks et al. 2021), test split, Level 5, simple final answers",
+   "HumanEval": "openai/openai_humaneval (Chen et al. 2021), 164 problems, hidden tests"
+  },
+  "split_seed": 173,
+  "level5_simple_available": 1253,
+  "splits": {
+   "math_dev": {
+    "n": 40,
+    "sha256": "9573f46725511ac46189e6ab08aa05729d56317ac72c39501ac23cd13b688feb"
+   },
+   "math_sealed": {
+    "n": 200,
+    "sha256": "6a2bfe1bd490411c1fdfc8807439c6c783500f4ef2badca64b9ac3f80051f028"
+   },
+   "math_replication": {
+    "n": 100,
+    "sha256": "200d5e4b52c0fa5c0e1adb5a7c1f9a4134601753d9d01c1cfec40ff0f854b0b1"
+   },
+   "code_dev": {
+    "n": 40,
+    "sha256": "73068cc8108dea623f30512855c0d67221b369c3d62a8476943237d7ff11c154"
+   },
+   "code_sealed": {
+    "n": 84,
+    "sha256": "59392da6b81e304e1bb8fc7a258c1a380aaf5102af1c0bf24ca0e1927f5e24b5"
+   },
+   "code_replication": {
+    "n": 40,
+    "sha256": "283a115d5d35d465945c4b05bc385db27fd5df11ce85c651d5545777b0b6298c"
+   }
+  },
+  "contamination_note": "Both benchmarks are public and may appear in the model's training data; E173 compares solving processes on the same model, so contamination affects all arms equally but inflates absolute accuracy."
+ },
+ "model": "claude-haiku-5-5",
+ "call_cap_per_problem": 2,
+ "api_ceiling_usd": 2.5,
+ "process_spaces": {
+  "math": {
+   "style": [
+    "direct",
+    "cot"
+   ],
+   "tool": [
+    "none",
+    "python"
+   ],
+   "second": [
+    "none",
+    "verify",
+    "crosscheck"
+   ]
+  },
+  "code": {
+   "plan": [
+    "direct",
+    "plan_first"
+   ],
+   "second": [
+    "none",
+    "self_review",
+    "doctest_repair"
+   ]
+  }
+ },
+ "theta0": {
+  "math": {
+   "style": "direct",
+   "tool": "none",
+   "second": "none"
+  },
+  "code": {
+   "plan": "direct",
+   "second": "none"
+  }
+ },
+ "selection_rule": "exhaustive evaluation of every process on the development split only; pick highest development accuracy, ties -> fewer mean calls, then theta0",
+ "random_control_seed": 173,
+ "unit": "one benchmark problem, paired across processes",
+ "hypotheses": {
+  "H0": "selection changes the process (per domain; else that domain's tests are NOT_TESTABLE)",
+  "H1": "math: selected - original accuracy on the 200 sealed MATH problems",
+  "H2": "code: selected - original pass rate on the 84 sealed HumanEval problems",
+  "H3": "selected - random process (per domain)",
+  "H4": "replication on the second held-out set (100 MATH / 40 HumanEval)"
+ },
+ "decision_rule": "SUPPORTED iff mean diff > 0, 95% CI > 0, Holm p < 0.05 (Holm over H1, H2); below 0.02 labelled SUPPORTED_SMALL; exact McNemar reported",
+ "scoring": {
+  "math": "final answer string normalised (fractions/decimals compared numerically to 6 d.p.); the same scorer for every process",
+  "code": "the official HumanEval hidden test `check(entry_point)` executed in a no-network bubblewrap sandbox"
+ },
+ "disclosures": [
+  "Public benchmarks may be in the model's training data; contamination affects every process equally but inflates absolute accuracy.",
+  "The processes are designed strategies; the organism selects among them on development data; it does not invent new strategies.",
+  "SWE-bench and ARC are not run in E173 (see the real-benchmark plan); MATH and HumanEval are real but smaller benchmarks.",
+  "Answer normalisation for MATH is heuristic; it can mark some correct answers wrong, equally for every process."
+ ],
+ "code_sha256": {
+  "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "analyze.py": "ffbf446ceb416b1b3b5e86a96e941fb34232efc2eea6132d282692854f854c8d",
+  "experiments.py": "08d6ffc6240b5b55ef4037e3c636bc9f4d4a96e6a3f1e2603f34d516b778652c",
+  "solver.py": "809f27cb1cfdfc0ff474859d39316e82f5d83b393d287e15dbd55e24bdaec1d7"
+ }
+}

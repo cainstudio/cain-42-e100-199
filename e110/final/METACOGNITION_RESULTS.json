@@ -1,0 +1,19 @@
+{
+ "abstain": {
+  "abstained": true,
+  "adversary_rejected": null,
+  "approval": null,
+  "arm": "E_full",
+  "attempts": 3,
+  "choice": "ABSTAIN",
+  "false_accept": false,
+  "mission": "M7_abstain",
+  "recovered": null,
+  "seconds": 0.0,
+  "solved": true,
+  "verified": true,
+  "vertical": "science"
+ },
+ "adversary_rejected": true,
+ "false_accepts": 0
+}

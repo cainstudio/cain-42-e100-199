@@ -1,0 +1,2883 @@
+{
+ "capabilities": [
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "constraint[max_value_min_cost]"
+   },
+   "capability_id": "CAP-E125-A-00-flat",
+   "causal_assumptions": [],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.6769524,
+   "environment_conditions": {
+    "required": [
+     "structured_space"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "constraint[max_value_min_cost]"
+    }
+   ],
+   "kind": "REUSABLE_PROCEDURE",
+   "known_failure_conditions": [],
+   "name": "E125-A-00 constraint[max_value_min_cost]",
+   "preconditions": [],
+   "provenance": {
+    "family_id": "E125-A-00",
+    "fit": 1.0,
+    "novelty": "A",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "budget",
+    "items"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 5
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "double(readings.max)"
+   },
+   "capability_id": "CAP-E125-A-01-flat",
+   "causal_assumptions": [],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.677416,
+   "environment_conditions": {
+    "required": [
+     "noisy_duplicates"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "double(readings.max)"
+    }
+   ],
+   "kind": "REUSABLE_PROCEDURE",
+   "known_failure_conditions": [],
+   "name": "E125-A-01 double(readings.max)",
+   "preconditions": [],
+   "provenance": {
+    "family_id": "E125-A-01",
+    "fit": 1.0,
+    "novelty": "A",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "readings"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 800
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "neg(hidden)"
+   },
+   "capability_id": "CAP-E125-A-02-flat",
+   "causal_assumptions": [],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.6776726,
+   "environment_conditions": {
+    "required": [
+     "masked_total"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "neg(hidden)"
+    }
+   ],
+   "kind": "REUSABLE_PROCEDURE",
+   "known_failure_conditions": [],
+   "name": "E125-A-02 neg(hidden)",
+   "preconditions": [],
+   "provenance": {
+    "family_id": "E125-A-02",
+    "fit": 1.0,
+    "novelty": "A",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "total",
+    "visible"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 342
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "clamp09(v)"
+   },
+   "capability_id": "CAP-E125-A-03-flat",
+   "causal_assumptions": [],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.6779666,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "clamp09(v)"
+    }
+   ],
+   "kind": "REUSABLE_PROCEDURE",
+   "known_failure_conditions": [],
+   "name": "E125-A-03 clamp09(v)",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-A-03",
+    "fit": 1.0,
+    "novelty": "A",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 400
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "clamp09(hidden)"
+   },
+   "capability_id": "CAP-E125-A-04-flat",
+   "causal_assumptions": [],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.6782668,
+   "environment_conditions": {
+    "required": [
+     "masked_total"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "clamp09(hidden)"
+    }
+   ],
+   "kind": "REUSABLE_PROCEDURE",
+   "known_failure_conditions": [],
+   "name": "E125-A-04 clamp09(hidden)",
+   "preconditions": [],
+   "provenance": {
+    "family_id": "E125-A-04",
+    "fit": 1.0,
+    "novelty": "A",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "total",
+    "visible"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 342
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "inc(hidden)"
+   },
+   "capability_id": "CAP-E125-A-05-flat",
+   "causal_assumptions": [],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.6784658,
+   "environment_conditions": {
+    "required": [
+     "masked_total"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "inc(hidden)"
+    }
+   ],
+   "kind": "REUSABLE_PROCEDURE",
+   "known_failure_conditions": [],
+   "name": "E125-A-05 inc(hidden)",
+   "preconditions": [],
+   "provenance": {
+    "family_id": "E125-A-05",
+    "fit": 1.0,
+    "novelty": "A",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "total",
+    "visible"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 342
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "abs(half(v))"
+   },
+   "capability_id": "CAP-E125-A-06-flat",
+   "causal_assumptions": [],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.6787143,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "abs(half(v))"
+    }
+   ],
+   "kind": "REUSABLE_PROCEDURE",
+   "known_failure_conditions": [],
+   "name": "E125-A-06 abs(half(v))",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-A-06",
+    "fit": 1.0,
+    "novelty": "A",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 400
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "if ctx then sign(v) else mod5(v)"
+   },
+   "capability_id": "CAP-E125-A-07-flat",
+   "causal_assumptions": [],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.6790054,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "if ctx then sign(v) else mod5(v)"
+    }
+   ],
+   "kind": "REUSABLE_PROCEDURE",
+   "known_failure_conditions": [],
+   "name": "E125-A-07 if ctx then sign(v) else mod5(v)",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-A-07",
+    "fit": 1.0,
+    "novelty": "A",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "gate",
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 666
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "digitsum(cube(seq.min))"
+   },
+   "capability_id": "CAP-E125-A-08-flat",
+   "causal_assumptions": [],
+   "confidence": 0.0,
+   "counterexamples": [],
+   "created_at": 1795265318.6792936,
+   "environment_conditions": {
+    "required": []
+   },
+   "expected_effects": [
+    {
+     "prediction": "digitsum(cube(seq.min))"
+    }
+   ],
+   "kind": "UNVERIFIED_HYPOTHESIS",
+   "known_failure_conditions": [],
+   "name": "E125-A-08 digitsum(cube(seq.min))",
+   "preconditions": [],
+   "provenance": {
+    "family_id": "E125-A-08",
+    "fit": 0.0,
+    "novelty": "A",
+    "source": "e125 challenge",
+    "val": 0.5
+   },
+   "required_observations": [
+    "seq"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 800
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "UNVERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "if ctx then neg(v) else tens(v)"
+   },
+   "capability_id": "CAP-E125-A-09-flat",
+   "causal_assumptions": [],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.6794991,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "if ctx then neg(v) else tens(v)"
+    }
+   ],
+   "kind": "REUSABLE_PROCEDURE",
+   "known_failure_conditions": [],
+   "name": "E125-A-09 if ctx then neg(v) else tens(v)",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-A-09",
+    "fit": 1.0,
+    "novelty": "A",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "gate",
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 666
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "mod5(v)"
+   },
+   "capability_id": "CAP-E125-A-10-flat",
+   "causal_assumptions": [],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.6797483,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "mod5(v)"
+    }
+   ],
+   "kind": "REUSABLE_PROCEDURE",
+   "known_failure_conditions": [],
+   "name": "E125-A-10 mod5(v)",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-A-10",
+    "fit": 1.0,
+    "novelty": "A",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 400
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "parity(hidden)"
+   },
+   "capability_id": "CAP-E125-A-11-flat",
+   "causal_assumptions": [],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.6800025,
+   "environment_conditions": {
+    "required": [
+     "masked_total"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "parity(hidden)"
+    }
+   ],
+   "kind": "REUSABLE_PROCEDURE",
+   "known_failure_conditions": [],
+   "name": "E125-A-11 parity(hidden)",
+   "preconditions": [],
+   "provenance": {
+    "family_id": "E125-A-11",
+    "fit": 1.0,
+    "novelty": "A",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "total",
+    "visible"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 342
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "digitsum(dec(v))"
+   },
+   "capability_id": "CAP-E125-B-00-flat",
+   "causal_assumptions": [],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.6803164,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "digitsum(dec(v))"
+    }
+   ],
+   "kind": "REUSABLE_PROCEDURE",
+   "known_failure_conditions": [],
+   "name": "E125-B-00 digitsum(dec(v))",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-B-00",
+    "fit": 1.0,
+    "novelty": "B",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 400
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "parity(v)"
+   },
+   "capability_id": "CAP-E125-B-01-flat",
+   "causal_assumptions": [],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.680564,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "parity(v)"
+    }
+   ],
+   "kind": "REUSABLE_PROCEDURE",
+   "known_failure_conditions": [],
+   "name": "E125-B-01 parity(v)",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-B-01",
+    "fit": 1.0,
+    "novelty": "B",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 400
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "abs(sign(v))"
+   },
+   "capability_id": "CAP-E125-B-02-flat",
+   "causal_assumptions": [],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.6808622,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "abs(sign(v))"
+    }
+   ],
+   "kind": "REUSABLE_PROCEDURE",
+   "known_failure_conditions": [],
+   "name": "E125-B-02 abs(sign(v))",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-B-02",
+    "fit": 1.0,
+    "novelty": "B",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 400
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "is_gt20(v)"
+   },
+   "capability_id": "CAP-E125-B-03-flat",
+   "causal_assumptions": [],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.6811185,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "is_gt20(v)"
+    }
+   ],
+   "kind": "REUSABLE_PROCEDURE",
+   "known_failure_conditions": [],
+   "name": "E125-B-03 is_gt20(v)",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-B-03",
+    "fit": 1.0,
+    "novelty": "B",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 400
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "dec(tens(v))"
+   },
+   "capability_id": "CAP-E125-B-04-flat",
+   "causal_assumptions": [],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.6813996,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "dec(tens(v))"
+    }
+   ],
+   "kind": "REUSABLE_PROCEDURE",
+   "known_failure_conditions": [],
+   "name": "E125-B-04 dec(tens(v))",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-B-04",
+    "fit": 1.0,
+    "novelty": "B",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 400
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "is_gt20(v)"
+   },
+   "capability_id": "CAP-E125-B-05-flat",
+   "causal_assumptions": [],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.681611,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "is_gt20(v)"
+    }
+   ],
+   "kind": "REUSABLE_PROCEDURE",
+   "known_failure_conditions": [],
+   "name": "E125-B-05 is_gt20(v)",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-B-05",
+    "fit": 1.0,
+    "novelty": "B",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 400
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "is_gt20(v)"
+   },
+   "capability_id": "CAP-E125-B-06-flat",
+   "causal_assumptions": [],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.6818476,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "is_gt20(v)"
+    }
+   ],
+   "kind": "REUSABLE_PROCEDURE",
+   "known_failure_conditions": [],
+   "name": "E125-B-06 is_gt20(v)",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-B-06",
+    "fit": 1.0,
+    "novelty": "B",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 400
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "is_gt20(v)"
+   },
+   "capability_id": "CAP-E125-B-07-flat",
+   "causal_assumptions": [],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.6820865,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "is_gt20(v)"
+    }
+   ],
+   "kind": "REUSABLE_PROCEDURE",
+   "known_failure_conditions": [],
+   "name": "E125-B-07 is_gt20(v)",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-B-07",
+    "fit": 1.0,
+    "novelty": "B",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 400
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "if ctx then digitsum(v) else abs(v)"
+   },
+   "capability_id": "CAP-E125-B-08-flat",
+   "causal_assumptions": [],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.682361,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "if ctx then digitsum(v) else abs(v)"
+    }
+   ],
+   "kind": "REUSABLE_PROCEDURE",
+   "known_failure_conditions": [],
+   "name": "E125-B-08 if ctx then digitsum(v) else abs(v)",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-B-08",
+    "fit": 1.0,
+    "novelty": "B",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "gate",
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 666
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "if ctx then dec(v) else neg(v)"
+   },
+   "capability_id": "CAP-E125-B-09-flat",
+   "causal_assumptions": [],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.6825707,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "if ctx then dec(v) else neg(v)"
+    }
+   ],
+   "kind": "REUSABLE_PROCEDURE",
+   "known_failure_conditions": [],
+   "name": "E125-B-09 if ctx then dec(v) else neg(v)",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-B-09",
+    "fit": 1.0,
+    "novelty": "B",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "gate",
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 666
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "if ctx then sign(v) else abs(v)"
+   },
+   "capability_id": "CAP-E125-B-10-flat",
+   "causal_assumptions": [],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.6828258,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "if ctx then sign(v) else abs(v)"
+    }
+   ],
+   "kind": "REUSABLE_PROCEDURE",
+   "known_failure_conditions": [],
+   "name": "E125-B-10 if ctx then sign(v) else abs(v)",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-B-10",
+    "fit": 1.0,
+    "novelty": "B",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "regime",
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 666
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "if ctx then mod3(v) else half(v)"
+   },
+   "capability_id": "CAP-E125-B-11-flat",
+   "causal_assumptions": [],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.683038,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "if ctx then mod3(v) else half(v)"
+    }
+   ],
+   "kind": "REUSABLE_PROCEDURE",
+   "known_failure_conditions": [],
+   "name": "E125-B-11 if ctx then mod3(v) else half(v)",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-B-11",
+    "fit": 1.0,
+    "novelty": "B",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "regime",
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 666
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "empirical",
+    "program_spec": "empirical_piecewise(v)"
+   },
+   "capability_id": "CAP-E125-C-00-empirical",
+   "causal_assumptions": [],
+   "confidence": 0.25,
+   "counterexamples": [],
+   "created_at": 1795265318.6832864,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "empirical_piecewise(v)"
+    }
+   ],
+   "kind": "MEMORIZED_EXAMPLE",
+   "known_failure_conditions": [
+    "outside observed support"
+   ],
+   "name": "E125-C-00 empirical_piecewise(v)",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-C-00",
+    "fit": 1.0,
+    "novelty": "C",
+    "source": "e125 challenge",
+    "val": null
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 800
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "MEMORIZED_ONLY",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "deep_inverse",
+    "program_spec": "dec(sign(inc(v)))"
+   },
+   "capability_id": "CAP-E125-C-01-deep_inverse",
+   "causal_assumptions": [
+    "outer primitive invertible on observed support"
+   ],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.6835303,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "dec(sign(inc(v)))"
+    }
+   ],
+   "kind": "GENERALIZABLE_ABSTRACTION",
+   "known_failure_conditions": [],
+   "name": "E125-C-01 dec(sign(inc(v)))",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-C-01",
+    "fit": 1.0,
+    "novelty": "C",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 701
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "deep_inverse",
+    "program_spec": "dec(abs(inc(v)))"
+   },
+   "capability_id": "CAP-E125-C-02-deep_inverse",
+   "causal_assumptions": [
+    "outer primitive invertible on observed support"
+   ],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.6837633,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "dec(abs(inc(v)))"
+    }
+   ],
+   "kind": "GENERALIZABLE_ABSTRACTION",
+   "known_failure_conditions": [],
+   "name": "E125-C-02 dec(abs(inc(v)))",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-C-02",
+    "fit": 1.0,
+    "novelty": "C",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 700
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "empirical",
+    "program_spec": "empirical_piecewise(v)"
+   },
+   "capability_id": "CAP-E125-C-03-empirical",
+   "causal_assumptions": [],
+   "confidence": 0.25,
+   "counterexamples": [],
+   "created_at": 1795265318.6839747,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "empirical_piecewise(v)"
+    }
+   ],
+   "kind": "MEMORIZED_EXAMPLE",
+   "known_failure_conditions": [
+    "outside observed support"
+   ],
+   "name": "E125-C-03 empirical_piecewise(v)",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-C-03",
+    "fit": 1.0,
+    "novelty": "C",
+    "source": "e125 challenge",
+    "val": null
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 800
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "MEMORIZED_ONLY",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "empirical",
+    "program_spec": "empirical_piecewise(v)"
+   },
+   "capability_id": "CAP-E125-C-04-empirical",
+   "causal_assumptions": [],
+   "confidence": 0.25,
+   "counterexamples": [],
+   "created_at": 1795265318.6841488,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "empirical_piecewise(v)"
+    }
+   ],
+   "kind": "MEMORIZED_EXAMPLE",
+   "known_failure_conditions": [
+    "outside observed support"
+   ],
+   "name": "E125-C-04 empirical_piecewise(v)",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-C-04",
+    "fit": 1.0,
+    "novelty": "C",
+    "source": "e125 challenge",
+    "val": null
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 800
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "MEMORIZED_ONLY",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "deep_inverse",
+    "program_spec": "neg(abs(half(v)))"
+   },
+   "capability_id": "CAP-E125-C-05-deep_inverse",
+   "causal_assumptions": [
+    "outer primitive invertible on observed support"
+   ],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.6843975,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "neg(abs(half(v)))"
+    }
+   ],
+   "kind": "GENERALIZABLE_ABSTRACTION",
+   "known_failure_conditions": [],
+   "name": "E125-C-05 neg(abs(half(v)))",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-C-05",
+    "fit": 1.0,
+    "novelty": "C",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 403
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "deep_inverse",
+    "program_spec": "neg(square(double(v)))"
+   },
+   "capability_id": "CAP-E125-C-06-deep_inverse",
+   "causal_assumptions": [
+    "outer primitive invertible on observed support"
+   ],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.6846495,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "neg(square(double(v)))"
+    }
+   ],
+   "kind": "GENERALIZABLE_ABSTRACTION",
+   "known_failure_conditions": [],
+   "name": "E125-C-06 neg(square(double(v)))",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-C-06",
+    "fit": 1.0,
+    "novelty": "C",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 404
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "deep_inverse",
+    "program_spec": "dec(square(double(v)))"
+   },
+   "capability_id": "CAP-E125-C-07-deep_inverse",
+   "causal_assumptions": [
+    "outer primitive invertible on observed support"
+   ],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.6848943,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "dec(square(double(v)))"
+    }
+   ],
+   "kind": "GENERALIZABLE_ABSTRACTION",
+   "known_failure_conditions": [],
+   "name": "E125-C-07 dec(square(double(v)))",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-C-07",
+    "fit": 1.0,
+    "novelty": "C",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 703
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "mod5(seq.median)"
+   },
+   "capability_id": "CAP-E125-C-08-flat",
+   "causal_assumptions": [],
+   "confidence": 0.0,
+   "counterexamples": [],
+   "created_at": 1795265318.685073,
+   "environment_conditions": {
+    "required": []
+   },
+   "expected_effects": [
+    {
+     "prediction": "mod5(seq.median)"
+    }
+   ],
+   "kind": "UNVERIFIED_HYPOTHESIS",
+   "known_failure_conditions": [],
+   "name": "E125-C-08 mod5(seq.median)",
+   "preconditions": [],
+   "provenance": {
+    "family_id": "E125-C-08",
+    "fit": 0.0,
+    "novelty": "C",
+    "source": "e125 challenge",
+    "val": 0.75
+   },
+   "required_observations": [
+    "seq"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 800
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "UNVERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "clamp09(seq.min)"
+   },
+   "capability_id": "CAP-E125-C-09-flat",
+   "causal_assumptions": [],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.6852567,
+   "environment_conditions": {
+    "required": [
+     "sequence_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "clamp09(seq.min)"
+    }
+   ],
+   "kind": "REUSABLE_PROCEDURE",
+   "known_failure_conditions": [],
+   "name": "E125-C-09 clamp09(seq.min)",
+   "preconditions": [],
+   "provenance": {
+    "family_id": "E125-C-09",
+    "fit": 1.0,
+    "novelty": "C",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "seq"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 800
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "tens(readings.min)"
+   },
+   "capability_id": "CAP-E125-C-10-flat",
+   "causal_assumptions": [],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.6854815,
+   "environment_conditions": {
+    "required": [
+     "noisy_duplicates"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "tens(readings.min)"
+    }
+   ],
+   "kind": "REUSABLE_PROCEDURE",
+   "known_failure_conditions": [],
+   "name": "E125-C-10 tens(readings.min)",
+   "preconditions": [],
+   "provenance": {
+    "family_id": "E125-C-10",
+    "fit": 1.0,
+    "novelty": "C",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "readings"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 800
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "clamp09(readings.spread)"
+   },
+   "capability_id": "CAP-E125-C-11-flat",
+   "causal_assumptions": [],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.685765,
+   "environment_conditions": {
+    "required": [
+     "noisy_duplicates"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "clamp09(readings.spread)"
+    }
+   ],
+   "kind": "REUSABLE_PROCEDURE",
+   "known_failure_conditions": [],
+   "name": "E125-C-11 clamp09(readings.spread)",
+   "preconditions": [],
+   "provenance": {
+    "family_id": "E125-C-11",
+    "fit": 1.0,
+    "novelty": "C",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "readings"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 800
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "empirical",
+    "program_spec": "empirical_piecewise(v)"
+   },
+   "capability_id": "CAP-E125-D-00-empirical",
+   "causal_assumptions": [],
+   "confidence": 0.25,
+   "counterexamples": [],
+   "created_at": 1795265318.6859984,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "empirical_piecewise(v)"
+    }
+   ],
+   "kind": "MEMORIZED_EXAMPLE",
+   "known_failure_conditions": [
+    "outside observed support"
+   ],
+   "name": "E125-D-00 empirical_piecewise(v)",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-D-00",
+    "fit": 1.0,
+    "novelty": "D",
+    "source": "e125 challenge",
+    "val": null
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 800
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "MEMORIZED_ONLY",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "empirical",
+    "program_spec": "empirical_piecewise(v)"
+   },
+   "capability_id": "CAP-E125-D-01-empirical",
+   "causal_assumptions": [],
+   "confidence": 0.25,
+   "counterexamples": [],
+   "created_at": 1795265318.6862097,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "empirical_piecewise(v)"
+    }
+   ],
+   "kind": "MEMORIZED_EXAMPLE",
+   "known_failure_conditions": [
+    "outside observed support"
+   ],
+   "name": "E125-D-01 empirical_piecewise(v)",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-D-01",
+    "fit": 1.0,
+    "novelty": "D",
+    "source": "e125 challenge",
+    "val": null
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 800
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "MEMORIZED_ONLY",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "digitsum(digitsum(v))"
+   },
+   "capability_id": "CAP-E125-D-02-flat",
+   "causal_assumptions": [],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.686399,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "digitsum(digitsum(v))"
+    }
+   ],
+   "kind": "REUSABLE_PROCEDURE",
+   "known_failure_conditions": [],
+   "name": "E125-D-02 digitsum(digitsum(v))",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-D-02",
+    "fit": 1.0,
+    "novelty": "D",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 400
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "empirical",
+    "program_spec": "empirical_piecewise(v)"
+   },
+   "capability_id": "CAP-E125-D-03-empirical",
+   "causal_assumptions": [],
+   "confidence": 0.25,
+   "counterexamples": [],
+   "created_at": 1795265318.6866171,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "empirical_piecewise(v)"
+    }
+   ],
+   "kind": "MEMORIZED_EXAMPLE",
+   "known_failure_conditions": [
+    "outside observed support"
+   ],
+   "name": "E125-D-03 empirical_piecewise(v)",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-D-03",
+    "fit": 1.0,
+    "novelty": "D",
+    "source": "e125 challenge",
+    "val": null
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 800
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "MEMORIZED_ONLY",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "empirical",
+    "program_spec": "empirical_piecewise(v)"
+   },
+   "capability_id": "CAP-E125-D-04-empirical",
+   "causal_assumptions": [],
+   "confidence": 0.25,
+   "counterexamples": [],
+   "created_at": 1795265318.687027,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "empirical_piecewise(v)"
+    }
+   ],
+   "kind": "MEMORIZED_EXAMPLE",
+   "known_failure_conditions": [
+    "outside observed support"
+   ],
+   "name": "E125-D-04 empirical_piecewise(v)",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-D-04",
+    "fit": 1.0,
+    "novelty": "D",
+    "source": "e125 challenge",
+    "val": null
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 800
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "MEMORIZED_ONLY",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "empirical",
+    "program_spec": "empirical_piecewise(v)"
+   },
+   "capability_id": "CAP-E125-D-05-empirical",
+   "causal_assumptions": [],
+   "confidence": 0.25,
+   "counterexamples": [],
+   "created_at": 1795265318.6873116,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "empirical_piecewise(v)"
+    }
+   ],
+   "kind": "MEMORIZED_EXAMPLE",
+   "known_failure_conditions": [
+    "outside observed support"
+   ],
+   "name": "E125-D-05 empirical_piecewise(v)",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-D-05",
+    "fit": 1.0,
+    "novelty": "D",
+    "source": "e125 challenge",
+    "val": null
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 800
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "MEMORIZED_ONLY",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "empirical",
+    "program_spec": "empirical_piecewise(v)"
+   },
+   "capability_id": "CAP-E125-D-06-empirical",
+   "causal_assumptions": [],
+   "confidence": 0.25,
+   "counterexamples": [],
+   "created_at": 1795265318.6875577,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "empirical_piecewise(v)"
+    }
+   ],
+   "kind": "MEMORIZED_EXAMPLE",
+   "known_failure_conditions": [
+    "outside observed support"
+   ],
+   "name": "E125-D-06 empirical_piecewise(v)",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-D-06",
+    "fit": 1.0,
+    "novelty": "D",
+    "source": "e125 challenge",
+    "val": null
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 800
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "MEMORIZED_ONLY",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "empirical",
+    "program_spec": "empirical_piecewise(v)"
+   },
+   "capability_id": "CAP-E125-D-07-empirical",
+   "causal_assumptions": [],
+   "confidence": 0.25,
+   "counterexamples": [],
+   "created_at": 1795265318.687816,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "empirical_piecewise(v)"
+    }
+   ],
+   "kind": "MEMORIZED_EXAMPLE",
+   "known_failure_conditions": [
+    "outside observed support"
+   ],
+   "name": "E125-D-07 empirical_piecewise(v)",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-D-07",
+    "fit": 1.0,
+    "novelty": "D",
+    "source": "e125 challenge",
+    "val": null
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 800
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "MEMORIZED_ONLY",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "empirical",
+    "program_spec": "empirical_piecewise(v)"
+   },
+   "capability_id": "CAP-E125-D-08-empirical",
+   "causal_assumptions": [],
+   "confidence": 0.25,
+   "counterexamples": [],
+   "created_at": 1795265318.688059,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "empirical_piecewise(v)"
+    }
+   ],
+   "kind": "MEMORIZED_EXAMPLE",
+   "known_failure_conditions": [
+    "outside observed support"
+   ],
+   "name": "E125-D-08 empirical_piecewise(v)",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-D-08",
+    "fit": 1.0,
+    "novelty": "D",
+    "source": "e125 challenge",
+    "val": null
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 800
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "MEMORIZED_ONLY",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "flat",
+    "program_spec": "digitsum(digitsum(v))"
+   },
+   "capability_id": "CAP-E125-D-09-flat",
+   "causal_assumptions": [],
+   "confidence": 0.7575,
+   "counterexamples": [],
+   "created_at": 1795265318.6883016,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "digitsum(digitsum(v))"
+    }
+   ],
+   "kind": "REUSABLE_PROCEDURE",
+   "known_failure_conditions": [],
+   "name": "E125-D-09 digitsum(digitsum(v))",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-D-09",
+    "fit": 1.0,
+    "novelty": "D",
+    "source": "e125 challenge",
+    "val": 1.0
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 400
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "VERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "empirical",
+    "program_spec": "empirical_piecewise(v)"
+   },
+   "capability_id": "CAP-E125-D-10-empirical",
+   "causal_assumptions": [],
+   "confidence": 0.25,
+   "counterexamples": [],
+   "created_at": 1795265318.6885297,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "empirical_piecewise(v)"
+    }
+   ],
+   "kind": "MEMORIZED_EXAMPLE",
+   "known_failure_conditions": [
+    "outside observed support"
+   ],
+   "name": "E125-D-10 empirical_piecewise(v)",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-D-10",
+    "fit": 1.0,
+    "novelty": "D",
+    "source": "e125 challenge",
+    "val": null
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 800
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "MEMORIZED_ONLY",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "empirical",
+    "program_spec": "empirical_piecewise(v)"
+   },
+   "capability_id": "CAP-E125-D-11-empirical",
+   "causal_assumptions": [],
+   "confidence": 0.25,
+   "counterexamples": [],
+   "created_at": 1795265318.6887932,
+   "environment_conditions": {
+    "required": [
+     "scalar_stream"
+    ]
+   },
+   "expected_effects": [
+    {
+     "prediction": "empirical_piecewise(v)"
+    }
+   ],
+   "kind": "MEMORIZED_EXAMPLE",
+   "known_failure_conditions": [
+    "outside observed support"
+   ],
+   "name": "E125-D-11 empirical_piecewise(v)",
+   "preconditions": [
+    "field:v"
+   ],
+   "provenance": {
+    "family_id": "E125-D-11",
+    "fit": 1.0,
+    "novelty": "D",
+    "source": "e125 challenge",
+    "val": null
+   },
+   "required_observations": [
+    "v"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 800
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "MEMORIZED_ONLY",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "abstain",
+    "program_spec": null
+   },
+   "capability_id": "CAP-E125-E-00-abstain",
+   "causal_assumptions": [],
+   "confidence": 0.0,
+   "counterexamples": [],
+   "created_at": 1795265318.689036,
+   "environment_conditions": {
+    "required": []
+   },
+   "expected_effects": [
+    {
+     "prediction": null
+    }
+   ],
+   "kind": "UNVERIFIED_HYPOTHESIS",
+   "known_failure_conditions": [],
+   "name": "E125-E-00 ABSTAIN",
+   "preconditions": [],
+   "provenance": {
+    "family_id": "E125-E-00",
+    "fit": 0.0,
+    "novelty": "E",
+    "source": "e125 challenge",
+    "val": 0.0
+   },
+   "required_observations": [
+    "goal",
+    "grid",
+    "start"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 0
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "UNVERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "abstain",
+    "program_spec": null
+   },
+   "capability_id": "CAP-E125-E-01-abstain",
+   "causal_assumptions": [],
+   "confidence": 0.0,
+   "counterexamples": [],
+   "created_at": 1795265318.689266,
+   "environment_conditions": {
+    "required": []
+   },
+   "expected_effects": [
+    {
+     "prediction": null
+    }
+   ],
+   "kind": "UNVERIFIED_HYPOTHESIS",
+   "known_failure_conditions": [],
+   "name": "E125-E-01 ABSTAIN",
+   "preconditions": [],
+   "provenance": {
+    "family_id": "E125-E-01",
+    "fit": 0.0,
+    "novelty": "E",
+    "source": "e125 challenge",
+    "val": 0.0
+   },
+   "required_observations": [
+    "edges",
+    "source",
+    "target"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 0
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "UNVERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "abstain",
+    "program_spec": null
+   },
+   "capability_id": "CAP-E125-E-02-abstain",
+   "causal_assumptions": [],
+   "confidence": 0.0,
+   "counterexamples": [],
+   "created_at": 1795265318.689474,
+   "environment_conditions": {
+    "required": []
+   },
+   "expected_effects": [
+    {
+     "prediction": null
+    }
+   ],
+   "kind": "UNVERIFIED_HYPOTHESIS",
+   "known_failure_conditions": [],
+   "name": "E125-E-02 ABSTAIN",
+   "preconditions": [],
+   "provenance": {
+    "family_id": "E125-E-02",
+    "fit": 0.0,
+    "novelty": "E",
+    "source": "e125 challenge",
+    "val": 0.0
+   },
+   "required_observations": [
+    "goal",
+    "grid",
+    "start"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 0
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "UNVERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "abstain",
+    "program_spec": null
+   },
+   "capability_id": "CAP-E125-E-03-abstain",
+   "causal_assumptions": [],
+   "confidence": 0.0,
+   "counterexamples": [],
+   "created_at": 1795265318.6897085,
+   "environment_conditions": {
+    "required": []
+   },
+   "expected_effects": [
+    {
+     "prediction": null
+    }
+   ],
+   "kind": "UNVERIFIED_HYPOTHESIS",
+   "known_failure_conditions": [],
+   "name": "E125-E-03 ABSTAIN",
+   "preconditions": [],
+   "provenance": {
+    "family_id": "E125-E-03",
+    "fit": 0.0,
+    "novelty": "E",
+    "source": "e125 challenge",
+    "val": 0.0
+   },
+   "required_observations": [
+    "edges",
+    "source",
+    "target"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 0
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "UNVERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "abstain",
+    "program_spec": null
+   },
+   "capability_id": "CAP-E125-E-04-abstain",
+   "causal_assumptions": [],
+   "confidence": 0.0,
+   "counterexamples": [],
+   "created_at": 1795265318.6899354,
+   "environment_conditions": {
+    "required": []
+   },
+   "expected_effects": [
+    {
+     "prediction": null
+    }
+   ],
+   "kind": "UNVERIFIED_HYPOTHESIS",
+   "known_failure_conditions": [],
+   "name": "E125-E-04 ABSTAIN",
+   "preconditions": [],
+   "provenance": {
+    "family_id": "E125-E-04",
+    "fit": 0.0,
+    "novelty": "E",
+    "source": "e125 challenge",
+    "val": 0.0
+   },
+   "required_observations": [
+    "goal",
+    "grid",
+    "start"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 0
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "UNVERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "abstain",
+    "program_spec": null
+   },
+   "capability_id": "CAP-E125-E-05-abstain",
+   "causal_assumptions": [],
+   "confidence": 0.0,
+   "counterexamples": [],
+   "created_at": 1795265318.690132,
+   "environment_conditions": {
+    "required": []
+   },
+   "expected_effects": [
+    {
+     "prediction": null
+    }
+   ],
+   "kind": "UNVERIFIED_HYPOTHESIS",
+   "known_failure_conditions": [],
+   "name": "E125-E-05 ABSTAIN",
+   "preconditions": [],
+   "provenance": {
+    "family_id": "E125-E-05",
+    "fit": 0.0,
+    "novelty": "E",
+    "source": "e125 challenge",
+    "val": 0.0
+   },
+   "required_observations": [
+    "edges",
+    "source",
+    "target"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 0
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "UNVERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "abstain",
+    "program_spec": null
+   },
+   "capability_id": "CAP-E125-E-06-abstain",
+   "causal_assumptions": [],
+   "confidence": 0.0,
+   "counterexamples": [],
+   "created_at": 1795265318.6903462,
+   "environment_conditions": {
+    "required": []
+   },
+   "expected_effects": [
+    {
+     "prediction": null
+    }
+   ],
+   "kind": "UNVERIFIED_HYPOTHESIS",
+   "known_failure_conditions": [],
+   "name": "E125-E-06 ABSTAIN",
+   "preconditions": [],
+   "provenance": {
+    "family_id": "E125-E-06",
+    "fit": 0.0,
+    "novelty": "E",
+    "source": "e125 challenge",
+    "val": 0.0
+   },
+   "required_observations": [
+    "goal",
+    "grid",
+    "start"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 0
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "UNVERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "abstain",
+    "program_spec": null
+   },
+   "capability_id": "CAP-E125-E-07-abstain",
+   "causal_assumptions": [],
+   "confidence": 0.0,
+   "counterexamples": [],
+   "created_at": 1795265318.6905398,
+   "environment_conditions": {
+    "required": []
+   },
+   "expected_effects": [
+    {
+     "prediction": null
+    }
+   ],
+   "kind": "UNVERIFIED_HYPOTHESIS",
+   "known_failure_conditions": [],
+   "name": "E125-E-07 ABSTAIN",
+   "preconditions": [],
+   "provenance": {
+    "family_id": "E125-E-07",
+    "fit": 0.0,
+    "novelty": "E",
+    "source": "e125 challenge",
+    "val": 0.0
+   },
+   "required_observations": [
+    "edges",
+    "source",
+    "target"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 0
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "UNVERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "abstain",
+    "program_spec": null
+   },
+   "capability_id": "CAP-E125-E-08-abstain",
+   "causal_assumptions": [],
+   "confidence": 0.0,
+   "counterexamples": [],
+   "created_at": 1795265318.6908023,
+   "environment_conditions": {
+    "required": []
+   },
+   "expected_effects": [
+    {
+     "prediction": null
+    }
+   ],
+   "kind": "UNVERIFIED_HYPOTHESIS",
+   "known_failure_conditions": [],
+   "name": "E125-E-08 ABSTAIN",
+   "preconditions": [],
+   "provenance": {
+    "family_id": "E125-E-08",
+    "fit": 0.0,
+    "novelty": "E",
+    "source": "e125 challenge",
+    "val": 0.0
+   },
+   "required_observations": [
+    "goal",
+    "grid",
+    "start"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 0
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "UNVERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "abstain",
+    "program_spec": null
+   },
+   "capability_id": "CAP-E125-E-09-abstain",
+   "causal_assumptions": [],
+   "confidence": 0.0,
+   "counterexamples": [],
+   "created_at": 1795265318.6910157,
+   "environment_conditions": {
+    "required": []
+   },
+   "expected_effects": [
+    {
+     "prediction": null
+    }
+   ],
+   "kind": "UNVERIFIED_HYPOTHESIS",
+   "known_failure_conditions": [],
+   "name": "E125-E-09 ABSTAIN",
+   "preconditions": [],
+   "provenance": {
+    "family_id": "E125-E-09",
+    "fit": 0.0,
+    "novelty": "E",
+    "source": "e125 challenge",
+    "val": 0.0
+   },
+   "required_observations": [
+    "edges",
+    "source",
+    "target"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 0
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "UNVERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "abstain",
+    "program_spec": null
+   },
+   "capability_id": "CAP-E125-E-10-abstain",
+   "causal_assumptions": [],
+   "confidence": 0.0,
+   "counterexamples": [],
+   "created_at": 1795265318.6912432,
+   "environment_conditions": {
+    "required": []
+   },
+   "expected_effects": [
+    {
+     "prediction": null
+    }
+   ],
+   "kind": "UNVERIFIED_HYPOTHESIS",
+   "known_failure_conditions": [],
+   "name": "E125-E-10 ABSTAIN",
+   "preconditions": [],
+   "provenance": {
+    "family_id": "E125-E-10",
+    "fit": 0.0,
+    "novelty": "E",
+    "source": "e125 challenge",
+    "val": 0.0
+   },
+   "required_observations": [
+    "goal",
+    "grid",
+    "start"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 0
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "UNVERIFIED",
+   "version": 1
+  },
+  {
+   "action_policy": {
+    "method": "abstain",
+    "program_spec": null
+   },
+   "capability_id": "CAP-E125-E-11-abstain",
+   "causal_assumptions": [],
+   "confidence": 0.0,
+   "counterexamples": [],
+   "created_at": 1795265318.6914668,
+   "environment_conditions": {
+    "required": []
+   },
+   "expected_effects": [
+    {
+     "prediction": null
+    }
+   ],
+   "kind": "UNVERIFIED_HYPOTHESIS",
+   "known_failure_conditions": [],
+   "name": "E125-E-11 ABSTAIN",
+   "preconditions": [],
+   "provenance": {
+    "family_id": "E125-E-11",
+    "fit": 0.0,
+    "novelty": "E",
+    "source": "e125 challenge",
+    "val": 0.0
+   },
+   "required_observations": [
+    "edges",
+    "source",
+    "target"
+   ],
+   "resource_requirements": {
+    "budget": 800,
+    "candidate_evaluations": 0
+   },
+   "rollback": {
+    "action": "discard capability; fall back to abstention",
+    "registry_head": null
+   },
+   "transfer_history": [],
+   "verification_status": "UNVERIFIED",
+   "version": 1
+  }
+ ],
+ "head": "71fd6697a197cdd6a020275a1c0db4e77bf31787f79b43b12200b948feaa1dd6",
+ "schema": "cain.e125.capability.snapshot.v1"
+}

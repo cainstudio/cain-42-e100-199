@@ -1,0 +1,7 @@
+{
+  "generated_at": "2026-11-23T21:28:26Z",
+  "preregistration_sha256": "09297f21d4d304cfc31134d32228cde411af4ff6431efd6d0e7289c15488489e",
+  "replication_salt_sha256": "96b0c03b84c98115c19878a609e9ce7418697124cb6c1de5377f2974df47bea1",
+  "schema": "cain42.e161.salt_commitments.v1",
+  "sealed_salt_sha256": "9fa78dfb32a47ab6fa29d02d5a0ffedc741c7b95919c54a3ffe9f6e6c56690bc"
+}

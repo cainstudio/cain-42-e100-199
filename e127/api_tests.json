@@ -1,0 +1,58 @@
+{
+ "schema": "cain.e127.api_tests.v1",
+ "at": "2026-11-21T16:22:33Z",
+ "endpoints": [
+  {
+   "path": "/api/v1/research/status",
+   "status": 200,
+   "bytes": 3255,
+   "ok": true
+  },
+  {
+   "path": "/api/v1/research/metrics",
+   "status": 200,
+   "bytes": 1782,
+   "ok": true
+  },
+  {
+   "path": "/api/v1/research/agents",
+   "status": 200,
+   "bytes": 10733,
+   "ok": true
+  },
+  {
+   "path": "/api/v1/research/agents/E127-001",
+   "status": 200,
+   "bytes": 654,
+   "ok": true
+  },
+  {
+   "path": "/api/v1/research/missions",
+   "status": 200,
+   "bytes": 1822,
+   "ok": true
+  },
+  {
+   "path": "/api/v1/research/experiments",
+   "status": 200,
+   "bytes": 27456,
+   "ok": true
+  },
+  {
+   "path": "/api/v1/research/events",
+   "status": 200,
+   "bytes": 60138,
+   "ok": true
+  },
+  {
+   "path": "/api/v1/research/history",
+   "status": 200,
+   "bytes": 605,
+   "ok": true
+  }
+ ],
+ "passed": 8,
+ "failed": 0,
+ "sse": "NOT_STREAM_TESTED (open-ended stream); endpoint implemented",
+ "auth": "read-only; no privileged execution exposed"
+}

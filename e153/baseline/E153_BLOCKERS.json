@@ -1,0 +1,39 @@
+{
+ "blockers": [
+  {
+   "item": "external benchmarks (SWE-bench Verified/Pro, Terminal-Bench, PaperBench, AI4AI-Bench, RSIBench-Data, OSWorld, MLE-bench, Flex-RSI)",
+   "status": "BLOCKED",
+   "why": "no official harness/data/credentials installed; constructed tasks will not be relabelled"
+  },
+  {
+   "item": "three meaningfully distinct research domains",
+   "status": "PARTIAL",
+   "why": "only Boolean/threshold identification families have hidden evaluators in this harness; a second domain must be built with its own frozen hidden evaluator before transfer claims"
+  },
+  {
+   "item": "independent reviewer / separate administrative domain",
+   "status": "BLOCKED",
+   "why": "no outside party; one host; same administrator"
+  },
+  {
+   "item": "host controller boundary",
+   "status": "AVAILABLE",
+   "why": "candidate code runs in bubblewrap as uid 65534 with no network and no access to the controller, evaluator, salts or keys (E151/E152 sandbox, 47 tests)"
+  },
+  {
+   "item": "compute",
+   "status": "CONSTRAINT",
+   "why": "shared 8-vCPU host at load ~30; ~35-40 min per arm-generation; E151 confirmation and E152 still running"
+  },
+  {
+   "item": "model credit",
+   "status": "AVAILABLE",
+   "why": "owner-funded; ~$1.2 of ~$30 used"
+  }
+ ],
+ "generated_at": "2026-11-23T07:29:31Z",
+ "status": {
+  "AGI": "NOT ESTABLISHED",
+  "RSI": "EXPERIMENTAL"
+ }
+}

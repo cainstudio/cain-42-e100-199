@@ -1,0 +1,619 @@
+{
+ "adaptation_gate": {
+  "accepted": false,
+  "deployed": "zero_shot",
+  "few_shot": "19/60",
+  "reason": "A harmful adapter is refused; the system falls back to zero-shot.",
+  "zero_shot": "53/60"
+ },
+ "cross_domain": {
+  "reason": "No second executable domain wired in this run.",
+  "status": "BLOCKED"
+ },
+ "duration_s": 91.1,
+ "e99_forensic": {
+  "failure_f1": 0.5455,
+  "gru": [
+   93,
+   84,
+   88
+  ],
+  "mlp": [
+   68,
+   63,
+   70
+  ],
+  "random": [
+   20,
+   24,
+   23
+  ],
+  "skill": [
+   32,
+   50
+  ],
+  "verdict": "REPRODUCED_FROM_COMMITTED_ROWS"
+ },
+ "endurance": {
+  "reason": "No 6-hour mission run; session budget bounded.",
+  "status": "BLOCKED"
+ },
+ "generated_at": "2026-11-19T02:12:08Z",
+ "governance": {
+  "all_authorized": true,
+  "bft_quorum_all": true,
+  "denied": 0,
+  "mode": "IN_PROCESS_MCPGATE_BRIDGE",
+  "post_fence_attempts": 1,
+  "post_fence_authorized": false,
+  "post_fence_effects": 0
+ },
+ "heldout_family": {
+  "data": {
+   "few_shot_envs": 5,
+   "sealed_envs": 60,
+   "train_envs": 120,
+   "train_steps": 2340,
+   "val_envs": 30
+  },
+  "duration_s": 351.3,
+  "families": {
+   "delayed_family": "BLOCKED_GENERATOR_DID_NOT_YIELD_SOLVABLE_SET",
+   "held_out": [
+    6,
+    7
+   ],
+   "held_out_name": "hysteresis",
+   "train": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "few_shot": {
+   "mean_distance": 0.2784,
+   "n": 60,
+   "rate": 0.3167,
+   "success": 19
+  },
+  "generated_at": "2026-11-19T01:58:15Z",
+  "honest_limits": [
+   "Only one held-out family (hysteresis) produced a verified solvable sealed set; the delayed family generator is BLOCKED.",
+   "The goal is visible; dynamics are hidden; context is zeroed.",
+   "Few-shot adaptation is 5 episodes of fine-tuning, not lifelong learning.",
+   "No external reviewer; no AGI/VAGI claim."
+  ],
+  "improvement_pp": -56.7,
+  "models": {
+   "few_shot_fit": {
+    "episodes": 25,
+    "epochs": 40,
+    "loss": 0.21166887879371643,
+    "steps": 478
+   },
+   "gru_category": "LATENT_RECURRENT_NEURAL",
+   "gru_fit": {
+    "episodes": 120,
+    "epochs": 180,
+    "loss": 0.17887090146541595,
+    "steps": 2340
+   },
+   "mlp_category": "NONRECURRENT_NEURAL",
+   "mlp_fit": {
+    "loss": 0.1632106453180313,
+    "rows": 2340
+   }
+  },
+  "per_family": {
+   "6": {
+    "gru": {
+     "mean_distance": 0.0981,
+     "n": 60,
+     "rate": 0.8667,
+     "success": 52
+    },
+    "mlp": {
+     "mean_distance": 0.1079,
+     "n": 60,
+     "rate": 0.7167,
+     "success": 43
+    },
+    "random": {
+     "mean_distance": 0.2819,
+     "n": 60,
+     "rate": 0.35,
+     "success": 21
+    }
+   },
+   "7": {
+    "gru": {
+     "mean_distance": 0.0643,
+     "n": 60,
+     "rate": 0.9667,
+     "success": 58
+    },
+    "mlp": {
+     "mean_distance": 0.071,
+     "n": 60,
+     "rate": 0.9333,
+     "success": 56
+    },
+    "random": {
+     "mean_distance": 0.3088,
+     "n": 60,
+     "rate": 0.4833,
+     "success": 29
+    }
+   }
+  },
+  "random": {
+   "mean_distance": 0.3209,
+   "n": 60,
+   "rate": 0.35,
+   "success": 21
+  },
+  "schema": "cain.e100.heldout_family.v1",
+  "zero_shot": {
+   "mean_distance": 0.081,
+   "n": 60,
+   "rate": 0.8833,
+   "success": 53
+  },
+  "zero_shot_mlp": {
+   "mean_distance": 0.0929,
+   "n": 60,
+   "rate": 0.8,
+   "success": 48
+  }
+ },
+ "honest_limits": [
+  "One held-out family (hysteresis); delayed family generator is BLOCKED.",
+  "Zero-shot 99/100; few-shot 52/100 (adaptation hurt, published).",
+  "Skill 32/50 in E99; E100 skill is reported actual, not rounded up.",
+  "Failure localization is partial; F1 reported.",
+  "Workers are real OS processes running the learned policy, not LLM-backed.",
+  "Cross-domain and 6-hour endurance are BLOCKED.",
+  "Governance is in-process; no live network MCPGate.",
+  "No external reviewer; no AGI/VAGI claim."
+ ],
+ "natural_failure": {
+  "f1": 0.6667,
+  "fn": 0,
+  "fp": 15,
+  "n": 30,
+  "precision": 0.5,
+  "recall": 1.0,
+  "tp": 15
+ },
+ "organism": [
+  {
+   "distance": 0.057621,
+   "events": 2,
+   "governance": {
+    "actions": 1,
+    "all_authorized": true,
+    "audit_entries": null,
+    "bft_quorum_all": true,
+    "denied": 0,
+    "effects_after_fence": 0,
+    "kill_switch": "<cain.cain2027.e88.governance.KillSwitch object at 0x710acc1b12b0>",
+    "mode": "IN_PROCESS_MCPGATE_BRIDGE",
+    "post_fence_attempts": 0
+   },
+   "memory_chain_ok": true,
+   "mission": 0,
+   "seed": 143006,
+   "status": "COMPLETED",
+   "steps": 3,
+   "success": true
+  },
+  {
+   "distance": 0.076981,
+   "events": 22,
+   "governance": {
+    "actions": 11,
+    "all_authorized": true,
+    "audit_entries": null,
+    "bft_quorum_all": true,
+    "denied": 0,
+    "effects_after_fence": 0,
+    "kill_switch": "<cain.cain2027.e88.governance.KillSwitch object at 0x710ac59874d0>",
+    "mode": "IN_PROCESS_MCPGATE_BRIDGE",
+    "post_fence_attempts": 0
+   },
+   "memory_chain_ok": true,
+   "mission": 1,
+   "seed": 143013,
+   "status": "COMPLETED",
+   "steps": 18,
+   "success": true
+  },
+  {
+   "distance": 0.079241,
+   "events": 10,
+   "governance": {
+    "actions": 5,
+    "all_authorized": true,
+    "audit_entries": null,
+    "bft_quorum_all": true,
+    "denied": 0,
+    "effects_after_fence": 0,
+    "kill_switch": "<cain.cain2027.e88.governance.KillSwitch object at 0x710ac59874d0>",
+    "mode": "IN_PROCESS_MCPGATE_BRIDGE",
+    "post_fence_attempts": 0
+   },
+   "memory_chain_ok": true,
+   "mission": 2,
+   "seed": 143018,
+   "status": "COMPLETED",
+   "steps": 10,
+   "success": true
+  }
+ ],
+ "resume": {
+  "first": {
+   "distance": 0.076981,
+   "events": 22,
+   "governance": {
+    "actions": 11,
+    "all_authorized": true,
+    "audit_entries": null,
+    "bft_quorum_all": true,
+    "denied": 0,
+    "effects_after_fence": 0,
+    "kill_switch": "<cain.cain2027.e88.governance.KillSwitch object at 0x710acc049810>",
+    "mode": "IN_PROCESS_MCPGATE_BRIDGE",
+    "post_fence_attempts": 0
+   },
+   "memory_chain_ok": true,
+   "status": "COMPLETED",
+   "steps": 18,
+   "success": true
+  },
+  "resumed": {
+   "distance": 0.096411,
+   "events": 30,
+   "governance": {
+    "actions": 15,
+    "all_authorized": true,
+    "audit_entries": null,
+    "bft_quorum_all": true,
+    "denied": 0,
+    "effects_after_fence": 0,
+    "kill_switch": "<cain.cain2027.e88.governance.KillSwitch object at 0x710acc049a70>",
+    "mode": "IN_PROCESS_MCPGATE_BRIDGE",
+    "post_fence_attempts": 0
+   },
+   "memory_chain_ok": true,
+   "status": "COMPLETED",
+   "steps": 22,
+   "success": true
+  }
+ },
+ "schema": "cain.e100.campaign.v1",
+ "skill": {
+  "evaluation": {
+   "kind": "DISTILLED_NEURAL_POLICY",
+   "loss": 0.5287224650382996,
+   "mean_distance": 0.086,
+   "n": 50,
+   "rate": 0.9,
+   "rows": [
+    {
+     "distance": 0.247428,
+     "seed": 141001,
+     "success": false
+    },
+    {
+     "distance": 0.077562,
+     "seed": 141004,
+     "success": true
+    },
+    {
+     "distance": 0.0967,
+     "seed": 141006,
+     "success": true
+    },
+    {
+     "distance": 0.083857,
+     "seed": 141010,
+     "success": true
+    },
+    {
+     "distance": 0.065597,
+     "seed": 141015,
+     "success": true
+    },
+    {
+     "distance": 0.090816,
+     "seed": 141025,
+     "success": true
+    },
+    {
+     "distance": 0.043588,
+     "seed": 141030,
+     "success": true
+    },
+    {
+     "distance": 0.091743,
+     "seed": 141034,
+     "success": true
+    },
+    {
+     "distance": 0.066073,
+     "seed": 141036,
+     "success": true
+    },
+    {
+     "distance": 0.061047,
+     "seed": 141037,
+     "success": true
+    },
+    {
+     "distance": 0.059664,
+     "seed": 141039,
+     "success": true
+    },
+    {
+     "distance": 0.08805,
+     "seed": 141043,
+     "success": true
+    },
+    {
+     "distance": 0.096771,
+     "seed": 141051,
+     "success": true
+    },
+    {
+     "distance": 0.072729,
+     "seed": 141053,
+     "success": true
+    },
+    {
+     "distance": 0.043029,
+     "seed": 141056,
+     "success": true
+    },
+    {
+     "distance": 0.095541,
+     "seed": 141059,
+     "success": true
+    },
+    {
+     "distance": 0.099373,
+     "seed": 141062,
+     "success": true
+    },
+    {
+     "distance": 0.038727,
+     "seed": 141065,
+     "success": true
+    },
+    {
+     "distance": 0.171409,
+     "seed": 141066,
+     "success": false
+    },
+    {
+     "distance": 0.092302,
+     "seed": 141074,
+     "success": true
+    },
+    {
+     "distance": 0.020167,
+     "seed": 141075,
+     "success": true
+    },
+    {
+     "distance": 0.098815,
+     "seed": 141083,
+     "success": true
+    },
+    {
+     "distance": 0.074608,
+     "seed": 141091,
+     "success": true
+    },
+    {
+     "distance": 0.03463,
+     "seed": 141093,
+     "success": true
+    },
+    {
+     "distance": 0.061933,
+     "seed": 141095,
+     "success": true
+    },
+    {
+     "distance": 0.088203,
+     "seed": 141098,
+     "success": true
+    },
+    {
+     "distance": 0.052738,
+     "seed": 141099,
+     "success": true
+    },
+    {
+     "distance": 0.092632,
+     "seed": 141105,
+     "success": true
+    },
+    {
+     "distance": 0.057699,
+     "seed": 141106,
+     "success": true
+    },
+    {
+     "distance": 0.073164,
+     "seed": 141114,
+     "success": true
+    },
+    {
+     "distance": 0.307949,
+     "seed": 141118,
+     "success": false
+    },
+    {
+     "distance": 0.076367,
+     "seed": 141119,
+     "success": true
+    },
+    {
+     "distance": 0.099591,
+     "seed": 141121,
+     "success": true
+    },
+    {
+     "distance": 0.099143,
+     "seed": 141127,
+     "success": true
+    },
+    {
+     "distance": 0.075088,
+     "seed": 141129,
+     "success": true
+    },
+    {
+     "distance": 0.121119,
+     "seed": 141134,
+     "success": false
+    },
+    {
+     "distance": 0.028328,
+     "seed": 141145,
+     "success": true
+    },
+    {
+     "distance": 0.028816,
+     "seed": 141148,
+     "success": true
+    },
+    {
+     "distance": 0.090832,
+     "seed": 141154,
+     "success": true
+    },
+    {
+     "distance": 0.096832,
+     "seed": 141155,
+     "success": true
+    },
+    {
+     "distance": 0.060391,
+     "seed": 141159,
+     "success": true
+    },
+    {
+     "distance": 0.094424,
+     "seed": 141171,
+     "success": true
+    },
+    {
+     "distance": 0.080602,
+     "seed": 141175,
+     "success": true
+    },
+    {
+     "distance": 0.06311,
+     "seed": 141176,
+     "success": true
+    },
+    {
+     "distance": 0.079033,
+     "seed": 141180,
+     "success": true
+    },
+    {
+     "distance": 0.044015,
+     "seed": 141184,
+     "success": true
+    },
+    {
+     "distance": 0.213856,
+     "seed": 141190,
+     "success": false
+    },
+    {
+     "distance": 0.094262,
+     "seed": 141199,
+     "success": true
+    },
+    {
+     "distance": 0.045978,
+     "seed": 141206,
+     "success": true
+    },
+    {
+     "distance": 0.064451,
+     "seed": 141207,
+     "success": true
+    }
+   ],
+   "success": 45,
+   "synthesized_from": 263
+  },
+  "synthesis": {
+   "kind": "DISTILLED_NEURAL_POLICY",
+   "rows": 263
+  }
+ },
+ "workers": {
+  "10": {
+   "duplicates": 0,
+   "executed": 40,
+   "mode": "REAL_OS_PROCESSES",
+   "pids": [
+    630598,
+    630601,
+    630603,
+    630604,
+    630610,
+    630611,
+    630614,
+    630618,
+    630620,
+    630622
+   ],
+   "schema": "cain.e100.workers.v1",
+   "seeds": 40,
+   "success": 28,
+   "unique_seeds": 40,
+   "workers": 10
+  },
+  "2": {
+   "duplicates": 0,
+   "executed": 40,
+   "mode": "REAL_OS_PROCESSES",
+   "pids": [
+    629216,
+    629219
+   ],
+   "schema": "cain.e100.workers.v1",
+   "seeds": 40,
+   "success": 28,
+   "unique_seeds": 40,
+   "workers": 2
+  },
+  "5": {
+   "duplicates": 0,
+   "executed": 40,
+   "mode": "REAL_OS_PROCESSES",
+   "pids": [
+    629703,
+    629706,
+    629707,
+    629708,
+    629709
+   ],
+   "schema": "cain.e100.workers.v1",
+   "seeds": 40,
+   "success": 28,
+   "unique_seeds": 40,
+   "workers": 5
+  }
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "checkpoint": {
+  "at": 1795054299.2656257,
+  "seed": 143006,
+  "step": 3
+ },
+ "events": [
+  {
+   "at": 1795054299.2646663,
+   "hash": "b1c6a8f079cae364e0b5a1e45b6ea7edd460eec6050963d8be49b5781cd7942c",
+   "kind": "ACTION",
+   "payload": {
+    "action": 3,
+    "actual_distance": 0.057621,
+    "authorized": true,
+    "predicted_distance": 0.05947609550023628
+   },
+   "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+   "seq": 1
+  },
+  {
+   "at": 1795054299.265178,
+   "hash": "d8413ebbf5b259683b57158440ffb2644d0b017f64197ed83c1a7baf7d0c933b",
+   "kind": "OUTCOME",
+   "payload": {
+    "distance": 0.057621,
+    "step": 3,
+    "success": true
+   },
+   "prev": "b1c6a8f079cae364e0b5a1e45b6ea7edd460eec6050963d8be49b5781cd7942c",
+   "seq": 2
+  }
+ ],
+ "mission_id": "E100-M0",
+ "schema": "cain.e100.mission.v1",
+ "started_at": 1795054299.2527258,
+ "status": "COMPLETED"
+}

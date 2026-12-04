@@ -1,0 +1,145 @@
+{
+ "browser_detail": {
+  "checked_at": "2026-11-23T15:22:00Z",
+  "engine": "Playwright Chromium headless",
+  "portals": {
+   "clawx_home": {
+    "has_400": true,
+    "has_e157": true,
+    "has_identity": true,
+    "label": "LAYOUT 262/400 \u00b7 TEST POWER \u00b7 480 PROBLEMS \u00b7 GAIN +0.003",
+    "ok": true
+   },
+   "hf_home": {
+    "has_400": false,
+    "has_e157": true,
+    "has_identity": true,
+    "label": "",
+    "ok": true
+   },
+   "mcpgate_home": {
+    "has_400": true,
+    "has_e157": true,
+    "has_identity": true,
+    "label": "LAYOUT 191/400 \u00b7 E151 REASONING \u00b7 D \u00b7 INVALID RUNTIME",
+    "ok": true
+   },
+   "studio_home": {
+    "has_400": true,
+    "has_e157": true,
+    "has_identity": true,
+    "label": "LAYOUT 113/400 \u00b7 E155 SUPERORGANISM TEST \u00b7 COMPETING RESEARCH DIRECTIONS \u00b7 VIEW 4",
+    "ok": true
+   }
+  },
+  "surfaces": {
+   "clawx": {
+    "has_agi": true,
+    "has_g1": true,
+    "has_g3": true,
+    "has_identity": true,
+    "has_rsi": true,
+    "has_verify": true,
+    "len": 11289,
+    "ok": true,
+    "title": "CAIN-42 is an AGI\u2013RSI superorganism \u00b7 E157 \u00b7 CAIN-42 AGI\u2013RSI superorganism \u00b7 AGI NOT ESTABLISHED \u00b7 RSI EXPERIMENTAL"
+   },
+   "hf": {
+    "has_agi": true,
+    "has_g1": true,
+    "has_g3": true,
+    "has_identity": true,
+    "has_rsi": true,
+    "has_verify": true,
+    "len": 3767,
+    "ok": true,
+    "title": "CAIN-42 is an AGI\u2013RSI superorganism \u00b7 E157 \u00b7 CAIN-42 AGI\u2013RSI superorganism \u00b7 AGI NOT ESTABLISHED \u00b7 RSI EXPERIMENTAL"
+   },
+   "mcpgate": {
+    "has_agi": true,
+    "has_g1": true,
+    "has_g3": true,
+    "has_identity": true,
+    "has_rsi": true,
+    "has_verify": true,
+    "len": 11292,
+    "ok": true,
+    "title": "CAIN-42 is an AGI\u2013RSI superorganism \u00b7 E157 \u00b7 CAIN-42 AGI\u2013RSI superorganism \u00b7 AGI NOT ESTABLISHED \u00b7 RSI EXPERIMENTAL"
+   },
+   "studio": {
+    "has_agi": true,
+    "has_g1": true,
+    "has_g3": true,
+    "has_identity": true,
+    "has_rsi": true,
+    "has_verify": true,
+    "len": 11319,
+    "ok": true,
+    "title": "CAIN-42 is an AGI\u2013RSI superorganism \u00b7 E157 \u00b7 CAIN-42 AGI\u2013RSI superorganism \u00b7 AGI NOT ESTABLISHED \u00b7 RSI EXPERIMENTAL"
+   }
+  }
+ },
+ "browser_rendered": "PASS",
+ "generated_at": "2026-11-23T16:29:05Z",
+ "manifest_merkle_root": "ad34e32f77c51edab7c5e403a66ccb10eca4c1c0d036bdbad56878b0e78ddedf",
+ "parity": true,
+ "schema": "cain42.e157.publication_audit.v1",
+ "snapshot_sha256": "32f410fdd02ddf30dda32d936bd9c956a44e4708bb375fbba69fec16b12bb66f",
+ "surfaces": {
+  "cainstudio": {
+   "https://cainstudio.online/e157-snapshot.json": {
+    "ok": true,
+    "sha256": "32f410fdd02ddf30dda32d936bd9c956a44e4708bb375fbba69fec16b12bb66f",
+    "status": 200
+   },
+   "https://cainstudio.online/e157.html": {
+    "ok": true,
+    "sha256": "89ed7579231989e81e17ebd04d57b140b4be898cf001adbac73b6ea23ac72474",
+    "status": 200
+   },
+   "https://cainstudio.online/proof/bundle/e157-research-organism-2026-11-23/MANIFEST.json": {
+    "ok": true,
+    "sha256": "7a5eb8cdf0dd75132b7431225d04dfd66bdce2def34985b4184ac3d8ebdc4dd0",
+    "status": 200
+   },
+   "parity": true
+  },
+  "clawx": {
+   "https://clawx.click/e157-snapshot.json": {
+    "ok": true,
+    "sha256": "32f410fdd02ddf30dda32d936bd9c956a44e4708bb375fbba69fec16b12bb66f",
+    "status": 200
+   },
+   "https://clawx.click/e157.html": {
+    "ok": true,
+    "sha256": "fc4ddd02c536aadcd7ad790a7781c86876729e9b0e80c12a3bfd65c85d2c9627",
+    "status": 200
+   },
+   "https://clawx.click/evidence/e157-research-organism-2026-11-23/MANIFEST.json": {
+    "ok": true,
+    "sha256": "7a5eb8cdf0dd75132b7431225d04dfd66bdce2def34985b4184ac3d8ebdc4dd0",
+    "status": 200
+   },
+   "parity": true
+  },
+  "huggingface": {
+   "commit": "https://huggingface.co/spaces/vicentenoriega/CAIN-42/commit/6d07f853c513be1e0ed58a20fea8dd12f5bf47d8",
+   "ok": true,
+   "page": "https://vicentenoriega-cain-42.static.hf.space/e157.html",
+   "space": "https://huggingface.co/spaces/vicentenoriega/CAIN-42"
+  },
+  "mcpgate": {
+   "https://mcpgate.online/e157-snapshot.json": {
+    "ok": true,
+    "sha256": "32f410fdd02ddf30dda32d936bd9c956a44e4708bb375fbba69fec16b12bb66f",
+    "status": 200
+   },
+   "https://mcpgate.online/e157.html": {
+    "ok": true,
+    "sha256": "53d73abb733e97c4223884bff8356ed8e3cdb0f70bce8fa48debb44019101bf3",
+    "status": 200
+   },
+   "parity": true
+  }
+ }
+}

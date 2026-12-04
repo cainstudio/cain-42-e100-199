@@ -1,0 +1,12 @@
+astropy__astropy-12907
+django__django-11239
+django__django-12406
+django__django-13658
+django__django-14672
+django__django-15741
+django__django-16938
+mwaskom__seaborn-3069
+pylint-dev__pylint-7277
+scikit-learn__scikit-learn-14710
+sphinx-doc__sphinx-8638
+sympy__sympy-15809

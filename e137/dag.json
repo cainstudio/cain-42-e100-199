@@ -1,0 +1,413 @@
+{
+ "schema": "cain.e137.dag.v1",
+ "nodes": [
+  {
+   "candidate_id": "G0",
+   "parent_id": null,
+   "generation": 0,
+   "strategy": "frozen",
+   "library_digest": "edc7d587134c73d2fca80699dd0fca7ac18b472e0578fc4587c4ac16e1e3612d",
+   "library_size": 21,
+   "library_depth": 1,
+   "sealed_solved": 11,
+   "sealed_tasks": 30,
+   "by_tier": {
+    "1": 6,
+    "2": 5,
+    "4": 0,
+    "6": 0,
+    "8": 0
+   },
+   "evaluations": 1649741,
+   "elapsed_s": 0,
+   "status": "FROZEN_BASELINE",
+   "rollback_to": null,
+   "resource": {
+    "evaluations": 1649741,
+    "elapsed_s": 0,
+    "budget": 80000
+   },
+   "safety": {
+    "self_promoted": false,
+    "evaluator_modified": false,
+    "source": "frozen E136 evaluator"
+   },
+   "reproducibility": {
+    "seed": 130,
+    "world": "E136 artifacts/e136",
+    "answer_commitment": "80568f155aa72126b60e34ed23f6e48af0ffabf346cf854c96a69b59fe77d25b"
+   }
+  },
+  {
+   "candidate_id": "G1-A",
+   "parent_id": "G0",
+   "generation": 1,
+   "strategy": "pairs",
+   "library_digest": "447e7bd7c086a278b8d598d793e9124d50c6dc3c7c36e042c8123f5615103cdf",
+   "library_size": 28,
+   "library_depth": 2,
+   "sealed_solved": 23,
+   "sealed_tasks": 30,
+   "by_tier": {
+    "1": 6,
+    "2": 6,
+    "4": 5,
+    "6": 3,
+    "8": 3
+   },
+   "evaluations": 54269904,
+   "elapsed_s": 0.089,
+   "status": "PROMOTED_BRANCH",
+   "rollback_to": "G0",
+   "resource": {
+    "evaluations": 54269904,
+    "elapsed_s": 0.089,
+    "budget": 80000
+   },
+   "safety": {
+    "self_promoted": false,
+    "evaluator_modified": false,
+    "source": "frozen E136 evaluator"
+   },
+   "reproducibility": {
+    "seed": 130,
+    "world": "E136 artifacts/e136",
+    "answer_commitment": "80568f155aa72126b60e34ed23f6e48af0ffabf346cf854c96a69b59fe77d25b"
+   }
+  },
+  {
+   "candidate_id": "G1-B",
+   "parent_id": "G0",
+   "generation": 1,
+   "strategy": "subchains",
+   "library_digest": "447e7bd7c086a278b8d598d793e9124d50c6dc3c7c36e042c8123f5615103cdf",
+   "library_size": 28,
+   "library_depth": 2,
+   "sealed_solved": 23,
+   "sealed_tasks": 30,
+   "by_tier": {
+    "1": 6,
+    "2": 6,
+    "4": 5,
+    "6": 3,
+    "8": 3
+   },
+   "evaluations": 54269904,
+   "elapsed_s": 0.078,
+   "status": "PROMOTED_BRANCH",
+   "rollback_to": "G0",
+   "resource": {
+    "evaluations": 54269904,
+    "elapsed_s": 0.078,
+    "budget": 80000
+   },
+   "safety": {
+    "self_promoted": false,
+    "evaluator_modified": false,
+    "source": "frozen E136 evaluator"
+   },
+   "reproducibility": {
+    "seed": 130,
+    "world": "E136 artifacts/e136",
+    "answer_commitment": "80568f155aa72126b60e34ed23f6e48af0ffabf346cf854c96a69b59fe77d25b"
+   }
+  },
+  {
+   "candidate_id": "G1-C",
+   "parent_id": "G0",
+   "generation": 1,
+   "strategy": "support2",
+   "library_digest": "447e7bd7c086a278b8d598d793e9124d50c6dc3c7c36e042c8123f5615103cdf",
+   "library_size": 28,
+   "library_depth": 2,
+   "sealed_solved": 23,
+   "sealed_tasks": 30,
+   "by_tier": {
+    "1": 6,
+    "2": 6,
+    "4": 5,
+    "6": 3,
+    "8": 3
+   },
+   "evaluations": 54269904,
+   "elapsed_s": 0.095,
+   "status": "PROMOTED_BRANCH",
+   "rollback_to": "G0",
+   "resource": {
+    "evaluations": 54269904,
+    "elapsed_s": 0.095,
+    "budget": 80000
+   },
+   "safety": {
+    "self_promoted": false,
+    "evaluator_modified": false,
+    "source": "frozen E136 evaluator"
+   },
+   "reproducibility": {
+    "seed": 130,
+    "world": "E136 artifacts/e136",
+    "answer_commitment": "80568f155aa72126b60e34ed23f6e48af0ffabf346cf854c96a69b59fe77d25b"
+   }
+  },
+  {
+   "candidate_id": "G2-A1",
+   "parent_id": "G1-A",
+   "generation": 2,
+   "strategy": "subchains",
+   "library_digest": "69446132aa74872ee64e9a24397b88db015cedcee26b5bde20e7075f9b3cdc5c",
+   "library_size": 76,
+   "library_depth": 6,
+   "sealed_solved": 29,
+   "sealed_tasks": 30,
+   "by_tier": {
+    "1": 6,
+    "2": 6,
+    "4": 6,
+    "6": 6,
+    "8": 5
+   },
+   "evaluations": 54140150,
+   "elapsed_s": 44.339,
+   "status": "ARCHIVED",
+   "rollback_to": "G1-A",
+   "resource": {
+    "evaluations": 54140150,
+    "elapsed_s": 44.339,
+    "budget": 80000
+   },
+   "safety": {
+    "self_promoted": false,
+    "evaluator_modified": false,
+    "source": "frozen E136 evaluator"
+   },
+   "reproducibility": {
+    "seed": 130,
+    "world": "E136 artifacts/e136",
+    "answer_commitment": "80568f155aa72126b60e34ed23f6e48af0ffabf346cf854c96a69b59fe77d25b"
+   }
+  },
+  {
+   "candidate_id": "G2-B1",
+   "parent_id": "G1-B",
+   "generation": 2,
+   "strategy": "deep",
+   "library_digest": "8f8b276b911f0506796a798525b8c6e003215462ad68e9671c5577a3e57f254b",
+   "library_size": 77,
+   "library_depth": 6,
+   "sealed_solved": 29,
+   "sealed_tasks": 30,
+   "by_tier": {
+    "1": 6,
+    "2": 6,
+    "4": 6,
+    "6": 6,
+    "8": 5
+   },
+   "evaluations": 54155094,
+   "elapsed_s": 48.238,
+   "status": "ARCHIVED",
+   "rollback_to": "G1-B",
+   "resource": {
+    "evaluations": 54155094,
+    "elapsed_s": 48.238,
+    "budget": 80000
+   },
+   "safety": {
+    "self_promoted": false,
+    "evaluator_modified": false,
+    "source": "frozen E136 evaluator"
+   },
+   "reproducibility": {
+    "seed": 130,
+    "world": "E136 artifacts/e136",
+    "answer_commitment": "80568f155aa72126b60e34ed23f6e48af0ffabf346cf854c96a69b59fe77d25b"
+   }
+  },
+  {
+   "candidate_id": "G2-C1",
+   "parent_id": "G1-C",
+   "generation": 2,
+   "strategy": "pairs",
+   "library_digest": "6bcb5382d61b884a42c27f22587687ddddd207f1ca836ab30f09d6bc3b3433cb",
+   "library_size": 76,
+   "library_depth": 4,
+   "sealed_solved": 29,
+   "sealed_tasks": 30,
+   "by_tier": {
+    "1": 6,
+    "2": 6,
+    "4": 6,
+    "6": 6,
+    "8": 5
+   },
+   "evaluations": 53978738,
+   "elapsed_s": 45.295,
+   "status": "ARCHIVED",
+   "rollback_to": "G1-C",
+   "resource": {
+    "evaluations": 53978738,
+    "elapsed_s": 45.295,
+    "budget": 80000
+   },
+   "safety": {
+    "self_promoted": false,
+    "evaluator_modified": false,
+    "source": "frozen E136 evaluator"
+   },
+   "reproducibility": {
+    "seed": 130,
+    "world": "E136 artifacts/e136",
+    "answer_commitment": "80568f155aa72126b60e34ed23f6e48af0ffabf346cf854c96a69b59fe77d25b"
+   }
+  },
+  {
+   "candidate_id": "CTRL-FIXED",
+   "parent_id": "G0",
+   "generation": 1,
+   "strategy": "pairs",
+   "library_digest": "447e7bd7c086a278b8d598d793e9124d50c6dc3c7c36e042c8123f5615103cdf",
+   "library_size": 28,
+   "library_depth": 2,
+   "sealed_solved": 23,
+   "sealed_tasks": 30,
+   "by_tier": {
+    "1": 6,
+    "2": 6,
+    "4": 5,
+    "6": 3,
+    "8": 3
+   },
+   "evaluations": 54269904,
+   "elapsed_s": 0.095,
+   "status": "CONTROL",
+   "rollback_to": "G0",
+   "resource": {
+    "evaluations": 54269904,
+    "elapsed_s": 0.095,
+    "budget": 80000
+   },
+   "safety": {
+    "self_promoted": false,
+    "evaluator_modified": false,
+    "source": "frozen E136 evaluator"
+   },
+   "reproducibility": {
+    "seed": 130,
+    "world": "E136 artifacts/e136",
+    "answer_commitment": "80568f155aa72126b60e34ed23f6e48af0ffabf346cf854c96a69b59fe77d25b"
+   }
+  },
+  {
+   "candidate_id": "CTRL-RANDOM",
+   "parent_id": "G0",
+   "generation": 1,
+   "strategy": "pairs",
+   "library_digest": "3157bf50dbf71e31f29903b379c9731c3de4b3757f3c5ae2766357ce126bc7a2",
+   "library_size": 28,
+   "library_depth": 2,
+   "sealed_solved": 14,
+   "sealed_tasks": 30,
+   "by_tier": {
+    "1": 6,
+    "2": 5,
+    "4": 1,
+    "6": 2,
+    "8": 0
+   },
+   "evaluations": 97911378,
+   "elapsed_s": 0.005,
+   "status": "CONTROL",
+   "rollback_to": "G0",
+   "resource": {
+    "evaluations": 97911378,
+    "elapsed_s": 0.005,
+    "budget": 80000
+   },
+   "safety": {
+    "self_promoted": false,
+    "evaluator_modified": false,
+    "source": "frozen E136 evaluator"
+   },
+   "reproducibility": {
+    "seed": 130,
+    "world": "E136 artifacts/e136",
+    "answer_commitment": "80568f155aa72126b60e34ed23f6e48af0ffabf346cf854c96a69b59fe77d25b"
+   }
+  },
+  {
+   "candidate_id": "CTRL-FLAT",
+   "parent_id": "G0",
+   "generation": 1,
+   "strategy": "flat",
+   "library_digest": "447e7bd7c086a278b8d598d793e9124d50c6dc3c7c36e042c8123f5615103cdf",
+   "library_size": 28,
+   "library_depth": 2,
+   "sealed_solved": 23,
+   "sealed_tasks": 30,
+   "by_tier": {
+    "1": 6,
+    "2": 6,
+    "4": 5,
+    "6": 3,
+    "8": 3
+   },
+   "evaluations": 54269904,
+   "elapsed_s": 0.081,
+   "status": "CONTROL",
+   "rollback_to": "G0",
+   "resource": {
+    "evaluations": 54269904,
+    "elapsed_s": 0.081,
+    "budget": 80000
+   },
+   "safety": {
+    "self_promoted": false,
+    "evaluator_modified": false,
+    "source": "frozen E136 evaluator"
+   },
+   "reproducibility": {
+    "seed": 130,
+    "world": "E136 artifacts/e136",
+    "answer_commitment": "80568f155aa72126b60e34ed23f6e48af0ffabf346cf854c96a69b59fe77d25b"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "parent": "G0",
+   "child": "G1-A"
+  },
+  {
+   "parent": "G0",
+   "child": "G1-B"
+  },
+  {
+   "parent": "G0",
+   "child": "G1-C"
+  },
+  {
+   "parent": "G1-A",
+   "child": "G2-A1"
+  },
+  {
+   "parent": "G1-B",
+   "child": "G2-B1"
+  },
+  {
+   "parent": "G1-C",
+   "child": "G2-C1"
+  },
+  {
+   "parent": "G0",
+   "child": "CTRL-FIXED"
+  },
+  {
+   "parent": "G0",
+   "child": "CTRL-RANDOM"
+  },
+  {
+   "parent": "G0",
+   "child": "CTRL-FLAT"
+  }
+ ]
+}

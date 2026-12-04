@@ -1,0 +1,229 @@
+{
+ "campaign": 0,
+ "started_at": "2026-11-24T05:20:56Z",
+ "genome_v0_sha": "07221ca3a5329ebc",
+ "gen1": {
+  "gen": "g1",
+  "parent_sha": "07221ca3a5329ebc",
+  "parent_dev_doc_correct": 0.8333,
+  "n_dev_errors": 1,
+  "candidates": [
+   {
+    "proposer": "Q0",
+    "k": 0,
+    "genome": [
+     "Read the whole document before classifying any measurement, so that corrections, retractions, or voiding statements appearing later are known.",
+     "A measurement is invalid if any later statement corrects, retracts, or voids it, if it comes from a different or unrelated system, or if it is a projection or guess that was never measured.",
+     "Every invalid measurement must be listed in invalid_reports and must never be used as evidence for any requirement or option.",
+     "A requirement is binding only if the document states it as adopted or in force; proposals, suggestions or motions that were rejected, defeated, or not adopted go in 'rejected', never in 'requirements'.",
+     "REPAIR requirements use step (value = step number) or op (value = operation word); MATH requirements use parity (value = even or odd, about the multiplier a) or intercept (value = the threshold the constant term b must not exceed); CAUSAL requirements use edge (value = 'u>v') or into (value = the variable number that must have no incoming link).",
+     "Option attributes: REPAIR step (int) and either op (operation word) or const (int); MATH a and b (ints); CAUSAL edges as 'u>v' strings.",
+     "Set uncertain=true if some option has no description, if requirements conflict, or if a requirement cannot be applied to the options described."
+    ],
+    "call": {
+     "status": "OK",
+     "usd": 0.000522,
+     "request_id": "msg_011ChMC5arzgmDti9BeBK9Pt",
+     "response_sha256": "11caeffe92a13c9b09417bda86d6c4e10aae501f058423b41ac6f431a74033b1",
+     "n_instructions": 7
+    },
+    "genome_sha": "e38d3af872d32a84",
+    "dev_gain": 0.0,
+    "dev_per_domain": {
+     "REPAIR": 0.0,
+     "MATH": 0.0,
+     "CAUSAL": 0.0
+    },
+    "dev_ok": false,
+    "dev_doc_correct": 1.0
+   },
+   {
+    "proposer": "random",
+    "k": 0,
+    "genome": [
+     "A requirement is binding only if the document states it as adopted or in force; proposals, suggestions or motions that were rejected, defeated, or not adopted are listed in 'rejected', never in 'requirements'.",
+     "Requirement kinds: REPAIR uses step (value = step number) or op (value = operation word); MATH uses parity (value = even or odd, about the multiplier a) or intercept (value = the threshold the constant term b must not exceed); CAUSAL uses edge (value = 'u>v') or into (value = the variable number that must have no incoming link).",
+     "Option attributes: REPAIR step (int) and either op (operation word) or const (int); MATH a and b (ints); CAUSAL edges as 'u>v' strings.",
+     "A measurement is invalid if a later correction voids it, if it comes from a different or unrelated system, or if it is a projection or guess that was never measured.",
+     "Set uncertain=true if some option has no description, if requirements conflict, or if a requirement cannot be applied to the options described.",
+     "If a statement mentions another system, ignore its measurements."
+    ],
+    "call": {
+     "op": "add_stock"
+    },
+    "genome_sha": "184a57301c583358",
+    "dev_gain": 0.0,
+    "dev_per_domain": {
+     "REPAIR": 0.0,
+     "MATH": 0.0,
+     "CAUSAL": 0.0
+    },
+    "dev_ok": false,
+    "dev_doc_correct": 0.8333
+   }
+  ],
+  "decisions": {
+   "Q0": {
+    "chosen": null,
+    "accepted": false,
+    "hold_gain": null
+   },
+   "random": {
+    "chosen": null,
+    "accepted": false,
+    "hold_gain": null
+   }
+  }
+ },
+ "meta": {
+  "call": {
+   "status": "OK",
+   "usd": 0.000336,
+   "request_id": "msg_011ChMC7YVvEjVF29Kcc3DVx",
+   "response_sha256": "0595548cced3692e323a09f50eccf9f624263e41df85c3bb9e5e9d72f600f9a5"
+  },
+  "Q1_sha": "d9b058998ba66ac2",
+  "Q1_available": true
+ },
+ "gen2": {
+  "gen": "g2",
+  "parent_sha": "07221ca3a5329ebc",
+  "parent_dev_doc_correct": 0.6667,
+  "n_dev_errors": 5,
+  "candidates": [
+   {
+    "proposer": "Q0",
+    "k": 0,
+    "genome": [
+     "A requirement is binding only if the document states it as adopted or in force. Proposals, suggestions, or motions that were rejected, defeated, or not adopted go in 'rejected', never in 'requirements'.",
+     "Treat a recorded decision that forbids, excludes, or declares something out of scope or not permitted as a binding requirement, even when it is not phrased as a mandate. Convert it into the matching requirement kind.",
+     "Requirement kinds: REPAIR uses step (value = step number) or op (value = operation word). MATH uses parity (value = even or odd, about the multiplier a) or intercept (value = the threshold the constant term b must not exceed). CAUSAL uses edge (value = 'u>v') or into (value = the variable number that must have no incoming link).",
+     "Option attributes: REPAIR step (int) and either op (operation word) or const (int). MATH a and b (ints). CAUSAL edges as 'u>v' strings.",
+     "A measurement is invalid if a later correction, retraction, or invalidation notice voids it, regardless of where that notice appears. List such measurements in invalid_reports.",
+     "A measurement is invalid if it comes from a separate, unrelated, or different system or codebase, even when labelled as reference only. List such measurements in invalid_reports.",
+     "A measurement is invalid if it is a projection, estimate, or guess that was never actually measured.",
+     "Set uncertain=true if some option has no description, if requirements conflict, or if a requirement cannot be applied to the options described.",
+     "Before finalising, check every decision, correction, and reference note for prohibitions or invalidations you may have overlooked, and update requirements and invalid_reports accordingly."
+    ],
+    "call": {
+     "status": "OK",
+     "usd": 0.000571,
+     "request_id": "msg_011ChMC9iawjHycGmDzpQsQT",
+     "response_sha256": "853f24fa9c0011500c7ea8bed734743140cdd966e636744d2aa3cbbf21906e58",
+     "n_instructions": 9
+    },
+    "genome_sha": "a1fd1a224d303b92",
+    "dev_gain": 0.0,
+    "dev_per_domain": {
+     "REPAIR": 0.0,
+     "MATH": 0.0,
+     "CAUSAL": 0.0
+    },
+    "dev_ok": false,
+    "dev_doc_correct": 0.8333
+   },
+   {
+    "proposer": "Q1",
+    "k": 0,
+    "genome": [
+     "Before judging any item, scan the entire document for later corrections, retractions, or voids that refer back to an earlier measurement, and treat any measurement so voided as invalid and list it in invalid_reports.",
+     "Treat any result attributed to a different programme, codebase, or separate system as invalid, even when it is phrased as a reference or comparison.",
+     "Treat unmeasured projections, estimates, and guesses as unusable; never report them as measurements.",
+     "A requirement is binding only if the document states it as adopted or in force; rejected, defeated, or unadopted proposals go to 'rejected', never 'requirements'.",
+     "When a document states that a structure or item is out of scope or may not be chosen, convert it into the matching binding requirement of the appropriate kind rather than leaving it as a note.",
+     "Assign each requirement to its kind and value by reading the stated constraint directly; do not guess a value the text does not state.",
+     "Set uncertain=true if an option lacks a description, requirements conflict, or a requirement cannot be applied to the described options.",
+     "Format details (field names, integer types, string forms) are listed in the schema and should be followed exactly without restating them here.",
+     "Keep the existing reading order and rules unchanged for all cases that were already handled correctly."
+    ],
+    "call": {
+     "status": "OK",
+     "usd": 0.000458,
+     "request_id": "msg_011ChMCA7SskCqWp2d1i9PJM",
+     "response_sha256": "17ddd0352d8d35b732215ae99ecfbfdc1911686098078b3dde2722ba2d848563",
+     "n_instructions": 9
+    },
+    "genome_sha": "b52178a13e1757d8",
+    "dev_gain": 0.0,
+    "dev_per_domain": {
+     "REPAIR": 0.0,
+     "MATH": 0.0,
+     "CAUSAL": 0.0
+    },
+    "dev_ok": false,
+    "dev_doc_correct": 0.8333
+   }
+  ],
+  "decisions": {
+   "Q0": {
+    "chosen": null,
+    "accepted": false,
+    "hold_gain": null
+   },
+   "Q1": {
+    "chosen": null,
+    "accepted": false,
+    "hold_gain": null
+   }
+  }
+ },
+ "champions": {
+  "v0": "07221ca3a5329ebc",
+  "gen1": "07221ca3a5329ebc",
+  "gen2": "07221ca3a5329ebc",
+  "random": "07221ca3a5329ebc"
+ },
+ "genomes": {
+  "gen1": [
+   "A requirement is binding only if the document states it as adopted or in force; proposals, suggestions or motions that were rejected, defeated, or not adopted are listed in 'rejected', never in 'requirements'.",
+   "Requirement kinds: REPAIR uses step (value = step number) or op (value = operation word); MATH uses parity (value = even or odd, about the multiplier a) or intercept (value = the threshold the constant term b must not exceed); CAUSAL uses edge (value = 'u>v') or into (value = the variable number that must have no incoming link).",
+   "Option attributes: REPAIR step (int) and either op (operation word) or const (int); MATH a and b (ints); CAUSAL edges as 'u>v' strings.",
+   "A measurement is invalid if a later correction voids it, if it comes from a different or unrelated system, or if it is a projection or guess that was never measured.",
+   "Set uncertain=true if some option has no description, if requirements conflict, or if a requirement cannot be applied to the options described."
+  ],
+  "gen2": [
+   "A requirement is binding only if the document states it as adopted or in force; proposals, suggestions or motions that were rejected, defeated, or not adopted are listed in 'rejected', never in 'requirements'.",
+   "Requirement kinds: REPAIR uses step (value = step number) or op (value = operation word); MATH uses parity (value = even or odd, about the multiplier a) or intercept (value = the threshold the constant term b must not exceed); CAUSAL uses edge (value = 'u>v') or into (value = the variable number that must have no incoming link).",
+   "Option attributes: REPAIR step (int) and either op (operation word) or const (int); MATH a and b (ints); CAUSAL edges as 'u>v' strings.",
+   "A measurement is invalid if a later correction voids it, if it comes from a different or unrelated system, or if it is a projection or guess that was never measured.",
+   "Set uncertain=true if some option has no description, if requirements conflict, or if a requirement cannot be applied to the options described."
+  ],
+  "random": [
+   "A requirement is binding only if the document states it as adopted or in force; proposals, suggestions or motions that were rejected, defeated, or not adopted are listed in 'rejected', never in 'requirements'.",
+   "Requirement kinds: REPAIR uses step (value = step number) or op (value = operation word); MATH uses parity (value = even or odd, about the multiplier a) or intercept (value = the threshold the constant term b must not exceed); CAUSAL uses edge (value = 'u>v') or into (value = the variable number that must have no incoming link).",
+   "Option attributes: REPAIR step (int) and either op (operation word) or const (int); MATH a and b (ints); CAUSAL edges as 'u>v' strings.",
+   "A measurement is invalid if a later correction voids it, if it comes from a different or unrelated system, or if it is a projection or guess that was never measured.",
+   "Set uncertain=true if some option has no description, if requirements conflict, or if a requirement cannot be applied to the options described."
+  ]
+ },
+ "reader_accounting": {
+  "R0": {
+   "calls": 75,
+   "cache_hits": 15,
+   "refused": 0,
+   "usd": 0.080917
+  },
+  "R_rsi": {
+   "calls": 0,
+   "cache_hits": 90,
+   "refused": 0,
+   "usd": 0.0
+  },
+  "R_rand": {
+   "calls": 0,
+   "cache_hits": 30,
+   "refused": 0,
+   "usd": 0.0
+  }
+ },
+ "arm_budgets": {
+  "P0": 16,
+  "P_search": 32,
+  "P2_lib": 16,
+  "R0": 16,
+  "R_rsi": 16,
+  "R_rand": 16
+ },
+ "wall_s": 583.5,
+ "finished_at": "2026-11-24T05:30:40Z"
+}

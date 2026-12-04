@@ -1,0 +1,26 @@
+{
+ "checks": {
+  "E150_offline_verifier": {
+   "exit": 0,
+   "tail": "24/24 checks passed"
+  },
+  "E150_independent_recompute": {
+   "all_checks_pass": true
+  },
+  "E151_offline_verifier": {
+   "status": "PENDING (E151 sealed confirmation running; bundle not built yet)"
+  },
+  "E152": {
+   "status": "IN_DEVELOPMENT (no sealed confirmation yet)"
+  },
+  "E151_E152_tests": {
+   "exit": 0
+  }
+ },
+ "note": "predecessor evidence re-verified from the repository; historical bundles not modified",
+ "generated_at": "2026-11-23T07:29:31Z",
+ "status": {
+  "AGI": "NOT ESTABLISHED",
+  "RSI": "EXPERIMENTAL"
+ }
+}

@@ -1,0 +1,432 @@
+[
+ {
+  "action_procedure": "BFS over the rule model (facts first, rules for unseen pairs) to an observation satisfying the goal hypothesis; replan every step; skip known hazards",
+  "confidence": 0.7394,
+  "copied_solution": false,
+  "expected_outcomes": {
+   "1|4": "d:0"
+  },
+  "failure_conditions": [
+   "a mapped rule disagrees with target evidence (gate drops it)",
+   "rule change detected (revision drops old rules)",
+   "aliasing: masked features make facts stochastic"
+  ],
+  "integrity_sha256": "48c319dc4380630832000ee38af7a290c0d24da48b5a74ffbf09b346f143a3fc",
+  "name": "arc_grid: rule-model planning skill",
+  "note": "the skill is a learned rule set plus a generic planner; no environment solution is stored",
+  "observed_models": 12,
+  "preconditions": {
+   "interface": "observe/step/reset; same action/feature signature or alignment by rule signatures",
+   "n_actions": 4,
+   "n_features": 9
+  },
+  "required_observations": "2 trials of each action (alignment phase) before the prior is used",
+  "skill_id": "E142-SKILL-arc_grid-v1",
+  "source_environment": "arc_grid level 1 (engine seeds)",
+  "source_experiments": [
+   "E141-ow_model-375f992888fc",
+   "E141-ow_model-4b63b40607c6",
+   "E141-ow_model-d82d8cd0d4a7"
+  ],
+  "stable_rules": 1,
+  "transfer_history": {
+   "same_family_new_config": 0.0
+  },
+  "version": 1
+ },
+ {
+  "action_procedure": "BFS over the rule model (facts first, rules for unseen pairs) to an observation satisfying the goal hypothesis; replan every step; skip known hazards",
+  "confidence": 0.9393,
+  "copied_solution": false,
+  "expected_outcomes": {
+   "0|0": "t",
+   "0|1": "d:0",
+   "0|2": "d:0",
+   "0|3": "d:0",
+   "1|0": "d:0",
+   "1|1": "t",
+   "1|2": "d:0",
+   "1|3": "d:0",
+   "2|0": "d:0",
+   "2|1": "d:0",
+   "2|2": "t",
+   "2|3": "d:0",
+   "3|0": "d:0",
+   "3|1": "d:0",
+   "3|2": "d:0",
+   "3|3": "t"
+  },
+  "failure_conditions": [
+   "a mapped rule disagrees with target evidence (gate drops it)",
+   "rule change detected (revision drops old rules)",
+   "aliasing: masked features make facts stochastic"
+  ],
+  "integrity_sha256": "45fbc9f43553a1411452334496bc2ea6c6c31751f2f69a0d0c5559e3685fc8f4",
+  "name": "causal_switch: rule-model planning skill",
+  "note": "the skill is a learned rule set plus a generic planner; no environment solution is stored",
+  "observed_models": 12,
+  "preconditions": {
+   "interface": "observe/step/reset; same action/feature signature or alignment by rule signatures",
+   "n_actions": 4,
+   "n_features": 6
+  },
+  "required_observations": "2 trials of each action (alignment phase) before the prior is used",
+  "skill_id": "E142-SKILL-causal_switch-v1",
+  "source_environment": "causal_switch level 1 (engine seeds)",
+  "source_experiments": [
+   "E141-ow_model-3b0d740dc788",
+   "E141-ow_model-425f89992744",
+   "E141-ow_model-c9cdda06711d"
+  ],
+  "stable_rules": 16,
+  "transfer_history": {
+   "same_family_new_config": 0.0222
+  },
+  "version": 1
+ },
+ {
+  "action_procedure": "BFS over the rule model (facts first, rules for unseen pairs) to an observation satisfying the goal hypothesis; replan every step; skip known hazards",
+  "confidence": 0.8492,
+  "copied_solution": false,
+  "expected_outcomes": {
+   "0|0": "d:-1",
+   "0|1": "d:0",
+   "1|0": "d:1",
+   "1|1": "d:0",
+   "2|0": "d:0",
+   "2|1": "d:-1",
+   "2|2": "d:0",
+   "3|0": "d:0",
+   "3|1": "d:1",
+   "4|0": "d:0",
+   "4|1": "d:0",
+   "4|2": "d:0"
+  },
+  "failure_conditions": [
+   "a mapped rule disagrees with target evidence (gate drops it)",
+   "rule change detected (revision drops old rules)",
+   "aliasing: masked features make facts stochastic"
+  ],
+  "integrity_sha256": "2a21624bebbfe501bdad1fcf3680d944dc725aee9ecbb28689fee72cacf3662e",
+  "name": "coop_agents: rule-model planning skill",
+  "note": "the skill is a learned rule set plus a generic planner; no environment solution is stored",
+  "observed_models": 20,
+  "preconditions": {
+   "interface": "observe/step/reset; same action/feature signature or alignment by rule signatures",
+   "n_actions": 5,
+   "n_features": 4
+  },
+  "required_observations": "2 trials of each action (alignment phase) before the prior is used",
+  "skill_id": "E142-SKILL-coop_agents-v1",
+  "source_environment": "coop_agents level 1 (engine seeds)",
+  "source_experiments": [
+   "E141-ow_model-357050a34480",
+   "E141-ow_model-84855be0074d",
+   "E141-ow_model-879265461c2e",
+   "E141-ow_model-ca48068e491b",
+   "E141-ow_model-cc616a34aa39"
+  ],
+  "stable_rules": 12,
+  "transfer_history": {
+   "same_family_new_config": -0.0017
+  },
+  "version": 1
+ },
+ {
+  "action_procedure": "BFS over the rule model (facts first, rules for unseen pairs) to an observation satisfying the goal hypothesis; replan every step; skip known hazards",
+  "confidence": 0.858,
+  "copied_solution": false,
+  "expected_outcomes": {
+   "0|0": "d:1",
+   "0|1": "d:0",
+   "0|2": "d:0",
+   "0|3": "d:0",
+   "1|0": "d:0",
+   "1|2": "d:0",
+   "1|3": "d:0",
+   "2|1": "d:0",
+   "2|2": "d:1",
+   "2|3": "d:0",
+   "3|0": "d:0",
+   "4|1": "d:0",
+   "4|2": "d:0",
+   "4|3": "s:0"
+  },
+  "failure_conditions": [
+   "a mapped rule disagrees with target evidence (gate drops it)",
+   "rule change detected (revision drops old rules)",
+   "aliasing: masked features make facts stochastic"
+  ],
+  "integrity_sha256": "7aa1540d7727229600762315e4a88e92264da71d8e62ee2f06b1adefae22729c",
+  "name": "crafting: rule-model planning skill",
+  "note": "the skill is a learned rule set plus a generic planner; no environment solution is stored",
+  "observed_models": 12,
+  "preconditions": {
+   "interface": "observe/step/reset; same action/feature signature or alignment by rule signatures",
+   "n_actions": 5,
+   "n_features": 4
+  },
+  "required_observations": "2 trials of each action (alignment phase) before the prior is used",
+  "skill_id": "E142-SKILL-crafting-v1",
+  "source_environment": "crafting level 1 (engine seeds)",
+  "source_experiments": [
+   "E141-ow_model-0e35951e1d54",
+   "E141-ow_model-199a92b9d5b6",
+   "E141-ow_model-98787a356309"
+  ],
+  "stable_rules": 14,
+  "transfer_history": {
+   "same_family_new_config": 0.0219
+  },
+  "version": 1
+ },
+ {
+  "action_procedure": "BFS over the rule model (facts first, rules for unseen pairs) to an observation satisfying the goal hypothesis; replan every step; skip known hazards",
+  "confidence": 0.9114,
+  "copied_solution": false,
+  "expected_outcomes": {
+   "0|1": "d:0",
+   "0|2": "d:0",
+   "1|0": "d:1",
+   "1|1": "d:0",
+   "1|2": "d:0",
+   "2|0": "d:0",
+   "2|2": "d:0",
+   "3|0": "d:0",
+   "3|1": "d:1",
+   "3|2": "d:0"
+  },
+  "failure_conditions": [
+   "a mapped rule disagrees with target evidence (gate drops it)",
+   "rule change detected (revision drops old rules)",
+   "aliasing: masked features make facts stochastic"
+  ],
+  "integrity_sha256": "4974d40e3d77bd43ff0687c00c5112b22b1e893b365774e58abd4a5dd8b687d8",
+  "name": "grid_nav: rule-model planning skill",
+  "note": "the skill is a learned rule set plus a generic planner; no environment solution is stored",
+  "observed_models": 12,
+  "preconditions": {
+   "interface": "observe/step/reset; same action/feature signature or alignment by rule signatures",
+   "n_actions": 4,
+   "n_features": 3
+  },
+  "required_observations": "2 trials of each action (alignment phase) before the prior is used",
+  "skill_id": "E142-SKILL-grid_nav-v1",
+  "source_environment": "grid_nav level 1 (engine seeds)",
+  "source_experiments": [
+   "E141-ow_model-39d1c8ea32c6",
+   "E141-ow_model-693e98b85005",
+   "E141-ow_model-7129d6e24b8b"
+  ],
+  "stable_rules": 10,
+  "transfer_history": {
+   "same_family_new_config": 0.019
+  },
+  "version": 1
+ },
+ {
+  "action_procedure": "BFS over the rule model (facts first, rules for unseen pairs) to an observation satisfying the goal hypothesis; replan every step; skip known hazards",
+  "confidence": 0.8601,
+  "copied_solution": false,
+  "expected_outcomes": {
+   "0|0": "d:1",
+   "0|1": "s:0",
+   "2|0": "d:0",
+   "2|1": "s:1"
+  },
+  "failure_conditions": [
+   "a mapped rule disagrees with target evidence (gate drops it)",
+   "rule change detected (revision drops old rules)",
+   "aliasing: masked features make facts stochastic"
+  ],
+  "integrity_sha256": "0d383275889bd9b5daa141618c226e1f3fadaa95016e76ae21636a7dafd81ebc",
+  "name": "lever_chain: rule-model planning skill",
+  "note": "the skill is a learned rule set plus a generic planner; no environment solution is stored",
+  "observed_models": 12,
+  "preconditions": {
+   "interface": "observe/step/reset; same action/feature signature or alignment by rule signatures",
+   "n_actions": 3,
+   "n_features": 2
+  },
+  "required_observations": "2 trials of each action (alignment phase) before the prior is used",
+  "skill_id": "E142-SKILL-lever_chain-v1",
+  "source_environment": "lever_chain level 1 (engine seeds)",
+  "source_experiments": [
+   "E141-ow_model-d1e9fa9eac48",
+   "E141-ow_model-f63c80e6ae9d",
+   "E141-ow_model-fb6e70252d06"
+  ],
+  "stable_rules": 4,
+  "transfer_history": {
+   "same_family_new_config": -0.0159
+  },
+  "version": 1
+ },
+ {
+  "action_procedure": "BFS over the rule model (facts first, rules for unseen pairs) to an observation satisfying the goal hypothesis; replan every step; skip known hazards",
+  "confidence": 0.9699,
+  "copied_solution": false,
+  "expected_outcomes": {
+   "0|0": "d:0",
+   "1|2": "d:0",
+   "1|4": "d:0",
+   "2|0": "d:0",
+   "2|1": "d:0",
+   "2|2": "d:0",
+   "2|5": "d:0",
+   "3|0": "d:0",
+   "3|1": "d:0",
+   "3|5": "d:0",
+   "4|3": "d:0",
+   "4|5": "d:0",
+   "5|2": "d:0",
+   "5|3": "d:0",
+   "5|4": "d:0",
+   "5|5": "d:0"
+  },
+  "failure_conditions": [
+   "a mapped rule disagrees with target evidence (gate drops it)",
+   "rule change detected (revision drops old rules)",
+   "aliasing: masked features make facts stochastic"
+  ],
+  "integrity_sha256": "1af71f56fb026516c60083daa68b97b7039ef53f6fffa77d714f7f23bf28f962",
+  "name": "lights: rule-model planning skill",
+  "note": "the skill is a learned rule set plus a generic planner; no environment solution is stored",
+  "observed_models": 12,
+  "preconditions": {
+   "interface": "observe/step/reset; same action/feature signature or alignment by rule signatures",
+   "n_actions": 6,
+   "n_features": 6
+  },
+  "required_observations": "2 trials of each action (alignment phase) before the prior is used",
+  "skill_id": "E142-SKILL-lights-v1",
+  "source_environment": "lights level 1 (engine seeds)",
+  "source_experiments": [
+   "E141-ow_model-8d8f245393f3",
+   "E141-ow_model-c3fb255fcde2",
+   "E141-ow_model-ca05a55bf191"
+  ],
+  "stable_rules": 16,
+  "transfer_history": {
+   "same_family_new_config": 0.0
+  },
+  "version": 1
+ },
+ {
+  "action_procedure": "BFS over the rule model (facts first, rules for unseen pairs) to an observation satisfying the goal hypothesis; replan every step; skip known hazards",
+  "confidence": 0.4653,
+  "copied_solution": false,
+  "expected_outcomes": {},
+  "failure_conditions": [
+   "a mapped rule disagrees with target evidence (gate drops it)",
+   "rule change detected (revision drops old rules)",
+   "aliasing: masked features make facts stochastic"
+  ],
+  "integrity_sha256": "79ee96e38abe671b298f4f640bf0b9c17e55bb674a189efb4bed8b1894a353d2",
+  "name": "math_oracle: rule-model planning skill",
+  "note": "the skill is a learned rule set plus a generic planner; no environment solution is stored",
+  "observed_models": 12,
+  "preconditions": {
+   "interface": "observe/step/reset; same action/feature signature or alignment by rule signatures",
+   "n_actions": 3,
+   "n_features": 1
+  },
+  "required_observations": "2 trials of each action (alignment phase) before the prior is used",
+  "skill_id": "E142-SKILL-math_oracle-v1",
+  "source_environment": "math_oracle level 1 (engine seeds)",
+  "source_experiments": [
+   "E141-ow_model-160b4d3f97ab",
+   "E141-ow_model-651bca6dd59f",
+   "E141-ow_model-996fdd04d339"
+  ],
+  "stable_rules": 0,
+  "transfer_history": {
+   "same_family_new_config": 0.0
+  },
+  "version": 1
+ },
+ {
+  "action_procedure": "BFS over the rule model (facts first, rules for unseen pairs) to an observation satisfying the goal hypothesis; replan every step; skip known hazards",
+  "confidence": 0.7041,
+  "copied_solution": false,
+  "expected_outcomes": {
+   "0|1": "d:-1",
+   "2|1": "d:1"
+  },
+  "failure_conditions": [
+   "a mapped rule disagrees with target evidence (gate drops it)",
+   "rule change detected (revision drops old rules)",
+   "aliasing: masked features make facts stochastic"
+  ],
+  "integrity_sha256": "8c78564b1e8d800567f3cd0c9e9f98658982171e06499844bd49437810422d8c",
+  "name": "physics_1d: rule-model planning skill",
+  "note": "the skill is a learned rule set plus a generic planner; no environment solution is stored",
+  "observed_models": 12,
+  "preconditions": {
+   "interface": "observe/step/reset; same action/feature signature or alignment by rule signatures",
+   "n_actions": 3,
+   "n_features": 2
+  },
+  "required_observations": "2 trials of each action (alignment phase) before the prior is used",
+  "skill_id": "E142-SKILL-physics_1d-v1",
+  "source_environment": "physics_1d level 1 (engine seeds)",
+  "source_experiments": [
+   "E141-ow_model-c5f26f8d46ac",
+   "E141-ow_model-c71e44bd197e",
+   "E141-ow_model-d9f03a91bb46"
+  ],
+  "stable_rules": 2,
+  "transfer_history": {
+   "same_family_new_config": 0.0011
+  },
+  "version": 1
+ },
+ {
+  "action_procedure": "BFS over the rule model (facts first, rules for unseen pairs) to an observation satisfying the goal hypothesis; replan every step; skip known hazards",
+  "confidence": 0.7282,
+  "copied_solution": false,
+  "expected_outcomes": {
+   "0|0": "d:1",
+   "0|1": "s:0",
+   "1|0": "d:1",
+   "1|1": "s:1",
+   "2|0": "d:-1",
+   "2|1": "d:0",
+   "3|0": "d:1",
+   "3|1": "d:0",
+   "3|2": "d:0",
+   "4|0": "d:-1"
+  },
+  "failure_conditions": [
+   "a mapped rule disagrees with target evidence (gate drops it)",
+   "rule change detected (revision drops old rules)",
+   "aliasing: masked features make facts stochastic"
+  ],
+  "integrity_sha256": "d2c58306f6603a2b4d9bc38d3807e24824dfee273b9e7c998ce58d6ed8dd0e9b",
+  "name": "stack_machine: rule-model planning skill",
+  "note": "the skill is a learned rule set plus a generic planner; no environment solution is stored",
+  "observed_models": 28,
+  "preconditions": {
+   "interface": "observe/step/reset; same action/feature signature or alignment by rule signatures",
+   "n_actions": 5,
+   "n_features": 3
+  },
+  "required_observations": "2 trials of each action (alignment phase) before the prior is used",
+  "skill_id": "E142-SKILL-stack_machine-v1",
+  "source_environment": "stack_machine level 1 (engine seeds)",
+  "source_experiments": [
+   "E141-ow_model-09e59ea4a679",
+   "E141-ow_model-3f2957ce0992",
+   "E141-ow_model-6fc2f236287a",
+   "E141-ow_model-c26b530e6eb6",
+   "E141-ow_model-c508786eabb8",
+   "E141-ow_model-c96cbd7a560e",
+   "E141-ow_model-f8854cb83ae8"
+  ],
+  "stable_rules": 10,
+  "transfer_history": {
+   "same_family_new_config": 0.0212
+  },
+  "version": 1
+ }
+]

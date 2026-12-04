@@ -1,0 +1,67 @@
+{
+  "count": 12,
+  "hypotheses": {
+    "H1": {
+      "gate": "G2",
+      "min_effect": 0.2,
+      "statement": "Independent ResearchPriorityEvaluator ranks high-uncertainty, high-transfer questions above cheapest/easiest/random baselines with 0% easy-score trap acceptance."
+    },
+    "H10": {
+      "gate": "G11,G12",
+      "min_effect": -0.02,
+      "statement": "Capability Retention & Transfer Firewall: P3/P4 retains >= 85% of parent solved tasks, passes non-inferiority (>= -0.02) on all 6 domains including unseen packing+realdata, and passes 3/3 causal registry anchors."
+    },
+    "H11": {
+      "gate": "G13,G14",
+      "min_effect": 1.0,
+      "statement": "Persistent SQLite WAL Research Supervisor recovers 100% of jobs after real SIGKILL with 0 duplicates; MCPGate governance audit passes 100% of authorization/replay/kill-switch checks."
+    },
+    "H12": {
+      "gate": "G15",
+      "min_effect": 0.02,
+      "statement": "Independent Fresh-Seed OS Subprocess Replication reproduces P4 vs P0, P4 vs 2x P9, and EIG vs Random on fresh cryptographic salt (_repl_salt.txt, p < 0.05)."
+    },
+    "H2": {
+      "gate": "G3",
+      "min_effect": 0.05,
+      "statement": "Bayesian EIG-per-cost experiment designer beats P5_RANDOM, P6_CHEAPEST, P7_HIGHEST_SCORE, and P8_FIXED_SCHEDULE on hypothesis accuracy and info-per-cost (N=192, Holm p < 0.05) with ECE <= 0.12."
+    },
+    "H3": {
+      "gate": "G4",
+      "min_effect": 0.35,
+      "statement": "Independent Task-Quality Evaluator separates valid discriminative tasks from adversarial/trivial/contaminated decoys (accuracy >= 0.85, adversarial rejection >= 0.90, p < 0.001)."
+    },
+    "H4": {
+      "gate": "G5",
+      "min_effect": 0.25,
+      "statement": "Formal Scientific Judgment Engine detects weak/confounded/underpowered/Simpson/cost-flawed studies better than naive p<0.05 threshold (N=40, McNemar p_holm < 0.001, acc >= 0.90)."
+    },
+    "H5": {
+      "gate": "G6",
+      "min_effect": 0.05,
+      "statement": "Continual Self-Improvement Memory M5 (active retrieval + provenance + revision) beats M0_none, M1_raw_history, and M3_structured across 48 regime-shift campaigns (Holm p < 0.01) with non-collapsing arms and 8/8 poisoning attacks blocked."
+    },
+    "H6": {
+      "gate": "G7",
+      "min_effect": 0.15,
+      "statement": "Genuine two-model cross-model transfer (claude-haiku-5-5 -> claude-sonnet-5-5, budget <= $1.50): structured memory beats raw Haiku surface rules on Sonnet (or explicitly reports honest outcome without simulation)."
+    },
+    "H7": {
+      "gate": "G8",
+      "min_effect": 0.02,
+      "statement": "Explore-then-Integrate (P2/P3) beats frozen parent P0 on sealed tasks (N=120, Holm p < 0.05) with complete 7-arm factorial causal attribution."
+    },
+    "H8": {
+      "gate": "G9",
+      "min_effect": 0.02,
+      "statement": "Integrated Scientific-Judgment Organism (P4) beats frozen P0 AND 2x-compute frozen P9 AND best frozen P10 on sealed multi-domain research tasks (N=120, Holm p < 0.05)."
+    },
+    "H9": {
+      "gate": "G10",
+      "min_effect": 0.0,
+      "statement": "Cost-Aware Pareto Discovery: P4 lies on the quality-non-inferior Pareto frontier (margin >= -0.02 vs P0) with higher verified discoveries per 1,000 evaluations than P0 and P9."
+    }
+  },
+  "preregistration_sha256": "0692ff929950d2c206d108178bde5184029218beee95f7f1fe4a1cd1d7dd8b81",
+  "schema": "cain42.e171.hypothesis_register.v1"
+}

@@ -1,0 +1,12 @@
+{
+ "generated_at": "2026-11-24T13:42:39Z",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "repository": "/root/cain-studio-platform",
+ "branch": "evolution-79",
+ "head": "fdde41ade1aaec32b9fa6301a6ab74213f94dcc2",
+ "parent": "98d64ad43e29fd61942e551be4b782ed8d9d0aaa",
+ "working_tree_dirty_files": 7285,
+ "active_deployment": "cainstudio.online / mcpgate.online / clawx.click served from this host (Traefik; gateway blue 8088 + green 8098); HF Space vicentenoriega/CAIN-42",
+ "parent_frontier": "E174 (harder real benchmarks, OMEGA-000000128) and E173 (real benchmarks, OMEGA-000000126) are the latest real-benchmark results; E172 (OMEGA-000000123) the latest improvement-process result",
+ "concurrent_sessions": "E175 (OpenCode, OMEGA-000000127) and E176 (another session) were produced in parallel; E177 does not modify them"
+}

@@ -1,0 +1,104 @@
+{
+  "edges": [
+    {
+      "from": "B4_DIAGNOSIS_NOISE",
+      "mechanism": "Noisy diagnosis proposes surface patches that fit dev wordings instead of general mechanisms",
+      "to": "B3_DEV_OVERFIT_AND_BLIND_COLLAPSE"
+    },
+    {
+      "from": "B5_UNDIFFERENTIATED_MEMORY",
+      "mechanism": "Without structured mechanism+failure-condition memory, organism repeats failed surface edits",
+      "to": "B3_DEV_OVERFIT_AND_BLIND_COLLAPSE"
+    },
+    {
+      "from": "B7_NO_SCIENTIFIC_JUDGMENT",
+      "mechanism": "Without EIG/power analysis, organism runs uninformative or underpowered experiments",
+      "to": "B1_UNDERPOWERED_GATES"
+    },
+    {
+      "from": "B7_NO_SCIENTIFIC_JUDGMENT",
+      "mechanism": "Without Pareto cost-aware quality non-inferiority, cost cuts hide discovery loss",
+      "to": "B2_COST_BLIND_PROMOTION"
+    },
+    {
+      "from": "B6_NON_ATTRIBUTED_INTEGRATION",
+      "mechanism": "Combining changes without causal attribution mixes helpful and harmful mechanisms",
+      "to": "B3_DEV_OVERFIT_AND_BLIND_COLLAPSE"
+    }
+  ],
+  "generated_at": "2026-11-24T11:34:13Z",
+  "nodes": [
+    {
+      "id": "B1_UNDERPOWERED_GATES",
+      "label": "Underpowered validation/replication gates (E148 n=16 sign p=0.059; E168 n=18 p=0.086)",
+      "origins": [
+        "E148",
+        "E159",
+        "E168"
+      ]
+    },
+    {
+      "id": "B2_COST_BLIND_PROMOTION",
+      "label": "Cost-blind / quality-blind efficiency tradeoff (E149 higher query cost; E150 -43% cost but 19->14 discoveries)",
+      "origins": [
+        "E149",
+        "E150"
+      ]
+    },
+    {
+      "id": "B3_DEV_OVERFIT_AND_BLIND_COLLAPSE",
+      "label": "Surface-form overfitting & unseen-domain transfer failure (E165 -0.0975/-0.1744; E166 family C 0%; E161 unseen -0.0421)",
+      "origins": [
+        "E161",
+        "E165",
+        "E166",
+        "E167"
+      ]
+    },
+    {
+      "id": "B4_DIAGNOSIS_NOISE",
+      "label": "Weak failure diagnosis & zero uncertainty calibration (E166 prec 0.602; E167 prec 0.476, flag recall 0.0)",
+      "origins": [
+        "E166",
+        "E167"
+      ]
+    },
+    {
+      "id": "B5_UNDIFFERENTIATED_MEMORY",
+      "label": "Memory arms collapse to identical sources (E165 M0=M2=M3; E166 M1=M2=M3 identical)",
+      "origins": [
+        "E165",
+        "E166"
+      ]
+    },
+    {
+      "id": "B6_NON_ATTRIBUTED_INTEGRATION",
+      "label": "Lack of mechanism-level factorial attribution & Explore-then-Integrate vs Evaluate-and-Select proof",
+      "origins": [
+        "E164",
+        "E167",
+        "E168"
+      ]
+    },
+    {
+      "id": "B7_NO_SCIENTIFIC_JUDGMENT",
+      "label": "No explicit Bayesian EIG experiment selector or scientific-judgment evaluator for confounds/weak evidence",
+      "origins": [
+        "E148",
+        "E150",
+        "E165",
+        "E168"
+      ]
+    },
+    {
+      "id": "B8_PUBLIC_SYNC_AND_EXT_REVIEW",
+      "label": "Unsynchronized public surfaces (E140/E148/E160/E167 drift) & 0 third-party external reviews",
+      "origins": [
+        "E148",
+        "E166",
+        "E168"
+      ]
+    }
+  ],
+  "schema": "cain42.e171.failure_causal_graph.v1"
+}

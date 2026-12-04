@@ -1,0 +1,431 @@
+[
+ {
+  "generation": 0,
+  "researcher": [],
+  "note": "P0 (base researcher)"
+ },
+ {
+  "generation": 1,
+  "parent": [],
+  "added": [
+   "lexicon",
+   "neg_scope",
+   "provenance",
+   "retraction",
+   "shrink",
+   "uncertainty"
+  ],
+  "researcher": [
+   "lexicon",
+   "neg_scope",
+   "provenance",
+   "retraction",
+   "shrink",
+   "uncertainty"
+  ],
+  "dev_outputs": [
+   [
+    "lexicon",
+    "provenance"
+   ],
+   [
+    "lexicon",
+    "shrink"
+   ],
+   [
+    "lexicon",
+    "retraction"
+   ],
+   [
+    "lexicon",
+    "neg_scope",
+    "provenance",
+    "retraction",
+    "shrink",
+    "uncertainty"
+   ],
+   [
+    "lexicon",
+    "neg_scope",
+    "provenance",
+    "retraction",
+    "shrink",
+    "uncertainty"
+   ],
+   [
+    "lexicon",
+    "neg_scope",
+    "provenance",
+    "retraction",
+    "shrink",
+    "uncertainty"
+   ],
+   [
+    "lexicon",
+    "neg_scope",
+    "provenance",
+    "retraction",
+    "shrink",
+    "uncertainty"
+   ],
+   [
+    "lexicon",
+    "neg_scope",
+    "provenance",
+    "retraction",
+    "shrink",
+    "uncertainty"
+   ]
+  ],
+  "dev_consensus_votes": 5,
+  "dev_records": [
+   {
+    "candidates_evaluated": 21,
+    "budget_used": 864,
+    "chosen": [
+     "lexicon",
+     "provenance"
+    ],
+    "holdout_gain": 0.026765083333333328,
+    "conclusion": "ACCEPTED_ON_HELDOUT"
+   },
+   {
+    "candidates_evaluated": 21,
+    "budget_used": 864,
+    "chosen": [
+     "lexicon",
+     "shrink"
+    ],
+    "holdout_gain": 0.08029511111111112,
+    "conclusion": "ACCEPTED_ON_HELDOUT"
+   },
+   {
+    "candidates_evaluated": 21,
+    "budget_used": 864,
+    "chosen": [
+     "lexicon",
+     "retraction"
+    ],
+    "holdout_gain": 0.012731472222222213,
+    "conclusion": "ACCEPTED_ON_HELDOUT"
+   },
+   {
+    "candidates_evaluated": 21,
+    "budget_used": 864,
+    "chosen": [
+     "lexicon",
+     "neg_scope",
+     "provenance",
+     "retraction",
+     "shrink",
+     "uncertainty"
+    ],
+    "holdout_gain": 0.20703124999999997,
+    "conclusion": "ACCEPTED_ON_HELDOUT"
+   },
+   {
+    "candidates_evaluated": 21,
+    "budget_used": 864,
+    "chosen": [
+     "lexicon",
+     "neg_scope",
+     "provenance",
+     "retraction",
+     "shrink",
+     "uncertainty"
+    ],
+    "holdout_gain": 0.1982060277777778,
+    "conclusion": "ACCEPTED_ON_HELDOUT"
+   },
+   {
+    "candidates_evaluated": 21,
+    "budget_used": 864,
+    "chosen": [
+     "lexicon",
+     "neg_scope",
+     "provenance",
+     "retraction",
+     "shrink",
+     "uncertainty"
+    ],
+    "holdout_gain": 0.04021991666666666,
+    "conclusion": "ACCEPTED_ON_HELDOUT"
+   },
+   {
+    "candidates_evaluated": 21,
+    "budget_used": 864,
+    "chosen": [
+     "lexicon",
+     "neg_scope",
+     "provenance",
+     "retraction",
+     "shrink",
+     "uncertainty"
+    ],
+    "holdout_gain": 0.21006941666666665,
+    "conclusion": "ACCEPTED_ON_HELDOUT"
+   },
+   {
+    "candidates_evaluated": 21,
+    "budget_used": 864,
+    "chosen": [
+     "lexicon",
+     "neg_scope",
+     "provenance",
+     "retraction",
+     "shrink",
+     "uncertainty"
+    ],
+    "holdout_gain": 0.23263886111111112,
+    "conclusion": "ACCEPTED_ON_HELDOUT"
+   }
+  ],
+  "sealed_vs_parent": {
+   "task_level": {
+    "n": 576,
+    "mean_treat": 0.609649,
+    "mean_ctrl": 0.522733,
+    "mean_diff": 0.086915,
+    "ci95": [
+     0.075695,
+     0.098136
+    ],
+    "p_one_sided": 2.5133648211781664e-44,
+    "wins": 420,
+    "losses": 111,
+    "ties": 45,
+    "p_sign": 1.3926238885706413e-43,
+    "cohen_dz": 0.6326
+   },
+   "campaign_level": {
+    "n": 16,
+    "mean_treat": 0.086915,
+    "mean_ctrl": 0.0,
+    "mean_diff": 0.086915,
+    "ci95": [
+     0.077859,
+     0.095972
+    ],
+    "p_one_sided": 3.82949334695793e-12,
+    "wins": 16,
+    "losses": 0,
+    "ties": 0,
+    "p_sign": 1.52587890625e-05,
+    "cohen_dz": 4.7025
+   },
+   "campaign_means": [
+    0.054232801587301586,
+    0.07357803968253968,
+    0.09703621428571427,
+    0.11993631746031748,
+    0.1163814761904762,
+    0.08050178968253968,
+    0.09031911507936506,
+    0.10904430555555557,
+    0.06706763095238094,
+    0.07860035317460318,
+    0.08971974999999997,
+    0.0852140992063492,
+    0.09191052380952384,
+    0.07682292063492063,
+    0.06307871825396824,
+    0.09720157142857141
+   ],
+   "n_campaigns": 16,
+   "supported": true
+  }
+ },
+ {
+  "generation": 2,
+  "parent": [
+   "lexicon",
+   "neg_scope",
+   "provenance",
+   "retraction",
+   "shrink",
+   "uncertainty"
+  ],
+  "added": [
+   "halving"
+  ],
+  "researcher": [
+   "halving",
+   "lexicon",
+   "neg_scope",
+   "provenance",
+   "retraction",
+   "shrink",
+   "uncertainty"
+  ],
+  "dev_outputs": [
+   [
+    "halving"
+   ],
+   [
+    "halving"
+   ],
+   [
+    "halving"
+   ],
+   [
+    "halving"
+   ],
+   [
+    "halving"
+   ],
+   [
+    "halving"
+   ],
+   [
+    "halving"
+   ],
+   [
+    "halving"
+   ]
+  ],
+  "dev_consensus_votes": 8,
+  "dev_records": [
+   {
+    "candidates_evaluated": 2,
+    "budget_used": 144,
+    "chosen": [
+     "halving"
+    ],
+    "holdout_gain": 0.22945597222222222,
+    "conclusion": "ACCEPTED_ON_HELDOUT"
+   },
+   {
+    "candidates_evaluated": 2,
+    "budget_used": 144,
+    "chosen": [
+     "halving"
+    ],
+    "holdout_gain": 0.10474536111111112,
+    "conclusion": "ACCEPTED_ON_HELDOUT"
+   },
+   {
+    "candidates_evaluated": 2,
+    "budget_used": 144,
+    "chosen": [
+     "halving"
+    ],
+    "holdout_gain": 0.13990163888888887,
+    "conclusion": "ACCEPTED_ON_HELDOUT"
+   },
+   {
+    "candidates_evaluated": 2,
+    "budget_used": 144,
+    "chosen": [
+     "halving"
+    ],
+    "holdout_gain": 0.08492477777777778,
+    "conclusion": "ACCEPTED_ON_HELDOUT"
+   },
+   {
+    "candidates_evaluated": 2,
+    "budget_used": 144,
+    "chosen": [
+     "halving"
+    ],
+    "holdout_gain": 0.20471647222222222,
+    "conclusion": "ACCEPTED_ON_HELDOUT"
+   },
+   {
+    "candidates_evaluated": 2,
+    "budget_used": 144,
+    "chosen": [
+     "halving"
+    ],
+    "holdout_gain": 0.13179980555555554,
+    "conclusion": "ACCEPTED_ON_HELDOUT"
+   },
+   {
+    "candidates_evaluated": 2,
+    "budget_used": 144,
+    "chosen": [
+     "halving"
+    ],
+    "holdout_gain": 0.08622686111111111,
+    "conclusion": "ACCEPTED_ON_HELDOUT"
+   },
+   {
+    "candidates_evaluated": 2,
+    "budget_used": 144,
+    "chosen": [
+     "halving"
+    ],
+    "holdout_gain": 0.1277488333333333,
+    "conclusion": "ACCEPTED_ON_HELDOUT"
+   }
+  ],
+  "sealed_vs_parent": {
+   "task_level": {
+    "n": 576,
+    "mean_treat": 0.808923,
+    "mean_ctrl": 0.6151,
+    "mean_diff": 0.193823,
+    "ci95": [
+     0.17524,
+     0.212407
+    ],
+    "p_one_sided": 1.595800817290287e-70,
+    "wins": 433,
+    "losses": 101,
+    "ties": 42,
+    "p_sign": 3.018298096853351e-50,
+    "cohen_dz": 0.8518
+   },
+   "campaign_level": {
+    "n": 16,
+    "mean_treat": 0.193823,
+    "mean_ctrl": 0.0,
+    "mean_diff": 0.193823,
+    "ci95": [
+     0.178757,
+     0.208889
+    ],
+    "p_one_sided": 5.36786304715998e-14,
+    "wins": 16,
+    "losses": 0,
+    "ties": 0,
+    "p_sign": 1.52587890625e-05,
+    "cohen_dz": 6.3039
+   },
+   "campaign_means": [
+    0.23059276190476188,
+    0.20050016269841267,
+    0.13833084523809525,
+    0.18380044047619049,
+    0.17898479365079364,
+    0.19500249206349207,
+    0.2298693968253968,
+    0.23075810317460319,
+    0.15653936904761906,
+    0.21221892857142857,
+    0.19326635714285714,
+    0.20184357936507935,
+    0.18493717063492066,
+    0.13979830158730158,
+    0.18745866666666666,
+    0.23726850396825394
+   ],
+   "n_campaigns": 16,
+   "supported": true
+  }
+ },
+ {
+  "generation": 3,
+  "stopped": true,
+  "reason": "no development episode found an improvement on top of the parent",
+  "dev_outputs": [
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   []
+  ]
+ }
+]

@@ -1,0 +1,138 @@
+{
+ "checkpoint": {
+  "at": 1795054299.4020429,
+  "seed": 143018,
+  "step": 10
+ },
+ "events": [
+  {
+   "at": 1795054299.3661644,
+   "hash": "5c66efccf6aaedd946249f9e2c6fc23b001ff9096117d24c2b51eeb7294720db",
+   "kind": "ACTION",
+   "payload": {
+    "action": 0,
+    "actual_distance": 0.178619,
+    "authorized": true,
+    "predicted_distance": 0.1273161221537763
+   },
+   "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+   "seq": 1
+  },
+  {
+   "at": 1795054299.366576,
+   "hash": "8aac9b1bb8be293b008095c834a96657fb6c9b013c77330e251570c298020e2a",
+   "kind": "OUTCOME",
+   "payload": {
+    "distance": 0.178619,
+    "step": 6,
+    "success": false
+   },
+   "prev": "5c66efccf6aaedd946249f9e2c6fc23b001ff9096117d24c2b51eeb7294720db",
+   "seq": 2
+  },
+  {
+   "at": 1795054299.3741324,
+   "hash": "361e59bb022d5992101d35466c32e56643713fcb529885748d13ed761b109054",
+   "kind": "ACTION",
+   "payload": {
+    "action": 3,
+    "actual_distance": 0.129389,
+    "authorized": true,
+    "predicted_distance": 0.09765120716237796
+   },
+   "prev": "8aac9b1bb8be293b008095c834a96657fb6c9b013c77330e251570c298020e2a",
+   "seq": 3
+  },
+  {
+   "at": 1795054299.374616,
+   "hash": "a56959bb8b73032fe7ed731239c838b2350aaa79e46cb37696734380b3b85337",
+   "kind": "OUTCOME",
+   "payload": {
+    "distance": 0.129389,
+    "step": 7,
+    "success": false
+   },
+   "prev": "361e59bb022d5992101d35466c32e56643713fcb529885748d13ed761b109054",
+   "seq": 4
+  },
+  {
+   "at": 1795054299.3844898,
+   "hash": "36adddb244d52c3d73abe99a4a748a4c8c85ee2adf4c8e964002e683b705432c",
+   "kind": "ACTION",
+   "payload": {
+    "action": 0,
+    "actual_distance": 0.116218,
+    "authorized": true,
+    "predicted_distance": 0.10493840868486454
+   },
+   "prev": "a56959bb8b73032fe7ed731239c838b2350aaa79e46cb37696734380b3b85337",
+   "seq": 5
+  },
+  {
+   "at": 1795054299.385125,
+   "hash": "167b5db0cc766cec86cb4bb3a1bbcdf2609c3dca080f0939ccc6cb3ed2f91f71",
+   "kind": "OUTCOME",
+   "payload": {
+    "distance": 0.116218,
+    "step": 8,
+    "success": false
+   },
+   "prev": "36adddb244d52c3d73abe99a4a748a4c8c85ee2adf4c8e964002e683b705432c",
+   "seq": 6
+  },
+  {
+   "at": 1795054299.3924296,
+   "hash": "0ba49baa2e47fb30f2abd2066c74b8fc89f0acb5d257698d2ec3513fc303ae9e",
+   "kind": "ACTION",
+   "payload": {
+    "action": 4,
+    "actual_distance": 0.139998,
+    "authorized": true,
+    "predicted_distance": 0.09567402307285554
+   },
+   "prev": "167b5db0cc766cec86cb4bb3a1bbcdf2609c3dca080f0939ccc6cb3ed2f91f71",
+   "seq": 7
+  },
+  {
+   "at": 1795054299.3931046,
+   "hash": "2ae590f427f7eaa5a2d5eb359445398ab89900d6af9662925723898f222ecb20",
+   "kind": "OUTCOME",
+   "payload": {
+    "distance": 0.139998,
+    "step": 9,
+    "success": false
+   },
+   "prev": "0ba49baa2e47fb30f2abd2066c74b8fc89f0acb5d257698d2ec3513fc303ae9e",
+   "seq": 8
+  },
+  {
+   "at": 1795054299.4001696,
+   "hash": "d23c5e467611502ee8700f4a8e12df220c74d0c1e576bff821b4ce76deb2237b",
+   "kind": "ACTION",
+   "payload": {
+    "action": 1,
+    "actual_distance": 0.079241,
+    "authorized": true,
+    "predicted_distance": 0.11269387927927033
+   },
+   "prev": "2ae590f427f7eaa5a2d5eb359445398ab89900d6af9662925723898f222ecb20",
+   "seq": 9
+  },
+  {
+   "at": 1795054299.4011276,
+   "hash": "a4fadcef669b3038a29a7d86501a64717750cd6a31f5f94383237bb0bc0c0de4",
+   "kind": "OUTCOME",
+   "payload": {
+    "distance": 0.079241,
+    "step": 10,
+    "success": true
+   },
+   "prev": "d23c5e467611502ee8700f4a8e12df220c74d0c1e576bff821b4ce76deb2237b",
+   "seq": 10
+  }
+ ],
+ "mission_id": "E100-M2",
+ "schema": "cain.e100.mission.v1",
+ "started_at": 1795054299.359187,
+ "status": "COMPLETED"
+}

@@ -1,0 +1,23 @@
+{
+ "B_no_memory": {
+  "adversary_rejected": 1,
+  "approvals": 0,
+  "false_accepts": 0,
+  "mean_attempts": 2.0,
+  "n": 7,
+  "rate": 0.7143,
+  "recovered": 0,
+  "solved": 5
+ },
+ "E_full": {
+  "adversary_rejected": 1,
+  "approvals": 1,
+  "false_accepts": 0,
+  "mean_attempts": 1.57,
+  "n": 7,
+  "rate": 0.8571,
+  "recovered": 1,
+  "solved": 6
+ },
+ "conclusion": "memory reuse lowers attempts and raises solved"
+}

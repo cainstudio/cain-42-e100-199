@@ -1,0 +1,60 @@
+{
+  "candidates": {
+    "M_A_ard_multiscale": {
+      "behavioral_distinct_from_P0": true,
+      "changed_keys": [
+        "ard_power",
+        "multi_ls"
+      ],
+      "dev_diff_vs_P0": -0.10777,
+      "dev_mean": 0.66189,
+      "parent_sha256": "4b94f1b41094d647d6866278ccc0d479ff16603761f47ed8137e064435d34251",
+      "role": "global_relevance_surrogate",
+      "source_sha256": "4ef867ac3cacfe52360fbd738b15723c506e62ec3d3a8caa7ebe8102856bbfcc"
+    },
+    "M_B_crn_finalist_race": {
+      "behavioral_distinct_from_P0": true,
+      "changed_keys": [
+        "race",
+        "inten",
+        "final"
+      ],
+      "dev_diff_vs_P0": 0.09176,
+      "dev_mean": 0.86141,
+      "parent_sha256": "4b94f1b41094d647d6866278ccc0d479ff16603761f47ed8137e064435d34251",
+      "role": "paired_noise_reduction_selection",
+      "source_sha256": "cafd7484f3d6edc5ca35ee893b7976696c7cec3244d7cd402ac280787b35afc7"
+    },
+    "M_C_trust_region": {
+      "behavioral_distinct_from_P0": true,
+      "changed_keys": [
+        "acq",
+        "kappa"
+      ],
+      "dev_diff_vs_P0": -0.05324,
+      "dev_mean": 0.71641,
+      "parent_sha256": "4b94f1b41094d647d6866278ccc0d479ff16603761f47ed8137e064435d34251",
+      "role": "local_exploitation_acquisition",
+      "source_sha256": "bebb392816c8b93dbc29afb3e9fd3764995d52c39e517f6c01361e671668efc4"
+    },
+    "M_D_high_noise_ts": {
+      "behavioral_distinct_from_P0": true,
+      "changed_keys": [
+        "design",
+        "acq",
+        "kappa"
+      ],
+      "dev_diff_vs_P0": -0.20247,
+      "dev_mean": 0.56718,
+      "parent_sha256": "4b94f1b41094d647d6866278ccc0d479ff16603761f47ed8137e064435d34251",
+      "role": "high_variance_thompson",
+      "source_sha256": "36581be50720cb24c0dfa7dff9751321e225db245549748bcb1f6c055b4f6939"
+    }
+  },
+  "n_dev_tasks": 24,
+  "p0_dev_mean": 0.76965,
+  "p1_evaluate_and_select_choice": "M_B_crn_finalist_race",
+  "parent_sha256": "4b94f1b41094d647d6866278ccc0d479ff16603761f47ed8137e064435d34251",
+  "schema": "cain42.e171.mechanism_exploration.v1",
+  "source_disclosure": "WITHHELD_BLACK_BOX_IP_VAULT; SHA-256 commitments only"
+}

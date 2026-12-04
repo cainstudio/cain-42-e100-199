@@ -1,0 +1,159 @@
+{
+  "arms": {
+    "BB_ASYM_ROUND_ROBIN": {
+      "mean_duplicates": 0.0,
+      "mean_evals": 60.0,
+      "mean_score": 0.8799,
+      "vs_strong_solo": {
+        "ci95": [
+          -0.02497,
+          0.06769
+        ],
+        "losses": 17,
+        "mean_ctrl": 0.85854,
+        "mean_diff": 0.02136,
+        "mean_treat": 0.8799,
+        "n": 60,
+        "p_one_sided_t": 0.18493770011762134,
+        "p_one_sided_wilcoxon": 0.2494552039715927,
+        "sd_diff": 0.1831,
+        "ties": 24,
+        "wins": 19
+      }
+    },
+    "BB_DYNAMIC_META_COLONY": {
+      "mean_duplicates": 0.0,
+      "mean_evals": 60.0,
+      "mean_score": 0.87766,
+      "vs_strong_solo": {
+        "ci95": [
+          -0.03634,
+          0.07458
+        ],
+        "losses": 17,
+        "mean_ctrl": 0.85854,
+        "mean_diff": 0.01912,
+        "mean_treat": 0.87766,
+        "n": 60,
+        "p_one_sided_t": 0.2508902858511156,
+        "p_one_sided_wilcoxon": 0.3179767494693806,
+        "sd_diff": 0.21918,
+        "ties": 22,
+        "wins": 21
+      }
+    },
+    "BB_HOMOG": {
+      "mean_duplicates": 0.0,
+      "mean_evals": 60.0,
+      "mean_score": 0.82687,
+      "vs_strong_solo": {
+        "ci95": [
+          -0.11575,
+          0.05241
+        ],
+        "losses": 28,
+        "mean_ctrl": 0.85854,
+        "mean_diff": -0.03167,
+        "mean_treat": 0.82687,
+        "n": 60,
+        "p_one_sided_t": 0.768371643696382,
+        "p_one_sided_wilcoxon": 0.7819431500952803,
+        "sd_diff": 0.33229,
+        "ties": 12,
+        "wins": 20
+      }
+    },
+    "BB_SOLO": {
+      "mean_duplicates": 0.0,
+      "mean_evals": 60.0,
+      "mean_score": 0.85854,
+      "vs_strong_solo": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "losses": 0,
+        "mean_ctrl": 0.85854,
+        "mean_diff": 0.0,
+        "mean_treat": 0.85854,
+        "n": 60,
+        "p_one_sided_t": 1.0,
+        "p_one_sided_wilcoxon": 1.0,
+        "sd_diff": 0.0,
+        "ties": 60,
+        "wins": 0
+      }
+    }
+  },
+  "best_team_arm": "BB_ASYM_ROUND_ROBIN",
+  "best_team_vs_solo": {
+    "ci95": [
+      -0.02497,
+      0.06769
+    ],
+    "losses": 17,
+    "mean_ctrl": 0.85854,
+    "mean_diff": 0.02136,
+    "mean_treat": 0.8799,
+    "n": 60,
+    "p_one_sided_t": 0.18493770011762134,
+    "p_one_sided_wilcoxon": 0.2494552039715927,
+    "sd_diff": 0.1831,
+    "ties": 24,
+    "wins": 19
+  },
+  "budget_per_task": 60,
+  "equal_compute_verified": true,
+  "marginal_role_contributions": {
+    "dynamic_allocator_contribution": {
+      "ci95": [
+        -0.04055,
+        0.03608
+      ],
+      "losses": 11,
+      "mean_ctrl": 0.8799,
+      "mean_diff": -0.00224,
+      "mean_treat": 0.87766,
+      "n": 60,
+      "p_one_sided_t": 0.5453504865660079,
+      "p_one_sided_wilcoxon": 0.5059497356414795,
+      "sd_diff": 0.15143,
+      "ties": 37,
+      "wins": 12
+    },
+    "shared_board_contribution": {
+      "ci95": [
+        -0.11575,
+        0.05241
+      ],
+      "losses": 28,
+      "mean_ctrl": 0.85854,
+      "mean_diff": -0.03167,
+      "mean_treat": 0.82687,
+      "n": 60,
+      "p_one_sided_t": 0.768371643696382,
+      "p_one_sided_wilcoxon": 0.7819431500952803,
+      "sd_diff": 0.33229,
+      "ties": 12,
+      "wins": 20
+    },
+    "specialization_and_falsifier_contribution": {
+      "ci95": [
+        -0.02648,
+        0.13254
+      ],
+      "losses": 16,
+      "mean_ctrl": 0.82687,
+      "mean_diff": 0.05303,
+      "mean_treat": 0.8799,
+      "n": 60,
+      "p_one_sided_t": 0.09809859537639684,
+      "p_one_sided_wilcoxon": 0.09564084475118761,
+      "sd_diff": 0.31423,
+      "ties": 18,
+      "wins": 26
+    }
+  },
+  "n_tasks": 60,
+  "schema": "cain42.e171.collective_ablation.v1"
+}

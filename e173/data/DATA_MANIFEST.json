@@ -1,0 +1,36 @@
+{
+ "fetched_at": "2026-11-24T12:24:17Z",
+ "sources": {
+  "MATH": "EleutherAI/hendrycks_math (Hendrycks et al. 2021), test split, Level 5, simple final answers",
+  "HumanEval": "openai/openai_humaneval (Chen et al. 2021), 164 problems, hidden tests"
+ },
+ "split_seed": 173,
+ "level5_simple_available": 1253,
+ "splits": {
+  "math_dev": {
+   "n": 40,
+   "sha256": "9573f46725511ac46189e6ab08aa05729d56317ac72c39501ac23cd13b688feb"
+  },
+  "math_sealed": {
+   "n": 200,
+   "sha256": "6a2bfe1bd490411c1fdfc8807439c6c783500f4ef2badca64b9ac3f80051f028"
+  },
+  "math_replication": {
+   "n": 100,
+   "sha256": "200d5e4b52c0fa5c0e1adb5a7c1f9a4134601753d9d01c1cfec40ff0f854b0b1"
+  },
+  "code_dev": {
+   "n": 40,
+   "sha256": "73068cc8108dea623f30512855c0d67221b369c3d62a8476943237d7ff11c154"
+  },
+  "code_sealed": {
+   "n": 84,
+   "sha256": "59392da6b81e304e1bb8fc7a258c1a380aaf5102af1c0bf24ca0e1927f5e24b5"
+  },
+  "code_replication": {
+   "n": 40,
+   "sha256": "283a115d5d35d465945c4b05bc385db27fd5df11ce85c651d5545777b0b6298c"
+  }
+ },
+ "contamination_note": "Both benchmarks are public and may appear in the model's training data; E173 compares solving processes on the same model, so contamination affects all arms equally but inflates absolute accuracy."
+}

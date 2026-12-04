@@ -1,0 +1,7 @@
+{
+ "schema": "cain42.e183.signatures.v1",
+ "pubkey_ed25519": "93bf8f1b19a367cec15a60f714ff51661beb412a42fa0bd2994f615ae866434f",
+ "pubkey_fingerprint": "93bf8f1b19a367ce",
+ "signature": "a5c4b2878f9b5bf07378a931eb77c32f1d8cf3e724c14cc8c38e1e16edb8a815ad831fd9bfcb14b2f95ea441c1da89170bc645eb2a685a73cd03341ffb468002",
+ "key_note": "self-generated for E183 (integrity, not third-party identity)"
+}

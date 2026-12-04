@@ -1,0 +1,1 @@
+{"at": "2026-11-20T16:33:40Z", "engine": "e124-open-world-capability-engine-v2", "evaluations": 94, "holdout_accuracy": 1.0, "holdout_n": 2, "ip_hash": "3138526cf7f08305", "ms": 5.3, "prediction": 43, "program_spec": "inc(double(v))", "train_acc": 1.0, "train_n": 6}

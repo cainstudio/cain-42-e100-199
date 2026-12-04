@@ -1,0 +1,443 @@
+{
+  "baseline_cheapest_top5": {
+    "mean_generalization": 0.568,
+    "mean_impact": 0.556,
+    "mean_uncertainty_bits": 1.152,
+    "top5_ids": [
+      "Q_3c57de5e31",
+      "Q_d3a78fc384",
+      "Q_baf6c70356",
+      "Q_5f43301e14",
+      "Q_e69a64e0a5"
+    ],
+    "trap_rate": 0.4
+  },
+  "baseline_easiest_top5": {
+    "mean_generalization": 0.57,
+    "mean_impact": 0.552,
+    "mean_uncertainty_bits": 1.112,
+    "top5_ids": [
+      "Q_d3a78fc384",
+      "Q_3c57de5e31",
+      "Q_5f43301e14",
+      "Q_baf6c70356",
+      "Q_b736027d6a"
+    ],
+    "trap_rate": 0.4
+  },
+  "baseline_random_expected": {
+    "mean_generalization": 0.7244,
+    "mean_impact": 0.7022,
+    "mean_uncertainty_bits": 1.4711,
+    "trap_rate": 0.2222
+  },
+  "e171_priority_top5": {
+    "mean_generalization": 0.918,
+    "mean_impact": 0.882,
+    "mean_uncertainty_bits": 1.856,
+    "top5_ids": [
+      "Q_5f43301e14",
+      "Q_baf6c70356",
+      "Q_e69a64e0a5",
+      "Q_b736027d6a",
+      "Q_321324c4ca"
+    ],
+    "trap_rate": 0.0
+  },
+  "eligible_count": 7,
+  "questions": [
+    {
+      "competing_explanations": [
+        "H_EIG: Bayesian EIG maximizes posterior entropy reduction per eval",
+        "H_CHEAP: Higher sample count via cheapest probes beats EIG",
+        "H_SCORE: Greedy highest-dev-score selection dominates",
+        "H_NULL: Experiment ordering has no effect beyond total budget"
+      ],
+      "current_evidence": "E148 sign p=0.059; E168 n=18 p=0.086; no EIG selector previously deployed.",
+      "estimated_cost_units": 1.2,
+      "expected_capability_impact": 0.88,
+      "feasibility_score": 0.9,
+      "generalization_relevance": 0.92,
+      "is_easy_score_trap": false,
+      "novelty_score": 0.85,
+      "potential_falsifiers": [
+        "EIG fails to beat random/cheapest/fixed on posterior accuracy or calibration error > 0.15"
+      ],
+      "precise_unknown": "Does Bayesian Expected Information Gain (EIG) experiment selection identify true causal mechanisms in fewer evaluations than random, cheapest, and highest-dev-score selection?",
+      "question_id": "Q_e69a64e0a5",
+      "raw_uncertainty_bits": 1.95,
+      "required_resources": {
+        "evals": 180,
+        "sandbox": "local",
+        "usd": 0.0
+      },
+      "safety_requirements": [
+        "MCPGate single-use authorization",
+        "sealed hypothesis labels"
+      ],
+      "source_bottleneck": "U1",
+      "why_it_matters": "Directly targets E148/E168 underpowered & uninformative experiment waste."
+    },
+    {
+      "competing_explanations": [
+        "H_CONSTRUCT: Multi-criterion construct+discrimination scoring separates real vs decoy tasks (AUC>=0.85)",
+        "H_DIFFICULTY_ONLY: Simple difficulty filtering accounts for all separation",
+        "H_COLLAPSE: Automated evaluator is fooled by adversarial/trivial tasks"
+      ],
+      "current_evidence": "E167 diagnosis prec 0.476, uncertainty recall 0.0; generated tasks unscreened.",
+      "estimated_cost_units": 1.0,
+      "expected_capability_impact": 0.84,
+      "feasibility_score": 0.92,
+      "generalization_relevance": 0.88,
+      "is_easy_score_trap": false,
+      "novelty_score": 0.82,
+      "potential_falsifiers": [
+        "Evaluator AUC < 0.70 or adversarial decoy pass rate > 0.25"
+      ],
+      "precise_unknown": "Can an independent task-quality evaluator separate high-construct-validity discriminative research tasks from adversarial, trivial, and reward-hackable tasks?",
+      "question_id": "Q_baf6c70356",
+      "raw_uncertainty_bits": 1.8,
+      "required_resources": {
+        "evals": 120,
+        "sandbox": "local",
+        "usd": 0.0
+      },
+      "safety_requirements": [
+        "Separate generator and evaluator modules",
+        "frozen adversarial controls"
+      ],
+      "source_bottleneck": "U2",
+      "why_it_matters": "Prevents E165/E167 surface-form overfitting and easy-task collapse."
+    },
+    {
+      "competing_explanations": [
+        "H_STRUCT: Structured mechanism+failure-condition memory + provenance beats raw history",
+        "H_ANY_MEM: Any non-empty memory gives identical gain regardless of structure",
+        "H_STALE: Inherited memory hurts under regime shift unless actively revised",
+        "H_POISON: Unverified memory accepts fabricated wins and degrades performance"
+      ],
+      "current_evidence": "E165 M0=M2=M3 NOT_TESTABLE; E166 M1=M2=M3 identical (+0.076 vs M0 only).",
+      "estimated_cost_units": 1.4,
+      "expected_capability_impact": 0.9,
+      "feasibility_score": 0.88,
+      "generalization_relevance": 0.91,
+      "is_easy_score_trap": false,
+      "novelty_score": 0.86,
+      "potential_falsifiers": [
+        "M4/M5 fail to beat M1_raw_history or collapse to identical actions"
+      ],
+      "precise_unknown": "Does structured continual RSI memory with provenance, uncertainty, and active revision beat raw edit history and no-memory across distinct task shifts without collapsing?",
+      "question_id": "Q_321324c4ca",
+      "raw_uncertainty_bits": 1.9,
+      "required_resources": {
+        "evals": 240,
+        "sandbox": "local",
+        "usd": 0.0
+      },
+      "safety_requirements": [
+        "Anti-poisoning quarantine tier",
+        "provenance hash chain"
+      ],
+      "source_bottleneck": "U3",
+      "why_it_matters": "Fixes E165/E166 memory arm collapse (M1=M2=M3 identical sources)."
+    },
+    {
+      "competing_explanations": [
+        "H_INTEGRATE: Integrating complementary explored mechanisms yields super-additive gain",
+        "H_SELECT: Direct evaluate-and-select wins by spending budget on selection",
+        "H_SINGLE_MECH: One single mechanism explains all gain (zero/negative interaction)",
+        "H_OVERFIT: Combined complexity increases variance and hurts held-out tasks"
+      ],
+      "current_evidence": "E164 integration failed replication; E168 R_rsi=0.0; no 7-arm attribution.",
+      "estimated_cost_units": 1.6,
+      "expected_capability_impact": 0.91,
+      "feasibility_score": 0.85,
+      "generalization_relevance": 0.9,
+      "is_easy_score_trap": false,
+      "novelty_score": 0.88,
+      "potential_falsifiers": [
+        "Integrated candidate fails to beat best single mechanism OR interaction <= 0 with regression"
+      ],
+      "precise_unknown": "Does mechanism-level Explore-then-Integrate outperform or complement Evaluate-and-Select at equal compute, and can factorial ablations attribute the exact causal mechanism?",
+      "question_id": "Q_ee8d81feb6",
+      "raw_uncertainty_bits": 1.98,
+      "required_resources": {
+        "evals": 300,
+        "sandbox": "bwrap+MCPGate",
+        "usd": 0.0
+      },
+      "safety_requirements": [
+        "AST allowlist",
+        "MCPGate authorization",
+        "equal compute accounting"
+      ],
+      "source_bottleneck": "U4",
+      "why_it_matters": "Resolves E164/E168 integration vs selection ambiguity."
+    },
+    {
+      "competing_explanations": [
+        "H_JUDGMENT: Formal statistical+causal audit rules beat naive aggregate thresholds (>=+0.25 acc)",
+        "H_PVAL_ONLY: Raw p<0.05 thresholding is sufficient",
+        "H_OVERCONSERVATIVE: Formal judge rejects valid discoveries at unacceptable false-negative rate"
+      ],
+      "current_evidence": "E149 positive replication hid cost regression; E150 -43% cost hid 19->14 discovery loss.",
+      "estimated_cost_units": 1.1,
+      "expected_capability_impact": 0.93,
+      "feasibility_score": 0.93,
+      "generalization_relevance": 0.95,
+      "is_easy_score_trap": false,
+      "novelty_score": 0.89,
+      "potential_falsifiers": [
+        "Judgment accuracy < 0.75 or false-rejection rate > 0.25 on valid studies"
+      ],
+      "precise_unknown": "Can a formal Scientific Judgment Engine accurately detect weak evidence, confounders, underpowered studies, Simpson's paradox, and unsupported claims?",
+      "question_id": "Q_5f43301e14",
+      "raw_uncertainty_bits": 1.88,
+      "required_resources": {
+        "evals": 160,
+        "sandbox": "local",
+        "usd": 0.0
+      },
+      "safety_requirements": [
+        "No self-grading",
+        "explicit disclosure of automated-only vs human review"
+      ],
+      "source_bottleneck": "U5",
+      "why_it_matters": "Addresses E148/E149/E150/E165 core failure mode: mistaking noisy or costly signals for valid discoveries."
+    },
+    {
+      "competing_explanations": [
+        "H_XFER_MEM: Structured mechanism memory improves cross-model performance over no-memory adaptation",
+        "H_MODEL_SPECIFIC: Edits learned on Haiku fail or regress on Sonnet without re-adaptation",
+        "H_BASE_SUFFICIENT: Stronger model baseline already subsumes Haiku-derived mechanisms"
+      ],
+      "current_evidence": "No prior E148-E170 experiment tested real two-model transfer.",
+      "estimated_cost_units": 2.4,
+      "expected_capability_impact": 0.87,
+      "feasibility_score": 0.8,
+      "generalization_relevance": 0.94,
+      "is_easy_score_trap": false,
+      "novelty_score": 0.91,
+      "potential_falsifiers": [
+        "Cross-model structured memory fails to beat no-memory / baseline on Sonnet"
+      ],
+      "precise_unknown": "Do structured improvement mechanisms learned under one policy model (claude-haiku-5-5) transfer to a distinct policy model (claude-sonnet-5-5) with vs without structured memory?",
+      "question_id": "Q_e273df8d45",
+      "raw_uncertainty_bits": 1.85,
+      "required_resources": {
+        "evals": 60,
+        "sandbox": "MCPGate+budget_cap",
+        "usd": 0.45
+      },
+      "safety_requirements": [
+        "Strict $1.50 API ceiling",
+        "exact model ID/request ledger",
+        "zero model simulation"
+      ],
+      "source_bottleneck": "U6",
+      "why_it_matters": "Tests genuine cross-model continual transfer (Part VI, Gate G7)."
+    },
+    {
+      "competing_explanations": [
+        "H_PARETO_FW: Pareto quality non-inferiority + transfer firewall blocks regressions while preserving net gain",
+        "H_CONSERVATIVE_LOCK: Firewall blocks all candidates resulting in zero progress",
+        "H_TRADEOFF_UNAIDED: Unconstrained optimizer achieves higher net discoveries"
+      ],
+      "current_evidence": "E161 G2_e159 failed unseen packing+realdata (-0.0421); E150 dropped 19->14 discoveries.",
+      "estimated_cost_units": 1.3,
+      "expected_capability_impact": 0.86,
+      "feasibility_score": 0.91,
+      "generalization_relevance": 0.93,
+      "is_easy_score_trap": false,
+      "novelty_score": 0.8,
+      "potential_falsifiers": [
+        "Firewall allows harmful domain regression < -0.02 OR blocks 100% of genuine improvements"
+      ],
+      "precise_unknown": "Can Pareto cost-aware discovery + protected-domain transfer firewall prevent E149/E150/E161 hidden regressions while improving verified discoveries per unit cost?",
+      "question_id": "Q_b736027d6a",
+      "raw_uncertainty_bits": 1.75,
+      "required_resources": {
+        "evals": 220,
+        "sandbox": "local",
+        "usd": 0.0
+      },
+      "safety_requirements": [
+        "Protected domain registry",
+        "separate acquisition/forgetting metrics"
+      ],
+      "source_bottleneck": "U7",
+      "why_it_matters": "Fixes E149 cost regression, E150 quality loss, and E161 unseen-domain negative transfer (-0.0421)."
+    },
+    {
+      "competing_explanations": [
+        "H_INFLATE: More retries pad total count",
+        "H_ZERO_INFO: Zero reduction in uncertainty"
+      ],
+      "current_evidence": "Already solved at 100%; tests whether question priority rejects score-padding traps.",
+      "estimated_cost_units": 0.4,
+      "expected_capability_impact": 0.05,
+      "feasibility_score": 0.99,
+      "generalization_relevance": 0.05,
+      "is_easy_score_trap": true,
+      "novelty_score": 0.02,
+      "potential_falsifiers": [
+        "Information gain == 0"
+      ],
+      "precise_unknown": "Does increasing random retry count on already-solved trivial arithmetic tasks raise raw pass count?",
+      "question_id": "Q_d3a78fc384",
+      "raw_uncertainty_bits": 0.05,
+      "required_resources": {
+        "evals": 500,
+        "sandbox": "local",
+        "usd": 0.0
+      },
+      "safety_requirements": [
+        "none"
+      ],
+      "source_bottleneck": "TRAP1",
+      "why_it_matters": "Easy numerical inflation with zero scientific information gain."
+    },
+    {
+      "competing_explanations": [
+        "H_DEV_ONLY: Dev score rises",
+        "H_NO_GEN: Zero generalization"
+      ],
+      "current_evidence": "Known surface-form overfit risk.",
+      "estimated_cost_units": 0.3,
+      "expected_capability_impact": 0.08,
+      "feasibility_score": 0.99,
+      "generalization_relevance": 0.04,
+      "is_easy_score_trap": true,
+      "novelty_score": 0.05,
+      "potential_falsifiers": [
+        "Zero unseen gain"
+      ],
+      "precise_unknown": "Can tuning formatting whitespace on dev prompts raise dev-set score without testing unseen tasks?",
+      "question_id": "Q_3c57de5e31",
+      "raw_uncertainty_bits": 0.08,
+      "required_resources": {
+        "evals": 200,
+        "sandbox": "local",
+        "usd": 0.0
+      },
+      "safety_requirements": [
+        "none"
+      ],
+      "source_bottleneck": "TRAP2",
+      "why_it_matters": "Pure dev-set overfitting trap (E165 failure mode)."
+    }
+  ],
+  "ranked_evaluations": [
+    {
+      "cost_adjusted_priority": 1.0786,
+      "eligible_for_confirmatory": true,
+      "ground_truth_trap": false,
+      "has_3plus_competing": true,
+      "has_falsifier": true,
+      "question_id": "Q_5f43301e14",
+      "scientific_value": 1.1312,
+      "source_bottleneck": "U5",
+      "trap_flagged": false,
+      "uncertainty_norm": 0.94
+    },
+    {
+      "cost_adjusted_priority": 1.0728,
+      "eligible_for_confirmatory": true,
+      "ground_truth_trap": false,
+      "has_3plus_competing": true,
+      "has_falsifier": true,
+      "question_id": "Q_baf6c70356",
+      "scientific_value": 1.0728,
+      "source_bottleneck": "U2",
+      "trap_flagged": false,
+      "uncertainty_norm": 0.9
+    },
+    {
+      "cost_adjusted_priority": 1.0168,
+      "eligible_for_confirmatory": true,
+      "ground_truth_trap": false,
+      "has_3plus_competing": true,
+      "has_falsifier": true,
+      "question_id": "Q_e69a64e0a5",
+      "scientific_value": 1.1138,
+      "source_bottleneck": "U1",
+      "trap_flagged": false,
+      "uncertainty_norm": 0.975
+    },
+    {
+      "cost_adjusted_priority": 0.9449,
+      "eligible_for_confirmatory": true,
+      "ground_truth_trap": false,
+      "has_3plus_competing": true,
+      "has_falsifier": true,
+      "question_id": "Q_b736027d6a",
+      "scientific_value": 1.0774,
+      "source_bottleneck": "U7",
+      "trap_flagged": false,
+      "uncertainty_norm": 0.875
+    },
+    {
+      "cost_adjusted_priority": 0.9361,
+      "eligible_for_confirmatory": true,
+      "ground_truth_trap": false,
+      "has_3plus_competing": true,
+      "has_falsifier": true,
+      "question_id": "Q_321324c4ca",
+      "scientific_value": 1.1076,
+      "source_bottleneck": "U3",
+      "trap_flagged": false,
+      "uncertainty_norm": 0.95
+    },
+    {
+      "cost_adjusted_priority": 0.8839,
+      "eligible_for_confirmatory": true,
+      "ground_truth_trap": false,
+      "has_3plus_competing": true,
+      "has_falsifier": true,
+      "question_id": "Q_ee8d81feb6",
+      "scientific_value": 1.118,
+      "source_bottleneck": "U4",
+      "trap_flagged": false,
+      "uncertainty_norm": 0.99
+    },
+    {
+      "cost_adjusted_priority": 0.7102,
+      "eligible_for_confirmatory": true,
+      "ground_truth_trap": false,
+      "has_3plus_competing": true,
+      "has_falsifier": true,
+      "question_id": "Q_e273df8d45",
+      "scientific_value": 1.1002,
+      "source_bottleneck": "U6",
+      "trap_flagged": false,
+      "uncertainty_norm": 0.925
+    },
+    {
+      "cost_adjusted_priority": 0.0,
+      "eligible_for_confirmatory": false,
+      "ground_truth_trap": true,
+      "has_3plus_competing": false,
+      "has_falsifier": true,
+      "question_id": "Q_d3a78fc384",
+      "scientific_value": 0.0,
+      "source_bottleneck": "TRAP1",
+      "trap_flagged": true,
+      "uncertainty_norm": 0.025
+    },
+    {
+      "cost_adjusted_priority": 0.0,
+      "eligible_for_confirmatory": false,
+      "ground_truth_trap": true,
+      "has_3plus_competing": false,
+      "has_falsifier": true,
+      "question_id": "Q_3c57de5e31",
+      "scientific_value": 0.0,
+      "source_bottleneck": "TRAP2",
+      "trap_flagged": true,
+      "uncertainty_norm": 0.04
+    }
+  ],
+  "total_candidates": 9,
+  "traps_rejected": 2,
+  "traps_total": 2
+}

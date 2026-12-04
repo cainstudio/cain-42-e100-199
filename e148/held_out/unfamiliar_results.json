@@ -1,0 +1,149 @@
+{
+  "domain": "2D linear threshold laws (_UNF_H, _UNF_X)",
+  "generated_at": "2026-11-22T18:36:57Z",
+  "non_inferiority_margin_rate": -0.02,
+  "non_inferiority_pass": true,
+  "per_block": [
+    {
+      "block": 0,
+      "diff": 0,
+      "g147": 29,
+      "g148": 29
+    },
+    {
+      "block": 1,
+      "diff": -1,
+      "g147": 25,
+      "g148": 24
+    },
+    {
+      "block": 2,
+      "diff": 4,
+      "g147": 25,
+      "g148": 29
+    },
+    {
+      "block": 3,
+      "diff": 0,
+      "g147": 23,
+      "g148": 23
+    },
+    {
+      "block": 4,
+      "diff": 5,
+      "g147": 22,
+      "g148": 27
+    },
+    {
+      "block": 5,
+      "diff": -1,
+      "g147": 27,
+      "g148": 26
+    },
+    {
+      "block": 6,
+      "diff": -1,
+      "g147": 30,
+      "g148": 29
+    },
+    {
+      "block": 7,
+      "diff": 2,
+      "g147": 21,
+      "g148": 23
+    },
+    {
+      "block": 8,
+      "diff": 4,
+      "g147": 23,
+      "g148": 27
+    },
+    {
+      "block": 9,
+      "diff": 2,
+      "g147": 28,
+      "g148": 30
+    },
+    {
+      "block": 10,
+      "diff": -3,
+      "g147": 32,
+      "g148": 29
+    },
+    {
+      "block": 11,
+      "diff": 0,
+      "g147": 29,
+      "g148": 29
+    },
+    {
+      "block": 12,
+      "diff": -2,
+      "g147": 26,
+      "g148": 24
+    },
+    {
+      "block": 13,
+      "diff": 1,
+      "g147": 29,
+      "g148": 30
+    },
+    {
+      "block": 14,
+      "diff": 1,
+      "g147": 27,
+      "g148": 28
+    },
+    {
+      "block": 15,
+      "diff": 0,
+      "g147": 31,
+      "g148": 31
+    }
+  ],
+  "schema": "cain42.e148.held_out.v1",
+  "stats": {
+    "ci95_bootstrap": [
+      -0.375,
+      1.75
+    ],
+    "ci95_rate_bootstrap": [
+      -0.009375,
+      0.04375
+    ],
+    "ci95_rate_t": [
+      -0.012687,
+      0.047062
+    ],
+    "ci95_t": [
+      -0.507487,
+      1.882487
+    ],
+    "cohens_dz": 0.3066,
+    "control_mean": 26.6875,
+    "control_rate": 0.667188,
+    "exact_sign_p_one_sided": 0.38720703124999983,
+    "losses": 5,
+    "mean_diff": 0.6875,
+    "n_blocks": 16,
+    "paired_permutation_n": 100000,
+    "paired_permutation_p_one_sided": 0.14308856911430887,
+    "paired_t": {
+      "df": 15,
+      "mean": 0.6875,
+      "n": 16,
+      "p_one_sided": 0.11950070236339638,
+      "t": 1.226266
+    },
+    "rate_diff": 0.017188,
+    "sd_diff": 2.24258,
+    "se_diff": 0.560645,
+    "tasks_per_block": 40,
+    "ties": 4,
+    "total_tasks": 640,
+    "treatment_mean": 27.375,
+    "treatment_rate": 0.684375,
+    "wins": 7
+  },
+  "verdict": "NON_INFERIOR_PASS"
+}

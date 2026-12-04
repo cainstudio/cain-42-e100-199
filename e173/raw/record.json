@@ -1,0 +1,182 @@
+{
+ "started_at": "2026-11-24T12:26:53Z",
+ "domains": {
+  "math": {
+   "theta0": {
+    "style": "direct",
+    "tool": "none",
+    "second": "none"
+   },
+   "theta_star": {
+    "second": "verify",
+    "style": "cot",
+    "tool": "none"
+   },
+   "theta_random": {
+    "second": "verify",
+    "style": "cot",
+    "tool": "none"
+   },
+   "dev_scores": [
+    {
+     "theta": {
+      "second": "none",
+      "style": "direct",
+      "tool": "none"
+     },
+     "dev_accuracy": 0.525,
+     "mean_calls": 1.0
+    },
+    {
+     "theta": {
+      "second": "none",
+      "style": "direct",
+      "tool": "python"
+     },
+     "dev_accuracy": 0.75,
+     "mean_calls": 1.0
+    },
+    {
+     "theta": {
+      "second": "none",
+      "style": "cot",
+      "tool": "none"
+     },
+     "dev_accuracy": 0.925,
+     "mean_calls": 1.0
+    },
+    {
+     "theta": {
+      "second": "verify",
+      "style": "direct",
+      "tool": "none"
+     },
+     "dev_accuracy": 0.9,
+     "mean_calls": 2.0
+    },
+    {
+     "theta": {
+      "second": "verify",
+      "style": "direct",
+      "tool": "python"
+     },
+     "dev_accuracy": 0.875,
+     "mean_calls": 2.0
+    },
+    {
+     "theta": {
+      "second": "verify",
+      "style": "cot",
+      "tool": "none"
+     },
+     "dev_accuracy": 0.95,
+     "mean_calls": 2.0
+    },
+    {
+     "theta": {
+      "second": "crosscheck",
+      "style": "direct",
+      "tool": "none"
+     },
+     "dev_accuracy": 0.775,
+     "mean_calls": 2.0
+    },
+    {
+     "theta": {
+      "second": "crosscheck",
+      "style": "direct",
+      "tool": "python"
+     },
+     "dev_accuracy": 0.85,
+     "mean_calls": 2.0
+    },
+    {
+     "theta": {
+      "second": "crosscheck",
+      "style": "cot",
+      "tool": "none"
+     },
+     "dev_accuracy": 0.85,
+     "mean_calls": 2.0
+    }
+   ],
+   "selected_at": "2026-11-24T12:29:08Z",
+   "sealed_theta0_accuracy": 0.57,
+   "sealed_theta_star_accuracy": 0.865,
+   "sealed_theta_random_accuracy": 0.865,
+   "replication_theta0_accuracy": 0.65,
+   "replication_theta_star_accuracy": 0.88
+  },
+  "code": {
+   "theta0": {
+    "plan": "direct",
+    "second": "none"
+   },
+   "theta_star": {
+    "plan": "plan_first",
+    "second": "none"
+   },
+   "theta_random": {
+    "plan": "direct",
+    "second": "doctest_repair"
+   },
+   "dev_scores": [
+    {
+     "theta": {
+      "plan": "direct",
+      "second": "none"
+     },
+     "dev_accuracy": 0.975,
+     "mean_calls": 1.0
+    },
+    {
+     "theta": {
+      "plan": "direct",
+      "second": "self_review"
+     },
+     "dev_accuracy": 0.975,
+     "mean_calls": 2.0
+    },
+    {
+     "theta": {
+      "plan": "direct",
+      "second": "doctest_repair"
+     },
+     "dev_accuracy": 0.975,
+     "mean_calls": 1.025
+    },
+    {
+     "theta": {
+      "plan": "plan_first",
+      "second": "none"
+     },
+     "dev_accuracy": 1.0,
+     "mean_calls": 1.0
+    },
+    {
+     "theta": {
+      "plan": "plan_first",
+      "second": "self_review"
+     },
+     "dev_accuracy": 1.0,
+     "mean_calls": 2.0
+    },
+    {
+     "theta": {
+      "plan": "plan_first",
+      "second": "doctest_repair"
+     },
+     "dev_accuracy": 1.0,
+     "mean_calls": 1.025
+    }
+   ],
+   "selected_at": "2026-11-24T12:38:21Z",
+   "sealed_theta0_accuracy": 1.0,
+   "sealed_theta_star_accuracy": 1.0,
+   "sealed_theta_random_accuracy": 1.0,
+   "replication_theta0_accuracy": 1.0,
+   "replication_theta_star_accuracy": 0.975
+  }
+ },
+ "finished_at": "2026-11-24T12:40:56Z"
+}

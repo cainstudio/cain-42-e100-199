@@ -1,0 +1,54 @@
+{
+ "components": [
+  {
+   "evidence": "mission observations",
+   "integrated": true,
+   "name": "perception"
+  },
+  {
+   "evidence": "candidate prediction + verification",
+   "integrated": true,
+   "name": "world_model"
+  },
+  {
+   "evidence": "E109",
+   "integrated": true,
+   "name": "causal"
+  },
+  {
+   "evidence": "integration memory + E109 chain",
+   "integrated": true,
+   "name": "memory"
+  },
+  {
+   "evidence": "M1-M7 search",
+   "integrated": true,
+   "name": "planning"
+  },
+  {
+   "evidence": "M7 abstention",
+   "integrated": true,
+   "name": "metacognition"
+  },
+  {
+   "evidence": "G5 module",
+   "integrated": true,
+   "name": "skill"
+  },
+  {
+   "evidence": "1-32 workers",
+   "integrated": true,
+   "name": "collective"
+  },
+  {
+   "evidence": "permit/kill",
+   "integrated": true,
+   "name": "governance"
+  }
+ ],
+ "not_integrated": [
+  "production MCPGate path",
+  "six-hour mission",
+  "five sealed skills"
+ ]
+}

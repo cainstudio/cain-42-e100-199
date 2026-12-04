@@ -1,0 +1,105 @@
+{
+  "best_index": 6,
+  "candidate_config": {
+    "eb_prior": 3.733282,
+    "eps": 0.075056,
+    "eta": 0.606245,
+    "min_steps": 1.0,
+    "n_cand": 32,
+    "noise_mode": "tempered",
+    "query_mode": "uniform",
+    "repeat_k": 3.939916,
+    "score_mode": "eig",
+    "stop": 0.967591,
+    "stopper": "threshold",
+    "voi_scale": 0.935835,
+    "w_ig": 1.082909,
+    "w_novel": 0.0,
+    "w_split": 0.0,
+    "w_top2": 0.0
+  },
+  "changed_fields": {
+    "eb_prior": {
+      "candidate": 3.733282,
+      "parent": 4.0
+    },
+    "eps": {
+      "candidate": 0.075056,
+      "parent": 0.05
+    },
+    "eta": {
+      "candidate": 0.606245,
+      "parent": 1.0
+    },
+    "noise_mode": {
+      "candidate": "tempered",
+      "parent": "fixed"
+    },
+    "repeat_k": {
+      "candidate": 3.939916,
+      "parent": 4.0
+    },
+    "stop": {
+      "candidate": 0.967591,
+      "parent": 0.95
+    },
+    "voi_scale": {
+      "candidate": 0.935835,
+      "parent": 1.0
+    },
+    "w_ig": {
+      "candidate": 1.082909,
+      "parent": 1.0
+    }
+  },
+  "changed_genes": {
+    "noise_mode": {
+      "candidate": "tempered",
+      "parent": "fixed"
+    }
+  },
+  "dev_confirm_160_candidate": 0.786364,
+  "dev_confirm_160_parent": 0.758956,
+  "dev_confirm_gain": 0.027408,
+  "diagnosis_of_parent_on_128_dev": {
+    "right_efficient": 0.5391,
+    "right_wasteful": 0.125,
+    "wrong_clean_exhausted": 0.0,
+    "wrong_early_stop": 0.2422,
+    "wrong_noisy_exhausted": 0.0938
+  },
+  "elapsed_s": 13.91,
+  "equal_compute_verified": true,
+  "generated_at": "2026-11-22T18:35:07Z",
+  "generation_method": "CAIN autonomous governed diagnostic proposer (e148.rsi.worker_step, dev tasks ONLY)",
+  "generation_seed": 14802026,
+  "git_commit": "0334ae549513e35a919f5e4ed5629790b60261c3",
+  "isolation": "bubblewrap (--unshare-net --unshare-ipc --unshare-pid --ro-bind code --tmpfs /tmp)",
+  "leakage_guarantee": "Worker ran inside bubblewrap with --unshare-net and read-only code on dev_tasks(seed=14802026) only. Confirmatory, unfamiliar, and replication salts were NOT created yet.",
+  "n_proposals_screened": 24,
+  "parent_config": {
+    "eb_prior": 4.0,
+    "eps": 0.05,
+    "eta": 1.0,
+    "min_steps": 1.0,
+    "n_cand": 32,
+    "noise_mode": "fixed",
+    "query_mode": "uniform",
+    "repeat_k": 4.0,
+    "score_mode": "eig",
+    "stop": 0.95,
+    "stopper": "threshold",
+    "voi_scale": 1.0,
+    "w_ig": 1.0,
+    "w_novel": 0.0,
+    "w_split": 0.0,
+    "w_top2": 0.0
+  },
+  "proposal_origin": "diagnostic_targeted_rule (indices 0..11)",
+  "schema": "cain42.e148.candidate_generation.v1",
+  "successive_halving_stages": [
+    32,
+    96,
+    192
+  ]
+}

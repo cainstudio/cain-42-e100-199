@@ -1,0 +1,188 @@
+{
+  "all_four_consistent": true,
+  "browser_rendered_audit": {
+    "checked_at": "2026-11-24T12:26:38Z",
+    "engine": "Playwright Chromium headless",
+    "ok": true,
+    "pages": {
+      "cainstudio_e171": {
+        "desktop": {
+          "has_17ch": true,
+          "has_950": true,
+          "has_e171": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        },
+        "mobile": {
+          "has_17ch": true,
+          "has_950": true,
+          "has_e171": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        }
+      },
+      "cainstudio_home": {
+        "desktop": {
+          "has_17ch": true,
+          "has_950": true,
+          "has_e171": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        },
+        "mobile": {
+          "has_17ch": true,
+          "has_950": true,
+          "has_e171": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        }
+      },
+      "clawx_e171": {
+        "desktop": {
+          "has_17ch": true,
+          "has_950": true,
+          "has_e171": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        },
+        "mobile": {
+          "has_17ch": true,
+          "has_950": true,
+          "has_e171": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        }
+      },
+      "clawx_home": {
+        "desktop": {
+          "has_17ch": true,
+          "has_950": true,
+          "has_e171": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        },
+        "mobile": {
+          "has_17ch": true,
+          "has_950": true,
+          "has_e171": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        }
+      },
+      "huggingface_space": {
+        "desktop": {
+          "has_17ch": true,
+          "has_950": true,
+          "has_e171": false,
+          "has_merkle": true,
+          "ok": false,
+          "status": 200
+        }
+      },
+      "mcpgate_e171": {
+        "desktop": {
+          "has_17ch": true,
+          "has_950": true,
+          "has_e171": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        },
+        "mobile": {
+          "has_17ch": true,
+          "has_950": true,
+          "has_e171": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        }
+      },
+      "mcpgate_home": {
+        "desktop": {
+          "has_17ch": true,
+          "has_950": true,
+          "has_e171": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        },
+        "mobile": {
+          "has_17ch": true,
+          "has_950": true,
+          "has_e171": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        }
+      }
+    }
+  },
+  "generated_at": "2026-11-24T12:27:50Z",
+  "manifest_merkle_root": "4e0abaa848fe939bf3e0a0bf4eaab030f805d7475662e7b32663b68c4883d544",
+  "portal_950_verified": true,
+  "schema": "cain42.e171.public_publication_audit.v1",
+  "surfaces": {
+    "cainstudio": {
+      "https://cainstudio.online/e171-snapshot.json": {
+        "ok": true,
+        "sha256": "1ee6cedb557858f395e3b287976ef203ae0f21e4e00a4dd53cdea056a1d26ba7",
+        "status": 200
+      },
+      "https://cainstudio.online/e171.html": {
+        "ok": true,
+        "sha256": "de27edff38e5b135b9d714c5c4152c5b47a2fc1f9290bbea567c9092d9b7c711",
+        "status": 200
+      },
+      "https://cainstudio.online/proof/bundle/e171-scientific-judgment-organism-2026-11-24/E171_SIGNATURES/manifest.json": {
+        "ok": true,
+        "sha256": "339e7c5a22d2c2079f080077f2eb0a91a1973cb7d1902181a026d867f5e6ff3d",
+        "status": 200
+      },
+      "parity": true
+    },
+    "clawx": {
+      "https://clawx.click/e171-snapshot.json": {
+        "ok": true,
+        "sha256": "1ee6cedb557858f395e3b287976ef203ae0f21e4e00a4dd53cdea056a1d26ba7",
+        "status": 200
+      },
+      "https://clawx.click/e171.html": {
+        "ok": true,
+        "sha256": "6c552513442a258b0ce2c09b24574f8a00aa4537bd132d7253eb76a159aef1df",
+        "status": 200
+      },
+      "https://clawx.click/evidence/e171-scientific-judgment-organism-2026-11-24/E171_SIGNATURES/manifest.json": {
+        "ok": true,
+        "sha256": "339e7c5a22d2c2079f080077f2eb0a91a1973cb7d1902181a026d867f5e6ff3d",
+        "status": 200
+      },
+      "parity": true
+    },
+    "huggingface": {
+      "commit": "https://huggingface.co/spaces/vicentenoriega/CAIN-42/commit/67718fe6491cc02b011f9735224e2391061f3a7e",
+      "ok": true,
+      "space": "https://huggingface.co/spaces/vicentenoriega/CAIN-42"
+    },
+    "mcpgate": {
+      "https://mcpgate.online/e171-snapshot.json": {
+        "ok": true,
+        "sha256": "1ee6cedb557858f395e3b287976ef203ae0f21e4e00a4dd53cdea056a1d26ba7",
+        "status": 200
+      },
+      "https://mcpgate.online/e171.html": {
+        "ok": true,
+        "sha256": "2d78cc4a2f04ec8b7ca59cd45fa91546464e85b4e93db265acf96f87fa80069a",
+        "status": 200
+      },
+      "parity": true
+    }
+  }
+}

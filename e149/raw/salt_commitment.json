@@ -1,0 +1,9 @@
+{
+ "salt_sha256": "9de5d05a6cd83909c87fe462192b7b640fb23cf276a7b02567da224b548b7061",
+ "committed_at": "2026-11-22T19:15:36Z",
+ "preregistration_hash": "8dffc1370c622b494879d639bbea94c02447ac8bb7dcaa63328a1d87aa8730b0",
+ "reproduction_run": false,
+ "host": "vultr",
+ "uid": 65534,
+ "python": "3.14.4"
+}

@@ -1,0 +1,9 @@
+{
+ "schema": "cain42.e195.verification.v1",
+ "generated_at": "2026-11-24T17:19:28Z",
+ "passed": true,
+ "returncode": 0,
+ "output": "E195 OFFLINE VERIFIER: 23/23 checks PASS",
+ "merkle_root": "8ea480c4b133914241c376014f76244244b6c4d00aab13015e668b11f14eb332",
+ "file_count": 8
+}

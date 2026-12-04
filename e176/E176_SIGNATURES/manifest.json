@@ -1,0 +1,20 @@
+{
+  "file_count": 7,
+  "files": {
+    "E176_CRUCIBLE_RESULTS.json": "467adbaf7adf985f21d35d055196d53d1911c18a340a56afed61cb2b72ffe251",
+    "E176_FINAL_REPORT.md": "77ff7b6f91447e2e5e3a525172229e0f5c7ff0c1ba946efe46bf94aa76f8d155",
+    "E176_IP_VAULT_LOCKDOWN.json": "f21ee99cc92a18efa1fa7ae07adeb654cd1f5a36869d0d432f855e368d089ee8",
+    "E176_NEGATIVE_RESULTS.md": "f91a34d8968b5a7b9d3c12ce8f1ec47040594a1adb04be8676438323bcec62b2",
+    "E176_OFFLINE_VERIFIER.py": "b87f13cdc63df6921c6537a9928a250de805cea25abc29878f1ab587d4977a56",
+    "E176_PREREGISTRATION.json": "c49d5e00ad97ba69fd6c7236e151e3ccf3730b9556403e6a7f93e6785a627036",
+    "E176_PUBLICATION_AUDIT.json": "81e4059e407660dd7a8ae5c00b908da8e8c8bcd6b75b9fb3953891304711f162"
+  },
+  "generated_at": "2026-11-24T13:19:41Z",
+  "merkle_root": "c21e2fccc639b3208be570c65a2bd561fd439df1240e94a1a5b154c118257869",
+  "preregistration_sha256": "dd00172801ce12ca21a187635f9cda4bc41b0ac7593e162725d5ec9532672141",
+  "pubkey_fingerprint": "a2d664822549acb1",
+  "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEANkUO5J/oa54Qs9e1ps5H5yfVLB0YFbdcpvjNxJaCbR4=\n-----END PUBLIC KEY-----\n",
+  "schema": "cain42.e176.manifest.v1",
+  "signature_b64": "NQOFXPkQc6PyoxQBkbC3D/9rQwHgyqpdDIZBpVvn7CQI0v+ur+xCShqU1/tMDmKtOnLgQRlgEuqgYd5l7CC3BQ==",
+  "signature_disclaimer": "A valid signature proves bundle integrity, not general intelligence."
+}

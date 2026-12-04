@@ -1,0 +1,332 @@
+[
+ {
+  "family": "world_model_frontier",
+  "id": "E141-world_model_frontier-1acdd2bba8e0",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "world_model_frontier",
+  "id": "E141-world_model_frontier-b35a5fb050a4",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "world_model_frontier",
+  "id": "E141-world_model_frontier-63def4f482c9",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "calibration_iw",
+  "id": "E141-calibration_iw-2b25f4da1eec",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "world_model_frontier",
+  "id": "E141-world_model_frontier-835702a640ce",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_goal",
+  "id": "E141-ow_goal-1342a86882c9",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_transfer",
+  "id": "E141-ow_transfer-fa43be557454",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_transfer",
+  "id": "E141-ow_transfer-aaafd7dceb0a",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_explore",
+  "id": "E141-ow_explore-c255b00cb3ad",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_transfer",
+  "id": "E141-ow_transfer-1a3741e5991b",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_goal",
+  "id": "E141-ow_goal-41e50ac6aace",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_explore",
+  "id": "E141-ow_explore-a4ce761a822d",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_goal",
+  "id": "E141-ow_goal-38926040bceb",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_rsi",
+  "id": "E141-ow_rsi-0a8bcbd37154",
+  "reason": "lease expired; lease expired; lease expired; ",
+  "state": "FAILED"
+ },
+ {
+  "family": "ow_goal",
+  "id": "E141-ow_goal-d3ec04041ee0",
+  "reason": "lease expired; lease expired; lease expired; ",
+  "state": "FAILED"
+ },
+ {
+  "family": "ow_goal",
+  "id": "E141-ow_goal-391d90e9c77b",
+  "reason": "lease expired; lease expired; lease expired; ",
+  "state": "FAILED"
+ },
+ {
+  "family": "ow_model",
+  "id": "E141-ow_model-b4f1ab5fa942",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_explore",
+  "id": "E141-ow_explore-e1c45e3ee844",
+  "reason": "lease expired; lease expired; lease expired; ",
+  "state": "FAILED"
+ },
+ {
+  "family": "ow_transfer",
+  "id": "E141-ow_transfer-09d4ef80e35d",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_transfer",
+  "id": "E141-ow_transfer-d6c965d0522e",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_explore",
+  "id": "E141-ow_explore-23e6001dc913",
+  "reason": "lease expired; lease expired; lease expired; ",
+  "state": "FAILED"
+ },
+ {
+  "family": "ow_rsi",
+  "id": "E141-ow_rsi-9b6449172474",
+  "reason": "lease expired; lease expired; lease expired; ",
+  "state": "FAILED"
+ },
+ {
+  "family": "ow_explore",
+  "id": "E141-ow_explore-f8664def533a",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_explore",
+  "id": "E141-ow_explore-06679e9cb136",
+  "reason": "lease expired; lease expired; lease expired; ",
+  "state": "FAILED"
+ },
+ {
+  "family": "ow_model",
+  "id": "E141-ow_model-caaa459f75e5",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_rsi",
+  "id": "E141-ow_rsi-e71828b3dfcb",
+  "reason": "lease expired; lease expired; lease expired; ",
+  "state": "FAILED"
+ },
+ {
+  "family": "ow_goal",
+  "id": "E141-ow_goal-e6513c5b2750",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_rsi",
+  "id": "E141-ow_rsi-7777e45987b3",
+  "reason": "lease expired; lease expired; lease expired; ",
+  "state": "FAILED"
+ },
+ {
+  "family": "ow_goal",
+  "id": "E141-ow_goal-8365d0b0226b",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_explore",
+  "id": "E141-ow_explore-ddf871015a60",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_goal",
+  "id": "E141-ow_goal-03b01943c552",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_model",
+  "id": "E141-ow_model-ca32dc236fdb",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_goal",
+  "id": "E141-ow_goal-8b538ddaac34",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_model",
+  "id": "E141-ow_model-cd8f9cbec6f5",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_goal",
+  "id": "E141-ow_goal-4805cae02045",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_model",
+  "id": "E141-ow_model-c859991e8548",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_goal",
+  "id": "E141-ow_goal-b2377cc9d223",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_goal",
+  "id": "E141-ow_goal-9a4c50b1ae53",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_goal",
+  "id": "E141-ow_goal-4d027803365f",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_transfer",
+  "id": "E141-ow_transfer-21e00a741bf8",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_model",
+  "id": "E141-ow_model-432f1d23721d",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_transfer",
+  "id": "E141-ow_transfer-cb046855ed34",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_explore",
+  "id": "E141-ow_explore-d8ee38f1d0f3",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_goal",
+  "id": "E141-ow_goal-2cd81cb31021",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_model",
+  "id": "E141-ow_model-d36229399f5d",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_explore",
+  "id": "E141-ow_explore-1dff8c12c39c",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_explore",
+  "id": "E141-ow_explore-63749236ec17",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_goal",
+  "id": "E141-ow_goal-b8bb464a2311",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_explore",
+  "id": "E141-ow_explore-c442ec3b877f",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_model",
+  "id": "E141-ow_model-357050a34480",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_model",
+  "id": "E141-ow_model-cc616a34aa39",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_goal",
+  "id": "E141-ow_goal-04594a657763",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_goal",
+  "id": "E141-ow_goal-62cb71da0110",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_model",
+  "id": "E141-ow_model-84855be0074d",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ },
+ {
+  "family": "ow_model",
+  "id": "E141-ow_model-7262ff0f9658",
+  "reason": "claimed summary does not match recomputation from raw rows",
+  "state": "REJECTED"
+ }
+]

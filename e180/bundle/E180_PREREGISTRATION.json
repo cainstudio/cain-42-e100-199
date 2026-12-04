@@ -1,0 +1,27 @@
+{
+  "code_sha256": {
+    "cain/cain2027/e180/__init__.py": "8632e5a2d4cc8f807eadcfa79de6e99f54fa9444e1877562a0ebb3199ec06e77",
+    "cain/cain2027/e180/chain.py": "7b27c540e422f487d6ee62ff797dc00ac6b712b592ad7120cb7d8258c7cee202",
+    "cain/cain2027/e180/compounding_library.py": "0e6f4fe5a44aca4af71fc529598d8dfac221c68eda4b710de2970aaae22f411d",
+    "cain/cain2027/e180/compounding_researcher.py": "b3b8e6ac7e146d68a1938b7ee4c52fee674c68ca0ed1b321f1218007d67dcbe3",
+    "cain/cain2027/e180/generator.py": "8e6066d204e62f9b915c0d755037bea3fe1eefcc39699bdf9b9e5a0647b510fa",
+    "cain/cain2027/e180/run.py": "d98486c12cb6f118cfb78fe08ebb18b47497d11f4c24d13301bb9a2b0f3220aa"
+  },
+  "core_feature_claim": "Improvement that compounds over several generations (G0 -> G1 -> G2 -> G3 -> G4) under MCPGate governance, beating 5x-compute frozen and non-compounding reset controls on sealed held-out suites.",
+  "entity": "FIRME AI CORPORATION",
+  "frozen_at": "2026-11-24T15:16:58Z",
+  "hypotheses": {
+    "H1_library_4step_compounding": "Track A: Every consecutive generation G0->G1->G2->G3->G4 achieves a statistically significant strictly positive jump on N=100 sealed 5-tier synthesis tasks (McNemar p < 0.05 at every step).",
+    "H2_library_beats_5x_frozen": "Track A: 5-gen compounded G4 significantly beats 5x-compute frozen G0 and non-compounding reset (McNemar p < 1e-6).",
+    "H3_researcher_monotonic_compounding": "Track B: Cumulative 5-gen research machinery G0..G4 exhibits significant positive multi-generation compounding slope (p < 1e-6) and cumulative G4 > G0 gain across N=120 sealed 6-domain tasks.",
+    "H4_researcher_beats_5x_frozen": "Track B: Equal-budget G4 (B=60) significantly beats 5x-compute frozen G0 (B=300) on sealed 6-domain tasks (p < 1e-4).",
+    "H5_fresh_salt_replication": "Both Track A and Track B compounding replicate independently in a separate OS subprocess on a fresh secret salt."
+  },
+  "identity": "CAIN-42 is an AGI\u2013RSI superorganism.",
+  "preregistration_sha256": "8747bb1a059a07cb9c2d58539a1c32218bb644d0dc717a04beab6bc135fe9fef",
+  "schema": "cain42.e180.preregistration.v1",
+  "status": {
+    "AGI": "NOT ESTABLISHED",
+    "RSI": "EXPERIMENTAL"
+  }
+}

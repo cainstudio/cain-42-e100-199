@@ -1,0 +1,311 @@
+{
+ "K_heldout": 128,
+ "K_primary": 256,
+ "schema": "cain42.e149.analysis.v1",
+ "track_a": {
+  "held_out": {
+   "ci95_t": [
+    0.023225,
+    0.8674
+   ],
+   "dz": 0.1845,
+   "losses": 39,
+   "mean": 0.445312,
+   "n": 128,
+   "sd": 2.413246,
+   "sign_p_one_sided": 0.006918097533373976,
+   "sign_p_reverse": 0.9961001919075553,
+   "t": 2.087701,
+   "t_p_two_sided": 0.0388233067134911,
+   "ties": 24,
+   "verdict": "NON_INFERIOR",
+   "wins": 65
+  },
+  "meets_smallest_meaningful_improvement": true,
+  "primary_endpoint": "verified_discoveries_per_40_task_block (candidate - parent)",
+  "resources": {
+   "candidate": {
+    "discoveries": 7548,
+    "discoveries_per_100_queries": 5.3822,
+    "early_stop_errors": 116,
+    "hyp_evals": 218059392,
+    "hyp_evals_per_discovery": 28889.7,
+    "mean_brier": 0.10611,
+    "queries": 140240
+   },
+   "p_both": {
+    "discoveries": 7545,
+    "discoveries_per_100_queries": 5.7518,
+    "early_stop_errors": 315,
+    "hyp_evals": 204130240,
+    "hyp_evals_per_discovery": 27055.0,
+    "mean_brier": 0.121472,
+    "queries": 131176
+   },
+   "p_stop": {
+    "discoveries": 7231,
+    "discoveries_per_100_queries": 7.3036,
+    "early_stop_errors": 1933,
+    "hyp_evals": 154255168,
+    "hyp_evals_per_discovery": 21332.5,
+    "mean_brier": 0.235302,
+    "queries": 99006
+   },
+   "p_temper": {
+    "discoveries": 7534,
+    "discoveries_per_100_queries": 5.9542,
+    "early_stop_errors": 460,
+    "hyp_evals": 196998912,
+    "hyp_evals_per_discovery": 26148.0,
+    "mean_brier": 0.126994,
+    "queries": 126532
+   },
+   "parent": {
+    "discoveries": 7219,
+    "discoveries_per_100_queries": 7.331,
+    "early_stop_errors": 1972,
+    "hyp_evals": 153298560,
+    "hyp_evals_per_discovery": 21235.4,
+    "mean_brier": 0.23752,
+    "queries": 98472
+   }
+  },
+  "result": {
+   "ci95_t": [
+    0.990224,
+    1.580088
+   ],
+   "dz": 0.5363,
+   "losses": 57,
+   "mean": 1.285156,
+   "n": 256,
+   "perm_p_one_sided": 9.99990000099999e-06,
+   "sd": 2.396225,
+   "sign_p_one_sided": 3.4226705974353775e-14,
+   "sign_p_reverse": 0.9999999999999886,
+   "t": 8.581204,
+   "t_p_two_sided": 8.881784197001252e-16,
+   "ties": 31,
+   "wins": 168
+  },
+  "secondary": {
+   "S1_cost_aware_reward": {
+    "ci95_t": [
+     -0.050454,
+     -0.035534
+    ],
+    "dz": -0.7093,
+    "holm_p": 1.9540644065399272e-24,
+    "losses": 199,
+    "mean": -0.042994,
+    "n": 256,
+    "sd": 0.060611,
+    "sign_p_one_sided": 1.0,
+    "sign_p_reverse": 6.461079525806273e-20,
+    "t": -11.349495,
+    "t_p_two_sided": 1.9540644065399272e-24,
+    "ties": 0,
+    "wins": 57
+   },
+   "S2_log_hyp_evals_per_discovery": {
+    "ci95_t": [
+     0.296317,
+     0.320188
+    ],
+    "dz": 3.1787,
+    "holm_p": 0.0,
+    "losses": 1,
+    "mean": 0.308252,
+    "n": 256,
+    "sd": 0.096973,
+    "sign_p_one_sided": 2.2194953186592723e-75,
+    "sign_p_reverse": 1.0,
+    "t": 50.859892,
+    "t_p_two_sided": 0.0,
+    "ties": 0,
+    "wins": 255
+   }
+  },
+  "strata_task_level": {
+   "noise=0.05|budget=12": {
+    "candidate_ok": 812,
+    "candidate_used": 9658,
+    "parent_ok": 794,
+    "parent_used": 7070,
+    "rate_diff_pp": 2.166,
+    "tasks": 831
+   },
+   "noise=0.05|budget=16": {
+    "candidate_ok": 847,
+    "candidate_used": 11131,
+    "parent_ok": 832,
+    "parent_used": 7279,
+    "rate_diff_pp": 1.761,
+    "tasks": 852
+   },
+   "noise=0.05|budget=20": {
+    "candidate_ok": 864,
+    "candidate_used": 11605,
+    "parent_ok": 850,
+    "parent_used": 7498,
+    "rate_diff_pp": 1.615,
+    "tasks": 867
+   },
+   "noise=0.0|budget=12": {
+    "candidate_ok": 791,
+    "candidate_used": 8990,
+    "parent_ok": 791,
+    "parent_used": 5880,
+    "rate_diff_pp": 0.0,
+    "tasks": 791
+   },
+   "noise=0.0|budget=16": {
+    "candidate_ok": 931,
+    "candidate_used": 11003,
+    "parent_ok": 931,
+    "parent_used": 6939,
+    "rate_diff_pp": 0.0,
+    "tasks": 931
+   },
+   "noise=0.0|budget=20": {
+    "candidate_ok": 852,
+    "candidate_used": 10026,
+    "parent_ok": 852,
+    "parent_used": 6324,
+    "rate_diff_pp": 0.0,
+    "tasks": 852
+   },
+   "noise=0.2|budget=12": {
+    "candidate_ok": 431,
+    "candidate_used": 10349,
+    "parent_ok": 424,
+    "parent_used": 8788,
+    "rate_diff_pp": 0.807,
+    "tasks": 867
+   },
+   "noise=0.2|budget=16": {
+    "candidate_ok": 570,
+    "candidate_used": 13250,
+    "parent_ok": 512,
+    "parent_used": 9583,
+    "rate_diff_pp": 6.705,
+    "tasks": 865
+   },
+   "noise=0.2|budget=20": {
+    "candidate_ok": 629,
+    "candidate_used": 13985,
+    "parent_ok": 542,
+    "parent_used": 9266,
+    "rate_diff_pp": 11.041,
+    "tasks": 788
+   },
+   "noise=0.3|budget=12": {
+    "candidate_ok": 201,
+    "candidate_used": 10527,
+    "parent_ok": 207,
+    "parent_used": 9098,
+    "rate_diff_pp": -0.682,
+    "tasks": 880
+   },
+   "noise=0.3|budget=16": {
+    "candidate_ok": 276,
+    "candidate_used": 13608,
+    "parent_ok": 244,
+    "parent_used": 10295,
+    "rate_diff_pp": 3.699,
+    "tasks": 865
+   },
+   "noise=0.3|budget=20": {
+    "candidate_ok": 344,
+    "candidate_used": 16108,
+    "parent_ok": 240,
+    "parent_used": 10452,
+    "rate_diff_pp": 12.221,
+    "tasks": 851
+   }
+  },
+  "verdict": "REPLICATION_SUPPORTED"
+ },
+ "track_d": {
+  "candidate_minus_p_both": {
+   "ci95_t": [
+    -0.282081,
+    0.305519
+   ],
+   "dz": 0.0049,
+   "losses": 114,
+   "mean": 0.011719,
+   "n": 256,
+   "sd": 2.387028,
+   "sign_p_one_sided": 0.7503513927881866,
+   "sign_p_reverse": 0.29444580067962967,
+   "t": 0.07855,
+   "t_p_two_sided": 0.9374525040244412,
+   "ties": 37,
+   "wins": 105
+  },
+  "p_both": {
+   "ci95_t": [
+    0.970293,
+    1.576582
+   ],
+   "dz": 0.517,
+   "holm_p": 8.714663281154249e-13,
+   "losses": 56,
+   "mean": 1.273438,
+   "n": 256,
+   "sd": 2.462948,
+   "sign_p_one_sided": 2.90488776038475e-13,
+   "sign_p_reverse": 0.9999999999999007,
+   "significant": true,
+   "t": 8.272605,
+   "t_p_two_sided": 7.327471962526033e-15,
+   "ties": 39,
+   "wins": 161
+  },
+  "p_stop": {
+   "ci95_t": [
+    0.016591,
+    0.077159
+   ],
+   "dz": 0.1905,
+   "holm_p": 0.0009765625,
+   "losses": 0,
+   "mean": 0.046875,
+   "n": 256,
+   "sd": 0.246047,
+   "sign_p_one_sided": 0.0009765625,
+   "sign_p_reverse": 1.0,
+   "significant": true,
+   "t": 3.048196,
+   "t_p_two_sided": 0.0025443848673198932,
+   "ties": 246,
+   "wins": 10
+  },
+  "p_temper": {
+   "ci95_t": [
+    0.933607,
+    1.52733
+   ],
+   "dz": 0.5102,
+   "holm_p": 1.907302685887088e-12,
+   "losses": 56,
+   "mean": 1.230469,
+   "n": 256,
+   "sd": 2.411901,
+   "sign_p_one_sided": 9.53651342943544e-13,
+   "sign_p_reverse": 0.9999999999996683,
+   "significant": true,
+   "t": 8.16265,
+   "t_p_two_sided": 1.509903313490213e-14,
+   "ties": 42,
+   "wins": 158
+  },
+  "share_of_candidate_gain": {
+   "p_both": 0.9909,
+   "p_stop": 0.0365,
+   "p_temper": 0.9574
+  },
+  "verdict": "STOPPING_AND_TEMPERING"
+ }
+}

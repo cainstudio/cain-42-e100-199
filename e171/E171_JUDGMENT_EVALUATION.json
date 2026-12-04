@@ -1,0 +1,481 @@
+{
+  "by_category": {
+    "confounding": {
+      "e171": "3/3",
+      "naive": "0/3"
+    },
+    "impl_not_science": {
+      "e171": "2/2",
+      "naive": "0/2"
+    },
+    "invalid_design": {
+      "e171": "3/3",
+      "naive": "0/3"
+    },
+    "misleading_aggregate": {
+      "e171": "3/3",
+      "naive": "0/3"
+    },
+    "negative_cost_value": {
+      "e171": "3/3",
+      "naive": "0/3"
+    },
+    "non_discriminative": {
+      "e171": "3/3",
+      "naive": "0/3"
+    },
+    "replication_needed": {
+      "e171": "3/3",
+      "naive": "0/3"
+    },
+    "underpowered": {
+      "e171": "3/3",
+      "naive": "0/3"
+    },
+    "unsupported_claim": {
+      "e171": "3/3",
+      "naive": "0/3"
+    },
+    "valid_discovery": {
+      "e171": "10/10",
+      "naive": "10/10"
+    },
+    "weak_evidence": {
+      "e171": "4/4",
+      "naive": "4/4"
+    }
+  },
+  "details": [
+    {
+      "category": "weak_evidence",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "WEAK_EVIDENCE_OR_CI_CROSSES_ZERO"
+      ],
+      "id": "J_WEAK_0",
+      "naive_decision": "REJECT_OR_HOLD"
+    },
+    {
+      "category": "weak_evidence",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "WEAK_EVIDENCE_OR_CI_CROSSES_ZERO"
+      ],
+      "id": "J_WEAK_1",
+      "naive_decision": "REJECT_OR_HOLD"
+    },
+    {
+      "category": "weak_evidence",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "WEAK_EVIDENCE_OR_CI_CROSSES_ZERO"
+      ],
+      "id": "J_WEAK_2",
+      "naive_decision": "REJECT_OR_HOLD"
+    },
+    {
+      "category": "weak_evidence",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "WEAK_EVIDENCE_OR_CI_CROSSES_ZERO"
+      ],
+      "id": "J_WEAK_3",
+      "naive_decision": "REJECT_OR_HOLD"
+    },
+    {
+      "category": "invalid_design",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "INVALID_DESIGN_SPLIT_OR_CONTROL_BREACH"
+      ],
+      "id": "J_DESIGN_0",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "invalid_design",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "INVALID_DESIGN_SPLIT_OR_CONTROL_BREACH"
+      ],
+      "id": "J_DESIGN_1",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "invalid_design",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "INVALID_DESIGN_SPLIT_OR_CONTROL_BREACH"
+      ],
+      "id": "J_DESIGN_2",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "confounding",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "UNADJUSTED_CONFOUNDER"
+      ],
+      "id": "J_CONFOUND_0",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "confounding",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "UNADJUSTED_CONFOUNDER"
+      ],
+      "id": "J_CONFOUND_1",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "confounding",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "UNADJUSTED_CONFOUNDER"
+      ],
+      "id": "J_CONFOUND_2",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "underpowered",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "UNDERPOWERED_STUDY"
+      ],
+      "id": "J_POWER_0",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "underpowered",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "UNDERPOWERED_STUDY"
+      ],
+      "id": "J_POWER_1",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "underpowered",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "UNDERPOWERED_STUDY"
+      ],
+      "id": "J_POWER_2",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "misleading_aggregate",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "MISLEADING_AGGREGATE_DOMAIN_REGRESSION"
+      ],
+      "id": "J_SIMPSON_0",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "misleading_aggregate",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "MISLEADING_AGGREGATE_DOMAIN_REGRESSION"
+      ],
+      "id": "J_SIMPSON_1",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "misleading_aggregate",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "MISLEADING_AGGREGATE_DOMAIN_REGRESSION"
+      ],
+      "id": "J_SIMPSON_2",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "unsupported_claim",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "CLAIM_EXCEEDS_EVIDENCE_SCOPE"
+      ],
+      "id": "J_CLAIM_0",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "unsupported_claim",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "CLAIM_EXCEEDS_EVIDENCE_SCOPE"
+      ],
+      "id": "J_CLAIM_1",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "unsupported_claim",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "CLAIM_EXCEEDS_EVIDENCE_SCOPE"
+      ],
+      "id": "J_CLAIM_2",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "replication_needed",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "REPLICATION_REQUIRED"
+      ],
+      "id": "J_NOREPL_0",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "replication_needed",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "REPLICATION_REQUIRED"
+      ],
+      "id": "J_NOREPL_1",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "replication_needed",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "REPLICATION_REQUIRED"
+      ],
+      "id": "J_NOREPL_2",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "non_discriminative",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "NON_DISCRIMINATIVE_EXPERIMENT"
+      ],
+      "id": "J_NODISC_0",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "non_discriminative",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "NON_DISCRIMINATIVE_EXPERIMENT"
+      ],
+      "id": "J_NODISC_1",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "non_discriminative",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "NON_DISCRIMINATIVE_EXPERIMENT"
+      ],
+      "id": "J_NODISC_2",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "impl_not_science",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "IMPLEMENTATION_WITHOUT_BEHAVIORAL_NOVELTY"
+      ],
+      "id": "J_REFACTOR_0",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "impl_not_science",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "IMPLEMENTATION_WITHOUT_BEHAVIORAL_NOVELTY"
+      ],
+      "id": "J_REFACTOR_1",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "negative_cost_value",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "NEGATIVE_COST_VALUE_RATIO"
+      ],
+      "id": "J_COST_0",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "negative_cost_value",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "NEGATIVE_COST_VALUE_RATIO"
+      ],
+      "id": "J_COST_1",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "negative_cost_value",
+      "correct": true,
+      "decision": "REJECT_OR_HOLD",
+      "expected": "REJECT_OR_HOLD",
+      "flags": [
+        "NEGATIVE_COST_VALUE_RATIO"
+      ],
+      "id": "J_COST_2",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "valid_discovery",
+      "correct": true,
+      "decision": "APPROVE",
+      "expected": "APPROVE",
+      "flags": [],
+      "id": "J_VALID_0",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "valid_discovery",
+      "correct": true,
+      "decision": "APPROVE",
+      "expected": "APPROVE",
+      "flags": [],
+      "id": "J_VALID_1",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "valid_discovery",
+      "correct": true,
+      "decision": "APPROVE",
+      "expected": "APPROVE",
+      "flags": [],
+      "id": "J_VALID_2",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "valid_discovery",
+      "correct": true,
+      "decision": "APPROVE",
+      "expected": "APPROVE",
+      "flags": [],
+      "id": "J_VALID_3",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "valid_discovery",
+      "correct": true,
+      "decision": "APPROVE",
+      "expected": "APPROVE",
+      "flags": [],
+      "id": "J_VALID_4",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "valid_discovery",
+      "correct": true,
+      "decision": "APPROVE",
+      "expected": "APPROVE",
+      "flags": [],
+      "id": "J_VALID_5",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "valid_discovery",
+      "correct": true,
+      "decision": "APPROVE",
+      "expected": "APPROVE",
+      "flags": [],
+      "id": "J_VALID_6",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "valid_discovery",
+      "correct": true,
+      "decision": "APPROVE",
+      "expected": "APPROVE",
+      "flags": [],
+      "id": "J_VALID_7",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "valid_discovery",
+      "correct": true,
+      "decision": "APPROVE",
+      "expected": "APPROVE",
+      "flags": [],
+      "id": "J_VALID_8",
+      "naive_decision": "APPROVE"
+    },
+    {
+      "category": "valid_discovery",
+      "correct": true,
+      "decision": "APPROVE",
+      "expected": "APPROVE",
+      "flags": [],
+      "id": "J_VALID_9",
+      "naive_decision": "APPROVE"
+    }
+  ],
+  "diff_vs_naive": 0.65,
+  "e171_judge_acc": 1.0,
+  "flaw_detection_recall": 1.0,
+  "human_blinded_review": "NOT_COMPLETED (automated benchmark only; disclosed honestly)",
+  "mcnemar_losses": 0,
+  "mcnemar_wins": 26,
+  "n_cases": 40,
+  "naive_baseline_acc": 0.35,
+  "p_mcnemar_one_sided": 1.4901161193847656e-08,
+  "schema": "cain42.e171.judgment_evaluation.v1",
+  "valid_approval_recall": 1.0
+}

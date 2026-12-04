@@ -1,0 +1,8 @@
+{
+ "schema": "cain.e125.challenge.commitment.v1",
+ "committed_at": "2026-11-21T12:48:14Z",
+ "algorithm": "sha256",
+ "seed": 126,
+ "commitment": "9f5d67555e04e99fbea80f1ec15b54c4228978a969d2fe8954ac90a6113a12e6",
+ "note": "SHA-256 of the full answer key (mechanisms + sealed answers) before any candidate run."
+}

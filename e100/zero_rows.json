@@ -1,0 +1,362 @@
+[
+ {
+  "success": true,
+  "steps": 5,
+  "distance": 0.03894,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 6,
+  "distance": 0.076986,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 16,
+  "distance": 0.090044,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 11,
+  "distance": 0.054059,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 8,
+  "distance": 0.069023,
+  "policy": "greedy"
+ },
+ {
+  "success": false,
+  "steps": 30,
+  "distance": 0.151269,
+  "policy": "greedy"
+ },
+ {
+  "success": false,
+  "steps": 30,
+  "distance": 0.264217,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 15,
+  "distance": 0.059885,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 4,
+  "distance": 0.016597,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 7,
+  "distance": 0.084701,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 6,
+  "distance": 0.065765,
+  "policy": "greedy"
+ },
+ {
+  "success": false,
+  "steps": 30,
+  "distance": 0.20703,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 9,
+  "distance": 0.07144,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 21,
+  "distance": 0.089855,
+  "policy": "greedy"
+ },
+ {
+  "success": false,
+  "steps": 30,
+  "distance": 0.184899,
+  "policy": "greedy"
+ },
+ {
+  "success": false,
+  "steps": 30,
+  "distance": 0.195981,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 8,
+  "distance": 0.086584,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 4,
+  "distance": 0.099612,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 6,
+  "distance": 0.080587,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 6,
+  "distance": 0.073432,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 7,
+  "distance": 0.005083,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 12,
+  "distance": 0.09325,
+  "policy": "greedy"
+ },
+ {
+  "success": false,
+  "steps": 30,
+  "distance": 0.192069,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 7,
+  "distance": 0.043257,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 5,
+  "distance": 0.048862,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 22,
+  "distance": 0.087393,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 5,
+  "distance": 0.066505,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 11,
+  "distance": 0.097238,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 8,
+  "distance": 0.021826,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 5,
+  "distance": 0.041432,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 8,
+  "distance": 0.079128,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 13,
+  "distance": 0.04824,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 6,
+  "distance": 0.020055,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 6,
+  "distance": 0.022295,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 23,
+  "distance": 0.040406,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 2,
+  "distance": 0.040636,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 10,
+  "distance": 0.052955,
+  "policy": "greedy"
+ },
+ {
+  "success": false,
+  "steps": 30,
+  "distance": 0.138097,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 5,
+  "distance": 0.083975,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 3,
+  "distance": 0.089381,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 9,
+  "distance": 0.090968,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 6,
+  "distance": 0.050326,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 15,
+  "distance": 0.076323,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 8,
+  "distance": 0.099671,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 7,
+  "distance": 0.087622,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 3,
+  "distance": 0.064832,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 7,
+  "distance": 0.048101,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 28,
+  "distance": 0.089334,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 7,
+  "distance": 0.074106,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 12,
+  "distance": 0.078102,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 5,
+  "distance": 0.09974,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 4,
+  "distance": 0.032379,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 4,
+  "distance": 0.085365,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 4,
+  "distance": 0.092391,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 8,
+  "distance": 0.074087,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 5,
+  "distance": 0.045533,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 9,
+  "distance": 0.068111,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 3,
+  "distance": 0.074666,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 8,
+  "distance": 0.098218,
+  "policy": "greedy"
+ },
+ {
+  "success": true,
+  "steps": 4,
+  "distance": 0.054943,
+  "policy": "greedy"
+ }
+]

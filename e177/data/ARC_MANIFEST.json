@@ -1,0 +1,14 @@
+{
+ "source": "github.com/arcprize/ARC-AGI-2 (public), data/evaluation (120 tasks) and 40 data/training tasks (seed 177) for development",
+ "scoring": "official public-evaluation rule: a task's test output counts if either of at most 2 attempts matches exactly; task score = fraction of its test outputs solved",
+ "splits": {
+  "arc_dev": {
+   "n": 40,
+   "sha256": "1a7d9961e3aa2e142a72d65e2dcdaf6489c1f5009622ee087481ee6f4069db4c"
+  },
+  "arc_eval": {
+   "n": 120,
+   "sha256": "49333ec48c09af40dd9be121af4de7eb76d5bca46f476fc6ea896f7ae7a0eddb"
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "E150_confirmation_bool_discovery_rates": {
+  "bool": {
+   "G0": 0.11875,
+   "C1": 0.11875,
+   "C2": 0.11875,
+   "C3": 0.11875,
+   "D3": 0.0875,
+   "B3": 0.10625,
+   "OBJ": 0.10625,
+   "X2": 0.11875
+  },
+  "bool_F4": {
+   "G0": 0.0,
+   "C1": 0.0,
+   "C2": 0.0,
+   "C3": 0.0,
+   "D3": 0.041666666666666664,
+   "B3": 0.041666666666666664
+  },
+  "thr": {
+   "G0": 0.15625,
+   "C1": 0.15625,
+   "C2": 0.15625,
+   "C3": 0.15625,
+   "D3": 0.15625,
+   "B3": 0.0625
+  }
+ },
+ "E151_confirmation": "PENDING",
+ "families_available": [
+  "bool (Boolean identification)",
+  "bool_F4",
+  "thr (threshold identification)"
+ ],
+ "families_missing": [
+  "software engineering / code repair",
+  "algorithm design",
+  "causal-model discovery with a valid hidden evaluator in this harness"
+ ],
+ "generated_at": "2026-11-23T07:29:31Z",
+ "status": {
+  "AGI": "NOT ESTABLISHED",
+  "RSI": "EXPERIMENTAL"
+ }
+}

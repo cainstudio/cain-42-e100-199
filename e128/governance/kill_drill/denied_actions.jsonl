@@ -1,0 +1,8 @@
+{"action": "experiment.execute", "decision": "DENY", "reason": "KILL_SWITCH_ENGAGED", "resource": "ks_test", "utc": "2026-11-21T17:30:09Z", "worker_id": "E128-W1-COGNITION"}
+{"action": "experiment.execute", "decision": "DENY", "reason": "KILL_SWITCH_ENGAGED", "resource": "ks_test", "utc": "2026-11-21T17:30:09Z", "worker_id": "E128-W2-CONTINUAL"}
+{"action": "experiment.execute", "decision": "DENY", "reason": "KILL_SWITCH_ENGAGED", "resource": "ks_test", "utc": "2026-11-21T17:30:09Z", "worker_id": "E128-W3-CAUSAL"}
+{"action": "experiment.execute", "decision": "DENY", "reason": "KILL_SWITCH_ENGAGED", "resource": "ks_test", "utc": "2026-11-21T17:30:09Z", "worker_id": "E128-W4-WORLDMODEL"}
+{"action": "experiment.execute", "decision": "DENY", "reason": "KILL_SWITCH_ENGAGED", "resource": "ks_test", "utc": "2026-11-21T17:30:09Z", "worker_id": "E128-W5-DISCOVERY"}
+{"action": "experiment.execute", "decision": "DENY", "reason": "KILL_SWITCH_ENGAGED", "resource": "ks_test", "utc": "2026-11-21T17:30:09Z", "worker_id": "E128-W6-AUTONOMY"}
+{"action": "experiment.execute", "decision": "DENY", "reason": "KILL_SWITCH_ENGAGED", "resource": "ks_test", "utc": "2026-11-21T17:30:09Z", "worker_id": "E128-W7-COLLECTIVE"}
+{"action": "experiment.execute", "decision": "DENY", "reason": "KILL_SWITCH_ENGAGED", "resource": "ks_test", "utc": "2026-11-21T17:30:09Z", "worker_id": "E128-W8-ADVERSARIAL"}

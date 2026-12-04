@@ -1,0 +1,72 @@
+[
+ {
+  "id": "M-CONT",
+  "title": "E126.b continual-learning reproduction",
+  "priority": 1,
+  "status": "COMPLETED",
+  "fingerprint": "6ac1952fb8cd6f1a34e45cd20426c0db91d987a3c6339755878f98e8518823aa",
+  "created": 1795277909.4537876,
+  "started": 1795277912.1911287,
+  "completed": 1795277912.3155828
+ },
+ {
+  "id": "M-CAUSAL",
+  "title": "E126.b causal paired-test audit",
+  "priority": 2,
+  "status": "COMPLETED",
+  "fingerprint": "e9551aa053a445e0cc2ccc41a67005b0f51db7d0977460dc25aa874a52d5d0bf",
+  "created": 1795277909.4537876,
+  "started": 1795277912.3369844,
+  "completed": 1795277912.46025
+ },
+ {
+  "id": "M-ENV",
+  "title": "E126.b novel-environment audit",
+  "priority": 3,
+  "status": "COMPLETED",
+  "fingerprint": "b0d3667beb57718dbbdcc54ad7ca1bc6826058fd51cd7e413c7ff27d19832dc2",
+  "created": 1795277909.4537876,
+  "started": 1795277912.4667864,
+  "completed": 1795277912.559076
+ },
+ {
+  "id": "M-EVID",
+  "title": "Evidence chain verification",
+  "priority": 4,
+  "status": "COMPLETED",
+  "fingerprint": "8f6ac6cc2c86da07a4d9dbcd3f1cf9d5e36d8c5eef5cab30d992fdc59c8b9d5b",
+  "created": 1795277909.4537876,
+  "started": 1795277912.5545003,
+  "completed": 1795277912.5742238
+ },
+ {
+  "id": "M-GOV",
+  "title": "Governance preservation",
+  "priority": 5,
+  "status": "COMPLETED",
+  "fingerprint": "9f6fbcaeb89caf167704a983407d252a087b66ae7789fb88fa9f0ed3a4609d78",
+  "created": 1795277909.4537876,
+  "started": 1795277912.6678252,
+  "completed": 1795277912.6964488
+ },
+ {
+  "id": "M-META",
+  "title": "Metacognitive calibration audit",
+  "priority": 6,
+  "status": "COMPLETED",
+  "fingerprint": "ec7c269e765d24303728b2bf1bb0c74287ec1aff7734a631a69c70211767bcee",
+  "created": 1795277909.4537876,
+  "started": 1795277912.5948286,
+  "completed": 1795277912.715578
+ },
+ {
+  "id": "M-REG",
+  "title": "Regression suite",
+  "priority": 7,
+  "status": "COMPLETED",
+  "fingerprint": "013f7990663b632795768158d6e6ee3668d29c70e21cf94eab2674e726d4f5ab",
+  "created": 1795277909.4537876,
+  "started": 1795277912.7400734,
+  "completed": 1795277915.4931993
+ }
+]

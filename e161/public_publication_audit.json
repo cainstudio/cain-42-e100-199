@@ -1,0 +1,175 @@
+{
+  "all_four_consistent": true,
+  "browser_rendered_audit": {
+    "checked_at": "2026-11-23T21:51:30Z",
+    "engine": "Playwright Chromium headless",
+    "ok": true,
+    "pages": {
+      "cainstudio_e161": {
+        "desktop": {
+          "has_900": true,
+          "has_e161": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        },
+        "mobile": {
+          "has_900": true,
+          "has_e161": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        }
+      },
+      "cainstudio_home": {
+        "desktop": {
+          "has_900": true,
+          "has_e161": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        },
+        "mobile": {
+          "has_900": true,
+          "has_e161": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        }
+      },
+      "clawx_e161": {
+        "desktop": {
+          "has_900": true,
+          "has_e161": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        },
+        "mobile": {
+          "has_900": true,
+          "has_e161": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        }
+      },
+      "clawx_home": {
+        "desktop": {
+          "has_900": true,
+          "has_e161": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        },
+        "mobile": {
+          "has_900": true,
+          "has_e161": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        }
+      },
+      "huggingface_space": {
+        "desktop": {
+          "has_900": true,
+          "has_e161": false,
+          "has_merkle": true,
+          "ok": false,
+          "status": 200
+        }
+      },
+      "mcpgate_e161": {
+        "desktop": {
+          "has_900": true,
+          "has_e161": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        },
+        "mobile": {
+          "has_900": true,
+          "has_e161": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        }
+      },
+      "mcpgate_home": {
+        "desktop": {
+          "has_900": true,
+          "has_e161": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        },
+        "mobile": {
+          "has_900": true,
+          "has_e161": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        }
+      }
+    }
+  },
+  "generated_at": "2026-11-23T21:52:33Z",
+  "manifest_merkle_root": "ae6a4bb3fd8c0969e7b5671637ab01af285411ddf706ac35ea736be6c2284293",
+  "portal_900_verified": true,
+  "schema": "cain42.e161.public_publication_audit.v1",
+  "surfaces": {
+    "cainstudio": {
+      "https://cainstudio.online/e161-snapshot.json": {
+        "ok": true,
+        "sha256": "cf0d66c660d84028b1bd5b0f69dfae6456e35deb0bc354cc5ba5f62f84326857",
+        "status": 200
+      },
+      "https://cainstudio.online/e161.html": {
+        "ok": true,
+        "sha256": "5b4cbcc4d2c6e75ac15abd58b91f281411e3462e1088053547c3b1eb1cac3092",
+        "status": 200
+      },
+      "https://cainstudio.online/proof/bundle/e161-fullscale-superorganism-2026-11-23/E161_MANIFEST.json": {
+        "ok": true,
+        "sha256": "5fda2b5c28fd566389b5ec29b24d686c1da9dc772ba0faa5e49685195946a5da",
+        "status": 200
+      },
+      "parity": true
+    },
+    "clawx": {
+      "https://clawx.click/e161-snapshot.json": {
+        "ok": true,
+        "sha256": "cf0d66c660d84028b1bd5b0f69dfae6456e35deb0bc354cc5ba5f62f84326857",
+        "status": 200
+      },
+      "https://clawx.click/e161.html": {
+        "ok": true,
+        "sha256": "a70dd6cd08cd40b34a007ce4f84a5c8eb9ad22e73b85a034604aa2dce1a0889b",
+        "status": 200
+      },
+      "https://clawx.click/evidence/e161-fullscale-superorganism-2026-11-23/E161_MANIFEST.json": {
+        "ok": true,
+        "sha256": "5fda2b5c28fd566389b5ec29b24d686c1da9dc772ba0faa5e49685195946a5da",
+        "status": 200
+      },
+      "parity": true
+    },
+    "huggingface": {
+      "commit": "https://huggingface.co/spaces/vicentenoriega/CAIN-42/commit/2401561a0219a4c7b58c629c80142bb937b24fc9",
+      "ok": true,
+      "space": "https://huggingface.co/spaces/vicentenoriega/CAIN-42"
+    },
+    "mcpgate": {
+      "https://mcpgate.online/e161-snapshot.json": {
+        "ok": true,
+        "sha256": "cf0d66c660d84028b1bd5b0f69dfae6456e35deb0bc354cc5ba5f62f84326857",
+        "status": 200
+      },
+      "https://mcpgate.online/e161.html": {
+        "ok": true,
+        "sha256": "2cfc807eb6fd0c0566e61da0c81ab35f2a240653568c28c1feee187ac43e3ebc",
+        "status": 200
+      },
+      "parity": true
+    }
+  }
+}

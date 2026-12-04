@@ -1,0 +1,51 @@
+{
+ "abstention_on_noise_world": 0.0625,
+ "active_beats_passive": true,
+ "active_beats_random": true,
+ "arms": {
+  "active": {
+   "abstention_rate": 0.1341,
+   "accuracy": 0.4453,
+   "arm": "active",
+   "commitments": 768,
+   "decisions": 768,
+   "first_commit": "9c95ac6af59c67a1",
+   "recovery_probe": 1,
+   "shift_correct_after_switch": 4
+  },
+  "passive": {
+   "abstention_rate": 0.0625,
+   "accuracy": 0.4427,
+   "arm": "passive",
+   "commitments": 768,
+   "decisions": 768,
+   "first_commit": "55aa8c947e7a67e6",
+   "recovery_probe": 0,
+   "shift_correct_after_switch": 0
+  },
+  "random": {
+   "abstention_rate": 0.125,
+   "accuracy": 0.4284,
+   "arm": "random",
+   "commitments": 768,
+   "decisions": 768,
+   "first_commit": "fa97f92080440164",
+   "recovery_probe": 0,
+   "shift_correct_after_switch": 0
+  }
+ },
+ "decision_gain_active_vs_passive": 0.0026,
+ "g09_passed": true,
+ "limits": [
+  "discrete two-cause worlds",
+  "constructed transitions",
+  "no neural world model",
+  "regime shift is a single mid-episode swap"
+ ],
+ "n_worlds": 12,
+ "prediction_commitments": 2304,
+ "regime_shift_handled": true,
+ "schema": "cain.e124.causal_world_model.v2",
+ "steps_per_world": 64,
+ "wrong_model_recovery": true
+}

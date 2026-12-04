@@ -1,0 +1,103 @@
+{
+  "evolutions": {
+    "E148": {
+      "files_found": [
+        "preregistration.json",
+        "public_deployment_audit.json",
+        "baseline_manifest.json",
+        "manifest.json",
+        "headroom_probe.json",
+        "MANIFEST.json",
+        "parent_candidate_lineage.json",
+        "heldout_blocks.json"
+      ],
+      "promotion": "NOT_PROMOTED (strict sign-test gate enforced)",
+      "recorded_primary": "+3.33 pp (+1.333/40 across 24 blocks = 960 sealed tasks, sign p=0.03178, t p=0.00564)",
+      "recorded_replication": "+3.75 pp (+1.500/40, 11W/4L/1T, t p=0.02634, exact sign p=0.05923 >= 0.05 -> G11 FAIL)"
+    },
+    "E149": {
+      "K_heldout": 128,
+      "K_primary": 256,
+      "cost_diagnosis": "Positive replication on 10,240 tasks (168W/57L/31T) but higher query cost yielded negative cost-aware reward -> promotion withheld.",
+      "heldout_mean": 0.445312,
+      "heldout_sign_p": 0.006918097533373976,
+      "primary_losses": null,
+      "primary_mean": null,
+      "primary_sign_p": null,
+      "primary_ties": null,
+      "primary_wins": null,
+      "source_file": "artifacts/e149/analysis.json",
+      "source_sha256": "9565189a5b2a55b2240b17d35ea1538f07387572f79f172c57383c52f7b72124"
+    },
+    "E150": {
+      "H1_diff": 0.0,
+      "H1_rate_a": 0.11875,
+      "H1_rate_b": 0.11875,
+      "H1_verdict": "INCONCLUSIVE",
+      "diagnosis": "43% budget reduction accompanied by discovery drop 19 -> 14; non-inferiority not established.",
+      "source_file": "artifacts/e150/analysis.json",
+      "source_sha256": "bbf089a454670fd7362d640b010cd1ff107005dd791093032fd1d20ed67c7993"
+    },
+    "E161": {
+      "arc1_400_v3": "15/400 (0 LLM)",
+      "cladder_10560_v3": "89.18% (9,417/10,560, 0 LLM, text-only; backadj 1,644/1,644 = 100%)",
+      "source_file": "artifacts/e161/experiment_summary.json",
+      "source_sha256": "97b9d5f6095ff8cc1dd1714e39eabd901798fc47b1f647ba95eaecb85fa6347a",
+      "unseen_code_transfer_N160": "-0.0421 (FAILED; repl N=120 -0.0358 FAILED \u2014 proves G2_e159 did not transfer zero-shot to packing+realdata)"
+    },
+    "E165": {
+      "P_search_2x_advantage": 0.2291,
+      "keys": [
+        "design",
+        "evolution",
+        "five_verdicts",
+        "generated_at",
+        "holm",
+        "hypotheses",
+        "master_salt_sha256",
+        "per_seed",
+        "raw_p",
+        "schema",
+        "status",
+        "verdicts"
+      ],
+      "memory_collective_status": "NOT_TESTABLE (collapsed to identical source)",
+      "paraphrase_P1_minus_P0": -0.097503,
+      "sealed_P1_minus_P0": -0.040925,
+      "source_file": "clawx-site/evidence/e165-self-improver-breakthrough-2026-11-24/E165_EXPERIMENT_SUMMARY.json",
+      "source_sha256": "3613603b15ba19fbfe793971c541f832fb3960d72985f2ca0cb502415392d5cf",
+      "structure_P1_minus_P0": -0.174365,
+      "verdict": "GENERALIZATION_FAILED; RSI NOT_ESTABLISHED"
+    },
+    "E166": {
+      "P2_vs_2x_P_search": "+0.1253 (p=1.3e-30); structured-only +0.0308 (p=0.0051); fresh repl +0.1277 (p=1.7e-20)",
+      "P2_vs_P0": "+0.2426 (p=2.1e-71, n=384)",
+      "collective": "CONTRADICTED (-0.2161 to -0.0171)",
+      "diagnosis_precision_recall": "precision 0.602, recall 0.659 (below 0.70 floor)",
+      "family_C_blind_drop": "A->C -0.1521; exact doc_correct = 0.0 -> H3 FAILED_ROBUSTNESS",
+      "memory_collapse": "M1/M2/M3 produced identical sources (+0.0763 vs M0 each)",
+      "source_file": "artifacts/e166/E166_GATE_MATRIX.json",
+      "source_sha256": "e09c6fc413ee636b5938dcfd7fee1e4530a19b8ccb35929347e50a845ce9e81d"
+    },
+    "E167": {
+      "P3_hybrid_minus_P2_lib": 0.0,
+      "P3_write_minus_P2_lib": -0.2604,
+      "blind_doc_reasoning": 0.0,
+      "diagnosis_v2": "precision 0.4757, recall 0.4766 (below 0.70 floor)",
+      "source_file": "artifacts/e167/E167_VERIFICATION_RESULTS.json",
+      "source_sha256": "129c6a6c91c8decb53568f0a1629691c09b65996215c853aa7008b9bbc26ca7c",
+      "spend_usd": 0.488126,
+      "uncertainty_flag_recall": 0.0,
+      "written_accepted_campaigns": "0/6"
+    },
+    "E168": {
+      "meta_proposer_Q1": "dev +0.0725 vs Q0 +0.0463 but failed REPAIR dev firewall -> NOT_TESTABLE",
+      "reader_RSI_R_rsi_minus_R0": 0.0,
+      "reader_mechanism_R0_vs_2x": "+0.2167 (p=5.2e-07), 83.3% blind doc_correct across G/H/I; fresh repl +0.2669 (p=6.5e-05)",
+      "source_file": "artifacts/e168/E168_EXPERIMENT_SUMMARY.json",
+      "source_sha256": "a85fd82ee8599a3388d59cbbedb5cc3716d7b44a71bdadf1adefe7b2256ed5bc",
+      "spend_usd": 1.0134
+    }
+  },
+  "generated_at": "2026-11-24T11:34:13Z"
+}

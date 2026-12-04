@@ -1,0 +1,219 @@
+{
+  "manifest": {
+    "schema": "cain.e128.baseline_manifest.v1",
+    "entity": "FIRME AI CORPORATION",
+    "system": "CAIN-42",
+    "evolution": "E128",
+    "agi_status_at_start": "NOT ESTABLISHED",
+    "generated_at": "2026-11-21T17:20:55Z",
+    "baseline_all_passed": true,
+    "repository_commits": {
+      "head": {
+        "ref": "HEAD",
+        "ok": true,
+        "full_sha": "7404d4ac933d58f2dc1f345bcff069cd7bbf29ab"
+      },
+      "required_baseline_e127": {
+        "ref": "c85cd409f",
+        "ok": true,
+        "full_sha": "c85cd409fa7a7164af2363cb22ed90fdc247987e"
+      },
+      "implementation_e127": {
+        "ref": "47455dd77",
+        "ok": true,
+        "full_sha": "47455dd77b7c673122ccea6891f31cbb178c0109"
+      },
+      "previous_intelligence_e126b": {
+        "ref": "b9b722b20",
+        "ok": true,
+        "full_sha": "b9b722b20082d24036840ec4ca342c1cc9d10c11"
+      }
+    },
+    "environment_fingerprint": {
+      "os": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+      "kernel": "7.0.0-43-generic",
+      "machine": "x86_64",
+      "python": "3.14.4",
+      "cpu_count": 8,
+      "ram_total_gb": 30.33,
+      "disk_total_gb": 599.5,
+      "disk_free_gb": 48.28,
+      "gpu_available": false,
+      "packages": {
+        "pytest": "9.0.2",
+        "fastapi": "0.136.3",
+        "uvicorn": "0.38.0",
+        "httpx": "0.28.1",
+        "cryptography": "50.0.2",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "playwright": null
+      }
+    },
+    "environment_sha256": "4e5154d1ffcce831687a21a1925c2fd760a7d988954a26dfa7752b8c5308e2c6",
+    "worker_registry_digest": "34fbc94327e7ac5444d8d137733952a983f37548c5c44cb864cd37f220f250ef",
+    "worker_assignments_digest": "679f795b519bb4c281b2ce1a631b6410ea8acae44dfef3bb68ea619d0c3b738e",
+    "experiment_registry_digest": "66b0309eba02efea2b210a5f5dc1513b8c1591ab12aa308d49cdf3abe743cec7",
+    "previous_evidence_bundle_digests": {
+      "e127": "7a3bfd6472f14678337107eac24de0adf2f1606fe9557748a4f8c35bc2fc8420",
+      "e126b": "1fe4d1f958489ba1d2799f1a2f34f1fb2f5938860fceeec33adc287802a10e8f",
+      "e126a": "05b0571111d5eb6725e8592f0b4100ed90d861c0687de700f1201ec3c4c8855f",
+      "e126": "effb3558f7bc628c49258f543bdbcc3deafde5f59c70561e4739f098e7868559"
+    },
+    "verification_results": {
+      "offline_verifiers": {
+        "e127": {
+          "path": "clawx-site/evidence/e127-living-lab-2026-11-21/E127_OFFLINE_VERIFIER.py",
+          "ok": true,
+          "returncode": 0,
+          "summary": "84/84 checks passed; 0 failed",
+          "verifier_sha256": "2831eb4085c007827241f34cbd43b1d3ce5e3137d46c134fde86854b32cca3fb"
+        },
+        "e126b": {
+          "path": "clawx-site/evidence/e126b-general-intelligence-2026-11-21/E126B_OFFLINE_VERIFIER.py",
+          "ok": true,
+          "returncode": 0,
+          "summary": "57/57 checks passed; 0 failed",
+          "verifier_sha256": "ee9f23c584e9f986cd1c432c40ad58991bd1743414c65892d6d994ca3f574223"
+        },
+        "e126a": {
+          "path": "clawx-site/evidence/e126a-unified-evidence-frontpage-2026-11-21/E126A_OFFLINE_VERIFIER.py",
+          "ok": true,
+          "returncode": 0,
+          "summary": "140/140 checks passed; 0 failed",
+          "verifier_sha256": "bd60e980e2da08c950c401182f3a5d110c6030478b9ffc19347c6275524995cc"
+        },
+        "e126": {
+          "path": "clawx-site/evidence/e126-emergent-intelligence-2026-11-21/E126_OFFLINE_VERIFIER.py",
+          "ok": true,
+          "returncode": 0,
+          "summary": "66/66 checks passed; 0 failed",
+          "verifier_sha256": "583b50900d5c8f441d8bd5cb4fd59cb28888ba989f67c3b4dede215c168c7a40"
+        }
+      },
+      "pytest_regression": {
+        "targets": [
+          "tests/test_e127_lab.py",
+          "tests/test_e126b_core.py",
+          "tests/test_e126a_frontpages.py",
+          "tests/test_e126_core.py"
+        ],
+        "ok": true,
+        "returncode": 0,
+        "summary": "============================== 32 passed in 5.20s =============================="
+      }
+    },
+    "model_provider_configuration": {
+      "local_ollama": {
+        "available": true,
+        "provider": "ollama",
+        "endpoint": "http://172.17.0.94:11434",
+        "cost_per_token_usd": 0.0,
+        "models": [
+          {
+            "name": "qwen2.5-coder:3b",
+            "digest": "f72c60cabf6237b0",
+            "size_bytes": 1929912626,
+            "parameter_size": "3.1B",
+            "quantization_level": "Q4_K_M"
+          },
+          {
+            "name": "qwen2.5-coder:1.5b",
+            "digest": "d7372fd828518a4d",
+            "size_bytes": 986062089,
+            "parameter_size": "1.5B",
+            "quantization_level": "Q4_K_M"
+          },
+          {
+            "name": "qwen2.5:0.5b",
+            "digest": "a8b0c51577010a27",
+            "size_bytes": 397821319,
+            "parameter_size": "494.03M",
+            "quantization_level": "Q4_K_M"
+          },
+          {
+            "name": "qwen2.5:1.5b",
+            "digest": "65ec06548149b04c",
+            "size_bytes": 986061892,
+            "parameter_size": "1.5B",
+            "quantization_level": "Q4_K_M"
+          }
+        ]
+      },
+      "env_keys_inventory": {
+        "CAIN_HF_SPACE_KEY": "PRESENT_NOT_AUTHORIZED_FOR_PAID_SPEND",
+        "ANTHROPIC_API_KEY": "PRESENT_NOT_AUTHORIZED_FOR_PAID_SPEND"
+      },
+      "paid_spend_authorized_usd": 0.0,
+      "policy": "Local free Ollama inference enabled; zero paid cloud API calls permitted without explicit spend authorization."
+    },
+    "hardware_and_compute_limits": {
+      "cpu_count": 8,
+      "ram_total_gb": 30.33,
+      "disk_free_gb": 48.28,
+      "gpu_available": false,
+      "campaign_max_wall_seconds": 900,
+      "campaign_paid_budget_usd": 0.0
+    },
+    "live_site_and_api_audit": [
+      {
+        "url": "https://clawx.click/",
+        "http_status": 200,
+        "has_e127_marker": true,
+        "has_agi_not_established": true,
+        "legacy_proto_vagi_mentions": 10
+      },
+      {
+        "url": "https://cainstudio.online/",
+        "http_status": 200,
+        "has_e127_marker": true,
+        "has_agi_not_established": true,
+        "legacy_proto_vagi_mentions": 9
+      },
+      {
+        "url": "https://mcpgate.online/",
+        "http_status": 200,
+        "has_e127_marker": true,
+        "has_agi_not_established": true,
+        "legacy_proto_vagi_mentions": 10
+      },
+      {
+        "url": "https://clawx.click/api/v1/research/health",
+        "http_status": 404,
+        "error": "Not Found"
+      },
+      {
+        "url": "https://cainstudio.online/api/v1/research/health",
+        "http_status": 404,
+        "error": "Not Found"
+      },
+      {
+        "url": "https://mcpgate.online/api/v1/research/health",
+        "http_status": 404,
+        "error": "Not Found"
+      }
+    ],
+    "huggingface_space_audit": {
+      "readme_exists": true,
+      "readme_sha256": "d043570cd48870c4d9b0c06f7a6843f5e265c93b5ff99c4b63abf6df12ab792f",
+      "mentions_e127": true,
+      "mentions_e123": true,
+      "mentions_proto_vagi": true,
+      "status": "STALE_NOT_UPDATED_SINCE_E123"
+    },
+    "recorded_limitations_and_contradictions": [
+      "Live /api/v1/research/* endpoints return HTTP 404 on clawx.click, cainstudio.online, and mcpgate.online because cain-platform-gateway.service has been running since 2026-11-21T04:32:34Z (prior to E127 commit at 16:25:35Z) and has not been restarted.",
+      "Live homepages display the E127 'AGI: NOT ESTABLISHED' strip at the top while still containing legacy 'Proto-VAGI' sections (21-24 occurrences) and older 'AGI Status: NOT ACHIEVED' wording lower down the page.",
+      "Hugging Face Space (integrations/huggingface-space/README.md) still reflects E123/Proto-VAGI and has not been updated or pushed for E127.",
+      "E127 workers were deterministic artifact-auditing scripts (0 LLM inference calls), running 60 tasks over 177.87s on a single-host SQLite queue with peak 5/8 workers online.",
+      "E126.b scientific gaps remain open: causal active selection FAIL (paired 25/25/30 vs random), novel-environment H1 missed (0.895 vs retrieval 0.860, p=0.210), continual learning tied retrieval/episodic (0.6667), adaptation retention FAIL (0.375 -> 0.0), metacognition abstention 0.0, external benchmarks and human review BLOCKED.",
+      "Host is CPU-only (8 vCPUs, 30 GB RAM, no GPU, ~49 GB free disk). No headless browser (chromium/playwright) is installed on this host.",
+      "ANTHROPIC_API_KEY is present in .env but NOT authorized for paid campaign spend; E128 paid budget is strictly $0.00 USD and uses only local free Ollama models (ollama/ollama:0.12.3)."
+    ]
+  },
+  "manifest_sha256": "5ad71ce24bd68628ac6893a6165c4d7eba8c6e53c2120c53ade8f13c7f6bb486",
+  "signature_alg": "Ed25519",
+  "public_key_hex": "d38c2ee12d632e8fd96a79dd41e9ad7eabe4c24d9b315b7bed0669882059f4b6",
+  "signature_hex": "6622cf0aa47200634065afea1e75bbf205bfdb9098e6870dd016fc760daed54d49b8d68f43ef308b02456f9af2d6797038f7f2a5bee6ccd54fda3eb021710a03",
+  "signing_note": "Local campaign-generated Ed25519 keypair; proves internal integrity from baseline freeze onward, not external third-party notarization."
+}

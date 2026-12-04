@@ -1,0 +1,36 @@
+{
+  "config": {
+    "anthropic_spend_usd": 0.0,
+    "arc1_full_limit": 400,
+    "arc_paired_limit": 120,
+    "cladder_full_n": 10560,
+    "unseen_repl_per_dom": 60,
+    "unseen_sealed_per_dom": 80
+  },
+  "correction": "Holm-Bonferroni across H1-H8 (alpha=0.05)",
+  "created_at": "2026-11-23T21:28:26Z",
+  "entity": "FIRME AI CORPORATION",
+  "honest_exclusions": [
+    "Official private leaderboards (ARC-AGI-2 Private, ARC-AGI-3, SWE-bench Pro, METR, OSWorld, GPQA Diamond, AIME) remain BLOCKED.",
+    "0 third-party external reproductions completed.",
+    "E161 uses $0.00 external LLM spend; all ARC and CLADDER evaluations are 100% CAIN-native."
+  ],
+  "hypotheses": {
+    "H1": "Track 1 Full-Scale CLADDER v1 (ALL 10,560 questions, 0 LLM, text-only): CAIN-native Pearl DAG v3 achieves >= 0.85 overall accuracy and beats E159 v1 (McNemar p_holm < 1e-10).",
+    "H2": "Track 1 CLADDER v1 Full-Scale Rung 2 + Rung 3 (7,272 causal/counterfactual questions, 0 LLM): v3 achieves >= 0.80 combined accuracy (binomial p_holm < 1e-10 vs 0.50).",
+    "H3": "Track 1 CLADDER v1 v3 vs E160 v2 Full-Scale Upgrade (10,560 Qs, 0 LLM): v3 strictly beats E160 v2 (McNemar p_holm < 0.05).",
+    "H4": "Track 2 CAIN-Native ARC-AGI-1/2 v3 Object-Graph Synthesizer (240 paired eval puzzles, 0 LLM): v3 strictly beats E160 v2 (p_sign < 0.05; LOCAL_PUBLIC_SPLIT).",
+    "H5": "Track 2 Full ARC-AGI-1 Public Eval (all 400 eval puzzles, 0 LLM): v3 solves >= 10 puzzles strictly beating E158 v0 (McNemar/sign p_holm < 0.01).",
+    "H6": "Track 3 High-Power Zero-Shot Unseen 2-Domain Surgical Code RSI (N=160 packing+realdata in MCPGate+bwrap): frozen vaulted G2_e159 beats frozen G0_code (p_holm < 0.05).",
+    "H7": "Track 3 Independent Fresh-Salt Subprocess Replication of Zero-Shot Unseen Transfer (N=120 in bwrap): replicates positive gain (p < 0.05).",
+    "H8": "Security & Black-Box Core: 0 proprietary source leaks, 6/6 tamper rejection, AES-256-GCM IP Vault + 3/3 offsite hosts, 4-surface Playwright + 900-layout portal."
+  },
+  "identity": "CAIN-42 is an AGI\u2013RSI superorganism.",
+  "preregistration_sha256": "09297f21d4d304cfc31134d32228cde411af4ff6431efd6d0e7289c15488489e",
+  "schema": "cain42.e161.preregistration.v1",
+  "source_commit": "851cd248389537a596fb6b64a644cd7085ac2ccc",
+  "status": {
+    "AGI": "NOT ESTABLISHED",
+    "RSI": "EXPERIMENTAL"
+  }
+}

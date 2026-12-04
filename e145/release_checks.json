@@ -1,0 +1,50 @@
+{
+ "e144_verifier": {
+  "ok": true,
+  "tail": "12/12 checks passed; 0 failed"
+ },
+ "verifier": {
+  "ok": true,
+  "tail": "17/17 checks passed"
+ },
+ "clean_verifier": {
+  "ok": true,
+  "tail": "17/17 checks passed"
+ },
+ "sites_agree": {
+  "ok": true,
+  "detail": "{\"https://cainstudio.online\": [48, \"4db0b224e82748a9fbc1c58ba69bebfe7167e6ea5ab15fec32016526f3e1291a\"], \"https://clawx.click\": [48, \"4db0b224e82748a9fbc1c58ba69bebfe7167e6ea5ab15fec32016526f3e1291a\"], \"https://mcpgate.online\": [48, \"4db0b224e82748a9fbc1c58ba69bebfe7167e6ea5ab15fec32016526f3e1291a\"]}"
+ },
+ "live_snapshot": {
+  "ok": true,
+  "detail": "live seq (48, '4db0b224e82748a9fbc1c58ba69bebfe7167e6ea5ab15fec32016526f3e1291a'), local seq 48"
+ },
+ "site_cainstudio": {
+  "ok": true,
+  "detail": "1516924 bytes"
+ },
+ "site_clawx": {
+  "ok": true,
+  "detail": "521301 bytes"
+ },
+ "site_mcpgate": {
+  "ok": true,
+  "detail": "585722 bytes"
+ },
+ "hf": {
+  "ok": true,
+  "detail": "index block + e145.html"
+ },
+ "bundle_clawx": {
+  "ok": true,
+  "detail": "public MANIFEST.json equals local"
+ },
+ "bundle_studio": {
+  "ok": true,
+  "detail": "public MANIFEST.json equals local"
+ },
+ "_checked_at": {
+  "ok": true,
+  "detail": "2026-11-22T16:03:14Z"
+ }
+}

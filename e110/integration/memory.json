@@ -1,0 +1,26 @@
+{
+ "M1_software": {
+  "choice": "correct_fix",
+  "verified": true
+ },
+ "M2_security": {
+  "choice": "sanitize_path",
+  "verified": true
+ },
+ "M3_mathematics": {
+  "choice": "n_squared",
+  "verified": true
+ },
+ "M5_data": {
+  "choice": "mean_dedup",
+  "verified": true
+ },
+ "M6_business": {
+  "choice": "price_optimal",
+  "verified": true
+ },
+ "M7_abstain": {
+  "choice": "ABSTAIN",
+  "verified": true
+ }
+}

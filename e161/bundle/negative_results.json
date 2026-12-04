@@ -1,0 +1,41 @@
+{
+  "count": 5,
+  "items": [
+    {
+      "detail": "CLADDER v3 (0.8918) vs E160 v2 (0.8905): +98/-85",
+      "id": "H3",
+      "mean_diff": 0.00123,
+      "p_holm": 0.7501832447852436,
+      "verdict": "INCONCLUSIVE"
+    },
+    {
+      "detail": "ARC-AGI-1/2 paired 240 (0 LLM): v2=4 -> v3=5/240",
+      "id": "H4",
+      "mean_diff": 1.0,
+      "p_holm": 1.0,
+      "verdict": "INCONCLUSIVE"
+    },
+    {
+      "detail": "Zero-shot unseen 2 domains (N=160 packing+realdata in bwrap): G2_e159 vs G0_code",
+      "id": "H6",
+      "mean_diff": -0.04208,
+      "p_holm": 1.0,
+      "verdict": "FAILED"
+    },
+    {
+      "detail": "Fresh-salt OS subprocess replication (N=120 unseen in bwrap): \u0394=-0.0358, p=8.409e-01",
+      "id": "H7",
+      "mean_diff": -0.03581,
+      "p_holm": 1.0,
+      "verdict": "FAILED"
+    },
+    {
+      "detail": "7 official private leaderboards remain BLOCKED; 0 third-party external reproductions completed.",
+      "id": "OFFICIAL_PRIVATE_LEADERBOARDS",
+      "mean_diff": 0.0,
+      "p_holm": 1.0,
+      "verdict": "BLOCKED"
+    }
+  ],
+  "schema": "cain42.e161.negative_results.v1"
+}

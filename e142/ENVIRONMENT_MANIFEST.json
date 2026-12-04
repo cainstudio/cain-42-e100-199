@@ -1,0 +1,17 @@
+{
+ "families": {
+  "arc_grid": "abstract visual reasoning",
+  "causal_switch": "causal discovery",
+  "coop_agents": "multi-agent coordination",
+  "crafting": "resource management",
+  "grid_nav": "interactive puzzle / navigation",
+  "lever_chain": "long-horizon planning, delayed consequences",
+  "lights": "abstract toggle puzzle",
+  "math_oracle": "mathematical problem solving",
+  "physics_1d": "physical-system simulation",
+  "stack_machine": "software / API semantics"
+ },
+ "generator": "e142.worlds.make_spec(family, level, seed) \u2014 deterministic; degenerate draws redrawn",
+ "levels": "(curriculum, see docs/evolution/E142_FINAL_REPORT.md):\n 1 familiar mechanics, new configuration      6 rule change halfway through the budget\n 2 new combination of known knobs             7 long horizon (larger instance)\n 3 unseen primitive (permuted + compound act) 8 two-stage goal (subgoal then goal)\n 4 hidden predicate goal, 20% unsolvable      9 unfamiliar interface (actions + features permuted)\n 5 partial observability (one feature masked) 10 open-ended: random mix of 3/5/6/8/9, no recipe",
+ "partitions": "dev = public seeds (design only) \u00b7 engine = fresh random seeds per experiment \u00b7 sealed = evaluator salt"
+}

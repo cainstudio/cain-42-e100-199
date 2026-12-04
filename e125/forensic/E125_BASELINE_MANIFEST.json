@@ -1,0 +1,77 @@
+{
+ "schema": "cain.e125.baseline_manifest.v1",
+ "generated_at": "2026-11-21T13:50:00Z",
+ "entity": "FIRME AI CORPORATION",
+ "system": "CAIN-42",
+ "evolution": "E125",
+ "agi_status": "NOT ACHIEVED",
+ "repository": {
+  "path": "/root/cain-studio-platform",
+  "git_head_before_freeze": "466c73b9f",
+  "e125_freeze_commit": "be3494d96413bfd29f3f63ce621733cd2972ec19",
+  "branch_label": "evolution-79 (historical label; content is E124-E128)",
+  "preregistration": "config/e125_generalization.json",
+  "preregistration_frozen_at": "2026-11-21T12:47:46Z",
+  "confirmatory_challenge_commitment": "9f5d67555e04e99fbea80f1ec15b54c4228978a969d2fe8954ac90a6113a12e6"
+ },
+ "environment": {
+  "os": "Linux",
+  "python": "3.14.4",
+  "cpu_count": 8,
+  "torch": "2.14.1+cpu",
+  "transformers": "5.18.0",
+  "cryptography": "50.0.2",
+  "peft_installed": false,
+  "gpu": "none",
+  "network_during_runs": "not used for experiments; local files only"
+ },
+ "models": [
+  {"id": "HuggingFaceTB/SmolLM2-135M-Instruct", "parameters_m": 134.5, "role": "E125 adaptation (LoRA and full fine-tune)", "cached": true, "authority_granted": false},
+  {"id": "Qwen/Qwen2.5-0.5B-Instruct", "parameters_m": 494, "role": "available reference; used by E124, not by the E125 confirmatory challenge", "cached": true, "authority_granted": false}
+ ],
+ "datasets": [
+  {"id": "e125-novel-mechanism-challenge", "kind": "constructed generator", "seed": 126, "families": 60, "instances": 300, "commitment": "9f5d67555e04e99fbea80f1ec15b54c4228978a969d2fe8954ac90a6113a12e6", "external": false},
+  {"id": "e125-dev-families", "kind": "constructed generator", "seed": 126, "families": 40, "external": false},
+  {"id": "SWE-bench_Verified", "kind": "cached dataset from E124", "used_by_e125": false, "note": "not re-run in E125; counts reconciled from E124 raw reports"}
+ ],
+ "budget": {
+  "paid_model_spend_usd": 0.0,
+  "paid_model_calls": 0,
+  "local_model_calls_lora": 1,
+  "local_model_calls_full_finetune": 1,
+  "gpu_hours": 0.0,
+  "wall_clock_experiments_s": 1685,
+  "mission_s": 301.77,
+  "note": "No paid credit exists. Local CPU only. A dollar cost cannot be reconstructed honestly; host time is not priced."
+ },
+ "compute_accounting": {
+  "challenge_candidate_evaluations_per_family_per_arm": 800,
+  "challenge_arms": 7,
+  "challenge_sealed_instances": 300,
+  "adaptation_trainable_parameters_lora": 430080,
+  "adaptation_trainable_parameters_full": 131098944,
+  "mission_tasks": 2347,
+  "mission_process_launches": 4
+ },
+ "key_file_hashes": {
+  "cain/cain2027/e125/capability.py": "filled by build_e125_evidence.py",
+  "cain/cain2027/e125/challenge.py": "filled by build_e125_evidence.py",
+  "cain/cain2027/e125/engine.py": "filled by build_e125_evidence.py",
+  "scripts/evolution125/verify_e125_offline.py": "filled by build_e125_evidence.py"
+ },
+ "prior_evidence_preserved": [
+  "artifacts/e124/** (unchanged)",
+  "artifacts/e125/heldout_families/** (E125-A, unchanged)",
+  "artifacts/e127/** and artifacts/e127b/** (unchanged)",
+  "clawx-site/evidence/e124-1-2026-11-21/** (stale snapshot preserved and labelled)",
+  "docs/evolution-125/E125_PREREGISTRATION.md (earlier SR3 preregistration, unchanged)"
+ ],
+ "honesty_invariants": [
+  "No AGI/VAGI claim.",
+  "The challenge is constructed, not an external benchmark.",
+  "The same three-person team wrote the engine and the generator.",
+  "The commitment is integrity, not independent witnessing.",
+  "No external reviewer has accepted.",
+  "No production deployment, customer work, or revenue is claimed."
+ ]
+}

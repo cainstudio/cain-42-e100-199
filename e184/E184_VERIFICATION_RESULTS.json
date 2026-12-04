@@ -1,0 +1,7 @@
+{
+ "schema": "cain42.e184.verification.v1",
+ "generated_at": "2026-11-24T16:23:59Z",
+ "returncode": 0,
+ "output": "{\"checks\": 61, \"passed\": 61, \"ok\": true, \"verification\": \"record-level; engine source withheld; full re-execution in the private vault\"}",
+ "passed": true
+}

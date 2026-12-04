@@ -1,0 +1,25 @@
+{
+ "bundle_pubkey_ed25519": "2d5c3b21380eafa932d8d8cee126a9b0e3b629e2ed8c92939c77c8e8632b19fb",
+ "evolution": "E149",
+ "files": {
+  "analysis.json": "9565189a5b2a55b2240b17d35ea1538f07387572f79f172c57383c52f7b72124",
+  "baseline/e148_first_study_extract.json": "13afc90d985516174904b72a9a61a72235781ec02a777d563fedf88050e78f38",
+  "baseline/recompute_e148.py": "3aba03614e719a6f7e01ab64d68d8fc40f3a31af869857bde13167851e78a818",
+  "baseline/recompute_e148_output.txt": "28e71796d99f3f8363875850b95258132cbf51685c8cf135710925d5548c8698",
+  "gates.json": "67935860a3010e79ce811d4685742cd5e234a5f763f334bad51638a3bc8586f7",
+  "offline_verifier_verify_e149_offline.py": "60035f04973d2063c04e9902b81f4b948cce846b68e871e20c960fe192b34a60",
+  "prereg_commit.json": "2cc67284aa936de565b05e89105c393594db8ea09d5f4718d63cf880f3282628",
+  "preregistration.json": "f0c65d1aeb78d1fa57f014d9637504dad035cbf94c371d81060679fe3bc8e8fd",
+  "raw/blocks.jsonl": "c3368b99a04f7b1542c98fc3ab1449fa1cc8ec00c886f9def66ee0986cdba405",
+  "raw/reproduction_blocks.jsonl": "21ad8d9f4765500e6cb5271744fbe5c16aff4da82812608e50a2356634786f38",
+  "raw/run.json": "9f08debee643dd3f197e4bae0de2ef01cd7d8942b23f286e88fa9202a257b033",
+  "raw/salt_commitment.json": "3c3a90ad3ec61822f3868c5d51dc7a34e4584692d1e728a92fc92e659572b289",
+  "reproduction.json": "eaf729a05854653136a5219b4ebed68082997d030ddb843a55ca682571e151e4"
+ },
+ "merkle_root": "5d5d3c38b32fcf2a5214b553939993c4888483e03a65586053c3840cd84522e8",
+ "merkle_scope": "all bundle files except e149-snapshot.json, whose SHA-256 is signed here as snapshot_sha256",
+ "schema": "cain42.e149.manifest.v1",
+ "sealed_at": "2026-11-22T19:27:09Z",
+ "signature": "6af9f7009f6f64ed60f8cdcb167cf4a87bc6e3178a6947709009137b46ab4dcd48576c5b53dbc23b9ff3aa91a25af7d7ffe827fd295bb518e0558bae3ad9c102",
+ "snapshot_sha256": "38aeb02c1e3ae42a20b97357d11ea74b908f8dc1ec8875218c5b3d5971c56345"
+}

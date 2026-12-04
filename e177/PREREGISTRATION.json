@@ -1,0 +1,111 @@
+{
+ "schema": "cain42.e177.preregistration.v1",
+ "evolution": "E177",
+ "codename": "Frontier Intelligence Crucible",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "written_at": "2026-11-24T13:49:47Z",
+ "api_ceiling_usd": 3.0,
+ "base_model": "claude-haiku-5-5",
+ "competitor_model": "claude-sonnet-5-5 (same provider; stronger)",
+ "benchmarks": {
+  "ARC-AGI-2": {
+   "data": {
+    "source": "github.com/arcprize/ARC-AGI-2 (public), data/evaluation (120 tasks) and 40 data/training tasks (seed 177) for development",
+    "scoring": "official public-evaluation rule: a task's test output counts if either of at most 2 attempts matches exactly; task score = fraction of its test outputs solved",
+    "splits": {
+     "arc_dev": {
+      "n": 40,
+      "sha256": "1a7d9961e3aa2e142a72d65e2dcdaf6489c1f5009622ee087481ee6f4069db4c"
+     },
+     "arc_eval": {
+      "n": 120,
+      "sha256": "49333ec48c09af40dd9be121af4de7eb76d5bca46f476fc6ea896f7ae7a0eddb"
+     }
+    }
+   },
+   "space": {
+    "mode": [
+     "grid",
+     "program"
+    ],
+    "second": [
+     "none",
+     "retry",
+     "repair"
+    ]
+   },
+   "theta0": {
+    "mode": "grid",
+    "second": "none"
+   },
+   "metric": "official pass@2 per test output; task score = fraction of test outputs solved",
+   "competitor": "not run (budget)"
+  },
+  "SuperGPQA (hard, Science)": {
+   "data": {
+    "source": "m-a-p/SuperGPQA (public, ungated; graduate-level, 285 disciplines), filter difficulty=hard AND discipline=Science; pool 3000; seed 177; 40 dev + 200 sealed",
+    "note": "SuperGPQA is NOT GPQA Diamond; GPQA Diamond is BLOCKED (gated dataset, account not authorised)",
+    "splits": {
+     "supergpqa_dev": {
+      "n": 40,
+      "sha256": "8ab75ebb24123e2ccd15498fc31eb74581b6f5ee0aca564eca88bb08ba6b561a"
+     },
+     "supergpqa_sealed": {
+      "n": 200,
+      "sha256": "06cadad94af14bcdaa46404ed129b333f9efb7ce7f26cacfb2ba5aa1d1d4f584"
+     }
+    }
+   },
+   "space": {
+    "style": [
+     "direct",
+     "cot"
+    ],
+    "tool": [
+     "none"
+    ],
+    "second": [
+     "none",
+     "verify",
+     "crosscheck"
+    ]
+   },
+   "theta0": {
+    "style": "direct",
+    "tool": "none",
+    "second": "none"
+   },
+   "metric": "exact option-letter accuracy",
+   "competitor": "claude-sonnet-5-5 with theta0 on all 200 sealed"
+  },
+  "GPQA Diamond": "BLOCKED: gated dataset; owner HF account not on the access list",
+  "Humanity's Last Exam": "BLOCKED: gated dataset; owner HF account not on the access list",
+  "FrontierMath": "BLOCKED: private",
+  "PaperBench": "BLOCKED: GPU/hours/budget",
+  "SWE-bench Pro V2": "BLOCKED: budget and per-repository images",
+  "SWE-bench Verified": "planned as a small preregistered pilot (addendum) if budget remains; never reported as a full run",
+  "SciCode": "planned (addendum) if the official numeric test data can be obtained"
+ },
+ "arms": {
+  "B1_theta0": "frozen base process, governed (all arms run under MCPGate; B0 ungoverned would give identical outputs by construction, so it is not run separately)",
+  "B2_theta_star": "process the organism selects on dev",
+  "B3_compute_matched": "seeded (177) random process with the same per-task call cap as theta*, excluding theta0 and theta*",
+  "random": "seeded random process other than theta*",
+  "B4_competitor": "stronger model, theta0 (SuperGPQA only)",
+  "B5": "BLOCKED (budget)"
+ },
+ "selection_rule": "highest dev score; ties -> fewer mean calls, then theta0",
+ "hypotheses": {
+  "H_arc": "B2 - B1 on 120 ARC-AGI-2 public evaluation tasks (task score)",
+  "H_sgpqa": "B2 - B1 on 200 sealed SuperGPQA hard-science questions",
+  "H_cm": "B2 - B3 on each benchmark (selection beats a compute-matched alternative)",
+  "H_comp": "B2 (haiku, selected) vs B4 (sonnet, theta0) on SuperGPQA: descriptive, cost reported"
+ },
+ "decision_rule": "SUPPORTED iff mean paired difference > 0, 95% CI > 0, Holm p < 0.05 over the primary family (H_arc, H_sgpqa); otherwise INCONCLUSIVE / NOT_SUPPORTED / CONTRADICTED; UNDERPOWERED reported when the CI half-width exceeds 0.10",
+ "disclosures": [
+  "Public benchmarks may be in the model's training data.",
+  "The organism selects among designed strategies; it does not invent them.",
+  "Same team built the scaffold; no external review yet.",
+  "ARC-AGI-2 public evaluation is not the private leaderboard; this is not an ARC Prize score."
+ ]
+}

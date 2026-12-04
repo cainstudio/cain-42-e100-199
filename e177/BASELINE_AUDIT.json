@@ -1,0 +1,34 @@
+{
+ "generated_at": "2026-11-24T13:42:39Z",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verified": [
+  "E170",
+  "E172",
+  "E173",
+  "E174 (real benchmarks)",
+  "E175"
+ ],
+ "integrity_findings": [
+  {
+   "evolution": "E171",
+   "finding": "local verifier FAIL: E171_PUBLICATION_AUDIT.json changed after the manifest was signed (manifest hash + Merkle mismatch)",
+   "owner": "other session",
+   "action": "recorded, not modified"
+  },
+  {
+   "evolution": "E176",
+   "finding": "local verifier FAIL: E176_PUBLICATION_AUDIT.json changed after signing",
+   "owner": "other session",
+   "action": "recorded, not modified"
+  },
+  {
+   "evolution": "E174 'Crucible' (other session)",
+   "finding": "its local verifier FAILs because its preregistration and final report were overwritten during the E174 name collision",
+   "action": "documented in artifacts/e174/E174_NAME_COLLISION.md"
+  }
+ ],
+ "latest_valid_real_benchmark_results": {
+  "E174": "HMMT/CMIMC/SMT/BRUMO 2024-25 7.1% -> 29.5%; AIME replication 27% -> 65%; APPS competition 70.0% -> 83.3% (all SUPPORTED)",
+  "E173": "AIME 2024/25 15.0% -> 63.3%; MATH L5 57.0% -> 86.5%; HumanEval/HumanEvalFix saturated; APPS not supported"
+ }
+}

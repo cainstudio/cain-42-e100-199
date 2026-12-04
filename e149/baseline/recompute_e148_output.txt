@@ -1,0 +1,86 @@
+[
+ {
+  "set": "primary",
+  "K": 24,
+  "cand_mean": 29.833333333333332,
+  "parent_mean": 28.5,
+  "mean_diff": 1.3333,
+  "dz": 0.5623,
+  "ci95_t": [
+   0.332,
+   2.335
+  ],
+  "W/L/T": "14/5/5",
+  "sign_p_ties_dropped": 0.03178,
+  "perm_p": 0.00742,
+  "t": 2.7546,
+  "queries_cand_total": 13155,
+  "queries_parent_total": 9276,
+  "queries_ratio": 1.418,
+  "discoveries_per_100_queries": {
+   "cand": 5.443,
+   "parent": 7.374
+  }
+ },
+ {
+  "set": "held_out",
+  "K": 16,
+  "cand_mean": 27.375,
+  "parent_mean": 26.6875,
+  "mean_diff": 0.6875,
+  "dz": 0.3066,
+  "ci95_t": [
+   -0.507,
+   1.882
+  ],
+  "W/L/T": "7/5/4",
+  "sign_p_ties_dropped": 0.38721,
+  "perm_p": 0.14152,
+  "t": 1.2263,
+  "queries_cand_total": 8960,
+  "queries_parent_total": 8181,
+  "queries_ratio": 1.095,
+  "discoveries_per_100_queries": {
+   "cand": 4.888,
+   "parent": 5.219
+  }
+ },
+ {
+  "set": "replication",
+  "K": 16,
+  "cand_mean": 29.125,
+  "parent_mean": 27.625,
+  "mean_diff": 1.5,
+  "dz": 0.526,
+  "ci95_t": [
+   -0.019,
+   3.019
+  ],
+  "W/L/T": "11/4/1",
+  "sign_p_ties_dropped": 0.05923,
+  "perm_p": 0.03153,
+  "t": 2.1039,
+  "queries_cand_total": 8836,
+  "queries_parent_total": 6200,
+  "queries_ratio": 1.425,
+  "discoveries_per_100_queries": {
+   "cand": 5.274,
+   "parent": 7.129
+  }
+ },
+ {
+  "arms_in_primary": [
+   "g147_parent",
+   "g148_candidate",
+   "g147_2x_compute"
+  ]
+ }
+]
+sign 11W/4L: 0.05923  11W/4L/1T ties counted half: 0.07173
+--- efficiency (E145 reward incl. query cost) ---
+{"set": "primary_efficiency", "K": 24, "cand_mean": 0.48374341666666665, "parent_mean": 0.5246510416666667, "mean_diff": -0.0409, "dz": -0.6846, "ci95_t": [-0.066, -0.016], "W/L/T": "7/17/0", "sign_p_ties_dropped": 0.98867, "perm_p": 0.99841, "t": -3.3539, "queries_cand_total": 13155, "queries_parent_total": 9276, "queries_ratio": 1.418, "discoveries_per_100_queries": {"cand": 0.088, "parent": 0.136}}
+{"set": "held_out_efficiency", "K": 16, "cand_mean": 0.384375, "parent_mean": 0.39327012499999997, "mean_diff": -0.0089, "dz": -0.1593, "ci95_t": [-0.039, 0.021], "W/L/T": "5/11/0", "sign_p_ties_dropped": 0.96159, "perm_p": 0.73616, "t": -0.6371, "queries_cand_total": 8960, "queries_parent_total": 8181, "queries_ratio": 1.095, "discoveries_per_100_queries": {"cand": 0.069, "parent": 0.077}}
+{"set": "replication_efficiency", "K": 16, "cand_mean": 0.464238125, "parent_mean": 0.5027500625, "mean_diff": -0.0385, "dz": -0.5256, "ci95_t": [-0.078, 0.001], "W/L/T": "5/11/0", "sign_p_ties_dropped": 0.96159, "perm_p": 0.97317, "t": -2.1024, "queries_cand_total": 8836, "queries_parent_total": 6200, "queries_ratio": 1.425, "discoveries_per_100_queries": {"cand": 0.084, "parent": 0.13}}
+{"set": "primary_vs_2x", "K": 24, "cand_mean": 29.833333333333332, "parent_mean": 28.75, "mean_diff": 1.0833, "dz": 0.4332, "ci95_t": [0.027, 2.139], "W/L/T": "13/5/6", "sign_p_ties_dropped": 0.04813, "perm_p": 0.02816, "t": 2.1223, "queries_cand_total": 13155, "queries_parent_total": 9200, "queries_ratio": 1.43, "discoveries_per_100_queries": {"cand": 5.443, "parent": 7.5}}
+{"set": "primary_vs_2x_eff", "K": 24, "cand_mean": 0.48374341666666665, "parent_mean": 0.5328840416666667, "mean_diff": -0.0491, "dz": -0.8013, "ci95_t": [-0.075, -0.023], "W/L/T": "5/19/0", "sign_p_ties_dropped": 0.99923, "perm_p": 0.99971, "t": -3.9256, "queries_cand_total": 13155, "queries_parent_total": 9200, "queries_ratio": 1.43, "discoveries_per_100_queries": {"cand": 0.088, "parent": 0.139}}
+{'g147_parent': {'verified_discoveries': 34, 'queries_total': 373, 'early_stop_errors': 5, 'brier': 0.126772, 'hyp_evals_per_discovery': 16874.4}, 'g148_candidate': {'verified_discoveries': 36, 'queries_total': 561, 'early_stop_errors': 0, 'brier': 0.021592, 'hyp_evals_per_discovery': 23845.3}, 'g147_2x_compute': {'verified_discoveries': 32, 'queries_total': 381, 'early_stop_errors': 6, 'brier': 0.15883, 'hyp_evals_per_discovery': 36770.0}}

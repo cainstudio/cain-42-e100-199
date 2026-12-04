@@ -1,0 +1,28 @@
+{
+  "files_vaulted": 1245,
+  "four_host_audit": "SECURITY AUDIT: 23/23 checks passed",
+  "generated_at": "2026-11-24T13:19:41Z",
+  "lockdown_status": "LOCKED_AND_VERIFIED",
+  "offsite_hosts": {
+    "lax": {
+      "ip": "10.88.0.2",
+      "ok": true,
+      "remote_sha256": "1d6366c996750a351011992e3721ed6bf190ce2e15ae349c611d85102463b021"
+    },
+    "mia": {
+      "ip": "10.88.0.3",
+      "ok": true,
+      "remote_sha256": "1d6366c996750a351011992e3721ed6bf190ce2e15ae349c611d85102463b021"
+    },
+    "sjc": {
+      "ip": "10.88.0.4",
+      "ok": true,
+      "remote_sha256": "1d6366c996750a351011992e3721ed6bf190ce2e15ae349c611d85102463b021"
+    }
+  },
+  "offsite_hosts_verified": 3,
+  "schema": "cain42.e176.ip_vault_lockdown.v1",
+  "vault_file": "/root/cain-ip-vault/cain42-e176-crucible-20261124T131926Z.tar.gz.enc",
+  "vault_sha256": "1d6366c996750a351011992e3721ed6bf190ce2e15ae349c611d85102463b021",
+  "zero_leaks": true
+}

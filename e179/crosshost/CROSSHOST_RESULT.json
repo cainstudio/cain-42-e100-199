@@ -1,0 +1,54 @@
+{
+ "written_at": "2026-11-24T15:41:07Z",
+ "what": "Exploratory cross-host replication (not part of the preregistered verdict): one more E179 chain from the frozen commit 7072f2b66 on a different machine (replica host, 2 vCPU), fresh salt committed here before the run.",
+ "frozen_commit": "7072f2b66d6e56feb53434c0cc3be2cf0a348246",
+ "salt_commitment_sha256": "73a393370ce3dee1d787660c8458c5d3a3d25d9e4501196fca1446b501130c27",
+ "rule": "same per-generation test as E179; reported descriptively",
+ "completed_at": "2026-11-24T16:08:27Z",
+ "host": "replica host (2 vCPU), separate machine from the four preregistered chains",
+ "salt_revealed": "f8e355f2fe11ac97abca4abd09842e925381545fd655f152c6fc54f336ac29da",
+ "salt_matches_commitment": true,
+ "generations": [
+  {
+   "generation": 1,
+   "added": [
+    "lexicon",
+    "neg_scope",
+    "provenance",
+    "retraction",
+    "shrink",
+    "uncertainty"
+   ],
+   "mean_diff": 0.086915,
+   "ci95": [
+    0.075695,
+    0.098136
+   ],
+   "p": 2.5133648211781664e-44,
+   "supported": true
+  },
+  {
+   "generation": 2,
+   "added": [
+    "halving"
+   ],
+   "mean_diff": 0.193823,
+   "ci95": [
+    0.17524,
+    0.212407
+   ],
+   "p": 1.595800817290287e-70,
+   "supported": true
+  },
+  {
+   "generation": 3,
+   "stopped": true
+  }
+ ],
+ "result": "2 consecutive SUPPORTED generations, then stop (library exhausted) \u2014 the same pattern as all four preregistered chains",
+ "files_sha256": {
+  "crosshost.json": "6c6d852271afd4c56dd4fbbec4bc31daa1b2161f302b9a6ed8a16f5e87fc2747",
+  "run.out": "313e0277b6df6cdb06266d13d7cf63d83b0d28fb7f94764605eea495a5711f56",
+  "sealed_rows.jsonl": "ac94d34f64f15e3ad3673ad012538d764fadb5d30fb174bb17b2711e8a27e3aa"
+ }
+}

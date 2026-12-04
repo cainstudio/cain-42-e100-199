@@ -1,0 +1,19 @@
+PASS every manifest file present with matching SHA-256  [50 files, bad=[]]
+PASS no unmanifested files  [[]]
+PASS Merkle root recomputes  [c5a2f7fbe6c25211]
+PASS Ed25519 manifest signature verifies  [1dfe86d03d76c3fd]
+PASS preregistration hash matches its freeze record
+PASS selection hash matches its freeze record
+PASS salt commitments match the revealed salts
+PASS salt commitments were recorded before results
+PASS every paired transfer statistic recomputes from raw scores  [96 statistics, mismatches=0]
+PASS H1 verdict consistent with the sealed result
+PASS H9 drop recomputes from its accuracies
+PASS H9 verdict follows its preregistered rule
+PASS no planted shortcut was promoted
+PASS every FAILED/INCONCLUSIVE result (and E161 H6/H7) is in negative_results.json  [[]]
+PASS final report lists every hypothesis with its verdict
+PASS status line present; no AGI/RSI establishment claim
+PASS external reproduction honestly marked
+PASS no implementation source in the bundle  [[]]
+18/18 checks passed

@@ -1,0 +1,521 @@
+{
+ "schema": "cain.e125.adaptation.v1",
+ "at": "2026-11-21T13:13:18Z",
+ "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+ "seconds": 291.4,
+ "task": "learn a novel 12-token colour lexicon and answer unseen prompt templates",
+ "train_examples": 72,
+ "train_steps": 400,
+ "lora_rank": 16,
+ "trainable_parameters": 430080,
+ "first_loss": 6.3976,
+ "last_loss": 0.0003,
+ "loss_drop": 6.3972,
+ "state_hash_before": "f628c8c925c895e0c3380249695793e6e6a7e2d1031afa4ae84e485664f69594",
+ "state_hash_after": "d3fd68e867bc36258fa8a75cdcf0f48b3aa439dfd604b19cd9027babbe49b5e4",
+ "weights_changed": true,
+ "adapter_stats": {
+  "tensors": 56,
+  "parameters": 430080,
+  "nonzero": 430080,
+  "mean_abs": 0.03490704,
+  "norms": [
+   {
+    "tensor": "model.layers.16.self_attn.q_proj.A",
+    "norm": 4.54797,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.16.self_attn.q_proj.B",
+    "norm": 3.612415,
+    "shape": [
+     576,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.16.self_attn.v_proj.A",
+    "norm": 4.501997,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.16.self_attn.v_proj.B",
+    "norm": 1.926184,
+    "shape": [
+     192,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.17.self_attn.q_proj.A",
+    "norm": 4.750257,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.17.self_attn.q_proj.B",
+    "norm": 3.141046,
+    "shape": [
+     576,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.17.self_attn.v_proj.A",
+    "norm": 5.206582,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.17.self_attn.v_proj.B",
+    "norm": 2.349511,
+    "shape": [
+     192,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.18.self_attn.q_proj.A",
+    "norm": 3.910439,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.18.self_attn.q_proj.B",
+    "norm": 2.949549,
+    "shape": [
+     576,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.18.self_attn.v_proj.A",
+    "norm": 4.10449,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.18.self_attn.v_proj.B",
+    "norm": 2.063967,
+    "shape": [
+     192,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.19.self_attn.q_proj.A",
+    "norm": 3.956638,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.19.self_attn.q_proj.B",
+    "norm": 2.539864,
+    "shape": [
+     576,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.19.self_attn.v_proj.A",
+    "norm": 3.979631,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.19.self_attn.v_proj.B",
+    "norm": 1.998499,
+    "shape": [
+     192,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.20.self_attn.q_proj.A",
+    "norm": 3.973215,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.20.self_attn.q_proj.B",
+    "norm": 3.341388,
+    "shape": [
+     576,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.20.self_attn.v_proj.A",
+    "norm": 4.745642,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.20.self_attn.v_proj.B",
+    "norm": 2.251456,
+    "shape": [
+     192,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.21.self_attn.q_proj.A",
+    "norm": 3.522942,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.21.self_attn.q_proj.B",
+    "norm": 2.947515,
+    "shape": [
+     576,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.21.self_attn.v_proj.A",
+    "norm": 4.50387,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.21.self_attn.v_proj.B",
+    "norm": 1.912308,
+    "shape": [
+     192,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.22.self_attn.q_proj.A",
+    "norm": 4.144404,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.22.self_attn.q_proj.B",
+    "norm": 3.041336,
+    "shape": [
+     576,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.22.self_attn.v_proj.A",
+    "norm": 4.210743,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.22.self_attn.v_proj.B",
+    "norm": 1.925786,
+    "shape": [
+     192,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.23.self_attn.q_proj.A",
+    "norm": 4.214202,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.23.self_attn.q_proj.B",
+    "norm": 3.156943,
+    "shape": [
+     576,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.23.self_attn.v_proj.A",
+    "norm": 6.142153,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.23.self_attn.v_proj.B",
+    "norm": 2.387634,
+    "shape": [
+     192,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.24.self_attn.q_proj.A",
+    "norm": 4.317104,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.24.self_attn.q_proj.B",
+    "norm": 3.446806,
+    "shape": [
+     576,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.24.self_attn.v_proj.A",
+    "norm": 5.54735,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.24.self_attn.v_proj.B",
+    "norm": 2.281674,
+    "shape": [
+     192,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.25.self_attn.q_proj.A",
+    "norm": 3.976339,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.25.self_attn.q_proj.B",
+    "norm": 3.261218,
+    "shape": [
+     576,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.25.self_attn.v_proj.A",
+    "norm": 4.665219,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.25.self_attn.v_proj.B",
+    "norm": 2.301181,
+    "shape": [
+     192,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.26.self_attn.q_proj.A",
+    "norm": 4.441265,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.26.self_attn.q_proj.B",
+    "norm": 3.627733,
+    "shape": [
+     576,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.26.self_attn.v_proj.A",
+    "norm": 4.874358,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.26.self_attn.v_proj.B",
+    "norm": 2.357456,
+    "shape": [
+     192,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.27.self_attn.q_proj.A",
+    "norm": 4.813523,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.27.self_attn.q_proj.B",
+    "norm": 3.83876,
+    "shape": [
+     576,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.27.self_attn.v_proj.A",
+    "norm": 6.242946,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.27.self_attn.v_proj.B",
+    "norm": 2.398501,
+    "shape": [
+     192,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.28.self_attn.q_proj.A",
+    "norm": 4.226998,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.28.self_attn.q_proj.B",
+    "norm": 3.510191,
+    "shape": [
+     576,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.28.self_attn.v_proj.A",
+    "norm": 6.501907,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.28.self_attn.v_proj.B",
+    "norm": 2.757295,
+    "shape": [
+     192,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.29.self_attn.q_proj.A",
+    "norm": 3.954136,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.29.self_attn.q_proj.B",
+    "norm": 3.65465,
+    "shape": [
+     576,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.29.self_attn.v_proj.A",
+    "norm": 5.41087,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.29.self_attn.v_proj.B",
+    "norm": 2.408575,
+    "shape": [
+     192,
+     16
+    ]
+   }
+  ]
+ },
+ "arms": {
+  "frozen": {
+   "accuracy": 0.25,
+   "n": 48
+  },
+  "retrieval": {
+   "accuracy": 0.1667,
+   "n": 48
+  },
+  "in_context": {
+   "accuracy": 0.25,
+   "n": 48
+  },
+  "lora": {
+   "accuracy": 0.6667,
+   "n": 48
+  },
+  "full": {
+   "accuracy": 0.25,
+   "n": 48,
+   "mode": "FALLBACK_IN_CONTEXT"
+  }
+ },
+ "dev_accuracy": 0.6667,
+ "ood_accuracy_lora": 0.2083,
+ "ood_note": "OOD tokens were never trained; this is the expected boundary, not a success.",
+ "control_before": 0.3333,
+ "control_after": 0.0,
+ "control_drop": 0.3333,
+ "e124_diagnosis": {
+  "observed": "heldout_before = 0.0, heldout_after = 0.0; predictions were all 1; train loss 2.1755 -> 1.9227 over 160 steps",
+  "causes": [
+   "evaluation format mismatch (raw continuation prompt)",
+   "multi-digit arithmetic beyond a 0.5B CPU model",
+   "target tokenization was not constrained",
+   "too few steps for the objective"
+  ],
+  "not_causes": [
+   "the adapter did not change weights (it did)"
+  ],
+  "evidence": "artifacts/e124/neural/results.json"
+ },
+ "limits": [
+  "one 135M CPU model, one task, one seed",
+  "the task is a memorised lexicon; template transfer is tested, not general language learning",
+  "no safety alignment evaluation (the base model is not a safety-aligned assistant)",
+  "the control task is six short factual prompts; it is a small forgetting probe, not a safety benchmark"
+ ]
+}

@@ -1,0 +1,204 @@
+{
+  "generated_at": "2026-11-24T11:34:13Z",
+  "latest_actively_running": "E170",
+  "latest_completed_repo_evolution": "E168",
+  "latest_preregistered_incomplete": "E169",
+  "remediation_in_e171": "Publish one canonical E171_EVOLUTION_CHAIN.json + unified synchronization block across all 3 homepages, rsi-research-lab.html, agi-evidence-index.html, labs.html, changelog.html, rsi-record.json, portal (950 layouts), and Hugging Face Space.",
+  "root_causes_of_drift": [
+    "Independent static HTML generators (build_agi_rsi_portal.py, build_organism_timeline.py, add_evolution_changelog.py, build_agi_infra_publications.py) each maintain separate hardcoded lists of evolutions.",
+    "rsi-record.json is overwritten by a periodic generator that includes E146-E157, E162, E166, E167 but omits E158-E161, E163-E165, and E168.",
+    "changelog.html stopped updating at E148/E155.",
+    "rsi-research-lab.html stopped at E167 and omitted E168.",
+    "Hugging Face Space app.py tabs are updated per-session without a unified canonical evolution-chain manifest."
+  ],
+  "schema": "cain42.e171.publication_gap_matrix.v1",
+  "surfaces": {
+    "agi_evidence_index": {
+      "evolutions_mentioned": [
+        "E153",
+        "E154",
+        "E155",
+        "E156",
+        "E157",
+        "E158",
+        "E159",
+        "E160",
+        "E161",
+        "E162",
+        "E166",
+        "E167"
+      ],
+      "exists": true,
+      "highest_evolution_mentioned": "E167",
+      "missing_completed_e168": true,
+      "missing_e161": false,
+      "path": "clawx-site/agi-evidence-index.html"
+    },
+    "agi_rsi_portal_json": {
+      "evolutions_mentioned": [
+        "E149",
+        "E150",
+        "E151",
+        "E152",
+        "E153",
+        "E154",
+        "E155",
+        "E156",
+        "E157",
+        "E162",
+        "E166",
+        "E167"
+      ],
+      "exists": true,
+      "highest_evolution_mentioned": "E167",
+      "missing_completed_e168": true,
+      "missing_e161": true,
+      "path": "clawx-site/agi-rsi-portal.json"
+    },
+    "cainstudio_home": {
+      "evolutions_mentioned": [
+        "E159",
+        "E160",
+        "E161",
+        "E162",
+        "E163",
+        "E164",
+        "E165",
+        "E166",
+        "E167",
+        "E168",
+        "E170",
+        "E172"
+      ],
+      "exists": true,
+      "highest_evolution_mentioned": "E172",
+      "missing_completed_e168": false,
+      "missing_e161": false,
+      "path": "platform-gateway/frontend/index.html"
+    },
+    "changelog": {
+      "evolutions_mentioned": [
+        "E140",
+        "E141",
+        "E142",
+        "E143",
+        "E144",
+        "E145",
+        "E146",
+        "E147",
+        "E148",
+        "E155"
+      ],
+      "exists": true,
+      "highest_evolution_mentioned": "E155",
+      "missing_completed_e168": true,
+      "missing_e161": true,
+      "path": "clawx-site/changelog.html"
+    },
+    "clawx_home": {
+      "evolutions_mentioned": [
+        "E159",
+        "E160",
+        "E161",
+        "E162",
+        "E163",
+        "E164",
+        "E165",
+        "E166",
+        "E167",
+        "E168",
+        "E170",
+        "E172"
+      ],
+      "exists": true,
+      "highest_evolution_mentioned": "E172",
+      "missing_completed_e168": false,
+      "missing_e161": false,
+      "path": "clawx-site/index.html"
+    },
+    "labs_page": {
+      "evolutions_mentioned": [
+        "E153",
+        "E154",
+        "E155",
+        "E156",
+        "E157",
+        "E158",
+        "E159",
+        "E160",
+        "E161",
+        "E162",
+        "E166",
+        "E167"
+      ],
+      "exists": true,
+      "highest_evolution_mentioned": "E167",
+      "missing_completed_e168": true,
+      "missing_e161": false,
+      "path": "clawx-site/labs.html"
+    },
+    "mcpgate_home": {
+      "evolutions_mentioned": [
+        "E159",
+        "E160",
+        "E161",
+        "E162",
+        "E163",
+        "E164",
+        "E165",
+        "E166",
+        "E167",
+        "E168",
+        "E170",
+        "E172"
+      ],
+      "exists": true,
+      "highest_evolution_mentioned": "E172",
+      "missing_completed_e168": false,
+      "missing_e161": false,
+      "path": "platform-gateway/frontend/mcpgate_home.html"
+    },
+    "rsi_record_json": {
+      "evolutions_mentioned": [
+        "E149",
+        "E150",
+        "E151",
+        "E152",
+        "E153",
+        "E154",
+        "E155",
+        "E156",
+        "E157",
+        "E162",
+        "E166",
+        "E167"
+      ],
+      "exists": true,
+      "highest_evolution_mentioned": "E167",
+      "missing_completed_e168": true,
+      "missing_e161": true,
+      "path": "clawx-site/rsi-record.json"
+    },
+    "rsi_research_lab": {
+      "evolutions_mentioned": [
+        "E149",
+        "E150",
+        "E151",
+        "E152",
+        "E153",
+        "E154",
+        "E155",
+        "E156",
+        "E157",
+        "E162",
+        "E166",
+        "E167"
+      ],
+      "exists": true,
+      "highest_evolution_mentioned": "E167",
+      "missing_completed_e168": true,
+      "missing_e161": true,
+      "path": "clawx-site/rsi-research-lab.html"
+    }
+  }
+}

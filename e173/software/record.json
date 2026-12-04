@@ -1,0 +1,8 @@
+{
+ "started_at": "2026-11-24T12:40:44Z",
+ "apps_theta0_accuracy": 0.6833333333333333,
+ "apps_theta_star_accuracy": 0.65,
+ "fix_theta0_accuracy": 1.0,
+ "fix_theta_star_accuracy": 1.0,
+ "finished_at": "2026-11-24T12:46:54Z"
+}

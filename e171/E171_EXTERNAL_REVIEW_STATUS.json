@@ -1,0 +1,8 @@
+{
+  "disclosure": "All E171 verification, offline recomputation, and fresh-seed subprocess replication were performed by the CAIN-42 team on the same administrative host. Gate G16 remains explicitly BLOCKED until an independent external reviewer audits the published bundle.",
+  "external_review_completed": false,
+  "human_blinded_judgment_review": "NOT_COMPLETED",
+  "schema": "cain42.e171.external_review_status.v1",
+  "status": "BLOCKED",
+  "third_party_reproductions": 0
+}

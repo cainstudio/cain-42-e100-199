@@ -1,0 +1,20 @@
+PASS every manifest file present with matching SHA-256  [25 files]
+PASS Merkle root recomputes  [3862250a15580f03]
+PASS manifest Ed25519 signature valid
+PASS request count recomputes from the ledger  [24]
+PASS spend recomputes from the ledger  [$0.3397]
+PASS token totals recompute from the ledger  [{"input": 64569, "output": 49499, "cache_read": 258354, "cache_write": 127179, "web_search_requests": 29}]
+PASS spend within the hard ceiling  [$0.3397 <= $4.0]
+PASS every reservation settled
+PASS every settled request has a request id or a failure status
+PASS no credential material in the ledger
+PASS every indexed work passed source verification  [20 works]
+PASS every indexed URL was returned by the API's own web search
+PASS evidence-audit counts recompute  [11/59 unsupported]
+PASS every direction was adversarially reviewed  [6 directions]
+PASS forecasts hash matches (sealed before outcomes)  [8 forecasts]
+PASS forecast probabilities in [0,1]
+PASS every research role returned hypotheses  [agi_scientist, rsi_scientist, memory_researcher, algorithm_engineer]
+PASS snapshot matches usage, literature, review and audit
+PASS status line present
+19/19 checks passed

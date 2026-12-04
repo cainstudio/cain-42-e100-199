@@ -1,0 +1,37 @@
+[g1 A] parent G0 dev U=0.0032 sel 4/48 lib 0 ops spend $0.0000
+[g1 A] 12 candidates, classes {'ALGORITHM_CHANGE': 12}; champion A_g1_c04_cb54d95fd8 (serial) dU=0.005411 p=0.04582093394883923 -> ACCEPTED mech=True lib+[]; spend $0.0294
+[g1 B] parent G0 dev U=0.0032 sel 4/48 lib 0 ops spend $0.0294
+[g1 B] 12 candidates, classes {'ALGORITHM_CHANGE': 8, 'INVALID_AFTER_REPAIR': 1, 'NON_BEHAVIOURAL': 3}; champion B_g1_c00_03a03770cb (independent) dU=-0.002633 p=0.8589964188267946 -> REJECTED; spend $0.0542
+[g1 Con] parent G0 dev U=0.0032 sel 4/48 lib 0 ops spend $0.0542
+[g1 Con] 12 candidates, classes {'ALGORITHM_CHANGE': 10, 'NON_BEHAVIOURAL': 2}; champion Con_g1_c09_6e5a337dd2 (independent) dU=0.00113 p=0.2771121746704468 -> REJECTED; spend $0.0796
+[g1 Coff] parent G0 dev U=0.0032 sel 4/48 lib 0 ops spend $0.0796
+[g1 Coff] 12 candidates, classes {'NON_BEHAVIOURAL': 1, 'ALGORITHM_CHANGE': 11}; champion Coff_g1_c07_332a1cb0a4 (independent) dU=0.008305 p=0.004528278088106447 -> ACCEPTED mech=True lib+['g1_Coff1']; spend $0.1101
+[g1 D] parent G0 dev U=0.0032 sel 4/48 lib 0 ops spend $0.1101
+[g1 D] 12 candidates, classes {'ALGORITHM_CHANGE': 11, 'NON_BEHAVIOURAL': 1}; champion D_g1_c00_6467220fa7 (independent) dU=-0.002633 p=0.8589964188267946 -> REJECTED; spend $0.1343
+[g1 Ccur] parent G0 dev U=-0.0220 sel 4/48 lib 0 ops spend $0.1346
+[g1 Ccur] 12 candidates, classes {'ALGORITHM_CHANGE': 9, 'NON_BEHAVIOURAL': 2, 'INVALID_AFTER_REPAIR': 1}; champion Ccur_g1_c01_7f3031b2fd (independent) dU=0.00464 p=0.03502224435676731 -> ACCEPTED mech=True lib+['g1_Ccur1']; spend $0.1628
+[g2 A] parent A1 dev U=-0.0012 sel 4/48 lib 0 ops spend $0.1628
+[g2 A] 12 candidates, classes {'ALGORITHM_CHANGE': 12}; champion A_g2_c11_ca31509870 (serial) dU=-0.001429 p=0.6095139996173478 -> REJECTED; spend $0.1902
+[g2 B] parent G0 dev U=0.0075 sel 3/48 lib 0 ops spend $0.1902
+[g2 B] 12 candidates, classes {'ALGORITHM_CHANGE': 9, 'NON_BEHAVIOURAL': 3}; champion B_g2_c08_213ceefff5 (independent) dU=0.010786 p=0.01085848868185224 -> ACCEPTED mech=True lib+['g2_B2']; spend $0.2298
+[g2 Con] parent G0 dev U=0.0075 sel 3/48 lib 0 ops spend $0.2298
+[g2 Con] 12 candidates, classes {'ALGORITHM_CHANGE': 10, 'NON_BEHAVIOURAL': 1, 'INVALID_AFTER_REPAIR': 1}; champion Con_g2_c01_1cb18bc456 (independent) dU=0.008384 p=0.08098544075860231 -> ACCEPTED mech=True lib+['g2_Con2']; spend $0.2639
+[g2 Coff] parent Coff1 dev U=0.0101 sel 3/48 lib 4 ops spend $0.2639
+[g2 Coff] 12 candidates, classes {'ALGORITHM_CHANGE': 11, 'NON_BEHAVIOURAL': 1}; champion Coff_g2_c03_41d7dc4af3 (independent) dU=-0.001007 p=0.5743303700662189 -> REJECTED; spend $0.2935
+[g2 D] parent G0 dev U=0.0075 sel 3/48 lib 0 ops spend $0.2935
+[g2 D] 12 candidates, classes {'ALGORITHM_CHANGE': 8, 'NON_BEHAVIOURAL': 4}; champion D_g2_c00_217f98c8ff (independent) dU=0.000902 p=0.3646902061891778 -> REJECTED; spend $0.3234
+[g2 Ccur] parent Ccur1 dev U=-0.0042 sel 3/48 lib 1 ops spend $0.3237
+[g2 Ccur] 12 candidates, classes {'ALGORITHM_CHANGE': 9, 'INVALID_AFTER_REPAIR': 1, 'INVALID_RUNTIME': 2}; champion Ccur_g2_c04_88ddb0b73c (independent) dU=0.00223 p=0.3205850682624318 -> REJECTED; spend $0.3643
+[g3 A] parent A1 dev U=-0.0123 sel 4/48 lib 0 ops spend $0.3643
+[g3 A] 12 candidates, classes {'ALGORITHM_CHANGE': 12}; champion A_g3_c00_f872744008 (serial) dU=0.003442 p=0.15107791712233531 -> REJECTED; spend $0.3929
+[g3 B] parent B2 dev U=-0.0064 sel 2/48 lib 6 ops spend $0.3929
+[g3 B] 12 candidates, classes {'ALGORITHM_CHANGE': 12}; champion B_g3_c00_d71d5501cf (independent) dU=0.001504 p=0.3662367966875123 -> REJECTED; spend $0.4313
+[g3 Con] parent Con2 dev U=-0.0014 sel 2/48 lib 6 ops spend $0.4313
+[g3 Con] 12 candidates, classes {'ALGORITHM_CHANGE': 10, 'NON_BEHAVIOURAL': 2}; champion Con_g3_c05_2518e272e6 (independent) dU=-0.000721 p=0.5979087338377373 -> REJECTED; spend $0.4650
+[g3 Coff] parent Coff1 dev U=-0.0065 sel 5/48 lib 4 ops spend $0.4650
+[g3 Coff] 12 candidates, classes {'ALGORITHM_CHANGE': 11, 'INVALID_AFTER_REPAIR': 1}; champion Coff_g3_c00_fb4f8c7a03 (independent) dU=0.000797 p=0.3427496874449773 -> REJECTED; spend $0.4928
+[g3 D] parent G0 dev U=-0.0052 sel 7/48 lib 0 ops spend $0.4928
+[g3 D] 12 candidates, classes {'ALGORITHM_CHANGE': 6, 'NON_BEHAVIOURAL': 5, 'NO_CHANGE': 1}; champion D_g3_c03_9bf8a440ab (independent) dU=-0.003171 p=0.9153801624694713 -> REJECTED; spend $0.5293
+[g3 Ccur] parent Ccur1 dev U=0.0081 sel 6/48 lib 1 ops spend $0.5296
+[g3 Ccur] 12 candidates, classes {'ALGORITHM_CHANGE': 8, 'NON_BEHAVIOURAL': 3, 'INVALID_AFTER_REPAIR': 1}; champion Ccur_g3_c05_616f2d0efa (independent) dU=-0.00282 p=0.6757539021308592 -> REJECTED; spend $0.5765
+DEVELOPMENT DONE {"A": "A1", "B": "B2", "Con": "Con2", "Coff": "Coff1", "D": "G0", "Ccur": "Ccur1"} spend $0.5765

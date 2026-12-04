@@ -1,0 +1,25 @@
+PASS manifest: every listed file present with matching SHA-256  [13 files]
+PASS manifest Ed25519 signature (bundle key)
+PASS Merkle root recomputed from manifest  [5d5d3c38b32fcf2a]
+PASS preregistration hash recomputes  [8dffc1370c622b49]
+PASS preregistration committed before salt existed (G3)  [2026-11-22T19:15:14Z < 2026-11-22T19:15:36Z]
+PASS salt commitment matches revealed salt (G5)
+PASS run bound to this preregistration
+PASS blocks.jsonl hash matches signed run record
+PASS run record Ed25519 signature (evaluator key)
+PASS every block record signed by the evaluator  [384/384]
+PASS no missing or duplicate blocks  [256+128]
+PASS equal compute per decision (hypothesis evals = 32 x |H| x queries)
+PASS per-task rows reproduce block aggregates
+PASS primary recomputed: mean, W/L/T, sign p, CI  [mean +1.2852, 168/57/31, p 3.42e-14, CI low +0.990]
+PASS replication verdict follows the preregistered rule  [REPLICATION_SUPPORTED]
+PASS S1 cost-aware reward mean recomputed  [-0.04299]
+PASS held-out non-inferiority recomputed  [+0.445, CI low +0.023]
+PASS mechanism verdict follows the preregistered rule  [STOPPING_AND_TEMPERING]
+PASS reproduction record matches the shipped reproduction rows  [byte-identical False; content identical (signatures removed) True]
+PASS G19 status reported as the preregistered criterion implies
+PASS gate matrix consistent with verdicts  [NOT_PROMOTED]
+PASS snapshot hash signed in manifest
+PASS public snapshot equals analysis and gates (G20)
+
+23/23 checks passed

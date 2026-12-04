@@ -1,0 +1,412 @@
+{
+  "n_repl_test": 30,
+  "n_mem": 8,
+  "champions": {
+    "inventory": {
+      "init": 0.25,
+      "design": 0,
+      "acq": "ts",
+      "ls": 0.12,
+      "kappa": 0.0,
+      "reps": 2,
+      "inten": 0.5,
+      "final": "shrunk",
+      "crn": 1,
+      "race": 0.3,
+      "lam": 2.0
+    },
+    "scheduling": {
+      "init": 0.25,
+      "design": 1,
+      "acq": "ts",
+      "ls": 0.25,
+      "kappa": 0.5,
+      "reps": 2,
+      "inten": 0.25,
+      "final": "raw",
+      "crn": 0,
+      "race": 0.5,
+      "lam": 0.5
+    },
+    "control": {
+      "init": 0.1,
+      "design": 0,
+      "acq": "ucb",
+      "ls": 0.12,
+      "kappa": 2.0,
+      "reps": 2,
+      "inten": 0.0,
+      "final": "shrunk",
+      "crn": 1,
+      "race": 0.5,
+      "lam": 0.5
+    },
+    "filtering": {
+      "init": 0.5,
+      "design": 1,
+      "acq": "local",
+      "ls": 0.25,
+      "kappa": 2.0,
+      "reps": 3,
+      "inten": 0.25,
+      "final": "shrunk",
+      "crn": 0,
+      "race": 0.0,
+      "lam": 0.5
+    },
+    "packing": {
+      "init": 0.5,
+      "design": 1,
+      "acq": "ts",
+      "ls": 0.12,
+      "kappa": 0.0,
+      "reps": 1,
+      "inten": 0.5,
+      "final": "surr",
+      "crn": 0,
+      "race": 0.0,
+      "lam": 0.5
+    },
+    "realdata": {
+      "init": 0.1,
+      "design": 0,
+      "acq": "ucb",
+      "ls": 0.25,
+      "kappa": 2.0,
+      "reps": 2,
+      "inten": 0.0,
+      "final": "shrunk",
+      "crn": 0,
+      "race": 0.5,
+      "lam": 0.5
+    }
+  },
+  "g5_by_dom": {
+    "inventory": {
+      "init": 0.25,
+      "design": 1,
+      "acq": "ucb",
+      "ls": 0.25,
+      "kappa": 1.0,
+      "reps": 1,
+      "inten": 0.25,
+      "final": "shrunk",
+      "crn": 1,
+      "race": 0.5,
+      "lam": 0.5
+    },
+    "scheduling": {
+      "init": 0.25,
+      "design": 1,
+      "acq": "rand",
+      "ls": 0.25,
+      "kappa": 0.5,
+      "reps": 3,
+      "inten": 0.0,
+      "final": "raw",
+      "crn": 1,
+      "race": 0.3,
+      "lam": 2.0
+    },
+    "control": {
+      "init": 0.8,
+      "design": 1,
+      "acq": "ts",
+      "ls": 0.25,
+      "kappa": 2.0,
+      "reps": 2,
+      "inten": 0.25,
+      "final": "shrunk",
+      "crn": 1,
+      "race": 0.5,
+      "lam": 2.0
+    },
+    "filtering": {
+      "init": 0.8,
+      "design": 1,
+      "acq": "local",
+      "ls": 0.25,
+      "kappa": 1.0,
+      "reps": 3,
+      "inten": 0.0,
+      "final": "shrunk",
+      "crn": 1,
+      "race": 0.0,
+      "lam": 2.0
+    },
+    "packing": {
+      "init": 0.1,
+      "design": 1,
+      "acq": "ucb",
+      "ls": 0.25,
+      "kappa": 1.0,
+      "reps": 2,
+      "inten": 0.25,
+      "final": "shrunk",
+      "crn": 1,
+      "race": 0.0,
+      "lam": 0.5
+    },
+    "realdata": {
+      "init": 0.1,
+      "design": 0,
+      "acq": "local",
+      "ls": 0.45,
+      "kappa": 0.5,
+      "reps": 2,
+      "inten": 0.5,
+      "final": "shrunk",
+      "crn": 1,
+      "race": 0.3,
+      "lam": 0.5
+    }
+  },
+  "team_by_dom": {
+    "inventory": [
+      {
+        "init": 0.25,
+        "design": 0,
+        "acq": "ts",
+        "ls": 0.12,
+        "kappa": 0.0,
+        "reps": 2,
+        "inten": 0.5,
+        "final": "shrunk",
+        "crn": 1,
+        "race": 0.3,
+        "lam": 2.0
+      },
+      {
+        "init": 0.25,
+        "design": 1,
+        "acq": "ucb",
+        "ls": 0.12,
+        "kappa": 1.0,
+        "reps": 1,
+        "inten": 0.25,
+        "final": "surr",
+        "crn": 1,
+        "race": 0.5,
+        "lam": 0.5
+      },
+      {
+        "init": 0.25,
+        "design": 1,
+        "acq": "ucb",
+        "ls": 0.25,
+        "kappa": 1.0,
+        "reps": 1,
+        "inten": 0.25,
+        "final": "shrunk",
+        "crn": 1,
+        "race": 0.5,
+        "lam": 0.5
+      }
+    ],
+    "scheduling": [
+      {
+        "init": 0.25,
+        "design": 1,
+        "acq": "ts",
+        "ls": 0.25,
+        "kappa": 0.5,
+        "reps": 2,
+        "inten": 0.25,
+        "final": "raw",
+        "crn": 0,
+        "race": 0.5,
+        "lam": 0.5
+      },
+      {
+        "init": 0.25,
+        "design": 1,
+        "acq": "ucb",
+        "ls": 0.25,
+        "kappa": 1.0,
+        "reps": 3,
+        "inten": 0.25,
+        "final": "shrunk",
+        "crn": 1,
+        "race": 0.0,
+        "lam": 0.5
+      },
+      {
+        "init": 0.25,
+        "design": 1,
+        "acq": "ucb",
+        "ls": 0.12,
+        "kappa": 1.0,
+        "reps": 1,
+        "inten": 0.25,
+        "final": "surr",
+        "crn": 1,
+        "race": 0.0,
+        "lam": 0.5
+      }
+    ],
+    "control": [
+      {
+        "init": 0.1,
+        "design": 0,
+        "acq": "ucb",
+        "ls": 0.12,
+        "kappa": 2.0,
+        "reps": 2,
+        "inten": 0.0,
+        "final": "shrunk",
+        "crn": 1,
+        "race": 0.5,
+        "lam": 0.5
+      },
+      {
+        "init": 0.25,
+        "design": 1,
+        "acq": "ucb",
+        "ls": 0.25,
+        "kappa": 1.0,
+        "reps": 1,
+        "inten": 0.25,
+        "final": "shrunk",
+        "crn": 1,
+        "race": 0.5,
+        "lam": 0.5
+      },
+      {
+        "init": 0.25,
+        "design": 1,
+        "acq": "ucb",
+        "ls": 0.25,
+        "kappa": 1.0,
+        "reps": 1,
+        "inten": 0.25,
+        "final": "shrunk",
+        "crn": 1,
+        "race": 0.5,
+        "lam": 0.5
+      }
+    ],
+    "filtering": [
+      {
+        "init": 0.5,
+        "design": 1,
+        "acq": "local",
+        "ls": 0.25,
+        "kappa": 2.0,
+        "reps": 3,
+        "inten": 0.25,
+        "final": "shrunk",
+        "crn": 0,
+        "race": 0.0,
+        "lam": 0.5
+      },
+      {
+        "init": 0.25,
+        "design": 1,
+        "acq": "ucb",
+        "ls": 0.25,
+        "kappa": 1.0,
+        "reps": 1,
+        "inten": 0.25,
+        "final": "shrunk",
+        "crn": 1,
+        "race": 0.5,
+        "lam": 0.5
+      },
+      {
+        "init": 0.25,
+        "design": 1,
+        "acq": "ucb",
+        "ls": 0.25,
+        "kappa": 1.0,
+        "reps": 1,
+        "inten": 0.25,
+        "final": "shrunk",
+        "crn": 1,
+        "race": 0.5,
+        "lam": 0.5
+      }
+    ],
+    "packing": [
+      {
+        "init": 0.5,
+        "design": 1,
+        "acq": "ts",
+        "ls": 0.12,
+        "kappa": 0.0,
+        "reps": 1,
+        "inten": 0.5,
+        "final": "surr",
+        "crn": 0,
+        "race": 0.0,
+        "lam": 0.5
+      },
+      {
+        "init": 0.25,
+        "design": 0,
+        "acq": "ucb",
+        "ls": 0.25,
+        "kappa": 1.0,
+        "reps": 3,
+        "inten": 0.25,
+        "final": "surr",
+        "crn": 1,
+        "race": 0.0,
+        "lam": 0.5
+      },
+      {
+        "init": 0.25,
+        "design": 0,
+        "acq": "ucb",
+        "ls": 0.12,
+        "kappa": 1.0,
+        "reps": 3,
+        "inten": 0.25,
+        "final": "surr",
+        "crn": 1,
+        "race": 0.0,
+        "lam": 0.5
+      }
+    ],
+    "realdata": [
+      {
+        "init": 0.1,
+        "design": 0,
+        "acq": "ucb",
+        "ls": 0.25,
+        "kappa": 2.0,
+        "reps": 2,
+        "inten": 0.0,
+        "final": "shrunk",
+        "crn": 0,
+        "race": 0.5,
+        "lam": 0.5
+      },
+      {
+        "init": 0.1,
+        "design": 1,
+        "acq": "ucb",
+        "ls": 0.25,
+        "kappa": 1.0,
+        "reps": 1,
+        "inten": 0.25,
+        "final": "shrunk",
+        "crn": 1,
+        "race": 0.0,
+        "lam": 0.5
+      },
+      {
+        "init": 0.1,
+        "design": 0,
+        "acq": "ucb",
+        "ls": 0.12,
+        "kappa": 1.0,
+        "reps": 3,
+        "inten": 0.25,
+        "final": "shrunk",
+        "crn": 1,
+        "race": 0.0,
+        "lam": 0.5
+      }
+    ]
+  }
+}

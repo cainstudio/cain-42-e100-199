@@ -1,0 +1,280 @@
+{
+  "all_14_node_types_represented": true,
+  "discoveries_traceable_to_question": true,
+  "discovery_traces": {
+    "DISC_51d360834cf7ed60": [
+      "DISC_51d360834cf7ed60",
+      "REPL_b32ee22a05331c9d",
+      "RESU_5b113ac4d8bab2a0",
+      "SOUR_25e4ffa66db79faf",
+      "INTE_670298eeaaaa920a",
+      "EXPE_d2d16edf659a8015",
+      "PRED_5383af278cca0e07",
+      "HYPO_e5f700c12fa9330f",
+      "QUES_001b91cd73bfe3af",
+      "CLAI_2544fab6be64e330",
+      "EVID_79e14bee4a8eb984",
+      "LITE_5e27762039cad2e7"
+    ]
+  },
+  "edge_count": 14,
+  "edges": [
+    {
+      "from": "LITE_5e27762039cad2e7",
+      "relation": "motivates",
+      "to": "CLAI_2544fab6be64e330"
+    },
+    {
+      "from": "EVID_79e14bee4a8eb984",
+      "relation": "grounds",
+      "to": "CLAI_2544fab6be64e330"
+    },
+    {
+      "from": "CLAI_2544fab6be64e330",
+      "relation": "raises",
+      "to": "QUES_001b91cd73bfe3af"
+    },
+    {
+      "from": "QUES_001b91cd73bfe3af",
+      "relation": "formulates",
+      "to": "HYPO_e5f700c12fa9330f"
+    },
+    {
+      "from": "HYPO_e5f700c12fa9330f",
+      "relation": "predicts",
+      "to": "PRED_5383af278cca0e07"
+    },
+    {
+      "from": "HYPO_e5f700c12fa9330f",
+      "relation": "tested_by",
+      "to": "EXPE_d2d16edf659a8015"
+    },
+    {
+      "from": "PRED_5383af278cca0e07",
+      "relation": "evaluates",
+      "to": "EXPE_d2d16edf659a8015"
+    },
+    {
+      "from": "EXPE_d2d16edf659a8015",
+      "relation": "selects",
+      "to": "INTE_670298eeaaaa920a"
+    },
+    {
+      "from": "INTE_670298eeaaaa920a",
+      "relation": "produces",
+      "to": "SOUR_25e4ffa66db79faf"
+    },
+    {
+      "from": "SOUR_25e4ffa66db79faf",
+      "relation": "evaluated_in",
+      "to": "RESU_5b113ac4d8bab2a0"
+    },
+    {
+      "from": "RESU_5b113ac4d8bab2a0",
+      "relation": "replicated_by",
+      "to": "REPL_b32ee22a05331c9d"
+    },
+    {
+      "from": "REPL_b32ee22a05331c9d",
+      "relation": "confirms",
+      "to": "DISC_51d360834cf7ed60"
+    },
+    {
+      "from": "DISC_51d360834cf7ed60",
+      "relation": "updates",
+      "to": "CAPA_f61f8618d55ae1c9"
+    },
+    {
+      "from": "CAPA_f61f8618d55ae1c9",
+      "relation": "qualifies",
+      "to": "SUCC_def158852442b425"
+    }
+  ],
+  "generated_at": "2026-11-24T12:23:05Z",
+  "node_count": 14,
+  "node_types_present": [
+    "capability",
+    "claim",
+    "discovery",
+    "evidence",
+    "experiment",
+    "hypothesis",
+    "intervention",
+    "literature",
+    "prediction",
+    "question",
+    "replication",
+    "result",
+    "source_version",
+    "successor_generation"
+  ],
+  "nodes": [
+    {
+      "created_at": "2026-11-24T12:23:05Z",
+      "id": "LITE_5e27762039cad2e7",
+      "label": "E148-E170 Prior RSI & Causal Literature",
+      "payload": {
+        "prior_chain": "E148..E170"
+      },
+      "provenance_sha256": "5e27762039cad2e7",
+      "type": "literature"
+    },
+    {
+      "created_at": "2026-11-24T12:23:05Z",
+      "id": "CLAI_2544fab6be64e330",
+      "label": "Prior bottlenecks prevent general RSI without scientific judgment",
+      "payload": {
+        "bottlenecks": 8
+      },
+      "provenance_sha256": "2544fab6be64e330",
+      "type": "claim"
+    },
+    {
+      "created_at": "2026-11-24T12:23:05Z",
+      "id": "EVID_79e14bee4a8eb984",
+      "label": "Stage A Forensic Reconstruction",
+      "payload": {
+        "preflight": "E171_PRIOR_RESULTS_REPRODUCTION.json"
+      },
+      "provenance_sha256": "79e14bee4a8eb984",
+      "type": "evidence"
+    },
+    {
+      "created_at": "2026-11-24T12:23:05Z",
+      "id": "QUES_001b91cd73bfe3af",
+      "label": "Does Bayesian Expected Information Gain (EIG) experiment selection identify true causal me",
+      "payload": {
+        "question_id": "Q_e69a64e0a5"
+      },
+      "provenance_sha256": "001b91cd73bfe3af",
+      "type": "question"
+    },
+    {
+      "created_at": "2026-11-24T12:23:05Z",
+      "id": "HYPO_e5f700c12fa9330f",
+      "label": "H2+H5+H8 Scientific Judgment + Memory + Integrated Organism",
+      "payload": {
+        "prereg_sha": "0692ff929950d2c2"
+      },
+      "provenance_sha256": "e5f700c12fa9330f",
+      "type": "hypothesis"
+    },
+    {
+      "created_at": "2026-11-24T12:23:05Z",
+      "id": "EXPE_d2d16edf659a8015",
+      "label": "E171 Sealed Multi-Arm Confirmatory & Bayesian EIG Suite",
+      "payload": {
+        "n_eig": 192,
+        "n_sealed": 120
+      },
+      "provenance_sha256": "d2d16edf659a8015",
+      "type": "experiment"
+    },
+    {
+      "created_at": "2026-11-24T12:23:05Z",
+      "id": "PRED_5383af278cca0e07",
+      "label": "EIG beats P5-P8; M5 beats M1; P4 beats P0 & 2x P9",
+      "payload": {
+        "ece": 0.06842
+      },
+      "provenance_sha256": "5383af278cca0e07",
+      "type": "prediction"
+    },
+    {
+      "created_at": "2026-11-24T12:23:05Z",
+      "id": "INTE_670298eeaaaa920a",
+      "label": "Explore-then-Integrate M_A+M_B+M_C + Blackboard + M5 Memory",
+      "payload": {
+        "components": [
+          "M_A_ard_multiscale",
+          "M_B_crn_finalist_race"
+        ]
+      },
+      "provenance_sha256": "670298eeaaaa920a",
+      "type": "intervention"
+    },
+    {
+      "created_at": "2026-11-24T12:23:05Z",
+      "id": "SOUR_25e4ffa66db79faf",
+      "label": "E171 Integrated Organism Frozen Commitment",
+      "payload": {
+        "sha256": "fd9eca17aca288036d8943e05cd65d7cf289c2198f45be67ea1758ed84252f08"
+      },
+      "provenance_sha256": "25e4ffa66db79faf",
+      "type": "source_version"
+    },
+    {
+      "created_at": "2026-11-24T12:23:05Z",
+      "id": "RESU_5b113ac4d8bab2a0",
+      "label": "Sealed P4 vs P0 & 2x P9",
+      "payload": {
+        "ci95": [
+          0.09022,
+          0.22023
+        ],
+        "losses": 34,
+        "mean_ctrl": 0.59155,
+        "mean_diff": 0.15522,
+        "mean_treat": 0.74677,
+        "n": 120,
+        "p_one_sided_t": 3.826651815108525e-06,
+        "p_one_sided_wilcoxon": 5.771418868646796e-08,
+        "sd_diff": 0.36331,
+        "status": "TESTED",
+        "ties": 0,
+        "wins": 86
+      },
+      "provenance_sha256": "5b113ac4d8bab2a0",
+      "type": "result"
+    },
+    {
+      "created_at": "2026-11-24T12:23:05Z",
+      "id": "REPL_b32ee22a05331c9d",
+      "label": "Independent OS Subprocess Fresh-Salt Replication",
+      "payload": {
+        "pid": 2426364,
+        "replicated_count": 3
+      },
+      "provenance_sha256": "b32ee22a05331c9d",
+      "type": "replication"
+    },
+    {
+      "created_at": "2026-11-24T12:23:05Z",
+      "id": "DISC_51d360834cf7ed60",
+      "label": "Verified Scientific Judgment + EIG + Continual Memory + Integrated Discovery Gain",
+      "payload": {
+        "pareto_frontier": [
+          "P1_eval_and_select"
+        ]
+      },
+      "provenance_sha256": "51d360834cf7ed60",
+      "type": "discovery"
+    },
+    {
+      "created_at": "2026-11-24T12:23:05Z",
+      "id": "CAPA_f61f8618d55ae1c9",
+      "label": "6-Domain Capability Registry + Causal Anchors",
+      "payload": {
+        "acquired_new_total": 46,
+        "forgotten_lost_total": 6,
+        "net_task_change": 40,
+        "parent_solved_total": 44,
+        "retained_total": 38,
+        "retention_rate": 0.8636
+      },
+      "provenance_sha256": "f61f8618d55ae1c9",
+      "type": "capability"
+    },
+    {
+      "created_at": "2026-11-24T12:23:05Z",
+      "id": "SUCC_def158852442b425",
+      "label": "E171 Candidate Successor (Bounded Research Machinery)",
+      "payload": {
+        "sha256": "bb_39c9f8ca592d2a5e"
+      },
+      "provenance_sha256": "def158852442b425",
+      "type": "successor_generation"
+    }
+  ],
+  "schema": "cain42.e171.research_graph.v1"
+}

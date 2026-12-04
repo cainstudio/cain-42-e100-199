@@ -1,0 +1,121 @@
+{
+ "data": {
+  "few_shot_envs": 5,
+  "sealed_envs": 60,
+  "train_envs": 120,
+  "train_steps": 2340,
+  "val_envs": 30
+ },
+ "duration_s": 351.3,
+ "families": {
+  "delayed_family": "BLOCKED_GENERATOR_DID_NOT_YIELD_SOLVABLE_SET",
+  "held_out": [
+   6,
+   7
+  ],
+  "held_out_name": "hysteresis",
+  "train": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "few_shot": {
+  "mean_distance": 0.2784,
+  "n": 60,
+  "rate": 0.3167,
+  "success": 19
+ },
+ "generated_at": "2026-11-19T01:58:15Z",
+ "honest_limits": [
+  "Only one held-out family (hysteresis) produced a verified solvable sealed set; the delayed family generator is BLOCKED.",
+  "The goal is visible; dynamics are hidden; context is zeroed.",
+  "Few-shot adaptation is 5 episodes of fine-tuning, not lifelong learning.",
+  "No external reviewer; no AGI/VAGI claim."
+ ],
+ "improvement_pp": -56.7,
+ "models": {
+  "few_shot_fit": {
+   "episodes": 25,
+   "epochs": 40,
+   "loss": 0.21166887879371643,
+   "steps": 478
+  },
+  "gru_category": "LATENT_RECURRENT_NEURAL",
+  "gru_fit": {
+   "episodes": 120,
+   "epochs": 180,
+   "loss": 0.17887090146541595,
+   "steps": 2340
+  },
+  "mlp_category": "NONRECURRENT_NEURAL",
+  "mlp_fit": {
+   "loss": 0.1632106453180313,
+   "rows": 2340
+  }
+ },
+ "per_family": {
+  "6": {
+   "gru": {
+    "mean_distance": 0.0981,
+    "n": 60,
+    "rate": 0.8667,
+    "success": 52
+   },
+   "mlp": {
+    "mean_distance": 0.1079,
+    "n": 60,
+    "rate": 0.7167,
+    "success": 43
+   },
+   "random": {
+    "mean_distance": 0.2819,
+    "n": 60,
+    "rate": 0.35,
+    "success": 21
+   }
+  },
+  "7": {
+   "gru": {
+    "mean_distance": 0.0643,
+    "n": 60,
+    "rate": 0.9667,
+    "success": 58
+   },
+   "mlp": {
+    "mean_distance": 0.071,
+    "n": 60,
+    "rate": 0.9333,
+    "success": 56
+   },
+   "random": {
+    "mean_distance": 0.3088,
+    "n": 60,
+    "rate": 0.4833,
+    "success": 29
+   }
+  }
+ },
+ "random": {
+  "mean_distance": 0.3209,
+  "n": 60,
+  "rate": 0.35,
+  "success": 21
+ },
+ "schema": "cain.e100.heldout_family.v1",
+ "zero_shot": {
+  "mean_distance": 0.081,
+  "n": 60,
+  "rate": 0.8833,
+  "success": 53
+ },
+ "zero_shot_mlp": {
+  "mean_distance": 0.0929,
+  "n": 60,
+  "rate": 0.8,
+  "success": 48
+ }
+}

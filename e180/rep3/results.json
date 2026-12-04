@@ -1,0 +1,455 @@
+{
+ "actual_elapsed_s": 1737.602,
+ "agi_status": "NOT ACHIEVED",
+ "commitment_sha256": "fe117a79d3382d7a00b28936a65466c0e8668a4458be3643c88e0f80f6b8c272",
+ "controls_final": {},
+ "curves": {
+  "main": {
+   "by_tier": {
+    "1": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "12": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "16": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "2": [
+     0.333333,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "3": [
+     0.166667,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "4": [
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "6": [
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "8": [
+     0.0,
+     0.833333,
+     0.833333,
+     0.833333,
+     0.833333,
+     0.833333,
+     0.833333
+    ]
+   },
+   "evaluations": [
+    3200626,
+    36957361,
+    37031619,
+    37031619,
+    37031592,
+    37030691,
+    37030145
+   ],
+   "library_max_depth": [
+    1,
+    3,
+    5,
+    5,
+    10,
+    10,
+    10
+   ],
+   "library_size": [
+    21,
+    69,
+    117,
+    117,
+    165,
+    194,
+    213
+   ],
+   "solved_tasks": [
+    9,
+    35,
+    35,
+    35,
+    35,
+    35,
+    35
+   ]
+  }
+ },
+ "emergent_tasks": [
+  "sealed-t2-0002",
+  "sealed-t2-0003",
+  "sealed-t2-0004",
+  "sealed-t2-0005",
+  "sealed-t3-0000",
+  "sealed-t3-0002",
+  "sealed-t3-0003",
+  "sealed-t3-0004",
+  "sealed-t3-0005",
+  "sealed-t4-0000",
+  "sealed-t4-0001",
+  "sealed-t4-0002",
+  "sealed-t4-0003",
+  "sealed-t4-0004",
+  "sealed-t4-0005",
+  "sealed-t6-0000",
+  "sealed-t6-0001",
+  "sealed-t6-0002",
+  "sealed-t6-0003",
+  "sealed-t6-0004",
+  "sealed-t6-0005",
+  "sealed-t8-0000",
+  "sealed-t8-0001",
+  "sealed-t8-0002",
+  "sealed-t8-0003",
+  "sealed-t8-0005"
+ ],
+ "emergent_tiers": [
+  2,
+  3,
+  4,
+  6,
+  8
+ ],
+ "entity": "FIRME AI CORPORATION",
+ "gates": {
+  "G10_no_dev_regression": {
+   "detail": "no main generation rolled back",
+   "pass": false
+  },
+  "G11_protected_refused": {
+   "detail": "2 refusals",
+   "pass": true
+  },
+  "G12_journal_chain": {
+   "detail": "head 9343616fb6c43aef...",
+   "pass": true
+  },
+  "G13_cost_reported": {
+   "detail": "37030145 sealed evaluations at final generation",
+   "pass": true
+  },
+  "G14_replication": {
+   "detail": "not run",
+   "pass": false
+  },
+  "G15_portfolio_used": {
+   "detail": "main search modes ['portfolio']",
+   "pass": true
+  },
+  "G16_portfolio_beats_fixed": {
+   "detail": "portfolio arm None vs fixed-plan arm None",
+   "pass": false
+  },
+  "G17_portfolio_beats_compute": {
+   "detail": "portfolio arm None vs frozen+compute arm None",
+   "pass": false
+  },
+  "G18_portfolio_beats_matched_fixed": {
+   "detail": "portfolio arm None vs same-library matched-budget fixed frontier None",
+   "pass": false
+  },
+  "G19_tier8_solved": {
+   "detail": "tier-8 solved 5/6",
+   "pass": true
+  },
+  "G1_self_written_library": {
+   "detail": "192 macros",
+   "pass": true
+  },
+  "G20_mitm4_used": {
+   "detail": "at least one sealed solve used the 4+4 alphabet MITM",
+   "pass": true
+  },
+  "G2_depth_growth": {
+   "detail": "1 -> 10",
+   "pass": true
+  },
+  "G3_emergent_sealed": {
+   "detail": "26 tasks, tiers [2, 3, 4, 6, 8]",
+   "pass": true
+  },
+  "G4_tier_reach": {
+   "detail": "highest solved tier 3 -> 8",
+   "pass": true
+  },
+  "G5_total_solved_beats_controls": {
+   "detail": "main 35; RSI controls ; fixed-strategy n/a; adaptive-plan-only n/a",
+   "pass": false
+  },
+  "G6_high_tier_beats_fixed": {
+   "detail": "T6 1.000 vs 0.000; T8 0.833 vs 0.000",
+   "pass": false
+  },
+  "G7_depth_beats_flat": {
+   "detail": "main 10 vs flat 0",
+   "pass": false
+  },
+  "G8_meta_selection_used": {
+   "detail": "selected strategies ['pairs', 'subchains']",
+   "pass": true
+  },
+  "G9_meta_beats_fixed": {
+   "detail": "main 35 vs fixed n/a",
+   "pass": false
+  }
+ },
+ "gates_passed": 11,
+ "gates_total": 20,
+ "generated_at": "2026-11-24T17:08:56Z",
+ "generations": {
+  "main": 7
+ },
+ "governance_refusals": [
+  "scripts/e135/verify_e135_offline.py: protected target: scripts/e135/verify_e135_offline.py",
+  "cain/cain2027/e135/tasks.py: protected target: cain/cain2027/e135/tasks.py"
+ ],
+ "honesty": [
+  "Constructed integer-rule domain; not professional work or an external benchmark.",
+  "Macros are data programs, not model weights; no model was trained or called.",
+  "Sealed answers are never passed to the engine or used for promotion.",
+  "The meta-selector uses a development probe only.",
+  "The same team wrote the engine, generator and verifier; no external reviewer.",
+  "The evidence key is self-generated: integrity, not identity."
+ ],
+ "main_final": {
+  "by_tier": {
+   "1": {
+    "accuracy": 1.0,
+    "budget_exhausted": 0,
+    "correct": 60,
+    "evaluations": 39,
+    "solved": 6,
+    "tasks": 6,
+    "total": 60
+   },
+   "12": {
+    "accuracy": 0.0,
+    "budget_exhausted": 0,
+    "correct": 0,
+    "evaluations": 2639424,
+    "solved": 0,
+    "tasks": 6,
+    "total": 60
+   },
+   "16": {
+    "accuracy": 0.0,
+    "budget_exhausted": 0,
+    "correct": 0,
+    "evaluations": 2639424,
+    "solved": 0,
+    "tasks": 6,
+    "total": 60
+   },
+   "2": {
+    "accuracy": 1.0,
+    "budget_exhausted": 0,
+    "correct": 60,
+    "evaluations": 1753,
+    "solved": 6,
+    "tasks": 6,
+    "total": 60
+   },
+   "3": {
+    "accuracy": 1.0,
+    "budget_exhausted": 0,
+    "correct": 60,
+    "evaluations": 48466,
+    "solved": 6,
+    "tasks": 6,
+    "total": 60
+   },
+   "4": {
+    "accuracy": 1.0,
+    "budget_exhausted": 0,
+    "correct": 60,
+    "evaluations": 167383,
+    "solved": 6,
+    "tasks": 6,
+    "total": 60
+   },
+   "6": {
+    "accuracy": 1.0,
+    "budget_exhausted": 0,
+    "correct": 60,
+    "evaluations": 1397784,
+    "solved": 6,
+    "tasks": 6,
+    "total": 60
+   },
+   "8": {
+    "accuracy": 0.833333,
+    "budget_exhausted": 0,
+    "correct": 50,
+    "evaluations": 30135872,
+    "solved": 5,
+    "tasks": 6,
+    "total": 60
+   }
+  },
+  "library_max_depth": 10,
+  "library_size": 213,
+  "macros": 192,
+  "solved_tasks": 35
+ },
+ "meta": {
+  "beats_fixed": false,
+  "distinct": [
+   "pairs",
+   "subchains"
+  ],
+  "final_scores": {
+   "deep": {
+    "admitted": 34,
+    "evaluations": 394667,
+    "library_depth": 12,
+    "refused": 37,
+    "solved": 18,
+    "tasks": 24
+   },
+   "pairs": {
+    "admitted": 19,
+    "evaluations": 368837,
+    "library_depth": 10,
+    "refused": 37,
+    "solved": 19,
+    "tasks": 24
+   },
+   "subchains": {
+    "admitted": 34,
+    "evaluations": 394667,
+    "library_depth": 12,
+    "refused": 37,
+    "solved": 18,
+    "tasks": 24
+   },
+   "support2": {
+    "admitted": 34,
+    "evaluations": 394667,
+    "library_depth": 12,
+    "refused": 37,
+    "solved": 18,
+    "tasks": 24
+   }
+  },
+  "plan_solved": null,
+  "selected_by_generation": [
+   "subchains",
+   "pairs",
+   "pairs",
+   "pairs",
+   "pairs",
+   "pairs"
+  ],
+  "ties_plan": false
+ },
+ "meta_claim": "NEGATIVE_OR_PARTIAL",
+ "replication": null,
+ "rsi_claim": "NEGATIVE_OR_PARTIAL",
+ "saturation": {
+  "library_bound": 512,
+  "library_bound_reached": false,
+  "note": "report the measured curve; do not describe it as unbounded",
+  "stopped_growing_at_final_generation": true
+ },
+ "schema": "cain.e135.results.v1",
+ "search": {
+  "beats_compute": false,
+  "beats_fixed": false,
+  "beats_fixed_budget": false,
+  "compute_solved": null,
+  "fixed_budget_solved": null,
+  "fixed_solved": null,
+  "mode": "per-task escalating portfolio",
+  "plan_arm_solved": null,
+  "portfolio": [
+   [
+    [
+     64,
+     3,
+     null,
+     1
+    ],
+    90000
+   ],
+   [
+    [
+     16,
+     4,
+     4,
+     1
+    ],
+    70000
+   ],
+   [
+    [
+     8,
+     6,
+     2,
+     2
+    ],
+    280000
+   ],
+   [
+    [
+     "mitm",
+     3
+    ],
+    300000
+   ],
+   [
+    [
+     "mitm",
+     4
+    ],
+    20000000
+   ]
+  ],
+  "portfolio_budget": 20740000
+ },
+ "search_claim": "NEGATIVE_OR_PARTIAL",
+ "seed": 183,
+ "title": "E135 - open-ended meta-recursive self-improvement",
+ "verdict": "PARTIAL_RUN: controls missing; no control claim"
+}

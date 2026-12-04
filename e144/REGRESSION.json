@@ -1,0 +1,60 @@
+{
+ "schema": "cain42.e144.regression.v1",
+ "generated_at": "2026-11-22T13:25:00Z",
+ "note": "Commands were run by the takeover session before the E144 cutoff; every result below is the command's own output. Historical bundles are read-only and were not rewritten.",
+ "checks": [
+  {
+   "what": "E142 sealed bundle offline verifier",
+   "command": "python3 -I artifacts/e142/verify_e142_offline.py artifacts/e142",
+   "result": "16/16 checks passed; 0 failed",
+   "status": "PASS"
+  },
+  {
+   "what": "E142 production replication verifier",
+   "command": "python3 -I artifacts/e142-replication/verify_e142_replication.py artifacts/e142-replication",
+   "result": "38/38 replication checks pass",
+   "status": "PASS"
+  },
+  {
+   "what": "E143 two-minute publication verifier",
+   "command": "python3 -I scripts/evolution143/verify_e143_publication.py",
+   "result": "publication #66 at 2026-11-22T13:20:02Z (NEW ANALYSIS); 7/7 checks passed",
+   "status": "PASS"
+  },
+  {
+   "what": "E144 engine / director / meta / self-model tests",
+   "command": "pytest -q tests/unified_apex/test_e144_organism.py tests/unified_apex/test_e144_constellation.py",
+   "result": "14 passed in 870.83s",
+   "status": "PASS"
+  },
+  {
+   "what": "E144 engine and E143 publication tests",
+   "command": "pytest -q tests/unified_apex/test_e143_rsi_publication.py tests/unified_apex/test_e141_engine.py",
+   "result": "26 passed in 48.73s",
+   "status": "PASS"
+  },
+  {
+   "what": "E144 exploratory organism suite tests",
+   "command": "pytest -q tests/unified_apex/test_e144_organism_suite.py",
+   "result": "4 passed in 4.52s",
+   "status": "PASS"
+  },
+  {
+   "what": "E144 exploratory organism bundle verifier",
+   "command": "python3 -I artifacts/e144-organism/verify_e144_organism.py artifacts/e144-organism",
+   "result": "10/10 checks passed; 0 failed",
+   "status": "PASS"
+  },
+  {
+   "what": "E143 RSI study state at takeover audit",
+   "command": "read-only SQLite count on /root/.cain-e143/research.db",
+   "result": "10 VERIFIED / 5 RUNNING / 1 VERIFICATION_PENDING of 40 preregistered; no final export yet (in progress, not audited as a result)",
+   "status": "PARTIAL"
+  }
+ ],
+ "not_run": [
+  "ARC-AGI-1/2/3, SWE-bench Pro, OSWorld: BLOCKED (no authorized model access; $0 budget)",
+  "An independent external reproduction: 0",
+  "A host-reboot recovery drill in E144: not run (E142 ran one; E144 reports the durable engine and worker replacement it actually observed)"
+ ]
+}

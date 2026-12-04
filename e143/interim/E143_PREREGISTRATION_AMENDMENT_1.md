@@ -1,0 +1,9 @@
+# E143 Preregistration — Amendment 1 (evaluator integrity; before any verdict)
+
+**2026-11-22 ~11:20Z.** Preregistration `2990fcbaa` (11:14:34Z); campaign start 11:14:41Z; **0 E143 verdicts existed** when this change was made (checked in the store before the change).
+
+Source: read-only review by the E142 session (correctness findings only). No hypothesis, arm, metric, sample size, stopping rule or analysis was changed.
+
+1. **Evaluator recompute widened.** Before: the evaluator recomputed the integrate lineage and one held-out lineage but compared only the final configuration; the per-generation sealed curve was scored from the worker's *claimed* trajectory. Now: the experiment is REJECTED unless final configuration, episode count and every generation's configuration and promotion flag recompute; the per-generation sealed curve and the integrate promotion count are taken from the recomputed lineage. The E143 instance evaluator was restarted to load this (the production engine was not touched).
+2. **No Infinity in JSON.** `paired()` returned `t = Infinity` when every paired difference was identical; it now returns `null`. The gate's decision is unchanged (positive mean with zero spread passes). Workers that loaded the module before the change may still write `Infinity` in validation statistics; the exporter replaces non-finite values with `null` in the published raw results.
+3. **Disclosed, not changed:** episode counts and promotions of `select`, `random`, `integrate_nomem` and of the non-spot-checked held-out lineages are self-reported by the worker (recorded in each verdict as `self_reported_not_recomputed`). When an integrated candidate is validated, its single validation delta is credited to every component option in the improver's memory (one joint observation counted k times) — a limitation of the memory signal.

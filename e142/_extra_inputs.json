@@ -1,0 +1,4 @@
+{
+ "regression_ok": true,
+ "regression_detail": "tests/unified_apex: 40/40 pass (E138 4, E139 4, E140 4, E141 14, E142 10, APEX 4); published verifiers E138 34/34, E139 32/32, E140 41/41, APEX 29/29, E141 17/17"
+}

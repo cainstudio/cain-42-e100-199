@@ -1,0 +1,35 @@
+{
+ "schema": "cain.e127.run_report.v1",
+ "at": "2026-11-21T16:21:27Z",
+ "target_seconds": 90,
+ "actual_seconds": 177.87,
+ "registered": 100,
+ "configured": 8,
+ "workers": 6,
+ "peak_online": 5,
+ "peak_active": 5,
+ "tasks": {
+  "PENDING": 0,
+  "RUNNING": 0,
+  "DONE": 60,
+  "FAILED": 0,
+  "DEAD": 0
+ },
+ "missions": {
+  "PENDING": 0,
+  "RUNNING": 0,
+  "COMPLETED": 7,
+  "FAILED": 0
+ },
+ "events": 144,
+ "event_chain_valid": true,
+ "killed_and_restarted": true,
+ "public_snapshot": "artifacts/e127/public/research_snapshot.json",
+ "limits": [
+  "local SQLite queue",
+  "one host",
+  "deterministic task executors, not LLM agents",
+  "90-second run; 24/7 is NOT claimed",
+  "host cost not priced"
+ ]
+}

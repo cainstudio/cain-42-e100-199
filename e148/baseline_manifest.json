@@ -1,0 +1,100 @@
+{
+  "agi_status": "NOT ESTABLISHED",
+  "e147_arm_breakdown": {
+    "diagnostic": {
+      "accepted": 1,
+      "attempts": 64,
+      "dev_improved": 19,
+      "ident_ok": 59,
+      "t_pass": 1,
+      "unf_ok": 57
+    },
+    "paramonly": {
+      "accepted": 0,
+      "attempts": 32,
+      "dev_improved": 20,
+      "ident_ok": 26,
+      "t_pass": 0,
+      "unf_ok": 23
+    },
+    "randomgenes": {
+      "accepted": 0,
+      "attempts": 32,
+      "dev_improved": 18,
+      "ident_ok": 23,
+      "t_pass": 0,
+      "unf_ok": 25
+    }
+  },
+  "entity": "FIRME AI CORPORATION",
+  "generated_at": "2026-11-22T18:25:26Z",
+  "git_head": "0334ae549513e35a919f5e4ed5629790b60261c3",
+  "historical_bundles": {
+    "E135": {
+      "gates": "20/20",
+      "main_curve": [
+        11,
+        35
+      ],
+      "verdict": "POSITIVE_BOUNDED_RSI"
+    },
+    "E136": {
+      "gates": "14/20",
+      "tier12_campaign": 0,
+      "verdict": "PARTIAL_RUN: controls missing; no control claim"
+    },
+    "E145": {
+      "merkle_root": "3a99e8fcc9983b2fddd98511cdc174acb4a19ad08b6f2ba5c8f0ff1878780b73",
+      "promotions": "11/96",
+      "rsi_mean_gain": -0.028854,
+      "units": 2188,
+      "verifier": {
+        "bundle": "e145-mass-scale-research-2026-11-22",
+        "exit_code": 0,
+        "ok": true,
+        "tail": "17/17 checks passed"
+      }
+    },
+    "E146": {
+      "h1_mean": -0.00375,
+      "h1_status": "INCONCLUSIVE",
+      "merkle_root": "d2762747153e1762b0551e4194fdc418eba6e426013be7cfbbae492ac1ecfe3b",
+      "promotions": "1/96",
+      "units": 408,
+      "verifier": {
+        "bundle": "e146-rsi-acceptance-fix-2026-11-22",
+        "exit_code": 0,
+        "ok": true,
+        "tail": "19/19 checks passed"
+      }
+    },
+    "E147": {
+      "h1_mean": 0.003541625,
+      "h1_p": 0.17530833141010366,
+      "h1_status": "INCONCLUSIVE",
+      "merkle_root": "04c897be86d428c91fec8eec9783814e7ba560f429eacb8f5b77bc14b4d2074b",
+      "promotions": "1/128",
+      "units": 144,
+      "verifier": {
+        "bundle": "e147-diagnosing-proposer-2026-11-22",
+        "exit_code": 0,
+        "ok": true,
+        "tail": "19/19 checks passed"
+      }
+    }
+  },
+  "rsi_status": "EXPERIMENTAL",
+  "schema": "cain42.e148.baseline_manifest.v1",
+  "source_sha256": {
+    "cain/cain2027/unified/e141/evaluator.py": "b47248e6d214851da13a490162ffc60a0178cbfcf980cbc401ba8e31f5fbd0c1",
+    "cain/cain2027/unified/e141/worker.py": "755485dbf479afbdf32471e10298a10ab57c064265ffb025c3423a0d73772424",
+    "cain/cain2027/unified/e145/families.py": "e1c03ada1cc64aa85f5f0cdf98fc207c22b69c75a103bed33912b8bc68ecaabc",
+    "cain/cain2027/unified/e145/rsi.py": "48921c83b6def7316e496573578c795adecfd58d30f334bde844228db7fab824",
+    "cain/cain2027/unified/e146/rsi.py": "c00030ea0bfd5d2e027495e069c57ed0de6c67fa4987066b5f3e23f04d42a4d8",
+    "cain/cain2027/unified/e146/tstat.py": "d0d021238303f15c5ad2bc76ffafc1bf4cae74a1028f61ef27e8f433d671bbee",
+    "cain/cain2027/unified/e147/agent.py": "3faf9b31eda5bd4bfc1e75072e9506cd06e4f1bbdb1ba72d6208c50e552e0a50",
+    "cain/cain2027/unified/e147/director.py": "c4ce93d6d945d3408f379461b51c90aadc38fb32e2397ccc05b439c6886b80c6",
+    "cain/cain2027/unified/e147/rsi.py": "4e96a43801d0e9b693294dabcf45965f2e16e19bdc4ead1b2d4cbe2b45cd8176"
+  },
+  "system": "CAIN-42"
+}

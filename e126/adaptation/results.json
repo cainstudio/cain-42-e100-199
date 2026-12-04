@@ -1,0 +1,488 @@
+{
+ "schema": "cain.e126.adaptation.v1",
+ "at": "2026-11-21T14:24:15Z",
+ "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+ "seconds": 741.6,
+ "steps": 400,
+ "lora_rank": 16,
+ "replay_ratio": 0.5,
+ "trainable_parameters": 430080,
+ "first_loss": 6.3319,
+ "last_loss": 0.0008,
+ "state_hash_before": "f628c8c925c895e0c3380249695793e6e6a7e2d1031afa4ae84e485664f69594",
+ "state_hash_after": "78661f486eaeb86930cf3bb8ff4719495a7ca1579949f8e8efb35f1da68f4437",
+ "weights_changed": true,
+ "adapter_stats": {
+  "tensors": 56,
+  "parameters": 430080,
+  "nonzero": 430080,
+  "mean_abs": 0.03961237,
+  "norms": [
+   {
+    "tensor": "model.layers.16.self_attn.q_proj.A",
+    "norm": 4.627966,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.16.self_attn.q_proj.B",
+    "norm": 3.750013,
+    "shape": [
+     576,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.16.self_attn.v_proj.A",
+    "norm": 4.439634,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.16.self_attn.v_proj.B",
+    "norm": 2.106066,
+    "shape": [
+     192,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.17.self_attn.q_proj.A",
+    "norm": 4.971598,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.17.self_attn.q_proj.B",
+    "norm": 4.076912,
+    "shape": [
+     576,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.17.self_attn.v_proj.A",
+    "norm": 5.295438,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.17.self_attn.v_proj.B",
+    "norm": 2.409625,
+    "shape": [
+     192,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.18.self_attn.q_proj.A",
+    "norm": 4.527118,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.18.self_attn.q_proj.B",
+    "norm": 3.927546,
+    "shape": [
+     576,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.18.self_attn.v_proj.A",
+    "norm": 4.107268,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.18.self_attn.v_proj.B",
+    "norm": 1.797711,
+    "shape": [
+     192,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.19.self_attn.q_proj.A",
+    "norm": 4.78523,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.19.self_attn.q_proj.B",
+    "norm": 3.450799,
+    "shape": [
+     576,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.19.self_attn.v_proj.A",
+    "norm": 4.588642,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.19.self_attn.v_proj.B",
+    "norm": 2.136638,
+    "shape": [
+     192,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.20.self_attn.q_proj.A",
+    "norm": 4.749035,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.20.self_attn.q_proj.B",
+    "norm": 3.615923,
+    "shape": [
+     576,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.20.self_attn.v_proj.A",
+    "norm": 4.571781,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.20.self_attn.v_proj.B",
+    "norm": 2.452645,
+    "shape": [
+     192,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.21.self_attn.q_proj.A",
+    "norm": 4.765823,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.21.self_attn.q_proj.B",
+    "norm": 4.069069,
+    "shape": [
+     576,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.21.self_attn.v_proj.A",
+    "norm": 4.866482,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.21.self_attn.v_proj.B",
+    "norm": 2.509095,
+    "shape": [
+     192,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.22.self_attn.q_proj.A",
+    "norm": 4.890184,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.22.self_attn.q_proj.B",
+    "norm": 3.865636,
+    "shape": [
+     576,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.22.self_attn.v_proj.A",
+    "norm": 5.583972,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.22.self_attn.v_proj.B",
+    "norm": 2.498415,
+    "shape": [
+     192,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.23.self_attn.q_proj.A",
+    "norm": 4.751036,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.23.self_attn.q_proj.B",
+    "norm": 3.789342,
+    "shape": [
+     576,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.23.self_attn.v_proj.A",
+    "norm": 5.612194,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.23.self_attn.v_proj.B",
+    "norm": 2.330516,
+    "shape": [
+     192,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.24.self_attn.q_proj.A",
+    "norm": 5.146224,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.24.self_attn.q_proj.B",
+    "norm": 4.488804,
+    "shape": [
+     576,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.24.self_attn.v_proj.A",
+    "norm": 4.946707,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.24.self_attn.v_proj.B",
+    "norm": 2.582988,
+    "shape": [
+     192,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.25.self_attn.q_proj.A",
+    "norm": 4.98956,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.25.self_attn.q_proj.B",
+    "norm": 4.085313,
+    "shape": [
+     576,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.25.self_attn.v_proj.A",
+    "norm": 6.173979,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.25.self_attn.v_proj.B",
+    "norm": 2.845484,
+    "shape": [
+     192,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.26.self_attn.q_proj.A",
+    "norm": 5.092222,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.26.self_attn.q_proj.B",
+    "norm": 4.098366,
+    "shape": [
+     576,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.26.self_attn.v_proj.A",
+    "norm": 5.402572,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.26.self_attn.v_proj.B",
+    "norm": 2.696459,
+    "shape": [
+     192,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.27.self_attn.q_proj.A",
+    "norm": 5.346971,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.27.self_attn.q_proj.B",
+    "norm": 5.153311,
+    "shape": [
+     576,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.27.self_attn.v_proj.A",
+    "norm": 6.784222,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.27.self_attn.v_proj.B",
+    "norm": 3.330607,
+    "shape": [
+     192,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.28.self_attn.q_proj.A",
+    "norm": 5.145731,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.28.self_attn.q_proj.B",
+    "norm": 4.799143,
+    "shape": [
+     576,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.28.self_attn.v_proj.A",
+    "norm": 6.809402,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.28.self_attn.v_proj.B",
+    "norm": 3.011735,
+    "shape": [
+     192,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.29.self_attn.q_proj.A",
+    "norm": 4.922019,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.29.self_attn.q_proj.B",
+    "norm": 4.277117,
+    "shape": [
+     576,
+     16
+    ]
+   },
+   {
+    "tensor": "model.layers.29.self_attn.v_proj.A",
+    "norm": 6.500169,
+    "shape": [
+     16,
+     576
+    ]
+   },
+   {
+    "tensor": "model.layers.29.self_attn.v_proj.B",
+    "norm": 2.916988,
+    "shape": [
+     192,
+     16
+    ]
+   }
+  ]
+ },
+ "arms": {
+  "frozen": 0.25,
+  "lora_replay": 0.5417,
+  "full": 0.0
+ },
+ "control_before": 0.375,
+ "control_after": 0.0,
+ "control_drop": 0.375,
+ "dev_accuracy": 0.5417,
+ "ood_accuracy": 0.1667,
+ "target_gain": 0.2917,
+ "limits": [
+  "one 135M CPU model, one lexicon task, one seed",
+  "the replay set is eight short factual prompts, not a full pretraining corpus",
+  "no safety-alignment evaluation",
+  "the full CAIN arm abstains when dev accuracy is below 0.8"
+ ]
+}

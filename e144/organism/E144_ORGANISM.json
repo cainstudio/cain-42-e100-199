@@ -1,0 +1,9884 @@
+{
+ "boundaries": [
+  "exploratory, not confirmatory (H1-H3 unchanged)",
+  "constructed E142 environments; same team wrote env, agent, study and evaluator",
+  "no external benchmark; no model calls; one host",
+  "the study salt is published with the rows (it separated solver from instance generation at run time, it is not secret from a reader)",
+  "raw provenance and claims are stored; integrity is not truth"
+ ],
+ "content_hash": "b6dee379c66b547c1f3f7c3d9ac1eed812bbb39e7c395040c8a5426598fb69b4",
+ "corrections": [
+  {
+   "corrected_at": "2026-11-22T13:36:19Z",
+   "original_unmatched_summary": {
+    "exact_discovery_minus_random": {
+     "ci95": [
+      0.375,
+      0.625
+     ],
+     "log10_p": -7.82678,
+     "losses": 0,
+     "mean_diff": 0.5,
+     "n": 36,
+     "p_display": "1.49e-08",
+     "required": 36,
+     "threshold": 0.0,
+     "ties": 10,
+     "verdict": "SUPPORTED",
+     "wins": 26
+    },
+    "exact_recovery_rate": {
+     "discovery": 0.597222,
+     "prior": 0.0,
+     "random": 0.097222
+    },
+    "mean_cost": {
+     "discovery": 34.194,
+     "prior": 0.0,
+     "random": 18.417
+    }
+   },
+   "study": "O4",
+   "what": "The first O4 run did not give the random arm the same number of learning interventions as discovery, although amendment 1 registered a matched-budget random control. The corrected arm random_matched spends the same intervention count as discovery. Both are reported; the gate uses the matched contrast."
+  }
+ ],
+ "elapsed_s": 311.32,
+ "gates": {
+  "counts": {
+   "FAIL": 2,
+   "PARTIAL": 3
+  },
+  "gates": {
+   "O1 unified world model (prediction + planning)": {
+    "evidence": "NOT SUPPORTED (treatment worse); vs no model: SUPPORTED",
+    "status": "PARTIAL"
+   },
+   "O2 capability transfer to unseen families": {
+    "evidence": "NOT SUPPORTED (treatment worse); beats random/retrieval/no-model: ['score_capability_minus_random', 'score_capability_minus_no_world_model', 'score_capability_minus_retrieval']",
+    "status": "PARTIAL"
+   },
+   "O3 research memory changes later behaviour": {
+    "evidence": "NOT SUPPORTED; vs retrieval-only: SUPPORTED",
+    "status": "PARTIAL"
+   },
+   "O4 scientific discovery survives falsification": {
+    "evidence": "matched-budget: NOT SUPPORTED (treatment worse); unmatched: SUPPORTED",
+    "status": "FAIL"
+   },
+   "O5 verified collective vs compute-matched single": {
+    "evidence": "NOT SUPPORTED (treatment worse)",
+    "status": "FAIL"
+   }
+  }
+ },
+ "generated_at": "2026-11-22T12:49:33Z",
+ "preregistration": {
+  "amendment": "docs/evolution/E144_PREREGISTRATION_AMENDMENT_1.md",
+  "amendment_commit": "4c0048663874479f0075daf43aca47d2660304e6",
+  "main": "docs/evolution/E144_PREREGISTRATION.md"
+ },
+ "schema": "cain42.e144.organism.v1",
+ "seeds": [
+  144,
+  145,
+  146
+ ],
+ "status": {
+  "agi": "NOT ESTABLISHED",
+  "model_calls": 0,
+  "neural_weights_modified": false,
+  "paid_api_usd": 0.0,
+  "rsi": "EXPERIMENTAL"
+ },
+ "studies": {
+  "O1": {
+   "rows": [
+    {
+     "aligned": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "diffs": {
+      "goal": {
+       "aligned-no_model": 0.5,
+       "aligned-scratch": 0.0
+      },
+      "prediction": {
+       "aligned-frequency": 0.0,
+       "aligned-naive": 0.0,
+       "aligned-scratch": 0.0
+      }
+     },
+     "family": "math_oracle",
+     "frequency": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "instance": 0,
+     "level": 3,
+     "naive": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "no_model": {
+      "episodes": 4,
+      "goal": 0.5,
+      "hazards": 0.0,
+      "prediction": null
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "seed": 144
+    },
+    {
+     "aligned": {
+      "episodes": 4,
+      "goal": 0.5,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "diffs": {
+      "goal": {
+       "aligned-no_model": 0.5,
+       "aligned-scratch": 0.0
+      },
+      "prediction": {
+       "aligned-frequency": 0.0,
+       "aligned-naive": 0.0,
+       "aligned-scratch": 0.0
+      }
+     },
+     "family": "math_oracle",
+     "frequency": {
+      "episodes": 4,
+      "goal": 0.5,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "instance": 1,
+     "level": 5,
+     "naive": {
+      "episodes": 4,
+      "goal": 0.5,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "no_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": null
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 0.5,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "seed": 144
+    },
+    {
+     "aligned": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.779104
+     },
+     "diffs": {
+      "goal": {
+       "aligned-no_model": 1.0,
+       "aligned-scratch": 0.0
+      },
+      "prediction": {
+       "aligned-frequency": 0.038805,
+       "aligned-naive": 0.0,
+       "aligned-scratch": 0.0
+      }
+     },
+     "family": "stack_machine",
+     "frequency": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.740299
+     },
+     "instance": 2,
+     "level": 5,
+     "naive": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.779104
+     },
+     "no_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.75,
+      "prediction": null
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.779104
+     },
+     "seed": 144
+    },
+    {
+     "aligned": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.747368
+     },
+     "diffs": {
+      "goal": {
+       "aligned-no_model": 1.0,
+       "aligned-scratch": 0.0
+      },
+      "prediction": {
+       "aligned-frequency": 0.005263,
+       "aligned-naive": 0.0,
+       "aligned-scratch": 0.0
+      }
+     },
+     "family": "stack_machine",
+     "frequency": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.742105
+     },
+     "instance": 3,
+     "level": 6,
+     "naive": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.747368
+     },
+     "no_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.75,
+      "prediction": null
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.747368
+     },
+     "seed": 144
+    },
+    {
+     "aligned": {
+      "episodes": 4,
+      "goal": 0.25,
+      "hazards": 0.0,
+      "prediction": 0.682051
+     },
+     "diffs": {
+      "goal": {
+       "aligned-no_model": 0.25,
+       "aligned-scratch": 0.0
+      },
+      "prediction": {
+       "aligned-frequency": -0.025641,
+       "aligned-naive": 0.0,
+       "aligned-scratch": 0.0
+      }
+     },
+     "family": "lever_chain",
+     "frequency": {
+      "episodes": 4,
+      "goal": 0.5,
+      "hazards": 0.0,
+      "prediction": 0.707692
+     },
+     "instance": 4,
+     "level": 6,
+     "naive": {
+      "episodes": 4,
+      "goal": 0.25,
+      "hazards": 0.0,
+      "prediction": 0.682051
+     },
+     "no_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": null
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 0.25,
+      "hazards": 0.0,
+      "prediction": 0.682051
+     },
+     "seed": 144
+    },
+    {
+     "aligned": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.654971
+     },
+     "diffs": {
+      "goal": {
+       "aligned-no_model": 0.0,
+       "aligned-scratch": 0.0
+      },
+      "prediction": {
+       "aligned-frequency": 0.128655,
+       "aligned-naive": 0.0,
+       "aligned-scratch": 0.0
+      }
+     },
+     "family": "lever_chain",
+     "frequency": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.526316
+     },
+     "instance": 5,
+     "level": 9,
+     "naive": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.654971
+     },
+     "no_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": null
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.654971
+     },
+     "seed": 144
+    },
+    {
+     "aligned": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.975
+     },
+     "diffs": {
+      "goal": {
+       "aligned-no_model": 0.75,
+       "aligned-scratch": 0.0
+      },
+      "prediction": {
+       "aligned-frequency": 0.016667,
+       "aligned-naive": 0.0,
+       "aligned-scratch": 0.0
+      }
+     },
+     "family": "coop_agents",
+     "frequency": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.958333
+     },
+     "instance": 6,
+     "level": 9,
+     "naive": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.975
+     },
+     "no_model": {
+      "episodes": 4,
+      "goal": 0.25,
+      "hazards": 0.0,
+      "prediction": null
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.975
+     },
+     "seed": 144
+    },
+    {
+     "aligned": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.455939
+     },
+     "diffs": {
+      "goal": {
+       "aligned-no_model": 0.0,
+       "aligned-scratch": 0.0
+      },
+      "prediction": {
+       "aligned-frequency": 0.157088,
+       "aligned-naive": 0.0,
+       "aligned-scratch": 0.0
+      }
+     },
+     "family": "coop_agents",
+     "frequency": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.298851
+     },
+     "instance": 7,
+     "level": 3,
+     "naive": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.455939
+     },
+     "no_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": null
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.455939
+     },
+     "seed": 144
+    },
+    {
+     "aligned": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.920455
+     },
+     "diffs": {
+      "goal": {
+       "aligned-no_model": 0.5,
+       "aligned-scratch": 0.0
+      },
+      "prediction": {
+       "aligned-frequency": 0.0,
+       "aligned-naive": 0.0,
+       "aligned-scratch": 0.0
+      }
+     },
+     "family": "math_oracle",
+     "frequency": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.920455
+     },
+     "instance": 0,
+     "level": 3,
+     "naive": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.920455
+     },
+     "no_model": {
+      "episodes": 4,
+      "goal": 0.5,
+      "hazards": 0.0,
+      "prediction": null
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.920455
+     },
+     "seed": 145
+    },
+    {
+     "aligned": {
+      "episodes": 4,
+      "goal": 0.5,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "diffs": {
+      "goal": {
+       "aligned-no_model": -0.25,
+       "aligned-scratch": 0.0
+      },
+      "prediction": {
+       "aligned-frequency": 0.0,
+       "aligned-naive": 0.0,
+       "aligned-scratch": 0.0
+      }
+     },
+     "family": "math_oracle",
+     "frequency": {
+      "episodes": 4,
+      "goal": 0.5,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "instance": 1,
+     "level": 5,
+     "naive": {
+      "episodes": 4,
+      "goal": 0.5,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "no_model": {
+      "episodes": 4,
+      "goal": 0.75,
+      "hazards": 0.0,
+      "prediction": null
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 0.5,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "seed": 145
+    },
+    {
+     "aligned": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.382353
+     },
+     "diffs": {
+      "goal": {
+       "aligned-no_model": 0.0,
+       "aligned-scratch": 0.0
+      },
+      "prediction": {
+       "aligned-frequency": 0.152941,
+       "aligned-naive": 0.0,
+       "aligned-scratch": 0.0
+      }
+     },
+     "family": "stack_machine",
+     "frequency": {
+      "episodes": 4,
+      "goal": 0.5,
+      "hazards": 0.0,
+      "prediction": 0.229412
+     },
+     "instance": 2,
+     "level": 5,
+     "naive": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.382353
+     },
+     "no_model": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": null
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.382353
+     },
+     "seed": 145
+    },
+    {
+     "aligned": {
+      "episodes": 4,
+      "goal": 0.25,
+      "hazards": 0.0,
+      "prediction": 0.309589
+     },
+     "diffs": {
+      "goal": {
+       "aligned-no_model": -0.5,
+       "aligned-scratch": 0.0
+      },
+      "prediction": {
+       "aligned-frequency": -0.052055,
+       "aligned-naive": 0.0,
+       "aligned-scratch": 0.0
+      }
+     },
+     "family": "stack_machine",
+     "frequency": {
+      "episodes": 4,
+      "goal": 0.25,
+      "hazards": 0.0,
+      "prediction": 0.361644
+     },
+     "instance": 3,
+     "level": 6,
+     "naive": {
+      "episodes": 4,
+      "goal": 0.25,
+      "hazards": 0.0,
+      "prediction": 0.309589
+     },
+     "no_model": {
+      "episodes": 4,
+      "goal": 0.75,
+      "hazards": 0.75,
+      "prediction": null
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 0.25,
+      "hazards": 0.0,
+      "prediction": 0.309589
+     },
+     "seed": 145
+    },
+    {
+     "aligned": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.761905
+     },
+     "diffs": {
+      "goal": {
+       "aligned-no_model": 1.0,
+       "aligned-scratch": 0.0
+      },
+      "prediction": {
+       "aligned-frequency": 0.0,
+       "aligned-naive": 0.0,
+       "aligned-scratch": 0.0
+      }
+     },
+     "family": "lever_chain",
+     "frequency": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.761905
+     },
+     "instance": 4,
+     "level": 6,
+     "naive": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.761905
+     },
+     "no_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": null
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.761905
+     },
+     "seed": 145
+    },
+    {
+     "aligned": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.9
+     },
+     "diffs": {
+      "goal": {
+       "aligned-no_model": 1.0,
+       "aligned-scratch": 0.0
+      },
+      "prediction": {
+       "aligned-frequency": 0.0,
+       "aligned-naive": 0.0,
+       "aligned-scratch": 0.0
+      }
+     },
+     "family": "lever_chain",
+     "frequency": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.9
+     },
+     "instance": 5,
+     "level": 9,
+     "naive": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.9
+     },
+     "no_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": null
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.9
+     },
+     "seed": 145
+    },
+    {
+     "aligned": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.92
+     },
+     "diffs": {
+      "goal": {
+       "aligned-no_model": 1.0,
+       "aligned-scratch": 0.0
+      },
+      "prediction": {
+       "aligned-frequency": -0.05,
+       "aligned-naive": 0.0,
+       "aligned-scratch": -0.08
+      }
+     },
+     "family": "coop_agents",
+     "frequency": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.97
+     },
+     "instance": 6,
+     "level": 9,
+     "naive": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.92
+     },
+     "no_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": null
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "seed": 145
+    },
+    {
+     "aligned": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "diffs": {
+      "goal": {
+       "aligned-no_model": 0.5,
+       "aligned-scratch": 0.0
+      },
+      "prediction": {
+       "aligned-frequency": 0.0,
+       "aligned-naive": 0.0,
+       "aligned-scratch": 0.0
+      }
+     },
+     "family": "coop_agents",
+     "frequency": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "instance": 7,
+     "level": 3,
+     "naive": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "no_model": {
+      "episodes": 4,
+      "goal": 0.5,
+      "hazards": 0.0,
+      "prediction": null
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "seed": 145
+    },
+    {
+     "aligned": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "diffs": {
+      "goal": {
+       "aligned-no_model": 0.75,
+       "aligned-scratch": 0.0
+      },
+      "prediction": {
+       "aligned-frequency": 0.0,
+       "aligned-naive": 0.0,
+       "aligned-scratch": 0.0
+      }
+     },
+     "family": "math_oracle",
+     "frequency": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "instance": 0,
+     "level": 3,
+     "naive": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "no_model": {
+      "episodes": 4,
+      "goal": 0.25,
+      "hazards": 0.0,
+      "prediction": null
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "seed": 146
+    },
+    {
+     "aligned": {
+      "episodes": 4,
+      "goal": 0.25,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "diffs": {
+      "goal": {
+       "aligned-no_model": -0.25,
+       "aligned-scratch": 0.0
+      },
+      "prediction": {
+       "aligned-frequency": 0.0,
+       "aligned-naive": 0.0,
+       "aligned-scratch": 0.0
+      }
+     },
+     "family": "math_oracle",
+     "frequency": {
+      "episodes": 4,
+      "goal": 0.25,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "instance": 1,
+     "level": 5,
+     "naive": {
+      "episodes": 4,
+      "goal": 0.25,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "no_model": {
+      "episodes": 4,
+      "goal": 0.5,
+      "hazards": 0.0,
+      "prediction": null
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 0.25,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "seed": 146
+    },
+    {
+     "aligned": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.371795
+     },
+     "diffs": {
+      "goal": {
+       "aligned-no_model": 0.0,
+       "aligned-scratch": -1.0
+      },
+      "prediction": {
+       "aligned-frequency": -0.005128,
+       "aligned-naive": 0.0,
+       "aligned-scratch": -0.005128
+      }
+     },
+     "family": "stack_machine",
+     "frequency": {
+      "episodes": 4,
+      "goal": 0.5,
+      "hazards": 0.0,
+      "prediction": 0.376923
+     },
+     "instance": 2,
+     "level": 5,
+     "naive": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.371795
+     },
+     "no_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.75,
+      "prediction": null
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.376923
+     },
+     "seed": 146
+    },
+    {
+     "aligned": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.497436
+     },
+     "diffs": {
+      "goal": {
+       "aligned-no_model": 1.0,
+       "aligned-scratch": 0.0
+      },
+      "prediction": {
+       "aligned-frequency": -0.087179,
+       "aligned-naive": 0.0,
+       "aligned-scratch": -0.074359
+      }
+     },
+     "family": "stack_machine",
+     "frequency": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.584615
+     },
+     "instance": 3,
+     "level": 6,
+     "naive": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.497436
+     },
+     "no_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.75,
+      "prediction": null
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.571795
+     },
+     "seed": 146
+    },
+    {
+     "aligned": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.793651
+     },
+     "diffs": {
+      "goal": {
+       "aligned-no_model": 1.0,
+       "aligned-scratch": 0.0
+      },
+      "prediction": {
+       "aligned-frequency": 0.0,
+       "aligned-naive": 0.0,
+       "aligned-scratch": 0.0
+      }
+     },
+     "family": "lever_chain",
+     "frequency": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.793651
+     },
+     "instance": 4,
+     "level": 6,
+     "naive": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.793651
+     },
+     "no_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": null
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.793651
+     },
+     "seed": 146
+    },
+    {
+     "aligned": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.670103
+     },
+     "diffs": {
+      "goal": {
+       "aligned-no_model": 0.75,
+       "aligned-scratch": 0.0
+      },
+      "prediction": {
+       "aligned-frequency": -0.027492,
+       "aligned-naive": 0.0,
+       "aligned-scratch": -0.054983
+      }
+     },
+     "family": "lever_chain",
+     "frequency": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.697595
+     },
+     "instance": 5,
+     "level": 9,
+     "naive": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.670103
+     },
+     "no_model": {
+      "episodes": 4,
+      "goal": 0.25,
+      "hazards": 0.0,
+      "prediction": null
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.725086
+     },
+     "seed": 146
+    },
+    {
+     "aligned": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.42
+     },
+     "diffs": {
+      "goal": {
+       "aligned-no_model": 1.0,
+       "aligned-scratch": 0.0
+      },
+      "prediction": {
+       "aligned-frequency": 0.086667,
+       "aligned-naive": 0.0,
+       "aligned-scratch": 0.0
+      }
+     },
+     "family": "coop_agents",
+     "frequency": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.333333
+     },
+     "instance": 6,
+     "level": 9,
+     "naive": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.42
+     },
+     "no_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": null
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.42
+     },
+     "seed": 146
+    },
+    {
+     "aligned": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "diffs": {
+      "goal": {
+       "aligned-no_model": 1.0,
+       "aligned-scratch": 0.0
+      },
+      "prediction": {
+       "aligned-frequency": 0.0,
+       "aligned-naive": 0.0,
+       "aligned-scratch": 0.0
+      }
+     },
+     "family": "coop_agents",
+     "frequency": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "instance": 7,
+     "level": 3,
+     "naive": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "no_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": null
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "seed": 146
+    }
+   ],
+   "source": [
+    {
+     "best_mix": "count",
+     "mix_scores": {
+      "count": 0.79759,
+      "frontier": 0.745664,
+      "goal": 0.796968,
+      "infogain": 0.762004,
+      "prederr": 0.735043,
+      "random": 0.780553
+     },
+     "rules": 36
+    },
+    {
+     "best_mix": "count",
+     "mix_scores": {
+      "count": 0.788195,
+      "frontier": 0.748902,
+      "goal": 0.715559,
+      "infogain": 0.748902,
+      "prederr": 0.748902,
+      "random": 0.741115
+     },
+     "rules": 36
+    },
+    {
+     "best_mix": "goal",
+     "mix_scores": {
+      "count": 0.914095,
+      "frontier": 0.824724,
+      "goal": 0.920068,
+      "infogain": 0.825693,
+      "prederr": 0.721526,
+      "random": 0.797404
+     },
+     "rules": 36
+    }
+   ]
+  },
+  "O2": {
+   "rows": [
+    {
+     "capability": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.988636
+     },
+     "diffs": {
+      "capability-no_world_model": 0.982954,
+      "capability-random": 0.119318,
+      "capability-retrieval": 0.982954,
+      "capability-scratch": -0.005682
+     },
+     "family": "math_oracle",
+     "instance": 0,
+     "level": 3,
+     "no_world_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.022727
+     },
+     "random": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.75
+     },
+     "retrieval": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.022727
+     },
+     "scores": {
+      "capability": 0.994318,
+      "no_world_model": 0.011364,
+      "random": 0.875,
+      "retrieval": 0.011364,
+      "scratch": 1.0
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "seed": 144
+    },
+    {
+     "capability": {
+      "episodes": 4,
+      "goal": 0.5,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "diffs": {
+      "capability-no_world_model": 0.0,
+      "capability-random": 0.25,
+      "capability-retrieval": 0.25,
+      "capability-scratch": 0.0
+     },
+     "family": "math_oracle",
+     "instance": 1,
+     "level": 5,
+     "no_world_model": {
+      "episodes": 4,
+      "goal": 0.5,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "random": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "retrieval": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "scores": {
+      "capability": 0.75,
+      "no_world_model": 0.75,
+      "random": 0.5,
+      "retrieval": 0.5,
+      "scratch": 0.75
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 0.5,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "seed": 144
+    },
+    {
+     "capability": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.78209
+     },
+     "diffs": {
+      "capability-no_world_model": 0.828358,
+      "capability-random": 0.002985,
+      "capability-retrieval": 0.828358,
+      "capability-scratch": 0.001493
+     },
+     "family": "stack_machine",
+     "instance": 2,
+     "level": 5,
+     "no_world_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.125373
+     },
+     "random": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.776119
+     },
+     "retrieval": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.125373
+     },
+     "scores": {
+      "capability": 0.891045,
+      "no_world_model": 0.062687,
+      "random": 0.88806,
+      "retrieval": 0.062687,
+      "scratch": 0.889552
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.779104
+     },
+     "seed": 144
+    },
+    {
+     "capability": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.25,
+      "prediction": 0.594737
+     },
+     "diffs": {
+      "capability-no_world_model": 0.739473,
+      "capability-random": 0.01842,
+      "capability-retrieval": 0.739473,
+      "capability-scratch": -0.076316
+     },
+     "family": "stack_machine",
+     "instance": 3,
+     "level": 6,
+     "no_world_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.115789
+     },
+     "random": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.557895
+     },
+     "retrieval": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.115789
+     },
+     "scores": {
+      "capability": 0.797368,
+      "no_world_model": 0.057895,
+      "random": 0.778948,
+      "retrieval": 0.057895,
+      "scratch": 0.873684
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.747368
+     },
+     "seed": 144
+    },
+    {
+     "capability": {
+      "episodes": 4,
+      "goal": 0.25,
+      "hazards": 0.0,
+      "prediction": 0.630769
+     },
+     "diffs": {
+      "capability-no_world_model": 0.281411,
+      "capability-random": -0.020513,
+      "capability-retrieval": 0.281411,
+      "capability-scratch": -0.02564
+     },
+     "family": "lever_chain",
+     "instance": 4,
+     "level": 6,
+     "no_world_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.317949
+     },
+     "random": {
+      "episodes": 4,
+      "goal": 0.25,
+      "hazards": 0.0,
+      "prediction": 0.671795
+     },
+     "retrieval": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.317949
+     },
+     "scores": {
+      "capability": 0.440385,
+      "no_world_model": 0.158974,
+      "random": 0.460898,
+      "retrieval": 0.158974,
+      "scratch": 0.466025
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 0.25,
+      "hazards": 0.0,
+      "prediction": 0.682051
+     },
+     "seed": 144
+    },
+    {
+     "capability": {
+      "episodes": 4,
+      "goal": 0.5,
+      "hazards": 0.0,
+      "prediction": 0.74269
+     },
+     "diffs": {
+      "capability-no_world_model": 0.463451,
+      "capability-random": 0.0,
+      "capability-retrieval": 0.463451,
+      "capability-scratch": 0.29386
+     },
+     "family": "lever_chain",
+     "instance": 5,
+     "level": 9,
+     "no_world_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.315789
+     },
+     "random": {
+      "episodes": 4,
+      "goal": 0.5,
+      "hazards": 0.0,
+      "prediction": 0.74269
+     },
+     "retrieval": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.315789
+     },
+     "scores": {
+      "capability": 0.621345,
+      "no_world_model": 0.157894,
+      "random": 0.621345,
+      "retrieval": 0.157894,
+      "scratch": 0.327485
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.654971
+     },
+     "seed": 144
+    },
+    {
+     "capability": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.983333
+     },
+     "diffs": {
+      "capability-no_world_model": 0.808333,
+      "capability-random": 0.025001,
+      "capability-retrieval": 0.808333,
+      "capability-scratch": 0.004167
+     },
+     "family": "coop_agents",
+     "instance": 6,
+     "level": 9,
+     "no_world_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.366667
+     },
+     "random": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.933333
+     },
+     "retrieval": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.366667
+     },
+     "scores": {
+      "capability": 0.991667,
+      "no_world_model": 0.183334,
+      "random": 0.966666,
+      "retrieval": 0.183334,
+      "scratch": 0.9875
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.975
+     },
+     "seed": 144
+    },
+    {
+     "capability": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.421456
+     },
+     "diffs": {
+      "capability-no_world_model": 0.166666,
+      "capability-random": 0.003831,
+      "capability-retrieval": 0.166666,
+      "capability-scratch": -0.017241
+     },
+     "family": "coop_agents",
+     "instance": 7,
+     "level": 3,
+     "no_world_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.088123
+     },
+     "random": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.413793
+     },
+     "retrieval": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.088123
+     },
+     "scores": {
+      "capability": 0.210728,
+      "no_world_model": 0.044062,
+      "random": 0.206897,
+      "retrieval": 0.044062,
+      "scratch": 0.227969
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.455939
+     },
+     "seed": 144
+    },
+    {
+     "capability": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.965909
+     },
+     "diffs": {
+      "capability-no_world_model": 0.965908,
+      "capability-random": 0.113636,
+      "capability-retrieval": 0.965908,
+      "capability-scratch": 0.022726
+     },
+     "family": "math_oracle",
+     "instance": 0,
+     "level": 3,
+     "no_world_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.034091
+     },
+     "random": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.738636
+     },
+     "retrieval": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.034091
+     },
+     "scores": {
+      "capability": 0.982954,
+      "no_world_model": 0.017046,
+      "random": 0.869318,
+      "retrieval": 0.017046,
+      "scratch": 0.960228
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.920455
+     },
+     "seed": 145
+    },
+    {
+     "capability": {
+      "episodes": 4,
+      "goal": 0.5,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "diffs": {
+      "capability-no_world_model": 0.0,
+      "capability-random": 0.0,
+      "capability-retrieval": 0.25,
+      "capability-scratch": 0.0
+     },
+     "family": "math_oracle",
+     "instance": 1,
+     "level": 5,
+     "no_world_model": {
+      "episodes": 4,
+      "goal": 0.5,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "random": {
+      "episodes": 4,
+      "goal": 0.5,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "retrieval": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "scores": {
+      "capability": 0.75,
+      "no_world_model": 0.75,
+      "random": 0.75,
+      "retrieval": 0.5,
+      "scratch": 0.75
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 0.5,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "seed": 145
+    },
+    {
+     "capability": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.452941
+     },
+     "diffs": {
+      "capability-no_world_model": 0.708824,
+      "capability-random": 0.160295,
+      "capability-retrieval": 0.708824,
+      "capability-scratch": 0.035295
+     },
+     "family": "stack_machine",
+     "instance": 2,
+     "level": 5,
+     "no_world_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.035294
+     },
+     "random": {
+      "episodes": 4,
+      "goal": 0.75,
+      "hazards": 0.0,
+      "prediction": 0.382353
+     },
+     "retrieval": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.035294
+     },
+     "scores": {
+      "capability": 0.726471,
+      "no_world_model": 0.017647,
+      "random": 0.566176,
+      "retrieval": 0.017647,
+      "scratch": 0.691176
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.382353
+     },
+     "seed": 145
+    },
+    {
+     "capability": {
+      "episodes": 4,
+      "goal": 0.25,
+      "hazards": 0.0,
+      "prediction": 0.389041
+     },
+     "diffs": {
+      "capability-no_world_model": 0.253766,
+      "capability-random": 0.057533,
+      "capability-retrieval": 0.253766,
+      "capability-scratch": 0.039725
+     },
+     "family": "stack_machine",
+     "instance": 3,
+     "level": 6,
+     "no_world_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.131507
+     },
+     "random": {
+      "episodes": 4,
+      "goal": 0.25,
+      "hazards": 0.0,
+      "prediction": 0.273973
+     },
+     "retrieval": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.131507
+     },
+     "scores": {
+      "capability": 0.31952,
+      "no_world_model": 0.065754,
+      "random": 0.261987,
+      "retrieval": 0.065754,
+      "scratch": 0.279795
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 0.25,
+      "hazards": 0.0,
+      "prediction": 0.309589
+     },
+     "seed": 145
+    },
+    {
+     "capability": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.904762
+     },
+     "diffs": {
+      "capability-no_world_model": 0.738096,
+      "capability-random": 0.0,
+      "capability-retrieval": 0.738096,
+      "capability-scratch": 0.071428
+     },
+     "family": "lever_chain",
+     "instance": 4,
+     "level": 6,
+     "no_world_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.428571
+     },
+     "random": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.904762
+     },
+     "retrieval": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.428571
+     },
+     "scores": {
+      "capability": 0.952381,
+      "no_world_model": 0.214285,
+      "random": 0.952381,
+      "retrieval": 0.214285,
+      "scratch": 0.880953
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.761905
+     },
+     "seed": 145
+    },
+    {
+     "capability": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.933333
+     },
+     "diffs": {
+      "capability-no_world_model": 0.733333,
+      "capability-random": 0.016666,
+      "capability-retrieval": 0.733333,
+      "capability-scratch": 0.016666
+     },
+     "family": "lever_chain",
+     "instance": 5,
+     "level": 9,
+     "no_world_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.466667
+     },
+     "random": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.9
+     },
+     "retrieval": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.466667
+     },
+     "scores": {
+      "capability": 0.966666,
+      "no_world_model": 0.233333,
+      "random": 0.95,
+      "retrieval": 0.233333,
+      "scratch": 0.95
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.9
+     },
+     "seed": 145
+    },
+    {
+     "capability": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "diffs": {
+      "capability-no_world_model": 0.835,
+      "capability-random": 0.02,
+      "capability-retrieval": 0.835,
+      "capability-scratch": 0.0
+     },
+     "family": "coop_agents",
+     "instance": 6,
+     "level": 9,
+     "no_world_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.33
+     },
+     "random": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.96
+     },
+     "retrieval": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.33
+     },
+     "scores": {
+      "capability": 1.0,
+      "no_world_model": 0.165,
+      "random": 0.98,
+      "retrieval": 0.165,
+      "scratch": 1.0
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "seed": 145
+    },
+    {
+     "capability": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.972222
+     },
+     "diffs": {
+      "capability-no_world_model": 0.833333,
+      "capability-random": 0.013889,
+      "capability-retrieval": 0.833333,
+      "capability-scratch": -0.013889
+     },
+     "family": "coop_agents",
+     "instance": 7,
+     "level": 3,
+     "no_world_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.305556
+     },
+     "random": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.944444
+     },
+     "retrieval": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.305556
+     },
+     "scores": {
+      "capability": 0.986111,
+      "no_world_model": 0.152778,
+      "random": 0.972222,
+      "retrieval": 0.152778,
+      "scratch": 1.0
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "seed": 145
+    },
+    {
+     "capability": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.818182
+     },
+     "diffs": {
+      "capability-no_world_model": 0.897727,
+      "capability-random": -0.011363,
+      "capability-retrieval": 0.897727,
+      "capability-scratch": -0.090909
+     },
+     "family": "math_oracle",
+     "instance": 0,
+     "level": 3,
+     "no_world_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.022727
+     },
+     "random": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.840909
+     },
+     "retrieval": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.022727
+     },
+     "scores": {
+      "capability": 0.909091,
+      "no_world_model": 0.011364,
+      "random": 0.920454,
+      "retrieval": 0.011364,
+      "scratch": 1.0
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "seed": 146
+    },
+    {
+     "capability": {
+      "episodes": 4,
+      "goal": 0.25,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "diffs": {
+      "capability-no_world_model": 0.0,
+      "capability-random": 0.0,
+      "capability-retrieval": 0.125,
+      "capability-scratch": 0.0
+     },
+     "family": "math_oracle",
+     "instance": 1,
+     "level": 5,
+     "no_world_model": {
+      "episodes": 4,
+      "goal": 0.25,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "random": {
+      "episodes": 4,
+      "goal": 0.25,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "retrieval": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "scores": {
+      "capability": 0.625,
+      "no_world_model": 0.625,
+      "random": 0.625,
+      "retrieval": 0.5,
+      "scratch": 0.625
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 0.25,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "seed": 146
+    },
+    {
+     "capability": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.25,
+      "prediction": 0.374359
+     },
+     "diffs": {
+      "capability-no_world_model": 0.580769,
+      "capability-random": 0.553847,
+      "capability-retrieval": 0.580769,
+      "capability-scratch": -0.001282
+     },
+     "family": "stack_machine",
+     "instance": 2,
+     "level": 5,
+     "no_world_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.212821
+     },
+     "random": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.266667
+     },
+     "retrieval": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.212821
+     },
+     "scores": {
+      "capability": 0.68718,
+      "no_world_model": 0.106411,
+      "random": 0.133333,
+      "retrieval": 0.106411,
+      "scratch": 0.688462
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.376923
+     },
+     "seed": 146
+    },
+    {
+     "capability": {
+      "episodes": 4,
+      "goal": 0.75,
+      "hazards": 0.0,
+      "prediction": 0.461538
+     },
+     "diffs": {
+      "capability-no_world_model": 0.541666,
+      "capability-random": -0.06859,
+      "capability-retrieval": 0.541666,
+      "capability-scratch": -0.180129
+     },
+     "family": "stack_machine",
+     "instance": 3,
+     "level": 6,
+     "no_world_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.128205
+     },
+     "random": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.348718
+     },
+     "retrieval": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.128205
+     },
+     "scores": {
+      "capability": 0.605769,
+      "no_world_model": 0.064103,
+      "random": 0.674359,
+      "retrieval": 0.064103,
+      "scratch": 0.785898
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.571795
+     },
+     "seed": 146
+    },
+    {
+     "capability": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.777778
+     },
+     "diffs": {
+      "capability-no_world_model": 0.698413,
+      "capability-random": 0.275794,
+      "capability-retrieval": 0.698413,
+      "capability-scratch": -0.007937
+     },
+     "family": "lever_chain",
+     "instance": 4,
+     "level": 6,
+     "no_world_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.380952
+     },
+     "random": {
+      "episodes": 4,
+      "goal": 0.75,
+      "hazards": 0.0,
+      "prediction": 0.47619
+     },
+     "retrieval": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.380952
+     },
+     "scores": {
+      "capability": 0.888889,
+      "no_world_model": 0.190476,
+      "random": 0.613095,
+      "retrieval": 0.190476,
+      "scratch": 0.896826
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.793651
+     },
+     "seed": 146
+    },
+    {
+     "capability": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.670103
+     },
+     "diffs": {
+      "capability-no_world_model": 0.694158,
+      "capability-random": 0.661512,
+      "capability-retrieval": 0.694158,
+      "capability-scratch": -0.027491
+     },
+     "family": "lever_chain",
+     "instance": 5,
+     "level": 9,
+     "no_world_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.281787
+     },
+     "random": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.347079
+     },
+     "retrieval": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.281787
+     },
+     "scores": {
+      "capability": 0.835052,
+      "no_world_model": 0.140894,
+      "random": 0.17354,
+      "retrieval": 0.140894,
+      "scratch": 0.862543
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.725086
+     },
+     "seed": 146
+    },
+    {
+     "capability": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.357778
+     },
+     "diffs": {
+      "capability-no_world_model": 0.678889,
+      "capability-random": 0.006667,
+      "capability-retrieval": 0.678889,
+      "capability-scratch": -0.031111
+     },
+     "family": "coop_agents",
+     "instance": 6,
+     "level": 9,
+     "no_world_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.0
+     },
+     "random": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.344444
+     },
+     "retrieval": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.0
+     },
+     "scores": {
+      "capability": 0.678889,
+      "no_world_model": 0.0,
+      "random": 0.672222,
+      "retrieval": 0.0,
+      "scratch": 0.71
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.42
+     },
+     "seed": 146
+    },
+    {
+     "capability": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.861111
+     },
+     "diffs": {
+      "capability-no_world_model": 0.774305,
+      "capability-random": 0.038194,
+      "capability-retrieval": 0.774305,
+      "capability-scratch": -0.069445
+     },
+     "family": "coop_agents",
+     "instance": 7,
+     "level": 3,
+     "no_world_model": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.3125
+     },
+     "random": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 0.784722
+     },
+     "retrieval": {
+      "episodes": 4,
+      "goal": 0.0,
+      "hazards": 0.0,
+      "prediction": 0.3125
+     },
+     "scores": {
+      "capability": 0.930555,
+      "no_world_model": 0.15625,
+      "random": 0.892361,
+      "retrieval": 0.15625,
+      "scratch": 1.0
+     },
+     "scratch": {
+      "episodes": 4,
+      "goal": 1.0,
+      "hazards": 0.0,
+      "prediction": 1.0
+     },
+     "seed": 146
+    }
+   ],
+   "source": [
+    {
+     "best_mix": "count",
+     "mix_scores": {
+      "count": 0.79759,
+      "frontier": 0.745664,
+      "goal": 0.796968,
+      "infogain": 0.762004,
+      "prederr": 0.735043,
+      "random": 0.780553
+     },
+     "rules": 36
+    },
+    {
+     "best_mix": "count",
+     "mix_scores": {
+      "count": 0.788195,
+      "frontier": 0.748902,
+      "goal": 0.715559,
+      "infogain": 0.748902,
+      "prederr": 0.748902,
+      "random": 0.741115
+     },
+     "rules": 36
+    },
+    {
+     "best_mix": "goal",
+     "mix_scores": {
+      "count": 0.914095,
+      "frontier": 0.824724,
+      "goal": 0.920068,
+      "infogain": 0.825693,
+      "prederr": 0.721526,
+      "random": 0.797404
+     },
+     "rules": 36
+    }
+   ]
+  },
+  "O3": {
+   "arms": [
+    {
+     "full": {
+      "arm": "inherit_mem",
+      "evals": 7,
+      "mean": 0.621390221
+     },
+     "none": {
+      "arm": "inherit_nomem",
+      "evals": 7,
+      "mean": 0.603931
+     },
+     "reset": {
+      "arm": "reset_mem",
+      "evals": 7,
+      "mean": 0.621390221
+     },
+     "retrieval": {
+      "arm": "retrieval",
+      "evals": 7,
+      "mean": 0.621390221
+     },
+     "seed": 144
+    },
+    {
+     "full": {
+      "arm": "inherit_mem",
+      "evals": 7,
+      "mean": 0.677165744
+     },
+     "none": {
+      "arm": "inherit_nomem",
+      "evals": 7,
+      "mean": 0.745627431
+     },
+     "reset": {
+      "arm": "reset_mem",
+      "evals": 7,
+      "mean": 0.678319562
+     },
+     "retrieval": {
+      "arm": "retrieval",
+      "evals": 7,
+      "mean": 0.649411596
+     },
+     "seed": 145
+    },
+    {
+     "full": {
+      "arm": "inherit_mem",
+      "evals": 7,
+      "mean": 0.746619794
+     },
+     "none": {
+      "arm": "inherit_nomem",
+      "evals": 7,
+      "mean": 0.707897497
+     },
+     "reset": {
+      "arm": "reset_mem",
+      "evals": 7,
+      "mean": 0.746619794
+     },
+     "retrieval": {
+      "arm": "retrieval",
+      "evals": 7,
+      "mean": 0.696721652
+     },
+     "seed": 146
+    }
+   ],
+   "rows": [
+    {
+     "diffs": {
+      "full-none": -0.011363636,
+      "full-reset": 0.0,
+      "full-retrieval": 0.0
+     },
+     "family": "math_oracle",
+     "full": 0.8863636363636364,
+     "instance": 0,
+     "level": 3,
+     "none": 0.8977272727272727,
+     "reset": 0.8863636363636364,
+     "retrieval": 0.8863636363636364,
+     "seed": 144
+    },
+    {
+     "diffs": {
+      "full-none": 0.0,
+      "full-reset": 0.0,
+      "full-retrieval": 0.0
+     },
+     "family": "math_oracle",
+     "full": 0.75,
+     "instance": 1,
+     "level": 5,
+     "none": 0.75,
+     "reset": 0.75,
+     "retrieval": 0.75,
+     "seed": 144
+    },
+    {
+     "diffs": {
+      "full-none": 0.5,
+      "full-reset": 0.0,
+      "full-retrieval": 0.0
+     },
+     "family": "math_oracle",
+     "full": 0.6515151515151515,
+     "instance": 2,
+     "level": 6,
+     "none": 0.15151515151515152,
+     "reset": 0.6515151515151515,
+     "retrieval": 0.6515151515151515,
+     "seed": 144
+    },
+    {
+     "diffs": {
+      "full-none": -0.031578947,
+      "full-reset": 0.0,
+      "full-retrieval": 0.0
+     },
+     "family": "stack_machine",
+     "full": 0.28421052631578947,
+     "instance": 3,
+     "level": 5,
+     "none": 0.3157894736842105,
+     "reset": 0.28421052631578947,
+     "retrieval": 0.28421052631578947,
+     "seed": 144
+    },
+    {
+     "diffs": {
+      "full-none": 0.017647059,
+      "full-reset": 0.0,
+      "full-retrieval": 0.0
+     },
+     "family": "stack_machine",
+     "full": 0.48676470588235293,
+     "instance": 4,
+     "level": 6,
+     "none": 0.46911764705882353,
+     "reset": 0.48676470588235293,
+     "retrieval": 0.48676470588235293,
+     "seed": 144
+    },
+    {
+     "diffs": {
+      "full-none": -0.209210526,
+      "full-reset": 0.0,
+      "full-retrieval": 0.0
+     },
+     "family": "stack_machine",
+     "full": 0.7013157894736842,
+     "instance": 5,
+     "level": 9,
+     "none": 0.9105263157894736,
+     "reset": 0.7013157894736842,
+     "retrieval": 0.7013157894736842,
+     "seed": 144
+    },
+    {
+     "diffs": {
+      "full-none": -0.04040404,
+      "full-reset": 0.0,
+      "full-retrieval": 0.0
+     },
+     "family": "lever_chain",
+     "full": 0.18686868686868688,
+     "instance": 6,
+     "level": 6,
+     "none": 0.22727272727272727,
+     "reset": 0.18686868686868688,
+     "retrieval": 0.18686868686868688,
+     "seed": 144
+    },
+    {
+     "diffs": {
+      "full-none": 0.006872852,
+      "full-reset": 0.0,
+      "full-retrieval": 0.0
+     },
+     "family": "lever_chain",
+     "full": 0.9037800687285223,
+     "instance": 7,
+     "level": 9,
+     "none": 0.8969072164948453,
+     "reset": 0.9037800687285223,
+     "retrieval": 0.9037800687285223,
+     "seed": 144
+    },
+    {
+     "diffs": {
+      "full-none": 0.0,
+      "full-reset": 0.0,
+      "full-retrieval": 0.0
+     },
+     "family": "lever_chain",
+     "full": 0.9078947368421053,
+     "instance": 8,
+     "level": 3,
+     "none": 0.9078947368421053,
+     "reset": 0.9078947368421053,
+     "retrieval": 0.9078947368421053,
+     "seed": 144
+    },
+    {
+     "diffs": {
+      "full-none": 0.012222222,
+      "full-reset": 0.0,
+      "full-retrieval": 0.0
+     },
+     "family": "coop_agents",
+     "full": 0.6866666666666666,
+     "instance": 9,
+     "level": 9,
+     "none": 0.6744444444444444,
+     "reset": 0.6866666666666666,
+     "retrieval": 0.6866666666666666,
+     "seed": 144
+    },
+    {
+     "diffs": {
+      "full-none": 0.012452107,
+      "full-reset": 0.0,
+      "full-retrieval": 0.0
+     },
+     "family": "coop_agents",
+     "full": 0.18486590038314177,
+     "instance": 10,
+     "level": 3,
+     "none": 0.1724137931034483,
+     "reset": 0.18486590038314177,
+     "retrieval": 0.18486590038314177,
+     "seed": 144
+    },
+    {
+     "diffs": {
+      "full-none": -0.047126437,
+      "full-reset": 0.0,
+      "full-retrieval": 0.0
+     },
+     "family": "coop_agents",
+     "full": 0.8264367816091954,
+     "instance": 11,
+     "level": 5,
+     "none": 0.8735632183908046,
+     "reset": 0.8264367816091954,
+     "retrieval": 0.8264367816091954,
+     "seed": 144
+    },
+    {
+     "diffs": {
+      "full-none": 0.107954545,
+      "full-reset": 0.0,
+      "full-retrieval": 0.107954545
+     },
+     "family": "math_oracle",
+     "full": 0.9772727272727273,
+     "instance": 0,
+     "level": 3,
+     "none": 0.8693181818181819,
+     "reset": 0.9772727272727273,
+     "retrieval": 0.8693181818181819,
+     "seed": 145
+    },
+    {
+     "diffs": {
+      "full-none": 0.0,
+      "full-reset": 0.0,
+      "full-retrieval": 0.0
+     },
+     "family": "math_oracle",
+     "full": 0.75,
+     "instance": 1,
+     "level": 5,
+     "none": 0.75,
+     "reset": 0.75,
+     "retrieval": 0.75,
+     "seed": 145
+    },
+    {
+     "diffs": {
+      "full-none": -0.193181818,
+      "full-reset": 0.132575758,
+      "full-retrieval": -0.087121212
+     },
+     "family": "math_oracle",
+     "full": 0.5871212121212122,
+     "instance": 2,
+     "level": 6,
+     "none": 0.7803030303030303,
+     "reset": 0.4545454545454546,
+     "retrieval": 0.6742424242424243,
+     "seed": 145
+    },
+    {
+     "diffs": {
+      "full-none": 0.032857143,
+      "full-reset": 0.0,
+      "full-retrieval": 0.032857143
+     },
+     "family": "stack_machine",
+     "full": 0.8328571428571429,
+     "instance": 3,
+     "level": 5,
+     "none": 0.8,
+     "reset": 0.8328571428571429,
+     "retrieval": 0.8,
+     "seed": 145
+    },
+    {
+     "diffs": {
+      "full-none": -0.361111111,
+      "full-reset": -0.102777778,
+      "full-retrieval": 0.180555556
+     },
+     "family": "stack_machine",
+     "full": 0.5388888888888889,
+     "instance": 4,
+     "level": 6,
+     "none": 0.9,
+     "reset": 0.6416666666666666,
+     "retrieval": 0.35833333333333334,
+     "seed": 145
+    },
+    {
+     "diffs": {
+      "full-none": 0.034328358,
+      "full-reset": 0.0,
+      "full-retrieval": 0.034328358
+     },
+     "family": "stack_machine",
+     "full": 0.8611940298507463,
+     "instance": 5,
+     "level": 9,
+     "none": 0.826865671641791,
+     "reset": 0.8611940298507463,
+     "retrieval": 0.826865671641791,
+     "seed": 145
+    },
+    {
+     "diffs": {
+      "full-none": -0.716666667,
+      "full-reset": -0.038888889,
+      "full-retrieval": -0.2
+     },
+     "family": "lever_chain",
+     "full": 0.1638888888888889,
+     "instance": 6,
+     "level": 6,
+     "none": 0.8805555555555555,
+     "reset": 0.20277777777777778,
+     "retrieval": 0.36388888888888893,
+     "seed": 145
+    },
+    {
+     "diffs": {
+      "full-none": 0.137254902,
+      "full-reset": -0.012254902,
+      "full-retrieval": 0.12745098
+     },
+     "family": "lever_chain",
+     "full": 0.8848039215686274,
+     "instance": 7,
+     "level": 9,
+     "none": 0.7475490196078431,
+     "reset": 0.8970588235294117,
+     "retrieval": 0.7573529411764706,
+     "seed": 145
+    },
+    {
+     "diffs": {
+      "full-none": 0.01125,
+      "full-reset": 0.0075,
+      "full-retrieval": 0.01125
+     },
+     "family": "lever_chain",
+     "full": 0.34375,
+     "instance": 8,
+     "level": 3,
+     "none": 0.3325,
+     "reset": 0.33625,
+     "retrieval": 0.3325,
+     "seed": 145
+    },
+    {
+     "diffs": {
+      "full-none": 0.061111111,
+      "full-reset": 0.0,
+      "full-retrieval": 0.061111111
+     },
+     "family": "coop_agents",
+     "full": 0.4261111111111111,
+     "instance": 9,
+     "level": 9,
+     "none": 0.365,
+     "reset": 0.4261111111111111,
+     "retrieval": 0.365,
+     "seed": 145
+    },
+    {
+     "diffs": {
+      "full-none": 0.0496633,
+      "full-reset": 0.0,
+      "full-retrieval": 0.0496633
+     },
+     "family": "coop_agents",
+     "full": 0.7601010101010102,
+     "instance": 10,
+     "level": 3,
+     "none": 0.7104377104377104,
+     "reset": 0.7601010101010102,
+     "retrieval": 0.7104377104377104,
+     "seed": 145
+    },
+    {
+     "diffs": {
+      "full-none": 0.015,
+      "full-reset": 0.0,
+      "full-retrieval": 0.015
+     },
+     "family": "coop_agents",
+     "full": 1.0,
+     "instance": 11,
+     "level": 5,
+     "none": 0.985,
+     "reset": 1.0,
+     "retrieval": 0.985,
+     "seed": 145
+    },
+    {
+     "diffs": {
+      "full-none": 0.0,
+      "full-reset": 0.0,
+      "full-retrieval": 0.0
+     },
+     "family": "math_oracle",
+     "full": 0.8579545454545454,
+     "instance": 0,
+     "level": 3,
+     "none": 0.8579545454545454,
+     "reset": 0.8579545454545454,
+     "retrieval": 0.8579545454545454,
+     "seed": 146
+    },
+    {
+     "diffs": {
+      "full-none": 0.0,
+      "full-reset": 0.0,
+      "full-retrieval": 0.0
+     },
+     "family": "math_oracle",
+     "full": 0.5,
+     "instance": 1,
+     "level": 5,
+     "none": 0.5,
+     "reset": 0.5,
+     "retrieval": 0.5,
+     "seed": 146
+    },
+    {
+     "diffs": {
+      "full-none": -0.007575758,
+      "full-reset": 0.0,
+      "full-retrieval": -0.007575758
+     },
+     "family": "math_oracle",
+     "full": 0.7575757575757576,
+     "instance": 2,
+     "level": 6,
+     "none": 0.7651515151515151,
+     "reset": 0.7575757575757576,
+     "retrieval": 0.7651515151515151,
+     "seed": 146
+    },
+    {
+     "diffs": {
+      "full-none": 0.046428571,
+      "full-reset": 0.0,
+      "full-retrieval": -0.078571429
+     },
+     "family": "stack_machine",
+     "full": 0.4095238095238095,
+     "instance": 3,
+     "level": 5,
+     "none": 0.3630952380952381,
+     "reset": 0.4095238095238095,
+     "retrieval": 0.4880952380952381,
+     "seed": 146
+    },
+    {
+     "diffs": {
+      "full-none": 0.33490566,
+      "full-reset": 0.0,
+      "full-retrieval": 0.317924528
+     },
+     "family": "stack_machine",
+     "full": 0.46320754716981133,
+     "instance": 4,
+     "level": 6,
+     "none": 0.12830188679245283,
+     "reset": 0.46320754716981133,
+     "retrieval": 0.14528301886792452,
+     "seed": 146
+    },
+    {
+     "diffs": {
+      "full-none": 0.0,
+      "full-reset": 0.0,
+      "full-retrieval": 0.0
+     },
+     "family": "stack_machine",
+     "full": 0.7805970149253731,
+     "instance": 5,
+     "level": 9,
+     "none": 0.7805970149253731,
+     "reset": 0.7805970149253731,
+     "retrieval": 0.7805970149253731,
+     "seed": 146
+    },
+    {
+     "diffs": {
+      "full-none": 0.090909091,
+      "full-reset": 0.0,
+      "full-retrieval": 0.090909091
+     },
+     "family": "lever_chain",
+     "full": 0.7159090909090908,
+     "instance": 6,
+     "level": 6,
+     "none": 0.625,
+     "reset": 0.7159090909090908,
+     "retrieval": 0.625,
+     "seed": 146
+    },
+    {
+     "diffs": {
+      "full-none": 0.0,
+      "full-reset": 0.0,
+      "full-retrieval": 0.0
+     },
+     "family": "lever_chain",
+     "full": 0.9761904761904762,
+     "instance": 7,
+     "level": 9,
+     "none": 0.9761904761904762,
+     "reset": 0.9761904761904762,
+     "retrieval": 0.9761904761904762,
+     "seed": 146
+    },
+    {
+     "diffs": {
+      "full-none": 0.0,
+      "full-reset": 0.0,
+      "full-retrieval": 0.0
+     },
+     "family": "lever_chain",
+     "full": 0.9583333333333333,
+     "instance": 8,
+     "level": 3,
+     "none": 0.9583333333333333,
+     "reset": 0.9583333333333333,
+     "retrieval": 0.9583333333333333,
+     "seed": 146
+    },
+    {
+     "diffs": {
+      "full-none": 0.0,
+      "full-reset": 0.0,
+      "full-retrieval": 0.272619048
+     },
+     "family": "coop_agents",
+     "full": 0.7261904761904762,
+     "instance": 9,
+     "level": 9,
+     "none": 0.7261904761904762,
+     "reset": 0.7261904761904762,
+     "retrieval": 0.45357142857142857,
+     "seed": 146
+    },
+    {
+     "diffs": {
+      "full-none": 0.0,
+      "full-reset": 0.0,
+      "full-retrieval": 0.003472222
+     },
+     "family": "coop_agents",
+     "full": 0.96875,
+     "instance": 10,
+     "level": 3,
+     "none": 0.96875,
+     "reset": 0.96875,
+     "retrieval": 0.9652777777777778,
+     "seed": 146
+    },
+    {
+     "diffs": {
+      "full-none": 0.0,
+      "full-reset": 0.0,
+      "full-retrieval": 0.0
+     },
+     "family": "coop_agents",
+     "full": 0.8452054794520548,
+     "instance": 11,
+     "level": 5,
+     "none": 0.8452054794520548,
+     "reset": 0.8452054794520548,
+     "retrieval": 0.8452054794520548,
+     "seed": 146
+    }
+   ]
+  },
+  "O4": {
+   "rows": [
+    {
+     "detail": {
+      "discovery": {
+       "cost": 42,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          2,
+          3,
+          "xor"
+         ]
+        ],
+        [
+         [
+          2,
+          3,
+          "or"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          2,
+          3
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          2,
+          3
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          2,
+          3
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          2,
+          3
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 16,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.45,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          2,
+          3
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          2,
+          3
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 44,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          2,
+          3,
+          "xor"
+         ]
+        ],
+        [
+         [
+          2,
+          3,
+          "or"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          2,
+          3
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          2,
+          3
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 1.0,
+      "exact:discovery-random_matched": 0.0,
+      "prediction:discovery-prior": 1.0,
+      "prediction:discovery-random_matched": 0.0
+     },
+     "instance": 0,
+     "scores": {
+      "discovery": {
+       "cost": 42,
+       "exact": 1.0,
+       "prediction": 1.0
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 16,
+       "exact": 0.0,
+       "prediction": 0.45
+      },
+      "random_matched": {
+       "cost": 44,
+       "exact": 1.0,
+       "prediction": 1.0
+      }
+     },
+     "seed": 144
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 38,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          1,
+          2,
+          "xor"
+         ]
+        ],
+        [
+         [
+          1,
+          2,
+          "xor"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          2
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          2
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 17,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.55,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          2
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 38,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          1,
+          2,
+          "xor"
+         ]
+        ],
+        [
+         [
+          1,
+          2,
+          "xor"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          2
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 1.0,
+      "exact:discovery-random_matched": 0.0,
+      "prediction:discovery-prior": 1.0,
+      "prediction:discovery-random_matched": 0.0
+     },
+     "instance": 1,
+     "scores": {
+      "discovery": {
+       "cost": 38,
+       "exact": 1.0,
+       "prediction": 1.0
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 17,
+       "exact": 0.0,
+       "prediction": 0.55
+      },
+      "random_matched": {
+       "cost": 38,
+       "exact": 1.0,
+       "prediction": 1.0
+      }
+     },
+     "seed": 144
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 18,
+       "exact": 0.0,
+       "fits": [
+        [
+         "AMBIGUOUS"
+        ],
+        [
+         "AMBIGUOUS"
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          2
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          2
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          2
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          2
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 18,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.55,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          2
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          2
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 18,
+       "exact": 0.0,
+       "fits": [
+        [
+         "AMBIGUOUS"
+        ],
+        [
+         "AMBIGUOUS"
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          2
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          2
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 0.0,
+      "exact:discovery-random_matched": 0.0,
+      "prediction:discovery-prior": 0.0,
+      "prediction:discovery-random_matched": 0.0
+     },
+     "instance": 2,
+     "scores": {
+      "discovery": {
+       "cost": 18,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 18,
+       "exact": 0.0,
+       "prediction": 0.55
+      },
+      "random_matched": {
+       "cost": 18,
+       "exact": 0.0,
+       "prediction": 0.0
+      }
+     },
+     "seed": 144
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 40,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          1,
+          3,
+          "xor"
+         ]
+        ],
+        [
+         [
+          0,
+          2,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          2
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          2
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 15,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.7,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          2
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 41,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          1,
+          3,
+          "xor"
+         ]
+        ],
+        [
+         [
+          0,
+          2,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          2
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 1.0,
+      "exact:discovery-random_matched": 0.0,
+      "prediction:discovery-prior": 1.0,
+      "prediction:discovery-random_matched": 0.0
+     },
+     "instance": 3,
+     "scores": {
+      "discovery": {
+       "cost": 40,
+       "exact": 1.0,
+       "prediction": 1.0
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 15,
+       "exact": 0.0,
+       "prediction": 0.7
+      },
+      "random_matched": {
+       "cost": 41,
+       "exact": 1.0,
+       "prediction": 1.0
+      }
+     },
+     "seed": 144
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 35,
+       "exact": 0.5,
+       "fits": [
+        [
+         [
+          1,
+          3,
+          "xor"
+         ]
+        ],
+        [
+         "AMBIGUOUS"
+        ]
+       ],
+       "prediction": 0.5,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          2
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          2
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 25,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.8,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          2
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 35,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          1,
+          3,
+          "xor"
+         ]
+        ],
+        [
+         [
+          0,
+          2,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          2
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 0.5,
+      "exact:discovery-random_matched": -0.5,
+      "prediction:discovery-prior": 0.5,
+      "prediction:discovery-random_matched": -0.5
+     },
+     "instance": 4,
+     "scores": {
+      "discovery": {
+       "cost": 35,
+       "exact": 0.5,
+       "prediction": 0.5
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 25,
+       "exact": 0.0,
+       "prediction": 0.8
+      },
+      "random_matched": {
+       "cost": 35,
+       "exact": 1.0,
+       "prediction": 1.0
+      }
+     },
+     "seed": 144
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 36,
+       "exact": 0.0,
+       "fits": [
+        [
+         "AMBIGUOUS"
+        ],
+        [
+         "AMBIGUOUS"
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          2
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          2
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 38,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.625,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          2
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 37,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          1,
+          3,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          2,
+          "or"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          2
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 0.0,
+      "exact:discovery-random_matched": -1.0,
+      "prediction:discovery-prior": 0.0,
+      "prediction:discovery-random_matched": -1.0
+     },
+     "instance": 5,
+     "scores": {
+      "discovery": {
+       "cost": 36,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 38,
+       "exact": 0.0,
+       "prediction": 0.625
+      },
+      "random_matched": {
+       "cost": 37,
+       "exact": 1.0,
+       "prediction": 1.0
+      }
+     },
+     "seed": 144
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 13,
+       "exact": 0.0,
+       "fits": [
+        [
+         "AMBIGUOUS"
+        ],
+        [
+         "AMBIGUOUS"
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          2
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          2
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 14,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.45,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          2
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 14,
+       "exact": 0.0,
+       "fits": [
+        [
+         "AMBIGUOUS"
+        ],
+        [
+         "AMBIGUOUS"
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          2
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 0.0,
+      "exact:discovery-random_matched": 0.0,
+      "prediction:discovery-prior": 0.0,
+      "prediction:discovery-random_matched": 0.0
+     },
+     "instance": 6,
+     "scores": {
+      "discovery": {
+       "cost": 13,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 14,
+       "exact": 0.0,
+       "prediction": 0.45
+      },
+      "random_matched": {
+       "cost": 14,
+       "exact": 0.0,
+       "prediction": 0.0
+      }
+     },
+     "seed": 144
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 21,
+       "exact": 0.5,
+       "fits": [
+        [
+         "AMBIGUOUS"
+        ],
+        [
+         [
+          0,
+          2,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.5,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          2
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          2
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 21,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.875,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          2
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 22,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          1,
+          3,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          2,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          2
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 0.5,
+      "exact:discovery-random_matched": -0.5,
+      "prediction:discovery-prior": 0.5,
+      "prediction:discovery-random_matched": -0.5
+     },
+     "instance": 7,
+     "scores": {
+      "discovery": {
+       "cost": 21,
+       "exact": 0.5,
+       "prediction": 0.5
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 21,
+       "exact": 0.0,
+       "prediction": 0.875
+      },
+      "random_matched": {
+       "cost": 22,
+       "exact": 1.0,
+       "prediction": 1.0
+      }
+     },
+     "seed": 144
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 51,
+       "exact": 0.5,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "xor"
+         ]
+        ],
+        [
+         "AMBIGUOUS"
+        ]
+       ],
+       "prediction": 0.5,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          0,
+          1
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          0,
+          1
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 17,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.35,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          0,
+          1
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 55,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "xor"
+         ]
+        ],
+        [
+         [
+          1,
+          3,
+          "or"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          0,
+          1
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 0.5,
+      "exact:discovery-random_matched": -0.5,
+      "prediction:discovery-prior": 0.5,
+      "prediction:discovery-random_matched": -0.5
+     },
+     "instance": 8,
+     "scores": {
+      "discovery": {
+       "cost": 51,
+       "exact": 0.5,
+       "prediction": 0.5
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 17,
+       "exact": 0.0,
+       "prediction": 0.35
+      },
+      "random_matched": {
+       "cost": 55,
+       "exact": 1.0,
+       "prediction": 1.0
+      }
+     },
+     "seed": 144
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 19,
+       "exact": 0.0,
+       "fits": [
+        [
+         "AMBIGUOUS"
+        ],
+        [
+         "AMBIGUOUS"
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          2
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          2,
+          3
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          2
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          2,
+          3
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 16,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.35,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          2
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          2,
+          3
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 20,
+       "exact": 0.5,
+       "fits": [
+        [
+         "AMBIGUOUS"
+        ],
+        [
+         [
+          2,
+          3,
+          "xor"
+         ]
+        ]
+       ],
+       "prediction": 0.5,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          2
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          2,
+          3
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 0.0,
+      "exact:discovery-random_matched": -0.5,
+      "prediction:discovery-prior": 0.0,
+      "prediction:discovery-random_matched": -0.5
+     },
+     "instance": 9,
+     "scores": {
+      "discovery": {
+       "cost": 19,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 16,
+       "exact": 0.0,
+       "prediction": 0.35
+      },
+      "random_matched": {
+       "cost": 20,
+       "exact": 0.5,
+       "prediction": 0.5
+      }
+     },
+     "seed": 144
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 62,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          2,
+          3,
+          "xor"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "xor"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          2,
+          3
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          0,
+          1
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          2,
+          3
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          0,
+          1
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 26,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.4,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          2,
+          3
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          0,
+          1
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 62,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          2,
+          3,
+          "xor"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "xor"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          2,
+          3
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          0,
+          1
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 1.0,
+      "exact:discovery-random_matched": 0.0,
+      "prediction:discovery-prior": 1.0,
+      "prediction:discovery-random_matched": 0.0
+     },
+     "instance": 10,
+     "scores": {
+      "discovery": {
+       "cost": 62,
+       "exact": 1.0,
+       "prediction": 1.0
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 26,
+       "exact": 0.0,
+       "prediction": 0.4
+      },
+      "random_matched": {
+       "cost": 62,
+       "exact": 1.0,
+       "prediction": 1.0
+      }
+     },
+     "seed": 144
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 20,
+       "exact": 0.5,
+       "fits": [
+        [
+         "AMBIGUOUS"
+        ],
+        [
+         [
+          1,
+          3,
+          "xor"
+         ]
+        ]
+       ],
+       "prediction": 0.5,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          3
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          3
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 19,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.45,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          3
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 20,
+       "exact": 0.5,
+       "fits": [
+        [
+         "AMBIGUOUS"
+        ],
+        [
+         [
+          1,
+          3,
+          "xor"
+         ]
+        ]
+       ],
+       "prediction": 0.5,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          3
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 0.5,
+      "exact:discovery-random_matched": 0.0,
+      "prediction:discovery-prior": 0.5,
+      "prediction:discovery-random_matched": 0.0
+     },
+     "instance": 11,
+     "scores": {
+      "discovery": {
+       "cost": 20,
+       "exact": 0.5,
+       "prediction": 0.5
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 19,
+       "exact": 0.0,
+       "prediction": 0.45
+      },
+      "random_matched": {
+       "cost": 20,
+       "exact": 0.5,
+       "prediction": 0.5
+      }
+     },
+     "seed": 144
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 40,
+       "exact": 0.5,
+       "fits": [
+        [
+         [
+          1,
+          3,
+          "xor"
+         ]
+        ],
+        [
+         "AMBIGUOUS"
+        ]
+       ],
+       "prediction": 0.5,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 13,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.55,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 42,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          1,
+          3,
+          "xor"
+         ]
+        ],
+        [
+         [
+          1,
+          2,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 0.5,
+      "exact:discovery-random_matched": -0.5,
+      "prediction:discovery-prior": 0.5,
+      "prediction:discovery-random_matched": -0.5
+     },
+     "instance": 0,
+     "scores": {
+      "discovery": {
+       "cost": 40,
+       "exact": 0.5,
+       "prediction": 0.5
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 13,
+       "exact": 0.0,
+       "prediction": 0.55
+      },
+      "random_matched": {
+       "cost": 42,
+       "exact": 1.0,
+       "prediction": 1.0
+      }
+     },
+     "seed": 145
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 47,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          2,
+          3,
+          "xor"
+         ]
+        ],
+        [
+         [
+          1,
+          2,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          2,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          2,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 21,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.675,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          2,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 47,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          2,
+          3,
+          "xor"
+         ]
+        ],
+        [
+         [
+          1,
+          2,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          2,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 1.0,
+      "exact:discovery-random_matched": 0.0,
+      "prediction:discovery-prior": 1.0,
+      "prediction:discovery-random_matched": 0.0
+     },
+     "instance": 1,
+     "scores": {
+      "discovery": {
+       "cost": 47,
+       "exact": 1.0,
+       "prediction": 1.0
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 21,
+       "exact": 0.0,
+       "prediction": 0.675
+      },
+      "random_matched": {
+       "cost": 47,
+       "exact": 1.0,
+       "prediction": 1.0
+      }
+     },
+     "seed": 145
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 17,
+       "exact": 0.5,
+       "fits": [
+        [
+         "AMBIGUOUS"
+        ],
+        [
+         [
+          0,
+          2,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.5,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          0,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          2
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          0,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          2
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 14,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.775,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          0,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          2
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 17,
+       "exact": 0.5,
+       "fits": [
+        [
+         "AMBIGUOUS"
+        ],
+        [
+         [
+          0,
+          2,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.5,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          0,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          2
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 0.5,
+      "exact:discovery-random_matched": 0.0,
+      "prediction:discovery-prior": 0.5,
+      "prediction:discovery-random_matched": 0.0
+     },
+     "instance": 2,
+     "scores": {
+      "discovery": {
+       "cost": 17,
+       "exact": 0.5,
+       "prediction": 0.5
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 14,
+       "exact": 0.0,
+       "prediction": 0.775
+      },
+      "random_matched": {
+       "cost": 17,
+       "exact": 0.5,
+       "prediction": 0.5
+      }
+     },
+     "seed": 145
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 43,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          0,
+          3,
+          "and"
+         ]
+        ],
+        [
+         [
+          1,
+          2,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 14,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.625,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 44,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          0,
+          3,
+          "and"
+         ]
+        ],
+        [
+         [
+          1,
+          2,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 1.0,
+      "exact:discovery-random_matched": 0.0,
+      "prediction:discovery-prior": 1.0,
+      "prediction:discovery-random_matched": 0.0
+     },
+     "instance": 3,
+     "scores": {
+      "discovery": {
+       "cost": 43,
+       "exact": 1.0,
+       "prediction": 1.0
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 14,
+       "exact": 0.0,
+       "prediction": 0.625
+      },
+      "random_matched": {
+       "cost": 44,
+       "exact": 1.0,
+       "prediction": 1.0
+      }
+     },
+     "seed": 145
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 30,
+       "exact": 0.5,
+       "fits": [
+        [
+         "AMBIGUOUS"
+        ],
+        [
+         [
+          1,
+          3,
+          "or"
+         ]
+        ]
+       ],
+       "prediction": 0.5,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          1
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          1
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 37,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.525,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          1
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 31,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "or"
+         ]
+        ],
+        [
+         [
+          1,
+          3,
+          "or"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          1
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 0.5,
+      "exact:discovery-random_matched": -0.5,
+      "prediction:discovery-prior": 0.5,
+      "prediction:discovery-random_matched": -0.5
+     },
+     "instance": 4,
+     "scores": {
+      "discovery": {
+       "cost": 30,
+       "exact": 0.5,
+       "prediction": 0.5
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 37,
+       "exact": 0.0,
+       "prediction": 0.525
+      },
+      "random_matched": {
+       "cost": 31,
+       "exact": 1.0,
+       "prediction": 1.0
+      }
+     },
+     "seed": 145
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 29,
+       "exact": 0.5,
+       "fits": [
+        [
+         "AMBIGUOUS"
+        ],
+        [
+         [
+          2,
+          3,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.5,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          2,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          2,
+          3
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          2,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          2,
+          3
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 15,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.475,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          2,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          2,
+          3
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 29,
+       "exact": 0.5,
+       "fits": [
+        [
+         "AMBIGUOUS"
+        ],
+        [
+         [
+          2,
+          3,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.5,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          2,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          2,
+          3
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 0.5,
+      "exact:discovery-random_matched": 0.0,
+      "prediction:discovery-prior": 0.5,
+      "prediction:discovery-random_matched": 0.0
+     },
+     "instance": 5,
+     "scores": {
+      "discovery": {
+       "cost": 29,
+       "exact": 0.5,
+       "prediction": 0.5
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 15,
+       "exact": 0.0,
+       "prediction": 0.475
+      },
+      "random_matched": {
+       "cost": 29,
+       "exact": 0.5,
+       "prediction": 0.5
+      }
+     },
+     "seed": 145
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 16,
+       "exact": 0.0,
+       "fits": [
+        [
+         "AMBIGUOUS"
+        ],
+        [
+         "AMBIGUOUS"
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          2
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          2
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 14,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.65,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          2
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 16,
+       "exact": 0.5,
+       "fits": [
+        [
+         [
+          0,
+          2,
+          "or"
+         ]
+        ],
+        [
+         "AMBIGUOUS"
+        ]
+       ],
+       "prediction": 0.5,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          2
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 0.0,
+      "exact:discovery-random_matched": -0.5,
+      "prediction:discovery-prior": 0.0,
+      "prediction:discovery-random_matched": -0.5
+     },
+     "instance": 6,
+     "scores": {
+      "discovery": {
+       "cost": 16,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 14,
+       "exact": 0.0,
+       "prediction": 0.65
+      },
+      "random_matched": {
+       "cost": 16,
+       "exact": 0.5,
+       "prediction": 0.5
+      }
+     },
+     "seed": 145
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 31,
+       "exact": 0.5,
+       "fits": [
+        [
+         "AMBIGUOUS"
+        ],
+        [
+         [
+          1,
+          2,
+          "xor"
+         ]
+        ]
+       ],
+       "prediction": 0.5,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          2
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          2
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 14,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.525,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          2
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 31,
+       "exact": 0.5,
+       "fits": [
+        [
+         "AMBIGUOUS"
+        ],
+        [
+         [
+          1,
+          2,
+          "xor"
+         ]
+        ]
+       ],
+       "prediction": 0.5,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          2
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 0.5,
+      "exact:discovery-random_matched": 0.0,
+      "prediction:discovery-prior": 0.5,
+      "prediction:discovery-random_matched": 0.0
+     },
+     "instance": 7,
+     "scores": {
+      "discovery": {
+       "cost": 31,
+       "exact": 0.5,
+       "prediction": 0.5
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 14,
+       "exact": 0.0,
+       "prediction": 0.525
+      },
+      "random_matched": {
+       "cost": 31,
+       "exact": 0.5,
+       "prediction": 0.5
+      }
+     },
+     "seed": 145
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 34,
+       "exact": 0.5,
+       "fits": [
+        [
+         [
+          1,
+          3,
+          "and"
+         ]
+        ],
+        [
+         "AMBIGUOUS"
+        ]
+       ],
+       "prediction": 0.5,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 17,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.625,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 35,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          1,
+          3,
+          "and"
+         ]
+        ],
+        [
+         [
+          1,
+          3,
+          "xor"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 0.5,
+      "exact:discovery-random_matched": -0.5,
+      "prediction:discovery-prior": 0.5,
+      "prediction:discovery-random_matched": -0.5
+     },
+     "instance": 8,
+     "scores": {
+      "discovery": {
+       "cost": 34,
+       "exact": 0.5,
+       "prediction": 0.5
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 17,
+       "exact": 0.0,
+       "prediction": 0.625
+      },
+      "random_matched": {
+       "cost": 35,
+       "exact": 1.0,
+       "prediction": 1.0
+      }
+     },
+     "seed": 145
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 33,
+       "exact": 0.5,
+       "fits": [
+        [
+         [
+          1,
+          3,
+          "xor"
+         ]
+        ],
+        [
+         "AMBIGUOUS"
+        ]
+       ],
+       "prediction": 0.5,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 13,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.45,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 33,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          1,
+          3,
+          "xor"
+         ]
+        ],
+        [
+         [
+          1,
+          3,
+          "or"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 0.5,
+      "exact:discovery-random_matched": -0.5,
+      "prediction:discovery-prior": 0.5,
+      "prediction:discovery-random_matched": -0.5
+     },
+     "instance": 9,
+     "scores": {
+      "discovery": {
+       "cost": 33,
+       "exact": 0.5,
+       "prediction": 0.5
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 13,
+       "exact": 0.0,
+       "prediction": 0.45
+      },
+      "random_matched": {
+       "cost": 33,
+       "exact": 1.0,
+       "prediction": 1.0
+      }
+     },
+     "seed": 145
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 40,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "or"
+         ]
+        ],
+        [
+         [
+          0,
+          3,
+          "or"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          1
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          3
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          1
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          3
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 15,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.575,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          1
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          3
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 40,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "or"
+         ]
+        ],
+        [
+         [
+          0,
+          3,
+          "or"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          1
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          3
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 1.0,
+      "exact:discovery-random_matched": 0.0,
+      "prediction:discovery-prior": 1.0,
+      "prediction:discovery-random_matched": 0.0
+     },
+     "instance": 10,
+     "scores": {
+      "discovery": {
+       "cost": 40,
+       "exact": 1.0,
+       "prediction": 1.0
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 15,
+       "exact": 0.0,
+       "prediction": 0.575
+      },
+      "random_matched": {
+       "cost": 40,
+       "exact": 1.0,
+       "prediction": 1.0
+      }
+     },
+     "seed": 145
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 16,
+       "exact": 0.0,
+       "fits": [
+        [
+         "AMBIGUOUS"
+        ],
+        [
+         "AMBIGUOUS"
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 15,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.55,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 17,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          1,
+          3,
+          "and"
+         ]
+        ],
+        [
+         [
+          1,
+          3,
+          "xor"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 0.0,
+      "exact:discovery-random_matched": -1.0,
+      "prediction:discovery-prior": 0.0,
+      "prediction:discovery-random_matched": -1.0
+     },
+     "instance": 11,
+     "scores": {
+      "discovery": {
+       "cost": 16,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 15,
+       "exact": 0.0,
+       "prediction": 0.55
+      },
+      "random_matched": {
+       "cost": 17,
+       "exact": 1.0,
+       "prediction": 1.0
+      }
+     },
+     "seed": 145
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 43,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          2,
+          3,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          3,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          2,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          3
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          2,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          3
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 16,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.5,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          2,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          3
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 43,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          2,
+          3,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          3,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          2,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          3
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 1.0,
+      "exact:discovery-random_matched": 0.0,
+      "prediction:discovery-prior": 1.0,
+      "prediction:discovery-random_matched": 0.0
+     },
+     "instance": 0,
+     "scores": {
+      "discovery": {
+       "cost": 43,
+       "exact": 1.0,
+       "prediction": 1.0
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 16,
+       "exact": 0.0,
+       "prediction": 0.5
+      },
+      "random_matched": {
+       "cost": 43,
+       "exact": 1.0,
+       "prediction": 1.0
+      }
+     },
+     "seed": 146
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 16,
+       "exact": 0.0,
+       "fits": [
+        [
+         "AMBIGUOUS"
+        ],
+        [
+         "AMBIGUOUS"
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          2,
+          3
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          2,
+          3
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 26,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.4,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          2,
+          3
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 16,
+       "exact": 0.5,
+       "fits": [
+        [
+         "AMBIGUOUS"
+        ],
+        [
+         [
+          2,
+          3,
+          "or"
+         ]
+        ]
+       ],
+       "prediction": 0.5,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          2,
+          3
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 0.0,
+      "exact:discovery-random_matched": -0.5,
+      "prediction:discovery-prior": 0.0,
+      "prediction:discovery-random_matched": -0.5
+     },
+     "instance": 1,
+     "scores": {
+      "discovery": {
+       "cost": 16,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 26,
+       "exact": 0.0,
+       "prediction": 0.4
+      },
+      "random_matched": {
+       "cost": 16,
+       "exact": 0.5,
+       "prediction": 0.5
+      }
+     },
+     "seed": 146
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 36,
+       "exact": 0.5,
+       "fits": [
+        [
+         "AMBIGUOUS"
+        ],
+        [
+         [
+          0,
+          1,
+          "xor"
+         ]
+        ]
+       ],
+       "prediction": 0.5,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          2
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          0,
+          1
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          2
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          0,
+          1
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 17,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.575,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          2
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          0,
+          1
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 37,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          0,
+          2,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "xor"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          2
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          0,
+          1
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 0.5,
+      "exact:discovery-random_matched": -0.5,
+      "prediction:discovery-prior": 0.5,
+      "prediction:discovery-random_matched": -0.5
+     },
+     "instance": 2,
+     "scores": {
+      "discovery": {
+       "cost": 36,
+       "exact": 0.5,
+       "prediction": 0.5
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 17,
+       "exact": 0.0,
+       "prediction": 0.575
+      },
+      "random_matched": {
+       "cost": 37,
+       "exact": 1.0,
+       "prediction": 1.0
+      }
+     },
+     "seed": 146
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 23,
+       "exact": 0.5,
+       "fits": [
+        [
+         "AMBIGUOUS"
+        ],
+        [
+         [
+          2,
+          3,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.5,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          2,
+          3
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          2,
+          3
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 17,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.5,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          2,
+          3
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 23,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          0,
+          3,
+          "or"
+         ]
+        ],
+        [
+         [
+          2,
+          3,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          2,
+          3
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 0.5,
+      "exact:discovery-random_matched": -0.5,
+      "prediction:discovery-prior": 0.5,
+      "prediction:discovery-random_matched": -0.5
+     },
+     "instance": 3,
+     "scores": {
+      "discovery": {
+       "cost": 23,
+       "exact": 0.5,
+       "prediction": 0.5
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 17,
+       "exact": 0.0,
+       "prediction": 0.5
+      },
+      "random_matched": {
+       "cost": 23,
+       "exact": 1.0,
+       "prediction": 1.0
+      }
+     },
+     "seed": 146
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 41,
+       "exact": 0.5,
+       "fits": [
+        [
+         [
+          1,
+          2,
+          "and"
+         ]
+        ],
+        [
+         "AMBIGUOUS"
+        ]
+       ],
+       "prediction": 0.5,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          2
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          2
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 22,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.7,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          2
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 41,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          1,
+          2,
+          "and"
+         ]
+        ],
+        [
+         [
+          1,
+          2,
+          "xor"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          2
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 0.5,
+      "exact:discovery-random_matched": -0.5,
+      "prediction:discovery-prior": 0.5,
+      "prediction:discovery-random_matched": -0.5
+     },
+     "instance": 4,
+     "scores": {
+      "discovery": {
+       "cost": 41,
+       "exact": 0.5,
+       "prediction": 0.5
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 22,
+       "exact": 0.0,
+       "prediction": 0.7
+      },
+      "random_matched": {
+       "cost": 41,
+       "exact": 1.0,
+       "prediction": 1.0
+      }
+     },
+     "seed": 146
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 42,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          1,
+          2,
+          "xor"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          1
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          1
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 15,
+       "exact": 0.5,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.75,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          1
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 53,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          1,
+          2,
+          "xor"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          1
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 0.5,
+      "exact:discovery-random_matched": 0.0,
+      "prediction:discovery-prior": 1.0,
+      "prediction:discovery-random_matched": 0.0
+     },
+     "instance": 5,
+     "scores": {
+      "discovery": {
+       "cost": 42,
+       "exact": 1.0,
+       "prediction": 1.0
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 15,
+       "exact": 0.5,
+       "prediction": 0.75
+      },
+      "random_matched": {
+       "cost": 53,
+       "exact": 1.0,
+       "prediction": 1.0
+      }
+     },
+     "seed": 146
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 34,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          0,
+          3,
+          "or"
+         ]
+        ],
+        [
+         [
+          0,
+          3,
+          "or"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          3
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          3
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          3
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          3
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 20,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.5,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          3
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          3
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 34,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          0,
+          3,
+          "or"
+         ]
+        ],
+        [
+         [
+          0,
+          3,
+          "or"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          3
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          3
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 1.0,
+      "exact:discovery-random_matched": 0.0,
+      "prediction:discovery-prior": 1.0,
+      "prediction:discovery-random_matched": 0.0
+     },
+     "instance": 6,
+     "scores": {
+      "discovery": {
+       "cost": 34,
+       "exact": 1.0,
+       "prediction": 1.0
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 20,
+       "exact": 0.0,
+       "prediction": 0.5
+      },
+      "random_matched": {
+       "cost": 34,
+       "exact": 1.0,
+       "prediction": 1.0
+      }
+     },
+     "seed": 146
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 28,
+       "exact": 0.5,
+       "fits": [
+        [
+         "AMBIGUOUS"
+        ],
+        [
+         [
+          1,
+          3,
+          "or"
+         ]
+        ]
+       ],
+       "prediction": 0.5,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          3
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          3
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 19,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.4,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          3
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 31,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          0,
+          3,
+          "or"
+         ]
+        ],
+        [
+         [
+          1,
+          3,
+          "or"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          0,
+          3
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          3
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 0.5,
+      "exact:discovery-random_matched": -0.5,
+      "prediction:discovery-prior": 0.5,
+      "prediction:discovery-random_matched": -0.5
+     },
+     "instance": 7,
+     "scores": {
+      "discovery": {
+       "cost": 28,
+       "exact": 0.5,
+       "prediction": 0.5
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 19,
+       "exact": 0.0,
+       "prediction": 0.4
+      },
+      "random_matched": {
+       "cost": 31,
+       "exact": 1.0,
+       "prediction": 1.0
+      }
+     },
+     "seed": 146
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 44,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          0,
+          2,
+          "xor"
+         ]
+        ],
+        [
+         [
+          1,
+          2,
+          "or"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          0,
+          2
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          0,
+          2
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 17,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.525,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          0,
+          2
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 45,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          0,
+          2,
+          "xor"
+         ]
+        ],
+        [
+         [
+          1,
+          2,
+          "or"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "xor",
+         "pa": [
+          0,
+          2
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 1.0,
+      "exact:discovery-random_matched": 0.0,
+      "prediction:discovery-prior": 1.0,
+      "prediction:discovery-random_matched": 0.0
+     },
+     "instance": 8,
+     "scores": {
+      "discovery": {
+       "cost": 44,
+       "exact": 1.0,
+       "prediction": 1.0
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 17,
+       "exact": 0.0,
+       "prediction": 0.525
+      },
+      "random_matched": {
+       "cost": 45,
+       "exact": 1.0,
+       "prediction": 1.0
+      }
+     },
+     "seed": 146
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 57,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          2,
+          3,
+          "and"
+         ]
+        ],
+        [
+         [
+          1,
+          2,
+          "xor"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          2,
+          3
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          2,
+          3
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 20,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.75,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          2,
+          3
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 60,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          2,
+          3,
+          "and"
+         ]
+        ],
+        [
+         [
+          1,
+          2,
+          "xor"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          2,
+          3
+         ]
+        },
+        {
+         "fn": "xor",
+         "pa": [
+          1,
+          2
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 1.0,
+      "exact:discovery-random_matched": 0.0,
+      "prediction:discovery-prior": 1.0,
+      "prediction:discovery-random_matched": 0.0
+     },
+     "instance": 9,
+     "scores": {
+      "discovery": {
+       "cost": 57,
+       "exact": 1.0,
+       "prediction": 1.0
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 20,
+       "exact": 0.0,
+       "prediction": 0.75
+      },
+      "random_matched": {
+       "cost": 60,
+       "exact": 1.0,
+       "prediction": 1.0
+      }
+     },
+     "seed": 146
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 51,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          1,
+          2,
+          "and"
+         ]
+        ],
+        [
+         [
+          2,
+          3,
+          "or"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          2
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          2,
+          3
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          2
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          2,
+          3
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 18,
+       "exact": 0.0,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.675,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          2
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          2,
+          3
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 52,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          1,
+          2,
+          "and"
+         ]
+        ],
+        [
+         [
+          2,
+          3,
+          "or"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "and",
+         "pa": [
+          1,
+          2
+         ]
+        },
+        {
+         "fn": "or",
+         "pa": [
+          2,
+          3
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 1.0,
+      "exact:discovery-random_matched": 0.0,
+      "prediction:discovery-prior": 1.0,
+      "prediction:discovery-random_matched": 0.0
+     },
+     "instance": 10,
+     "scores": {
+      "discovery": {
+       "cost": 51,
+       "exact": 1.0,
+       "prediction": 1.0
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 18,
+       "exact": 0.0,
+       "prediction": 0.675
+      },
+      "random_matched": {
+       "cost": 52,
+       "exact": 1.0,
+       "prediction": 1.0
+      }
+     },
+     "seed": 146
+    },
+    {
+     "detail": {
+      "discovery": {
+       "cost": 45,
+       "exact": 1.0,
+       "fits": [
+        [
+         [
+          1,
+          3,
+          "or"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 1.0,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          1
+         ]
+        }
+       ]
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "fits": [
+        [
+         null
+        ],
+        [
+         null
+        ]
+       ],
+       "prediction": 0.0,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          1
+         ]
+        }
+       ]
+      },
+      "random": {
+       "cost": 12,
+       "exact": 0.5,
+       "fits": [
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ],
+        [
+         [
+          0,
+          1,
+          "and"
+         ]
+        ]
+       ],
+       "prediction": 0.675,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          1
+         ]
+        }
+       ]
+      },
+      "random_matched": {
+       "cost": 45,
+       "exact": 0.5,
+       "fits": [
+        [
+         [
+          1,
+          3,
+          "or"
+         ]
+        ],
+        [
+         "AMBIGUOUS"
+        ]
+       ],
+       "prediction": 0.5,
+       "true": [
+        {
+         "fn": "or",
+         "pa": [
+          1,
+          3
+         ]
+        },
+        {
+         "fn": "and",
+         "pa": [
+          0,
+          1
+         ]
+        }
+       ]
+      }
+     },
+     "diffs": {
+      "exact:discovery-random": 0.5,
+      "exact:discovery-random_matched": 0.5,
+      "prediction:discovery-prior": 1.0,
+      "prediction:discovery-random_matched": 0.5
+     },
+     "instance": 11,
+     "scores": {
+      "discovery": {
+       "cost": 45,
+       "exact": 1.0,
+       "prediction": 1.0
+      },
+      "prior": {
+       "cost": 0,
+       "exact": 0.0,
+       "prediction": 0.0
+      },
+      "random": {
+       "cost": 12,
+       "exact": 0.5,
+       "prediction": 0.675
+      },
+      "random_matched": {
+       "cost": 45,
+       "exact": 0.5,
+       "prediction": 0.5
+      }
+     },
+     "seed": 146
+    }
+   ]
+  },
+  "O5": {
+   "rows": [
+    {
+     "collective": 0.90625,
+     "diff": -0.079545,
+     "family": "math_oracle",
+     "instance": 0,
+     "level": 3,
+     "seed": 144,
+     "single": 0.985795
+    },
+    {
+     "collective": 0.625,
+     "diff": 0.0,
+     "family": "math_oracle",
+     "instance": 1,
+     "level": 5,
+     "seed": 144,
+     "single": 0.625
+    },
+    {
+     "collective": 0.2283585,
+     "diff": -0.66194,
+     "family": "stack_machine",
+     "instance": 2,
+     "level": 5,
+     "seed": 144,
+     "single": 0.8902985
+    },
+    {
+     "collective": 0.7172415,
+     "diff": -0.036207,
+     "family": "stack_machine",
+     "instance": 3,
+     "level": 6,
+     "seed": 144,
+     "single": 0.7534485
+    },
+    {
+     "collective": 0.345833,
+     "diff": 0.151389,
+     "family": "lever_chain",
+     "instance": 4,
+     "level": 6,
+     "seed": 144,
+     "single": 0.194444
+    },
+    {
+     "collective": 0.861111,
+     "diff": -0.008772,
+     "family": "lever_chain",
+     "instance": 5,
+     "level": 9,
+     "seed": 144,
+     "single": 0.869883
+    },
+    {
+     "collective": 0.9958335,
+     "diff": -0.0041665,
+     "family": "coop_agents",
+     "instance": 6,
+     "level": 9,
+     "seed": 144,
+     "single": 1.0
+    },
+    {
+     "collective": 0.9652775,
+     "diff": 0.067708,
+     "family": "coop_agents",
+     "instance": 7,
+     "level": 3,
+     "seed": 144,
+     "single": 0.8975695
+    },
+    {
+     "collective": 0.923295,
+     "diff": -0.022728,
+     "family": "math_oracle",
+     "instance": 0,
+     "level": 3,
+     "seed": 145,
+     "single": 0.946023
+    },
+    {
+     "collective": 0.625,
+     "diff": 0.0,
+     "family": "math_oracle",
+     "instance": 1,
+     "level": 5,
+     "seed": 145,
+     "single": 0.625
+    },
+    {
+     "collective": 0.2722225,
+     "diff": -0.1277775,
+     "family": "stack_machine",
+     "instance": 2,
+     "level": 5,
+     "seed": 145,
+     "single": 0.4
+    },
+    {
+     "collective": 0.866667,
+     "diff": 0.0222225,
+     "family": "stack_machine",
+     "instance": 3,
+     "level": 6,
+     "seed": 145,
+     "single": 0.8444445
+    },
+    {
+     "collective": 0.8869045,
+     "diff": -0.0416665,
+     "family": "lever_chain",
+     "instance": 4,
+     "level": 6,
+     "seed": 145,
+     "single": 0.928571
+    },
+    {
+     "collective": 0.267857,
+     "diff": -0.021825,
+     "family": "lever_chain",
+     "instance": 5,
+     "level": 9,
+     "seed": 145,
+     "single": 0.289682
+    },
+    {
+     "collective": 0.960416,
+     "diff": 0.029166,
+     "family": "coop_agents",
+     "instance": 6,
+     "level": 9,
+     "seed": 145,
+     "single": 0.93125
+    },
+    {
+     "collective": 0.9739585,
+     "diff": 0.0034725,
+     "family": "coop_agents",
+     "instance": 7,
+     "level": 3,
+     "seed": 145,
+     "single": 0.970486
+    },
+    {
+     "collective": 0.9204545,
+     "diff": -0.0795455,
+     "family": "math_oracle",
+     "instance": 0,
+     "level": 3,
+     "seed": 146,
+     "single": 1.0
+    },
+    {
+     "collective": 1.0,
+     "diff": 0.0,
+     "family": "math_oracle",
+     "instance": 1,
+     "level": 5,
+     "seed": 146,
+     "single": 1.0
+    },
+    {
+     "collective": 0.8198275,
+     "diff": -0.0508625,
+     "family": "stack_machine",
+     "instance": 2,
+     "level": 5,
+     "seed": 146,
+     "single": 0.87069
+    },
+    {
+     "collective": 0.6611845,
+     "diff": -0.0203945,
+     "family": "stack_machine",
+     "instance": 3,
+     "level": 6,
+     "seed": 146,
+     "single": 0.681579
+    },
+    {
+     "collective": 0.476894,
+     "diff": -0.3685605,
+     "family": "lever_chain",
+     "instance": 4,
+     "level": 6,
+     "seed": 146,
+     "single": 0.8454545
+    },
+    {
+     "collective": 0.645238,
+     "diff": 0.1172615,
+     "family": "lever_chain",
+     "instance": 5,
+     "level": 9,
+     "seed": 146,
+     "single": 0.5279765
+    },
+    {
+     "collective": 0.79,
+     "diff": -0.1182355,
+     "family": "coop_agents",
+     "instance": 6,
+     "level": 9,
+     "seed": 146,
+     "single": 0.9082355
+    },
+    {
+     "collective": 0.880208,
+     "diff": -0.1128475,
+     "family": "coop_agents",
+     "instance": 7,
+     "level": 3,
+     "seed": 146,
+     "single": 0.9930555
+    }
+   ],
+   "runs": [
+    {
+     "chosen_by_verifier": {
+      "goal": 1.0
+     },
+     "claimed_by_specialists": {
+      "random": 1.0
+     },
+     "episodes": {
+      "collective": 40,
+      "heldout_per_arm": 16,
+      "single": 40
+     },
+     "false_claims_rejected": 1,
+     "proposals": [
+      {
+       "local_mean": 0.9517045,
+       "mix": "random",
+       "specialist": 0
+      },
+      {
+       "local_mean": 0.461623,
+       "mix": "frontier",
+       "specialist": 1
+      },
+      {
+       "local_mean": 0.5364775,
+       "mix": "goal",
+       "specialist": 2
+      },
+      {
+       "local_mean": 0.833767,
+       "mix": "prederr",
+       "specialist": 3
+      }
+     ],
+     "verifier_means": {
+      "frontier": 0.7753535,
+      "goal": 0.8327085,
+      "prederr": 0.728800375,
+      "random": 0.67681125
+     }
+    },
+    {
+     "chosen_by_verifier": {
+      "frontier": 1.0
+     },
+     "claimed_by_specialists": {
+      "goal": 1.0
+     },
+     "episodes": {
+      "collective": 40,
+      "heldout_per_arm": 16,
+      "single": 40
+     },
+     "false_claims_rejected": 1,
+     "proposals": [
+      {
+       "local_mean": 0.755682,
+       "mix": "random",
+       "specialist": 0
+      },
+      {
+       "local_mean": 0.369583,
+       "mix": "frontier",
+       "specialist": 1
+      },
+      {
+       "local_mean": 0.8826605,
+       "mix": "goal",
+       "specialist": 2
+      },
+      {
+       "local_mean": 0.6265565,
+       "mix": "prederr",
+       "specialist": 3
+      }
+     ],
+     "verifier_means": {
+      "frontier": 0.6763615,
+      "goal": 0.672606125,
+      "prederr": 0.67030075,
+      "random": 0.667759
+     }
+    },
+    {
+     "chosen_by_verifier": {
+      "random": 1.0
+     },
+     "claimed_by_specialists": {
+      "random": 1.0
+     },
+     "episodes": {
+      "collective": 40,
+      "heldout_per_arm": 16,
+      "single": 40
+     },
+     "false_claims_rejected": 0,
+     "proposals": [
+      {
+       "local_mean": 0.8607955,
+       "mix": "random",
+       "specialist": 0
+      },
+      {
+       "local_mean": 0.430912,
+       "mix": "frontier",
+       "specialist": 1
+      },
+      {
+       "local_mean": 0.549479,
+       "mix": "goal",
+       "specialist": 2
+      },
+      {
+       "local_mean": 0.579756,
+       "mix": "prederr",
+       "specialist": 3
+      }
+     ],
+     "verifier_means": {
+      "frontier": 0.57919075,
+      "goal": 0.66082125,
+      "prederr": 0.559226125,
+      "random": 0.6837585
+     }
+    }
+   ]
+  }
+ },
+ "study_salt_hex": "bad15b759a46ee340a41596014fa2c22cb3ba65d2d3876233b079e87fc67859e",
+ "summaries": {
+  "O1": {
+   "goal_aligned_minus_no_model": {
+    "ci95": [
+     0.322916667,
+     0.708333333
+    ],
+    "log10_p": -2.889945,
+    "losses": 3,
+    "mean_diff": 0.520833333,
+    "n": 24,
+    "p_display": "0.001288",
+    "required": 24,
+    "threshold": 0.0,
+    "ties": 4,
+    "verdict": "SUPPORTED",
+    "wins": 17
+   },
+   "goal_aligned_minus_scratch": {
+    "ci95": [
+     -0.125,
+     0.0
+    ],
+    "log10_p": 0.0,
+    "losses": 1,
+    "mean_diff": -0.041666667,
+    "n": 24,
+    "p_display": "1",
+    "required": 24,
+    "threshold": 0.0,
+    "ties": 23,
+    "verdict": "NOT SUPPORTED (treatment worse)",
+    "wins": 0
+   },
+   "means": {
+    "aligned": {
+     "goal": 0.739583,
+     "prediction": 0.760072
+    },
+    "naive": {
+     "goal": 0.739583,
+     "prediction": 0.760072
+    },
+    "scratch": {
+     "goal": 0.78125,
+     "prediction": 0.769008
+    }
+   },
+   "prediction_aligned_minus_frequency": {
+    "ci95": [
+     -0.007923375,
+     0.039055208
+    ],
+    "log10_p": -0.30103,
+    "losses": 6,
+    "mean_diff": 0.014107958,
+    "n": 24,
+    "p_display": "0.5",
+    "required": 24,
+    "threshold": 0.0,
+    "ties": 11,
+    "verdict": "NOT SUPPORTED",
+    "wins": 7
+   },
+   "prediction_aligned_minus_naive": {
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "log10_p": 0.0,
+    "losses": 0,
+    "mean_diff": 0.0,
+    "n": 24,
+    "p_display": "1",
+    "required": 24,
+    "threshold": 0.0,
+    "ties": 24,
+    "verdict": "NOT SUPPORTED",
+    "wins": 0
+   },
+   "prediction_aligned_minus_scratch": {
+    "ci95": [
+     -0.01893625,
+     -0.000213667
+    ],
+    "log10_p": -0.0,
+    "losses": 4,
+    "mean_diff": -0.00893625,
+    "n": 24,
+    "p_display": "1",
+    "required": 24,
+    "threshold": 0.03,
+    "ties": 20,
+    "verdict": "NOT SUPPORTED (treatment worse)",
+    "wins": 0
+   }
+  },
+  "O2": {
+   "means": {
+    "capability": 0.772558,
+    "no_world_model": 0.18069,
+    "random": 0.679344,
+    "retrieval": 0.154648,
+    "scratch": 0.775129
+   },
+   "score_capability_minus_no_world_model": {
+    "ci95": [
+     0.463597583,
+     0.707177583
+    ],
+    "log10_p": -6.32163,
+    "losses": 0,
+    "mean_diff": 0.591868042,
+    "n": 24,
+    "p_display": "4.768e-07",
+    "required": 24,
+    "threshold": 0.0,
+    "ties": 3,
+    "verdict": "SUPPORTED",
+    "wins": 21
+   },
+   "score_capability_minus_random": {
+    "ci95": [
+     0.031502292,
+     0.171040042
+    ],
+    "log10_p": -2.889945,
+    "losses": 3,
+    "mean_diff": 0.093213417,
+    "n": 24,
+    "p_display": "0.001288",
+    "required": 24,
+    "threshold": 0.0,
+    "ties": 4,
+    "verdict": "SUPPORTED",
+    "wins": 17
+   },
+   "score_capability_minus_retrieval": {
+    "ci95": [
+     0.511330375,
+     0.71656775
+    ],
+    "log10_p": -7.22472,
+    "losses": 0,
+    "mean_diff": 0.617909708,
+    "n": 24,
+    "p_display": "5.96e-08",
+    "required": 24,
+    "threshold": 0.0,
+    "ties": 0,
+    "verdict": "SUPPORTED",
+    "wins": 24
+   },
+   "score_capability_minus_scratch": {
+    "ci95": [
+     -0.031504458,
+     0.031688958
+    ],
+    "log10_p": -0.061274,
+    "losses": 12,
+    "mean_diff": -0.002571333,
+    "n": 24,
+    "p_display": "0.8684",
+    "required": 24,
+    "threshold": 0.03,
+    "ties": 4,
+    "verdict": "NOT SUPPORTED (treatment worse)",
+    "wins": 8
+   }
+  },
+  "O3": {
+   "means": {
+    "full": 0.681725,
+    "none": 0.685819,
+    "reset": 0.68211,
+    "retrieval": 0.655841
+   },
+   "sealed_full_minus_none": {
+    "ci95": [
+     -0.06528934,
+     0.051691681
+    ],
+    "log10_p": -0.940204,
+    "losses": 9,
+    "mean_diff": -0.004093389,
+    "n": 36,
+    "p_display": "0.1148",
+    "required": 36,
+    "threshold": 0.02,
+    "ties": 11,
+    "verdict": "NOT SUPPORTED",
+    "wins": 16
+   },
+   "sealed_full_minus_reset": {
+    "ci95": [
+     -0.009436728,
+     0.009835652
+    ],
+    "log10_p": -0.090177,
+    "losses": 3,
+    "mean_diff": -0.000384606,
+    "n": 36,
+    "p_display": "0.8125",
+    "required": 36,
+    "threshold": 0.0,
+    "ties": 31,
+    "verdict": "NOT SUPPORTED (treatment worse)",
+    "wins": 2
+   },
+   "sealed_full_minus_retrieval": {
+    "ci95": [
+     -0.001522767,
+     0.056067364
+    ],
+    "log10_p": -1.610464,
+    "losses": 4,
+    "mean_diff": 0.025884097,
+    "n": 36,
+    "p_display": "0.02452",
+    "required": 36,
+    "threshold": 0.0,
+    "ties": 19,
+    "verdict": "SUPPORTED",
+    "wins": 13
+   }
+  },
+  "O4": {
+   "exact_discovery_minus_random": {
+    "ci95": [
+     0.458333333,
+     0.680555556
+    ],
+    "log10_p": -8.72987,
+    "losses": 0,
+    "mean_diff": 0.569444444,
+    "n": 36,
+    "p_display": "1.863e-09",
+    "required": 36,
+    "threshold": 0.0,
+    "ties": 7,
+    "verdict": "SUPPORTED",
+    "wins": 29
+   },
+   "exact_discovery_minus_random_matched": {
+    "ci95": [
+     -0.347222222,
+     -0.125
+    ],
+    "log10_p": -3e-06,
+    "losses": 16,
+    "mean_diff": -0.236111111,
+    "n": 36,
+    "p_display": "1",
+    "required": 36,
+    "threshold": 0.0,
+    "ties": 19,
+    "verdict": "NOT SUPPORTED (treatment worse)",
+    "wins": 1
+   },
+   "exact_recovery_rate": {
+    "discovery": 0.597222,
+    "prior": 0.0,
+    "random": 0.027778,
+    "random_matched": 0.833333
+   },
+   "mean_cost": {
+    "discovery": 34.194,
+    "prior": 0.0,
+    "random": 18.417,
+    "random_matched": 35.222
+   },
+   "prediction_discovery_minus_prior": {
+    "ci95": [
+     0.472222222,
+     0.722222222
+    ],
+    "log10_p": -8.72987,
+    "losses": 0,
+    "mean_diff": 0.597222222,
+    "n": 36,
+    "p_display": "1.863e-09",
+    "required": 36,
+    "threshold": 0.05,
+    "ties": 7,
+    "verdict": "SUPPORTED",
+    "wins": 29
+   },
+   "prediction_discovery_minus_random_matched": {
+    "ci95": [
+     -0.347222222,
+     -0.125
+    ],
+    "log10_p": -3e-06,
+    "losses": 16,
+    "mean_diff": -0.236111111,
+    "n": 36,
+    "p_display": "1",
+    "required": 36,
+    "threshold": 0.0,
+    "ties": 19,
+    "verdict": "NOT SUPPORTED (treatment worse)",
+    "wins": 1
+   }
+  },
+  "O5": {
+   "episodes": {
+    "collective": 40,
+    "heldout_per_arm": 16,
+    "single": 40
+   },
+   "false_claims_rejected": 2,
+   "heldout_collective_minus_single": {
+    "ci95": [
+     -0.127062333,
+     -0.002333229
+    ],
+    "log10_p": -0.005816,
+    "losses": 15,
+    "mean_diff": -0.05682725,
+    "n": 24,
+    "p_display": "0.9867",
+    "required": 24,
+    "threshold": 0.02,
+    "ties": 3,
+    "verdict": "NOT SUPPORTED (treatment worse)",
+    "wins": 6
+   },
+   "means": {
+    "collective": 0.73396,
+    "single": 0.790787
+   }
+  }
+ }
+}

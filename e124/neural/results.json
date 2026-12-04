@@ -1,0 +1,285 @@
+{
+ "adapter_file": "lora_adapter.pt",
+ "adapter_sha256": "8c149c24bf97da247aa6ecf62120b3548a51014c0d92d4e9488bf4e4ae4da8c3",
+ "adapter_tensors": 16,
+ "agi_status": "NOT ACHIEVED",
+ "attached_modules": [
+  "layers.20.self_attn.q_proj",
+  "layers.20.self_attn.v_proj",
+  "layers.21.self_attn.q_proj",
+  "layers.21.self_attn.v_proj",
+  "layers.22.self_attn.q_proj",
+  "layers.22.self_attn.v_proj",
+  "layers.23.self_attn.q_proj",
+  "layers.23.self_attn.v_proj"
+ ],
+ "elapsed_s": 1480.4,
+ "g11_passed": false,
+ "heldout_after": 0.0,
+ "heldout_before": 0.0,
+ "heldout_examples": 40,
+ "heldout_gain": 0.0,
+ "heldout_rows": [
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 3 and y = 11, the result is x+y = ",
+   "target": 14
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 3 and y = 11, the result is y-x = ",
+   "target": 8
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 2 and y = 13, the result is x*x+y = ",
+   "target": 17
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 2 and y = 17, the result is x*x+y = ",
+   "target": 21
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 6 and y = 19, the result is x+y = ",
+   "target": 25
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 6 and y = 11, the result is x*y = ",
+   "target": 66
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 4 and y = 19, the result is x*x+y = ",
+   "target": 35
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 3 and y = 11, the result is x+y = ",
+   "target": 14
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 7 and y = 17, the result is x*y = ",
+   "target": 119
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 4 and y = 13, the result is x*x+y = ",
+   "target": 29
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 4 and y = 13, the result is y-x = ",
+   "target": 9
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 4 and y = 13, the result is x*x+y = ",
+   "target": 29
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 2 and y = 17, the result is y-x = ",
+   "target": 15
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 5 and y = 17, the result is x*y = ",
+   "target": 85
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 6 and y = 19, the result is x*x+y = ",
+   "target": 55
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 7 and y = 13, the result is y-x = ",
+   "target": 6
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 6 and y = 17, the result is x*x+y = ",
+   "target": 53
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 6 and y = 11, the result is y-x = ",
+   "target": 5
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 6 and y = 19, the result is x*x+y = ",
+   "target": 55
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 2 and y = 11, the result is y-x = ",
+   "target": 9
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 4 and y = 11, the result is y-x = ",
+   "target": 7
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 5 and y = 11, the result is y-x = ",
+   "target": 6
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 6 and y = 13, the result is x+y = ",
+   "target": 19
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 2 and y = 11, the result is y-x = ",
+   "target": 9
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 3 and y = 13, the result is y-x = ",
+   "target": 10
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 6 and y = 19, the result is x*y = ",
+   "target": 114
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 3 and y = 17, the result is x*x+y = ",
+   "target": 26
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 7 and y = 13, the result is x*x+y = ",
+   "target": 62
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 2 and y = 11, the result is y-x = ",
+   "target": 9
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 7 and y = 13, the result is x+y = ",
+   "target": 20
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 2 and y = 13, the result is x*y = ",
+   "target": 26
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 2 and y = 13, the result is y-x = ",
+   "target": 11
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 2 and y = 11, the result is y-x = ",
+   "target": 9
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 7 and y = 13, the result is y-x = ",
+   "target": 6
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 7 and y = 19, the result is x*x+y = ",
+   "target": 68
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 7 and y = 11, the result is y-x = ",
+   "target": 4
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 2 and y = 17, the result is x*x+y = ",
+   "target": 21
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 2 and y = 13, the result is x*y = ",
+   "target": 26
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 7 and y = 11, the result is x*x+y = ",
+   "target": 60
+  },
+  {
+   "correct": false,
+   "prediction": 1,
+   "prompt": "When x = 2 and y = 13, the result is x*x+y = ",
+   "target": 17
+  }
+ ],
+ "initial_checkpoint_sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+ "limits": [
+  "0.5B CPU model",
+  "240 training examples",
+  "adapter only (r=8), base frozen",
+  "single seed",
+  "arithmetic-style rule prompts"
+ ],
+ "loss_first": 2.1755,
+ "loss_last": 1.9227,
+ "lr": 0.001,
+ "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+ "no_regression": true,
+ "regression_control_after": 0.0,
+ "regression_control_before": 0.0,
+ "schema": "cain.e124.neural_lora.v2",
+ "seconds": 1284.0,
+ "steps": 160,
+ "steps_per_sec": 0.12,
+ "train_examples": 240,
+ "trainable_params": 490448768
+}

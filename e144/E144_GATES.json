@@ -1,0 +1,102 @@
+{
+ "counts": {
+  "BLOCKED": 4,
+  "FAIL": 1,
+  "PARTIAL": 10,
+  "PASS": 8
+ },
+ "gates": {
+  "G H1 e144_director": {
+   "evidence": "UNDERPOWERED; n=7",
+   "status": "PARTIAL"
+  },
+  "G H2 e144_meta": {
+   "evidence": "UNDERPOWERED; n=5",
+   "status": "PARTIAL"
+  },
+  "G H3 e144_selfmodel": {
+   "evidence": "UNDERPOWERED; n=7",
+   "status": "PARTIAL"
+  },
+  "G01 baseline audit": {
+   "evidence": "docs/evolution/E144_BASELINE_AUDIT.md",
+   "status": "PASS"
+  },
+  "G02 preregistration before data": {
+   "evidence": "docs/evolution/E144_PREREGISTRATION.md (commit in every prereg record)",
+   "status": "PASS"
+  },
+  "G06 verdict signatures": {
+   "evidence": "19/19",
+   "status": "PASS"
+  },
+  "G07 event hash chain": {
+   "evidence": "events.jsonl",
+   "status": "PASS"
+  },
+  "G08 compute-matched RSI control": {
+   "evidence": "meta_random recomputed",
+   "status": "PASS"
+  },
+  "G09 unified world model (O1)": {
+   "evidence": "NOT SUPPORTED (treatment worse); vs no model: SUPPORTED",
+   "status": "PARTIAL"
+  },
+  "G10 capability acquisition and transfer (O2)": {
+   "evidence": "NOT SUPPORTED (treatment worse); beats random/retrieval/no-model: ['score_capability_minus_random', 'score_capability_minus_no_world_model', 'score_capability_minus_retrieval']",
+   "status": "PARTIAL"
+  },
+  "G11 scientific discovery with falsification (O4 + O6)": {
+   "evidence": "O4 causal matched-budget: NOT SUPPORTED (treatment worse) (unmatched positive retracted; correction in organism/E144_ORGANISM.json); O6 math law: SUPPORTED (exact {'discovery': 1.0, 'prior': 0.0, 'random': 1.0}; active design tie) - 2 constructed domains, not 12",
+   "status": "PARTIAL"
+  },
+  "G12 verified research collective (O5)": {
+   "evidence": "NOT SUPPORTED (treatment worse)",
+   "status": "FAIL"
+  },
+  "G13 official frontier benchmarks": {
+   "evidence": "no authorized model access; $0 budget; none run",
+   "status": "BLOCKED"
+  },
+  "G14 independent reproduction": {
+   "evidence": "0 outside reproductions",
+   "status": "BLOCKED"
+  },
+  "G15 24/7 operation": {
+   "evidence": "durable engine instance; measured uptime only for the campaign window",
+   "status": "PARTIAL"
+  },
+  "G16 paid spend $0": {
+   "evidence": "no paid API, no model calls",
+   "status": "PASS"
+  },
+  "G17 research memory changes behaviour (O3)": {
+   "evidence": "NOT SUPPORTED; vs retrieval-only: SUPPORTED",
+   "status": "PARTIAL"
+  },
+  "G18 kill-switch drill in E144": {
+   "evidence": "not run in E144 (would stop the campaign); the engine kill switch is inherited and was exercised in E142",
+   "status": "BLOCKED"
+  },
+  "G19 host-reboot recovery in E144": {
+   "evidence": "not run in E144; E142 ran one real host-reboot recovery on the development replica",
+   "status": "BLOCKED"
+  },
+  "G20 two-minute publication cycle": {
+   "evidence": "E143 publisher verifier 7/7; publication seq 85 at 2026-11-22T13:58:01Z; 30 views; hash 5d4f66c5bf53fd20; all three sites served the same seq/hash at audit",
+   "status": "PASS"
+  },
+  "G21 30-view constellation": {
+   "evidence": "30 distinct layouts verified by verify_e143_publication.py (7/7); E144 fills slots 6/19/29 when the bundle verifies",
+   "status": "PASS"
+  },
+  "G22 Hugging Face Space": {
+   "evidence": "space vicentenoriega/CAIN-42 RUNNING with the E143 block; the E144 latest-evidence update is part of the release and is not verified at bundle freeze",
+   "status": "PARTIAL"
+  },
+  "G23 governance isolation": {
+   "evidence": "evaluator key and salt 0600, workers in bwrap with an eval tmpfs overlay and no network, separate evaluator process; same host and same team",
+   "status": "PARTIAL"
+  }
+ }
+}

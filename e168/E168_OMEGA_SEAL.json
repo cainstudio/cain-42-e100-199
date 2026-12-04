@@ -1,0 +1,10 @@
+{
+ "schema": "cain42.e168.omega_seal.v1",
+ "generated_at": "2026-11-24T06:25:00Z",
+ "status": "SEALED",
+ "seal_number": "OMEGA-000000115",
+ "decision": "ALLOWED",
+ "verifier": "25/25",
+ "bundle_merkle_root": "6bdd5a15f397d13c2165ca91d591f0d777cf256848dca71fd26f8c9fa155a578",
+ "honesty": "Sealed at publication time under the vendor key; the seal certifies re-verification at sealing time, not third-party identity."
+}

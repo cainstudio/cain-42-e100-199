@@ -1,0 +1,130 @@
+{
+ "seconds": 654.2,
+ "seed": 777003,
+ "params": {
+  "generations": 4,
+  "k": 5,
+  "n_dev": 16,
+  "n_val": 16,
+  "gate_t": 1.0,
+  "heldout_generations": 2,
+  "heldout_k": 3,
+  "heldout_n_dev": 8,
+  "heldout_n_val": 8,
+  "n_sealed": 16,
+  "n_sealed_heldout": 10
+ },
+ "note": "PILOT 2 (after the tabu/validation-memory fix) on a public seed; development/validation only; no sealed scoring; not a result",
+ "arms": {
+  "integrate": {
+   "episodes": 400,
+   "promotions": 1,
+   "val": [
+    0.83012,
+    0.895601,
+    0.895601,
+    0.895601,
+    0.895601
+   ],
+   "validation_t": [
+    1.4067,
+    null,
+    null,
+    0.0
+   ]
+  },
+  "select": {
+   "episodes": 480,
+   "promotions": 0,
+   "val": [
+    0.83012,
+    0.83012,
+    0.83012,
+    0.83012,
+    0.83012
+   ],
+   "validation_t": [
+    0.9633,
+    0.0,
+    -0.1186,
+    -1.2115
+   ]
+  },
+  "random": {
+   "episodes": 480,
+   "promotions": 0,
+   "val": [
+    0.83012,
+    0.83012,
+    0.83012,
+    0.83012,
+    0.83012
+   ],
+   "validation_t": [
+    0.9571,
+    -0.405,
+    -0.3475,
+    -1.2115
+   ]
+  },
+  "integrate_nomem": {
+   "episodes": 464,
+   "promotions": 1,
+   "val": [
+    0.83012,
+    0.83012,
+    0.83012,
+    0.874761,
+    0.874761
+   ],
+   "validation_t": [
+    0.9743,
+    0.8535,
+    1.8364,
+    -1.5835
+   ]
+  }
+ },
+ "heldout": {
+  "A": {
+   "inherited": {
+    "episodes": 88,
+    "val": [
+     0.622743,
+     0.70011,
+     0.726613
+    ],
+    "promotions": 2
+   },
+   "fresh": {
+    "episodes": 72,
+    "val": [
+     0.622743,
+     0.622743,
+     0.661541
+    ],
+    "promotions": 1
+   }
+  },
+  "B": {
+   "inherited": {
+    "episodes": 88,
+    "val": [
+     0.494732,
+     0.579672,
+     0.602711
+    ],
+    "promotions": 2
+   },
+   "fresh": {
+    "episodes": 80,
+    "val": [
+     0.494732,
+     0.520274,
+     0.527204
+    ],
+    "promotions": 2
+   }
+  }
+ }
+}

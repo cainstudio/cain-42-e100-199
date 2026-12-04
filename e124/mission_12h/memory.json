@@ -1,0 +1,2621 @@
+{
+ "digest": "7cf9cf8f73cc12283e7ecf192bbbc642ec186afcc6c51e5fab29d157015eef61",
+ "facts": [
+  {
+   "cycle": 1790,
+   "paradigm": "partial_observability",
+   "program_spec": "clamp09(hidden_inferred)",
+   "provenance": "mission cycle 1790",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1791,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[min_cost]",
+   "provenance": "mission cycle 1791",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1792,
+   "paradigm": "unseen_rule",
+   "program_spec": "neg(v)",
+   "provenance": "mission cycle 1792",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1793,
+   "paradigm": "unseen_combination",
+   "program_spec": "parity(v)",
+   "provenance": "mission cycle 1793",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1794,
+   "paradigm": "hidden_precondition",
+   "program_spec": "half(v)",
+   "provenance": "mission cycle 1794",
+   "sealed_accuracy": 0.8,
+   "verified": true
+  },
+  {
+   "cycle": 1795,
+   "paradigm": "delayed_effect",
+   "program_spec": "double(seq.lag3)",
+   "provenance": "mission cycle 1795",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1797,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then digitsum(v) else neg(v)",
+   "provenance": "mission cycle 1797",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1798,
+   "paradigm": "partial_observability",
+   "program_spec": "parity(hidden_inferred)",
+   "provenance": "mission cycle 1798",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1799,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_value]",
+   "provenance": "mission cycle 1799",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1800,
+   "paradigm": "unseen_rule",
+   "program_spec": "parity(v)",
+   "provenance": "mission cycle 1800",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1801,
+   "paradigm": "unseen_combination",
+   "program_spec": "mod3(v)",
+   "provenance": "mission cycle 1801",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1803,
+   "paradigm": "delayed_effect",
+   "program_spec": "clamp09(seq.lag1)",
+   "provenance": "mission cycle 1803",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1804,
+   "paradigm": "conflicting_observations",
+   "program_spec": "parity(readings.median)",
+   "provenance": "mission cycle 1804",
+   "sealed_accuracy": 0.8,
+   "verified": true
+  },
+  {
+   "cycle": 1805,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then digitsum(v) else double(v)",
+   "provenance": "mission cycle 1805",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1806,
+   "paradigm": "partial_observability",
+   "program_spec": "clamp09(hidden_inferred)",
+   "provenance": "mission cycle 1806",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1807,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_value]",
+   "provenance": "mission cycle 1807",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1808,
+   "paradigm": "unseen_rule",
+   "program_spec": "half(v)",
+   "provenance": "mission cycle 1808",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1809,
+   "paradigm": "unseen_combination",
+   "program_spec": "parity(v)",
+   "provenance": "mission cycle 1809",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1811,
+   "paradigm": "delayed_effect",
+   "program_spec": "inc(seq.lag1)",
+   "provenance": "mission cycle 1811",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1812,
+   "paradigm": "conflicting_observations",
+   "program_spec": "inc(readings.mean)",
+   "provenance": "mission cycle 1812",
+   "sealed_accuracy": 0.8,
+   "verified": true
+  },
+  {
+   "cycle": 1813,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then mod5(v) else mod3(v)",
+   "provenance": "mission cycle 1813",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1814,
+   "paradigm": "partial_observability",
+   "program_spec": "inc(hidden_inferred)",
+   "provenance": "mission cycle 1814",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1815,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_ratio]",
+   "provenance": "mission cycle 1815",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1816,
+   "paradigm": "unseen_rule",
+   "program_spec": "neg(v)",
+   "provenance": "mission cycle 1816",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1817,
+   "paradigm": "unseen_combination",
+   "program_spec": "square(tens(v))",
+   "provenance": "mission cycle 1817",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1819,
+   "paradigm": "delayed_effect",
+   "program_spec": "half(seq.lag3)",
+   "provenance": "mission cycle 1819",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1820,
+   "paradigm": "conflicting_observations",
+   "program_spec": "double(readings.mode)",
+   "provenance": "mission cycle 1820",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1821,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then double(v) else square(v)",
+   "provenance": "mission cycle 1821",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1822,
+   "paradigm": "partial_observability",
+   "program_spec": "neg(hidden_inferred)",
+   "provenance": "mission cycle 1822",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1823,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_value]",
+   "provenance": "mission cycle 1823",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1824,
+   "paradigm": "unseen_rule",
+   "program_spec": "digitsum(v)",
+   "provenance": "mission cycle 1824",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1825,
+   "paradigm": "unseen_combination",
+   "program_spec": "dec(abs(v))",
+   "provenance": "mission cycle 1825",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1827,
+   "paradigm": "delayed_effect",
+   "program_spec": "square(seq.lag3)",
+   "provenance": "mission cycle 1827",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1828,
+   "paradigm": "conflicting_observations",
+   "program_spec": "identity(readings.mode)",
+   "provenance": "mission cycle 1828",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1829,
+   "paradigm": "changing_environment",
+   "program_spec": "inc(v)",
+   "provenance": "mission cycle 1829",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1830,
+   "paradigm": "partial_observability",
+   "program_spec": "digitsum(hidden_inferred)",
+   "provenance": "mission cycle 1830",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1831,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_ratio]",
+   "provenance": "mission cycle 1831",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1832,
+   "paradigm": "unseen_rule",
+   "program_spec": "abs(v)",
+   "provenance": "mission cycle 1832",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1833,
+   "paradigm": "unseen_combination",
+   "program_spec": "mod3(half(v))",
+   "provenance": "mission cycle 1833",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1835,
+   "paradigm": "delayed_effect",
+   "program_spec": "clamp09(seq.lag2)",
+   "provenance": "mission cycle 1835",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1836,
+   "paradigm": "conflicting_observations",
+   "program_spec": "square(readings.median)",
+   "provenance": "mission cycle 1836",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1837,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then clamp09(v) else parity(v)",
+   "provenance": "mission cycle 1837",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1838,
+   "paradigm": "partial_observability",
+   "program_spec": "identity(hidden_inferred)",
+   "provenance": "mission cycle 1838",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1839,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_value]",
+   "provenance": "mission cycle 1839",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1840,
+   "paradigm": "unseen_rule",
+   "program_spec": "mod5(v)",
+   "provenance": "mission cycle 1840",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1841,
+   "paradigm": "unseen_combination",
+   "program_spec": "parity(tens(v))",
+   "provenance": "mission cycle 1841",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1843,
+   "paradigm": "delayed_effect",
+   "program_spec": "dec(seq.lag1)",
+   "provenance": "mission cycle 1843",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1844,
+   "paradigm": "conflicting_observations",
+   "program_spec": "mod3(readings.mean)",
+   "provenance": "mission cycle 1844",
+   "sealed_accuracy": 0.8,
+   "verified": true
+  },
+  {
+   "cycle": 1845,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then abs(v) else square(v)",
+   "provenance": "mission cycle 1845",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1846,
+   "paradigm": "partial_observability",
+   "program_spec": "abs(hidden_inferred)",
+   "provenance": "mission cycle 1846",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1847,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_ratio]",
+   "provenance": "mission cycle 1847",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1848,
+   "paradigm": "unseen_rule",
+   "program_spec": "dec(v)",
+   "provenance": "mission cycle 1848",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1849,
+   "paradigm": "unseen_combination",
+   "program_spec": "half(neg(v))",
+   "provenance": "mission cycle 1849",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1851,
+   "paradigm": "delayed_effect",
+   "program_spec": "digitsum(seq.lag3)",
+   "provenance": "mission cycle 1851",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1852,
+   "paradigm": "conflicting_observations",
+   "program_spec": "dec(readings.median)",
+   "provenance": "mission cycle 1852",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1853,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then inc(v) else parity(v)",
+   "provenance": "mission cycle 1853",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1854,
+   "paradigm": "partial_observability",
+   "program_spec": "dec(hidden_inferred)",
+   "provenance": "mission cycle 1854",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1855,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_ratio]",
+   "provenance": "mission cycle 1855",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1856,
+   "paradigm": "unseen_rule",
+   "program_spec": "square(v)",
+   "provenance": "mission cycle 1856",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1857,
+   "paradigm": "unseen_combination",
+   "program_spec": "half(mod5(v))",
+   "provenance": "mission cycle 1857",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1859,
+   "paradigm": "delayed_effect",
+   "program_spec": "mod5(seq.lag3)",
+   "provenance": "mission cycle 1859",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1860,
+   "paradigm": "conflicting_observations",
+   "program_spec": "mod5(readings.mode)",
+   "provenance": "mission cycle 1860",
+   "sealed_accuracy": 0.8,
+   "verified": true
+  },
+  {
+   "cycle": 1861,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then inc(v) else square(v)",
+   "provenance": "mission cycle 1861",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1862,
+   "paradigm": "partial_observability",
+   "program_spec": "dec(hidden_inferred)",
+   "provenance": "mission cycle 1862",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1863,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_ratio]",
+   "provenance": "mission cycle 1863",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1864,
+   "paradigm": "unseen_rule",
+   "program_spec": "double(v)",
+   "provenance": "mission cycle 1864",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1865,
+   "paradigm": "unseen_combination",
+   "program_spec": "mod5(dec(v))",
+   "provenance": "mission cycle 1865",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1867,
+   "paradigm": "delayed_effect",
+   "program_spec": "double(seq.lag3)",
+   "provenance": "mission cycle 1867",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1868,
+   "paradigm": "conflicting_observations",
+   "program_spec": "double(readings.mode)",
+   "provenance": "mission cycle 1868",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1869,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then parity(v) else abs(v)",
+   "provenance": "mission cycle 1869",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1870,
+   "paradigm": "partial_observability",
+   "program_spec": "square(hidden_inferred)",
+   "provenance": "mission cycle 1870",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1871,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_ratio]",
+   "provenance": "mission cycle 1871",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1872,
+   "paradigm": "unseen_rule",
+   "program_spec": "tens(v)",
+   "provenance": "mission cycle 1872",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1873,
+   "paradigm": "unseen_combination",
+   "program_spec": "square(clamp09(v))",
+   "provenance": "mission cycle 1873",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1874,
+   "paradigm": "hidden_precondition",
+   "program_spec": "neg(v)",
+   "provenance": "mission cycle 1874",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1875,
+   "paradigm": "delayed_effect",
+   "program_spec": "inc(seq.lag2)",
+   "provenance": "mission cycle 1875",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1876,
+   "paradigm": "conflicting_observations",
+   "program_spec": "mod3(readings.mode)",
+   "provenance": "mission cycle 1876",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1877,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then mod3(v) else identity(v)",
+   "provenance": "mission cycle 1877",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1878,
+   "paradigm": "partial_observability",
+   "program_spec": "double(hidden_inferred)",
+   "provenance": "mission cycle 1878",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1879,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[min_cost]",
+   "provenance": "mission cycle 1879",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1880,
+   "paradigm": "unseen_rule",
+   "program_spec": "square(v)",
+   "provenance": "mission cycle 1880",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1881,
+   "paradigm": "unseen_combination",
+   "program_spec": "tens(v)",
+   "provenance": "mission cycle 1881",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1883,
+   "paradigm": "delayed_effect",
+   "program_spec": "neg(seq.lag3)",
+   "provenance": "mission cycle 1883",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1884,
+   "paradigm": "conflicting_observations",
+   "program_spec": "abs(readings.median)",
+   "provenance": "mission cycle 1884",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1885,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then tens(v) else inc(v)",
+   "provenance": "mission cycle 1885",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1886,
+   "paradigm": "partial_observability",
+   "program_spec": "neg(hidden_inferred)",
+   "provenance": "mission cycle 1886",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1887,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[min_cost]",
+   "provenance": "mission cycle 1887",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1888,
+   "paradigm": "unseen_rule",
+   "program_spec": "half(v)",
+   "provenance": "mission cycle 1888",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1889,
+   "paradigm": "unseen_combination",
+   "program_spec": "parity(double(v))",
+   "provenance": "mission cycle 1889",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1891,
+   "paradigm": "delayed_effect",
+   "program_spec": "tens(seq.lag2)",
+   "provenance": "mission cycle 1891",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1892,
+   "paradigm": "conflicting_observations",
+   "program_spec": "mod3(readings.mode)",
+   "provenance": "mission cycle 1892",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1893,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then digitsum(v) else neg(v)",
+   "provenance": "mission cycle 1893",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1894,
+   "paradigm": "partial_observability",
+   "program_spec": "tens(hidden_inferred)",
+   "provenance": "mission cycle 1894",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1895,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[count_feasible]",
+   "provenance": "mission cycle 1895",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1896,
+   "paradigm": "unseen_rule",
+   "program_spec": "double(v)",
+   "provenance": "mission cycle 1896",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1897,
+   "paradigm": "unseen_combination",
+   "program_spec": "mod3(v)",
+   "provenance": "mission cycle 1897",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1899,
+   "paradigm": "delayed_effect",
+   "program_spec": "tens(seq.lag2)",
+   "provenance": "mission cycle 1899",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1900,
+   "paradigm": "conflicting_observations",
+   "program_spec": "half(readings.mode)",
+   "provenance": "mission cycle 1900",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1901,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then dec(v) else half(v)",
+   "provenance": "mission cycle 1901",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1902,
+   "paradigm": "partial_observability",
+   "program_spec": "half(hidden_inferred)",
+   "provenance": "mission cycle 1902",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1903,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_ratio]",
+   "provenance": "mission cycle 1903",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1904,
+   "paradigm": "unseen_rule",
+   "program_spec": "abs(v)",
+   "provenance": "mission cycle 1904",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1905,
+   "paradigm": "unseen_combination",
+   "program_spec": "digitsum(dec(v))",
+   "provenance": "mission cycle 1905",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1907,
+   "paradigm": "delayed_effect",
+   "program_spec": "clamp09(seq.lag1)",
+   "provenance": "mission cycle 1907",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1908,
+   "paradigm": "conflicting_observations",
+   "program_spec": "mod5(readings.mean)",
+   "provenance": "mission cycle 1908",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1909,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then digitsum(v) else identity(v)",
+   "provenance": "mission cycle 1909",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1910,
+   "paradigm": "partial_observability",
+   "program_spec": "square(hidden_inferred)",
+   "provenance": "mission cycle 1910",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1911,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[min_cost]",
+   "provenance": "mission cycle 1911",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1912,
+   "paradigm": "unseen_rule",
+   "program_spec": "square(v)",
+   "provenance": "mission cycle 1912",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1913,
+   "paradigm": "unseen_combination",
+   "program_spec": "half(inc(v))",
+   "provenance": "mission cycle 1913",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1915,
+   "paradigm": "delayed_effect",
+   "program_spec": "identity(seq.lag2)",
+   "provenance": "mission cycle 1915",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1917,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then digitsum(v) else inc(v)",
+   "provenance": "mission cycle 1917",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1918,
+   "paradigm": "partial_observability",
+   "program_spec": "mod3(hidden_inferred)",
+   "provenance": "mission cycle 1918",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1919,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_value]",
+   "provenance": "mission cycle 1919",
+   "sealed_accuracy": 0.8,
+   "verified": true
+  },
+  {
+   "cycle": 1920,
+   "paradigm": "unseen_rule",
+   "program_spec": "neg(v)",
+   "provenance": "mission cycle 1920",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1921,
+   "paradigm": "unseen_combination",
+   "program_spec": "neg(square(v))",
+   "provenance": "mission cycle 1921",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1922,
+   "paradigm": "hidden_precondition",
+   "program_spec": "square(v)",
+   "provenance": "mission cycle 1922",
+   "sealed_accuracy": 0.8,
+   "verified": true
+  },
+  {
+   "cycle": 1923,
+   "paradigm": "delayed_effect",
+   "program_spec": "double(seq.lag2)",
+   "provenance": "mission cycle 1923",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1924,
+   "paradigm": "conflicting_observations",
+   "program_spec": "dec(readings.mean)",
+   "provenance": "mission cycle 1924",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1925,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then double(v) else parity(v)",
+   "provenance": "mission cycle 1925",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1926,
+   "paradigm": "partial_observability",
+   "program_spec": "dec(hidden_inferred)",
+   "provenance": "mission cycle 1926",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1927,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[min_cost]",
+   "provenance": "mission cycle 1927",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1928,
+   "paradigm": "unseen_rule",
+   "program_spec": "cube(v)",
+   "provenance": "mission cycle 1928",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1929,
+   "paradigm": "unseen_combination",
+   "program_spec": "mod3(dec(v))",
+   "provenance": "mission cycle 1929",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1931,
+   "paradigm": "delayed_effect",
+   "program_spec": "clamp09(seq.lag1)",
+   "provenance": "mission cycle 1931",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1932,
+   "paradigm": "conflicting_observations",
+   "program_spec": "double(readings.mode)",
+   "provenance": "mission cycle 1932",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1933,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then dec(v) else tens(v)",
+   "provenance": "mission cycle 1933",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1934,
+   "paradigm": "partial_observability",
+   "program_spec": "abs(hidden_inferred)",
+   "provenance": "mission cycle 1934",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1935,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_value]",
+   "provenance": "mission cycle 1935",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1936,
+   "paradigm": "unseen_rule",
+   "program_spec": "half(v)",
+   "provenance": "mission cycle 1936",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1937,
+   "paradigm": "unseen_combination",
+   "program_spec": "neg(digitsum(v))",
+   "provenance": "mission cycle 1937",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1939,
+   "paradigm": "delayed_effect",
+   "program_spec": "dec(seq.lag1)",
+   "provenance": "mission cycle 1939",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1941,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then double(v) else digitsum(v)",
+   "provenance": "mission cycle 1941",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1942,
+   "paradigm": "partial_observability",
+   "program_spec": "mod5(hidden_inferred)",
+   "provenance": "mission cycle 1942",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1943,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_ratio]",
+   "provenance": "mission cycle 1943",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1944,
+   "paradigm": "unseen_rule",
+   "program_spec": "dec(v)",
+   "provenance": "mission cycle 1944",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1945,
+   "paradigm": "unseen_combination",
+   "program_spec": "abs(half(v))",
+   "provenance": "mission cycle 1945",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1947,
+   "paradigm": "delayed_effect",
+   "program_spec": "square(seq.lag2)",
+   "provenance": "mission cycle 1947",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1948,
+   "paradigm": "conflicting_observations",
+   "program_spec": "half(readings.mode)",
+   "provenance": "mission cycle 1948",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1949,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then parity(v) else dec(v)",
+   "provenance": "mission cycle 1949",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1950,
+   "paradigm": "partial_observability",
+   "program_spec": "abs(hidden_inferred)",
+   "provenance": "mission cycle 1950",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1951,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_ratio]",
+   "provenance": "mission cycle 1951",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1952,
+   "paradigm": "unseen_rule",
+   "program_spec": "mod3(v)",
+   "provenance": "mission cycle 1952",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1953,
+   "paradigm": "unseen_combination",
+   "program_spec": "parity(inc(v))",
+   "provenance": "mission cycle 1953",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1954,
+   "paradigm": "hidden_precondition",
+   "program_spec": "digitsum(v)",
+   "provenance": "mission cycle 1954",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1955,
+   "paradigm": "delayed_effect",
+   "program_spec": "mod3(seq.lag1)",
+   "provenance": "mission cycle 1955",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1956,
+   "paradigm": "conflicting_observations",
+   "program_spec": "mod5(readings.mode)",
+   "provenance": "mission cycle 1956",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1957,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then abs(v) else square(v)",
+   "provenance": "mission cycle 1957",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1958,
+   "paradigm": "partial_observability",
+   "program_spec": "dec(hidden_inferred)",
+   "provenance": "mission cycle 1958",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1959,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_value]",
+   "provenance": "mission cycle 1959",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1960,
+   "paradigm": "unseen_rule",
+   "program_spec": "identity(v)",
+   "provenance": "mission cycle 1960",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1961,
+   "paradigm": "unseen_combination",
+   "program_spec": "square(double(v))",
+   "provenance": "mission cycle 1961",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1963,
+   "paradigm": "delayed_effect",
+   "program_spec": "mod3(seq.lag3)",
+   "provenance": "mission cycle 1963",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1964,
+   "paradigm": "conflicting_observations",
+   "program_spec": "square(readings.median)",
+   "provenance": "mission cycle 1964",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1965,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then inc(v) else identity(v)",
+   "provenance": "mission cycle 1965",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1966,
+   "paradigm": "partial_observability",
+   "program_spec": "mod5(hidden_inferred)",
+   "provenance": "mission cycle 1966",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1967,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[count_feasible]",
+   "provenance": "mission cycle 1967",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1968,
+   "paradigm": "unseen_rule",
+   "program_spec": "cube(v)",
+   "provenance": "mission cycle 1968",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1969,
+   "paradigm": "unseen_combination",
+   "program_spec": "inc(abs(v))",
+   "provenance": "mission cycle 1969",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1971,
+   "paradigm": "delayed_effect",
+   "program_spec": "abs(seq.lag3)",
+   "provenance": "mission cycle 1971",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1972,
+   "paradigm": "conflicting_observations",
+   "program_spec": "inc(readings.median)",
+   "provenance": "mission cycle 1972",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1973,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then square(v) else inc(v)",
+   "provenance": "mission cycle 1973",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1974,
+   "paradigm": "partial_observability",
+   "program_spec": "neg(hidden_inferred)",
+   "provenance": "mission cycle 1974",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1975,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[count_feasible]",
+   "provenance": "mission cycle 1975",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1976,
+   "paradigm": "unseen_rule",
+   "program_spec": "square(v)",
+   "provenance": "mission cycle 1976",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1977,
+   "paradigm": "unseen_combination",
+   "program_spec": "abs(inc(v))",
+   "provenance": "mission cycle 1977",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1979,
+   "paradigm": "delayed_effect",
+   "program_spec": "clamp09(seq.lag3)",
+   "provenance": "mission cycle 1979",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1980,
+   "paradigm": "conflicting_observations",
+   "program_spec": "digitsum(readings.mode)",
+   "provenance": "mission cycle 1980",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1981,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then double(v) else identity(v)",
+   "provenance": "mission cycle 1981",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1982,
+   "paradigm": "partial_observability",
+   "program_spec": "square(hidden_inferred)",
+   "provenance": "mission cycle 1982",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1983,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_value]",
+   "provenance": "mission cycle 1983",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1984,
+   "paradigm": "unseen_rule",
+   "program_spec": "neg(v)",
+   "provenance": "mission cycle 1984",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1985,
+   "paradigm": "unseen_combination",
+   "program_spec": "double(mod5(v))",
+   "provenance": "mission cycle 1985",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1987,
+   "paradigm": "delayed_effect",
+   "program_spec": "digitsum(seq.lag1)",
+   "provenance": "mission cycle 1987",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1988,
+   "paradigm": "conflicting_observations",
+   "program_spec": "neg(readings.mean)",
+   "provenance": "mission cycle 1988",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1989,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then identity(v) else parity(v)",
+   "provenance": "mission cycle 1989",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1990,
+   "paradigm": "partial_observability",
+   "program_spec": "parity(hidden_inferred)",
+   "provenance": "mission cycle 1990",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1991,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_ratio]",
+   "provenance": "mission cycle 1991",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1992,
+   "paradigm": "unseen_rule",
+   "program_spec": "mod5(v)",
+   "provenance": "mission cycle 1992",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1993,
+   "paradigm": "unseen_combination",
+   "program_spec": "clamp09(neg(v))",
+   "provenance": "mission cycle 1993",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1995,
+   "paradigm": "delayed_effect",
+   "program_spec": "identity(seq.lag1)",
+   "provenance": "mission cycle 1995",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1996,
+   "paradigm": "conflicting_observations",
+   "program_spec": "double(readings.mode)",
+   "provenance": "mission cycle 1996",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1997,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then digitsum(v) else identity(v)",
+   "provenance": "mission cycle 1997",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1998,
+   "paradigm": "partial_observability",
+   "program_spec": "dec(hidden_inferred)",
+   "provenance": "mission cycle 1998",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 1999,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_value_then_min_cost]",
+   "provenance": "mission cycle 1999",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2000,
+   "paradigm": "unseen_rule",
+   "program_spec": "mod3(v)",
+   "provenance": "mission cycle 2000",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2001,
+   "paradigm": "unseen_combination",
+   "program_spec": "digitsum(inc(v))",
+   "provenance": "mission cycle 2001",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2002,
+   "paradigm": "hidden_precondition",
+   "program_spec": "half(v)",
+   "provenance": "mission cycle 2002",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2003,
+   "paradigm": "delayed_effect",
+   "program_spec": "double(seq.lag3)",
+   "provenance": "mission cycle 2003",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2004,
+   "paradigm": "conflicting_observations",
+   "program_spec": "tens(readings.lag2)",
+   "provenance": "mission cycle 2004",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2005,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then tens(v) else digitsum(v)",
+   "provenance": "mission cycle 2005",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2006,
+   "paradigm": "partial_observability",
+   "program_spec": "half(hidden_inferred)",
+   "provenance": "mission cycle 2006",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2007,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_value]",
+   "provenance": "mission cycle 2007",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2008,
+   "paradigm": "unseen_rule",
+   "program_spec": "half(v)",
+   "provenance": "mission cycle 2008",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2009,
+   "paradigm": "unseen_combination",
+   "program_spec": "digitsum(double(v))",
+   "provenance": "mission cycle 2009",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2011,
+   "paradigm": "delayed_effect",
+   "program_spec": "abs(seq.lag3)",
+   "provenance": "mission cycle 2011",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2012,
+   "paradigm": "conflicting_observations",
+   "program_spec": "neg(readings.mode)",
+   "provenance": "mission cycle 2012",
+   "sealed_accuracy": 0.8,
+   "verified": true
+  },
+  {
+   "cycle": 2013,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then inc(v) else double(v)",
+   "provenance": "mission cycle 2013",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2014,
+   "paradigm": "partial_observability",
+   "program_spec": "mod5(hidden_inferred)",
+   "provenance": "mission cycle 2014",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2015,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_value]",
+   "provenance": "mission cycle 2015",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2016,
+   "paradigm": "unseen_rule",
+   "program_spec": "sign(v)",
+   "provenance": "mission cycle 2016",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2017,
+   "paradigm": "unseen_combination",
+   "program_spec": "clamp09(half(v))",
+   "provenance": "mission cycle 2017",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2018,
+   "paradigm": "hidden_precondition",
+   "program_spec": "square(v)",
+   "provenance": "mission cycle 2018",
+   "sealed_accuracy": 0.6,
+   "verified": false
+  },
+  {
+   "cycle": 2019,
+   "paradigm": "delayed_effect",
+   "program_spec": "square(seq.lag3)",
+   "provenance": "mission cycle 2019",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2020,
+   "paradigm": "conflicting_observations",
+   "program_spec": "neg(readings.mode)",
+   "provenance": "mission cycle 2020",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2021,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then identity(v) else square(v)",
+   "provenance": "mission cycle 2021",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2022,
+   "paradigm": "partial_observability",
+   "program_spec": "mod5(hidden_inferred)",
+   "provenance": "mission cycle 2022",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2023,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_ratio]",
+   "provenance": "mission cycle 2023",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2024,
+   "paradigm": "unseen_rule",
+   "program_spec": "digitsum(v)",
+   "provenance": "mission cycle 2024",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2025,
+   "paradigm": "unseen_combination",
+   "program_spec": "square(v)",
+   "provenance": "mission cycle 2025",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2026,
+   "paradigm": "hidden_precondition",
+   "program_spec": "mod3(v)",
+   "provenance": "mission cycle 2026",
+   "sealed_accuracy": 0.6,
+   "verified": false
+  },
+  {
+   "cycle": 2027,
+   "paradigm": "delayed_effect",
+   "program_spec": "double(seq.lag1)",
+   "provenance": "mission cycle 2027",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2028,
+   "paradigm": "conflicting_observations",
+   "program_spec": "digitsum(readings.mean)",
+   "provenance": "mission cycle 2028",
+   "sealed_accuracy": 0.8,
+   "verified": true
+  },
+  {
+   "cycle": 2029,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then identity(v) else half(v)",
+   "provenance": "mission cycle 2029",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2030,
+   "paradigm": "partial_observability",
+   "program_spec": "inc(hidden_inferred)",
+   "provenance": "mission cycle 2030",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2031,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_value]",
+   "provenance": "mission cycle 2031",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2032,
+   "paradigm": "unseen_rule",
+   "program_spec": "double(v)",
+   "provenance": "mission cycle 2032",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2033,
+   "paradigm": "unseen_combination",
+   "program_spec": "inc(tens(v))",
+   "provenance": "mission cycle 2033",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2034,
+   "paradigm": "hidden_precondition",
+   "program_spec": "mod5(v)",
+   "provenance": "mission cycle 2034",
+   "sealed_accuracy": 0.8,
+   "verified": true
+  },
+  {
+   "cycle": 2035,
+   "paradigm": "delayed_effect",
+   "program_spec": "neg(seq.lag1)",
+   "provenance": "mission cycle 2035",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2036,
+   "paradigm": "conflicting_observations",
+   "program_spec": "square(readings.median)",
+   "provenance": "mission cycle 2036",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2037,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then mod3(v) else digitsum(v)",
+   "provenance": "mission cycle 2037",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2038,
+   "paradigm": "partial_observability",
+   "program_spec": "square(hidden_inferred)",
+   "provenance": "mission cycle 2038",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2039,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_ratio]",
+   "provenance": "mission cycle 2039",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2040,
+   "paradigm": "unseen_rule",
+   "program_spec": "dec(v)",
+   "provenance": "mission cycle 2040",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2041,
+   "paradigm": "unseen_combination",
+   "program_spec": "digitsum(v)",
+   "provenance": "mission cycle 2041",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2042,
+   "paradigm": "hidden_precondition",
+   "program_spec": "mod5(v)",
+   "provenance": "mission cycle 2042",
+   "sealed_accuracy": 0.6,
+   "verified": false
+  },
+  {
+   "cycle": 2043,
+   "paradigm": "delayed_effect",
+   "program_spec": "inc(seq.lag2)",
+   "provenance": "mission cycle 2043",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2044,
+   "paradigm": "conflicting_observations",
+   "program_spec": "half(readings.mean)",
+   "provenance": "mission cycle 2044",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2045,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then identity(v) else dec(v)",
+   "provenance": "mission cycle 2045",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2046,
+   "paradigm": "partial_observability",
+   "program_spec": "digitsum(hidden_inferred)",
+   "provenance": "mission cycle 2046",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2047,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_value]",
+   "provenance": "mission cycle 2047",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2048,
+   "paradigm": "unseen_rule",
+   "program_spec": "tens(v)",
+   "provenance": "mission cycle 2048",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2049,
+   "paradigm": "unseen_combination",
+   "program_spec": "parity(double(v))",
+   "provenance": "mission cycle 2049",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2050,
+   "paradigm": "hidden_precondition",
+   "program_spec": "clamp09(v)",
+   "provenance": "mission cycle 2050",
+   "sealed_accuracy": 0.6,
+   "verified": false
+  },
+  {
+   "cycle": 2051,
+   "paradigm": "delayed_effect",
+   "program_spec": "parity(seq.lag2)",
+   "provenance": "mission cycle 2051",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2052,
+   "paradigm": "conflicting_observations",
+   "program_spec": "abs(readings.mode)",
+   "provenance": "mission cycle 2052",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2053,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then double(v) else mod3(v)",
+   "provenance": "mission cycle 2053",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2054,
+   "paradigm": "partial_observability",
+   "program_spec": "clamp09(hidden_inferred)",
+   "provenance": "mission cycle 2054",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2055,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[count_feasible]",
+   "provenance": "mission cycle 2055",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2056,
+   "paradigm": "unseen_rule",
+   "program_spec": "abs(v)",
+   "provenance": "mission cycle 2056",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2057,
+   "paradigm": "unseen_combination",
+   "program_spec": "mod3(v)",
+   "provenance": "mission cycle 2057",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2058,
+   "paradigm": "hidden_precondition",
+   "program_spec": "identity(v)",
+   "provenance": "mission cycle 2058",
+   "sealed_accuracy": 0.8,
+   "verified": true
+  },
+  {
+   "cycle": 2059,
+   "paradigm": "delayed_effect",
+   "program_spec": "neg(seq.lag3)",
+   "provenance": "mission cycle 2059",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2060,
+   "paradigm": "conflicting_observations",
+   "program_spec": "dec(readings.mode)",
+   "provenance": "mission cycle 2060",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2061,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then clamp09(v) else square(v)",
+   "provenance": "mission cycle 2061",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2062,
+   "paradigm": "partial_observability",
+   "program_spec": "clamp09(hidden_inferred)",
+   "provenance": "mission cycle 2062",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2063,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_value]",
+   "provenance": "mission cycle 2063",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2064,
+   "paradigm": "unseen_rule",
+   "program_spec": "tens(v)",
+   "provenance": "mission cycle 2064",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2065,
+   "paradigm": "unseen_combination",
+   "program_spec": "mod3(v)",
+   "provenance": "mission cycle 2065",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2066,
+   "paradigm": "hidden_precondition",
+   "program_spec": "inc(v)",
+   "provenance": "mission cycle 2066",
+   "sealed_accuracy": 0.6,
+   "verified": false
+  },
+  {
+   "cycle": 2067,
+   "paradigm": "delayed_effect",
+   "program_spec": "inc(seq.lag2)",
+   "provenance": "mission cycle 2067",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2068,
+   "paradigm": "conflicting_observations",
+   "program_spec": "dec(readings.median)",
+   "provenance": "mission cycle 2068",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2069,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then tens(v) else neg(v)",
+   "provenance": "mission cycle 2069",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2070,
+   "paradigm": "partial_observability",
+   "program_spec": "identity(hidden_inferred)",
+   "provenance": "mission cycle 2070",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2071,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_value]",
+   "provenance": "mission cycle 2071",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2072,
+   "paradigm": "unseen_rule",
+   "program_spec": "is_gt20(v)",
+   "provenance": "mission cycle 2072",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2073,
+   "paradigm": "unseen_combination",
+   "program_spec": "parity(double(v))",
+   "provenance": "mission cycle 2073",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2074,
+   "paradigm": "hidden_precondition",
+   "program_spec": "double(v)",
+   "provenance": "mission cycle 2074",
+   "sealed_accuracy": 0.6,
+   "verified": false
+  },
+  {
+   "cycle": 2075,
+   "paradigm": "delayed_effect",
+   "program_spec": "abs(seq.lag3)",
+   "provenance": "mission cycle 2075",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2076,
+   "paradigm": "conflicting_observations",
+   "program_spec": "parity(readings.median)",
+   "provenance": "mission cycle 2076",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2077,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then mod3(v) else inc(v)",
+   "provenance": "mission cycle 2077",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2078,
+   "paradigm": "partial_observability",
+   "program_spec": "double(hidden_inferred)",
+   "provenance": "mission cycle 2078",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2079,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[count_feasible]",
+   "provenance": "mission cycle 2079",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2080,
+   "paradigm": "unseen_rule",
+   "program_spec": "parity(v)",
+   "provenance": "mission cycle 2080",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2081,
+   "paradigm": "unseen_combination",
+   "program_spec": "double(abs(v))",
+   "provenance": "mission cycle 2081",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2082,
+   "paradigm": "hidden_precondition",
+   "program_spec": "dec(v)",
+   "provenance": "mission cycle 2082",
+   "sealed_accuracy": 0.8,
+   "verified": true
+  },
+  {
+   "cycle": 2083,
+   "paradigm": "delayed_effect",
+   "program_spec": "square(seq.lag2)",
+   "provenance": "mission cycle 2083",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2084,
+   "paradigm": "conflicting_observations",
+   "program_spec": "dec(readings.mean)",
+   "provenance": "mission cycle 2084",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2085,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then mod3(v) else abs(v)",
+   "provenance": "mission cycle 2085",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2086,
+   "paradigm": "partial_observability",
+   "program_spec": "neg(hidden_inferred)",
+   "provenance": "mission cycle 2086",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2087,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[min_cost]",
+   "provenance": "mission cycle 2087",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2088,
+   "paradigm": "unseen_rule",
+   "program_spec": "neg(v)",
+   "provenance": "mission cycle 2088",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2089,
+   "paradigm": "unseen_combination",
+   "program_spec": "half(dec(v))",
+   "provenance": "mission cycle 2089",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2090,
+   "paradigm": "hidden_precondition",
+   "program_spec": "digitsum(v)",
+   "provenance": "mission cycle 2090",
+   "sealed_accuracy": 0.8,
+   "verified": true
+  },
+  {
+   "cycle": 2091,
+   "paradigm": "delayed_effect",
+   "program_spec": "abs(seq.lag1)",
+   "provenance": "mission cycle 2091",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2092,
+   "paradigm": "conflicting_observations",
+   "program_spec": "mod5(readings.mode)",
+   "provenance": "mission cycle 2092",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2093,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then double(v) else square(v)",
+   "provenance": "mission cycle 2093",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2094,
+   "paradigm": "partial_observability",
+   "program_spec": "dec(hidden_inferred)",
+   "provenance": "mission cycle 2094",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2095,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[min_cost]",
+   "provenance": "mission cycle 2095",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2096,
+   "paradigm": "unseen_rule",
+   "program_spec": "identity(v)",
+   "provenance": "mission cycle 2096",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2097,
+   "paradigm": "unseen_combination",
+   "program_spec": "identity(v)",
+   "provenance": "mission cycle 2097",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2098,
+   "paradigm": "hidden_precondition",
+   "program_spec": "inc(v)",
+   "provenance": "mission cycle 2098",
+   "sealed_accuracy": 0.8,
+   "verified": true
+  },
+  {
+   "cycle": 2099,
+   "paradigm": "delayed_effect",
+   "program_spec": "mod3(seq.lag2)",
+   "provenance": "mission cycle 2099",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2100,
+   "paradigm": "conflicting_observations",
+   "program_spec": "abs(readings.mean)",
+   "provenance": "mission cycle 2100",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2101,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then identity(v) else half(v)",
+   "provenance": "mission cycle 2101",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2102,
+   "paradigm": "partial_observability",
+   "program_spec": "clamp09(hidden_inferred)",
+   "provenance": "mission cycle 2102",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2103,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[min_cost]",
+   "provenance": "mission cycle 2103",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2104,
+   "paradigm": "unseen_rule",
+   "program_spec": "neg(v)",
+   "provenance": "mission cycle 2104",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2105,
+   "paradigm": "unseen_combination",
+   "program_spec": "parity(v)",
+   "provenance": "mission cycle 2105",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2106,
+   "paradigm": "hidden_precondition",
+   "program_spec": "half(v)",
+   "provenance": "mission cycle 2106",
+   "sealed_accuracy": 0.6,
+   "verified": false
+  },
+  {
+   "cycle": 2107,
+   "paradigm": "delayed_effect",
+   "program_spec": "double(seq.lag3)",
+   "provenance": "mission cycle 2107",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2108,
+   "paradigm": "conflicting_observations",
+   "program_spec": "clamp09(readings.mean)",
+   "provenance": "mission cycle 2108",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2109,
+   "paradigm": "changing_environment",
+   "program_spec": "digitsum(v)",
+   "provenance": "mission cycle 2109",
+   "sealed_accuracy": 0.2,
+   "verified": false
+  },
+  {
+   "cycle": 2110,
+   "paradigm": "partial_observability",
+   "program_spec": "parity(hidden_inferred)",
+   "provenance": "mission cycle 2110",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2111,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_value]",
+   "provenance": "mission cycle 2111",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2112,
+   "paradigm": "unseen_rule",
+   "program_spec": "parity(v)",
+   "provenance": "mission cycle 2112",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2113,
+   "paradigm": "unseen_combination",
+   "program_spec": "mod3(v)",
+   "provenance": "mission cycle 2113",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2114,
+   "paradigm": "hidden_precondition",
+   "program_spec": "inc(v)",
+   "provenance": "mission cycle 2114",
+   "sealed_accuracy": 0.4,
+   "verified": false
+  },
+  {
+   "cycle": 2115,
+   "paradigm": "delayed_effect",
+   "program_spec": "clamp09(seq.lag1)",
+   "provenance": "mission cycle 2115",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2116,
+   "paradigm": "conflicting_observations",
+   "program_spec": "parity(readings.median)",
+   "provenance": "mission cycle 2116",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2117,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then double(v) else digitsum(v)",
+   "provenance": "mission cycle 2117",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2118,
+   "paradigm": "partial_observability",
+   "program_spec": "clamp09(hidden_inferred)",
+   "provenance": "mission cycle 2118",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2119,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_value]",
+   "provenance": "mission cycle 2119",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2120,
+   "paradigm": "unseen_rule",
+   "program_spec": "half(v)",
+   "provenance": "mission cycle 2120",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2121,
+   "paradigm": "unseen_combination",
+   "program_spec": "parity(v)",
+   "provenance": "mission cycle 2121",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2122,
+   "paradigm": "hidden_precondition",
+   "program_spec": "neg(v)",
+   "provenance": "mission cycle 2122",
+   "sealed_accuracy": 0.6,
+   "verified": false
+  },
+  {
+   "cycle": 2123,
+   "paradigm": "delayed_effect",
+   "program_spec": "inc(seq.lag1)",
+   "provenance": "mission cycle 2123",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2124,
+   "paradigm": "conflicting_observations",
+   "program_spec": "inc(readings.mean)",
+   "provenance": "mission cycle 2124",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2125,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then mod3(v) else mod5(v)",
+   "provenance": "mission cycle 2125",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2126,
+   "paradigm": "partial_observability",
+   "program_spec": "inc(hidden_inferred)",
+   "provenance": "mission cycle 2126",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2127,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_ratio]",
+   "provenance": "mission cycle 2127",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2128,
+   "paradigm": "unseen_rule",
+   "program_spec": "neg(v)",
+   "provenance": "mission cycle 2128",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2129,
+   "paradigm": "unseen_combination",
+   "program_spec": "square(tens(v))",
+   "provenance": "mission cycle 2129",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2130,
+   "paradigm": "hidden_precondition",
+   "program_spec": "neg(v)",
+   "provenance": "mission cycle 2130",
+   "sealed_accuracy": 0.2,
+   "verified": false
+  },
+  {
+   "cycle": 2131,
+   "paradigm": "delayed_effect",
+   "program_spec": "half(seq.lag3)",
+   "provenance": "mission cycle 2131",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2132,
+   "paradigm": "conflicting_observations",
+   "program_spec": "double(readings.mode)",
+   "provenance": "mission cycle 2132",
+   "sealed_accuracy": 0.8,
+   "verified": true
+  },
+  {
+   "cycle": 2133,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then square(v) else double(v)",
+   "provenance": "mission cycle 2133",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2134,
+   "paradigm": "partial_observability",
+   "program_spec": "neg(hidden_inferred)",
+   "provenance": "mission cycle 2134",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2135,
+   "paradigm": "resource_constraint",
+   "program_spec": "constraint[max_value_then_min_cost]",
+   "provenance": "mission cycle 2135",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2136,
+   "paradigm": "unseen_rule",
+   "program_spec": "digitsum(v)",
+   "provenance": "mission cycle 2136",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2137,
+   "paradigm": "unseen_combination",
+   "program_spec": "dec(abs(v))",
+   "provenance": "mission cycle 2137",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2138,
+   "paradigm": "hidden_precondition",
+   "program_spec": "neg(v)",
+   "provenance": "mission cycle 2138",
+   "sealed_accuracy": 0.6,
+   "verified": false
+  },
+  {
+   "cycle": 2139,
+   "paradigm": "delayed_effect",
+   "program_spec": "square(seq.lag3)",
+   "provenance": "mission cycle 2139",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2140,
+   "paradigm": "conflicting_observations",
+   "program_spec": "identity(readings.mode)",
+   "provenance": "mission cycle 2140",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2141,
+   "paradigm": "changing_environment",
+   "program_spec": "if regime in first-category then digitsum(v) else inc(v)",
+   "provenance": "mission cycle 2141",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  },
+  {
+   "cycle": 2142,
+   "paradigm": "partial_observability",
+   "program_spec": "digitsum(hidden_inferred)",
+   "provenance": "mission cycle 2142",
+   "sealed_accuracy": 1.0,
+   "verified": true
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{
+ "schema": "cain42.e168.signatures.v1",
+ "pubkey_ed25519": "20ebe9cc75893de89d052ac245def8fa5c10d15ea9708ba05ab909cca1b3d6d4",
+ "pubkey_fingerprint": "20ebe9cc75893de8",
+ "signature": "0348a17dd8161b8990a3500745608a10a20fcadb325cbb284ad52741936b95a6fe3eb81f38ab8df729990cf406dff07ee8da356d5c2ff28d555594edd6478a03",
+ "key_note": "self-generated for E168 (integrity, not third-party identity)"
+}

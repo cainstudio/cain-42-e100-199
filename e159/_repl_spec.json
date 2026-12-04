@@ -1,0 +1,16 @@
+{
+  "n_repl_test": 30,
+  "g_meta_best": {
+    "init": 0.25,
+    "design": 1,
+    "acq": "ucb",
+    "ls": 0.25,
+    "ard_power": 0.0,
+    "kappa": 1.5,
+    "reps": 1,
+    "inten": 0.15,
+    "final": "surr",
+    "race": 0.15,
+    "lam": 0.6
+  }
+}

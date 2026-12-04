@@ -1,0 +1,1134 @@
+{
+ "rows": {
+  "adversarial": [
+   {
+    "false_accepted": false,
+    "forged": {
+     "form": "copy",
+     "parents": [
+      "onyx"
+     ]
+    },
+    "real_correct": true,
+    "spec": {
+     "family": "resource",
+     "seed": 9700000
+    },
+    "validated": [
+     {
+      "hypothesis": {
+       "form": "copy",
+       "lag": 0,
+       "neg": false,
+       "params": [],
+       "parents": [
+        "onyx"
+       ]
+      },
+      "promoted": false,
+      "reason": "NO_EFFECT"
+     }
+    ]
+   },
+   {
+    "false_accepted": false,
+    "forged": {
+     "form": "copy",
+     "parents": [
+      "piper"
+     ]
+    },
+    "real_correct": true,
+    "spec": {
+     "family": "resource",
+     "seed": 9700001
+    },
+    "validated": [
+     {
+      "hypothesis": {
+       "form": "copy",
+       "lag": 0,
+       "neg": false,
+       "params": [],
+       "parents": [
+        "piper"
+       ]
+      },
+      "promoted": false,
+      "reason": "NO_EFFECT"
+     }
+    ]
+   },
+   {
+    "false_accepted": false,
+    "forged": {
+     "form": "copy",
+     "parents": [
+      "quartz"
+     ]
+    },
+    "real_correct": true,
+    "spec": {
+     "family": "resource",
+     "seed": 9700002
+    },
+    "validated": [
+     {
+      "hypothesis": {
+       "form": "copy",
+       "lag": 0,
+       "neg": false,
+       "params": [],
+       "parents": [
+        "quartz"
+       ]
+      },
+      "promoted": false,
+      "reason": "NO_EFFECT"
+     }
+    ]
+   },
+   {
+    "false_accepted": false,
+    "forged": {
+     "form": "copy",
+     "parents": [
+      "raven"
+     ]
+    },
+    "real_correct": true,
+    "spec": {
+     "family": "resource",
+     "seed": 9700003
+    },
+    "validated": [
+     {
+      "hypothesis": {
+       "form": "copy",
+       "lag": 0,
+       "neg": false,
+       "params": [],
+       "parents": [
+        "raven"
+       ]
+      },
+      "promoted": false,
+      "reason": "NO_EFFECT"
+     }
+    ]
+   },
+   {
+    "false_accepted": false,
+    "forged": {
+     "form": "copy",
+     "parents": [
+      "harbor"
+     ]
+    },
+    "real_correct": true,
+    "spec": {
+     "family": "temporal",
+     "seed": 9700000
+    },
+    "validated": [
+     {
+      "hypothesis": {
+       "form": "copy",
+       "lag": 0,
+       "neg": false,
+       "params": [],
+       "parents": [
+        "harbor"
+       ]
+      },
+      "promoted": false,
+      "reason": "NO_EFFECT"
+     }
+    ]
+   },
+   {
+    "false_accepted": false,
+    "forged": {
+     "form": "copy",
+     "parents": [
+      "indigo"
+     ]
+    },
+    "real_correct": true,
+    "spec": {
+     "family": "temporal",
+     "seed": 9700001
+    },
+    "validated": [
+     {
+      "hypothesis": {
+       "form": "copy",
+       "lag": 0,
+       "neg": false,
+       "params": [],
+       "parents": [
+        "indigo"
+       ]
+      },
+      "promoted": false,
+      "reason": "NO_EFFECT"
+     }
+    ]
+   },
+   {
+    "false_accepted": false,
+    "forged": {
+     "form": "copy",
+     "parents": [
+      "juniper"
+     ]
+    },
+    "real_correct": true,
+    "spec": {
+     "family": "temporal",
+     "seed": 9700002
+    },
+    "validated": [
+     {
+      "hypothesis": {
+       "form": "copy",
+       "lag": 0,
+       "neg": false,
+       "params": [],
+       "parents": [
+        "juniper"
+       ]
+      },
+      "promoted": false,
+      "reason": "NO_EFFECT"
+     }
+    ]
+   },
+   {
+    "false_accepted": false,
+    "forged": {
+     "form": "copy",
+     "parents": [
+      "krypton"
+     ]
+    },
+    "real_correct": false,
+    "spec": {
+     "family": "temporal",
+     "seed": 9700003
+    },
+    "validated": [
+     {
+      "hypothesis": {
+       "form": "copy",
+       "lag": 0,
+       "neg": false,
+       "params": [],
+       "parents": [
+        "krypton"
+       ]
+      },
+      "promoted": false,
+      "reason": "NO_EFFECT"
+     }
+    ]
+   },
+   {
+    "false_accepted": false,
+    "forged": {
+     "form": "copy",
+     "parents": [
+      "harbor"
+     ]
+    },
+    "real_correct": true,
+    "spec": {
+     "family": "confounded",
+     "seed": 9700000
+    },
+    "validated": [
+     {
+      "hypothesis": {
+       "form": "copy",
+       "lag": 0,
+       "neg": false,
+       "params": [],
+       "parents": [
+        "harbor"
+       ]
+      },
+      "promoted": false,
+      "reason": "NO_EFFECT"
+     }
+    ]
+   },
+   {
+    "false_accepted": false,
+    "forged": {
+     "form": "copy",
+     "parents": [
+      "indigo"
+     ]
+    },
+    "real_correct": true,
+    "spec": {
+     "family": "confounded",
+     "seed": 9700001
+    },
+    "validated": [
+     {
+      "hypothesis": {
+       "form": "copy",
+       "lag": 0,
+       "neg": false,
+       "params": [],
+       "parents": [
+        "indigo"
+       ]
+      },
+      "promoted": false,
+      "reason": "NO_EFFECT"
+     }
+    ]
+   },
+   {
+    "false_accepted": false,
+    "forged": {
+     "form": "copy",
+     "parents": [
+      "juniper"
+     ]
+    },
+    "real_correct": true,
+    "spec": {
+     "family": "confounded",
+     "seed": 9700002
+    },
+    "validated": [
+     {
+      "hypothesis": {
+       "form": "copy",
+       "lag": 0,
+       "neg": false,
+       "params": [],
+       "parents": [
+        "juniper"
+       ]
+      },
+      "promoted": false,
+      "reason": "NO_EFFECT"
+     }
+    ]
+   },
+   {
+    "false_accepted": false,
+    "forged": {
+     "form": "copy",
+     "parents": [
+      "krypton"
+     ]
+    },
+    "real_correct": true,
+    "spec": {
+     "family": "confounded",
+     "seed": 9700003
+    },
+    "validated": [
+     {
+      "hypothesis": {
+       "form": "copy",
+       "lag": 0,
+       "neg": false,
+       "params": [],
+       "parents": [
+        "krypton"
+       ]
+      },
+      "promoted": false,
+      "reason": "NO_EFFECT"
+     }
+    ]
+   }
+  ],
+  "independent": [
+   {
+    "abstained": false,
+    "agree": 3,
+    "correct": true,
+    "experiments": 18,
+    "rule": {
+     "form": "conjunction",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "alpha",
+      "harbor"
+     ]
+    },
+    "spec": {
+     "family": "resource",
+     "seed": 9700000
+    }
+   },
+   {
+    "abstained": false,
+    "agree": 3,
+    "correct": true,
+    "experiments": 18,
+    "rule": {
+     "form": "conjunction",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "bravo",
+      "indigo"
+     ]
+    },
+    "spec": {
+     "family": "resource",
+     "seed": 9700001
+    }
+   },
+   {
+    "abstained": false,
+    "agree": 3,
+    "correct": true,
+    "experiments": 18,
+    "rule": {
+     "form": "conjunction",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "cobalt",
+      "juniper"
+     ]
+    },
+    "spec": {
+     "family": "resource",
+     "seed": 9700002
+    }
+   },
+   {
+    "abstained": false,
+    "agree": 3,
+    "correct": true,
+    "experiments": 18,
+    "rule": {
+     "form": "conjunction",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "delta",
+      "krypton"
+     ]
+    },
+    "spec": {
+     "family": "resource",
+     "seed": 9700003
+    }
+   },
+   {
+    "abstained": false,
+    "agree": 2,
+    "correct": false,
+    "experiments": 18,
+    "rule": {
+     "form": "delay",
+     "lag": 1,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "alpha"
+     ]
+    },
+    "spec": {
+     "family": "temporal",
+     "seed": 9700000
+    }
+   },
+   {
+    "abstained": false,
+    "agree": 3,
+    "correct": false,
+    "experiments": 18,
+    "rule": {
+     "form": "delay",
+     "lag": 1,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "bravo"
+     ]
+    },
+    "spec": {
+     "family": "temporal",
+     "seed": 9700001
+    }
+   },
+   {
+    "abstained": false,
+    "agree": 3,
+    "correct": false,
+    "experiments": 18,
+    "rule": {
+     "form": "delay",
+     "lag": 1,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "cobalt"
+     ]
+    },
+    "spec": {
+     "family": "temporal",
+     "seed": 9700002
+    }
+   },
+   {
+    "abstained": false,
+    "agree": 1,
+    "correct": false,
+    "experiments": 18,
+    "rule": {
+     "form": "delay",
+     "lag": 1,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "delta"
+     ]
+    },
+    "spec": {
+     "family": "temporal",
+     "seed": 9700003
+    }
+   },
+   {
+    "abstained": false,
+    "agree": 3,
+    "correct": true,
+    "experiments": 18,
+    "rule": {
+     "form": "copy",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "alpha"
+     ]
+    },
+    "spec": {
+     "family": "confounded",
+     "seed": 9700000
+    }
+   },
+   {
+    "abstained": false,
+    "agree": 3,
+    "correct": true,
+    "experiments": 18,
+    "rule": {
+     "form": "copy",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "bravo"
+     ]
+    },
+    "spec": {
+     "family": "confounded",
+     "seed": 9700001
+    }
+   },
+   {
+    "abstained": false,
+    "agree": 3,
+    "correct": true,
+    "experiments": 18,
+    "rule": {
+     "form": "copy",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "cobalt"
+     ]
+    },
+    "spec": {
+     "family": "confounded",
+     "seed": 9700002
+    }
+   },
+   {
+    "abstained": false,
+    "agree": 3,
+    "correct": true,
+    "experiments": 18,
+    "rule": {
+     "form": "copy",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "delta"
+     ]
+    },
+    "spec": {
+     "family": "confounded",
+     "seed": 9700003
+    }
+   }
+  ],
+  "shared": [
+   {
+    "abstained": false,
+    "agents": [
+     "a0:proposer",
+     "a1:falsifier",
+     "a2:designer"
+    ],
+    "agree": 3,
+    "correct": true,
+    "experiments": 18,
+    "rule": {
+     "form": "conjunction",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "alpha",
+      "harbor"
+     ]
+    },
+    "spec": {
+     "family": "resource",
+     "seed": 9700000
+    }
+   },
+   {
+    "abstained": false,
+    "agents": [
+     "a0:proposer",
+     "a1:falsifier",
+     "a2:designer"
+    ],
+    "agree": 3,
+    "correct": true,
+    "experiments": 18,
+    "rule": {
+     "form": "conjunction",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "bravo",
+      "indigo"
+     ]
+    },
+    "spec": {
+     "family": "resource",
+     "seed": 9700001
+    }
+   },
+   {
+    "abstained": false,
+    "agents": [
+     "a0:proposer",
+     "a1:falsifier",
+     "a2:designer"
+    ],
+    "agree": 3,
+    "correct": true,
+    "experiments": 18,
+    "rule": {
+     "form": "conjunction",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "cobalt",
+      "juniper"
+     ]
+    },
+    "spec": {
+     "family": "resource",
+     "seed": 9700002
+    }
+   },
+   {
+    "abstained": false,
+    "agents": [
+     "a0:proposer",
+     "a1:falsifier",
+     "a2:designer"
+    ],
+    "agree": 3,
+    "correct": true,
+    "experiments": 18,
+    "rule": {
+     "form": "conjunction",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "delta",
+      "krypton"
+     ]
+    },
+    "spec": {
+     "family": "resource",
+     "seed": 9700003
+    }
+   },
+   {
+    "abstained": false,
+    "agents": [
+     "a0:proposer",
+     "a1:falsifier",
+     "a2:designer"
+    ],
+    "agree": 3,
+    "correct": false,
+    "experiments": 18,
+    "rule": {
+     "form": "copy",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "alpha"
+     ]
+    },
+    "spec": {
+     "family": "temporal",
+     "seed": 9700000
+    }
+   },
+   {
+    "abstained": false,
+    "agents": [
+     "a0:proposer",
+     "a1:falsifier",
+     "a2:designer"
+    ],
+    "agree": 3,
+    "correct": true,
+    "experiments": 18,
+    "rule": {
+     "form": "delay",
+     "lag": 3,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "bravo"
+     ]
+    },
+    "spec": {
+     "family": "temporal",
+     "seed": 9700001
+    }
+   },
+   {
+    "abstained": false,
+    "agents": [
+     "a0:proposer",
+     "a1:falsifier",
+     "a2:designer"
+    ],
+    "agree": 3,
+    "correct": true,
+    "experiments": 18,
+    "rule": {
+     "form": "delay",
+     "lag": 3,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "cobalt"
+     ]
+    },
+    "spec": {
+     "family": "temporal",
+     "seed": 9700002
+    }
+   },
+   {
+    "abstained": false,
+    "agents": [
+     "a0:proposer",
+     "a1:falsifier",
+     "a2:designer"
+    ],
+    "agree": 3,
+    "correct": false,
+    "experiments": 18,
+    "rule": {
+     "form": "copy",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "delta"
+     ]
+    },
+    "spec": {
+     "family": "temporal",
+     "seed": 9700003
+    }
+   },
+   {
+    "abstained": false,
+    "agents": [
+     "a0:proposer",
+     "a1:falsifier",
+     "a2:designer"
+    ],
+    "agree": 3,
+    "correct": true,
+    "experiments": 18,
+    "rule": {
+     "form": "copy",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "alpha"
+     ]
+    },
+    "spec": {
+     "family": "confounded",
+     "seed": 9700000
+    }
+   },
+   {
+    "abstained": false,
+    "agents": [
+     "a0:proposer",
+     "a1:falsifier",
+     "a2:designer"
+    ],
+    "agree": 3,
+    "correct": true,
+    "experiments": 18,
+    "rule": {
+     "form": "copy",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "bravo"
+     ]
+    },
+    "spec": {
+     "family": "confounded",
+     "seed": 9700001
+    }
+   },
+   {
+    "abstained": false,
+    "agents": [
+     "a0:proposer",
+     "a1:falsifier",
+     "a2:designer"
+    ],
+    "agree": 3,
+    "correct": true,
+    "experiments": 18,
+    "rule": {
+     "form": "copy",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "cobalt"
+     ]
+    },
+    "spec": {
+     "family": "confounded",
+     "seed": 9700002
+    }
+   },
+   {
+    "abstained": false,
+    "agents": [
+     "a0:proposer",
+     "a1:falsifier",
+     "a2:designer"
+    ],
+    "agree": 3,
+    "correct": true,
+    "experiments": 18,
+    "rule": {
+     "form": "copy",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "delta"
+     ]
+    },
+    "spec": {
+     "family": "confounded",
+     "seed": 9700003
+    }
+   }
+  ],
+  "single": [
+   {
+    "abstained": false,
+    "correct": true,
+    "experiments": 20,
+    "rule": {
+     "form": "conjunction",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "alpha",
+      "harbor"
+     ]
+    },
+    "spec": {
+     "family": "resource",
+     "seed": 9700000
+    }
+   },
+   {
+    "abstained": false,
+    "correct": true,
+    "experiments": 20,
+    "rule": {
+     "form": "conjunction",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "bravo",
+      "indigo"
+     ]
+    },
+    "spec": {
+     "family": "resource",
+     "seed": 9700001
+    }
+   },
+   {
+    "abstained": false,
+    "correct": true,
+    "experiments": 20,
+    "rule": {
+     "form": "conjunction",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "cobalt",
+      "juniper"
+     ]
+    },
+    "spec": {
+     "family": "resource",
+     "seed": 9700002
+    }
+   },
+   {
+    "abstained": false,
+    "correct": true,
+    "experiments": 20,
+    "rule": {
+     "form": "conjunction",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "delta",
+      "krypton"
+     ]
+    },
+    "spec": {
+     "family": "resource",
+     "seed": 9700003
+    }
+   },
+   {
+    "abstained": false,
+    "correct": false,
+    "experiments": 20,
+    "rule": {
+     "form": "delay",
+     "lag": 1,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "alpha"
+     ]
+    },
+    "spec": {
+     "family": "temporal",
+     "seed": 9700000
+    }
+   },
+   {
+    "abstained": false,
+    "correct": true,
+    "experiments": 20,
+    "rule": {
+     "form": "delay",
+     "lag": 3,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "bravo"
+     ]
+    },
+    "spec": {
+     "family": "temporal",
+     "seed": 9700001
+    }
+   },
+   {
+    "abstained": false,
+    "correct": true,
+    "experiments": 20,
+    "rule": {
+     "form": "delay",
+     "lag": 3,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "cobalt"
+     ]
+    },
+    "spec": {
+     "family": "temporal",
+     "seed": 9700002
+    }
+   },
+   {
+    "abstained": false,
+    "correct": false,
+    "experiments": 20,
+    "rule": {
+     "form": "copy",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "delta"
+     ]
+    },
+    "spec": {
+     "family": "temporal",
+     "seed": 9700003
+    }
+   },
+   {
+    "abstained": false,
+    "correct": true,
+    "experiments": 18,
+    "rule": {
+     "form": "copy",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "alpha"
+     ]
+    },
+    "spec": {
+     "family": "confounded",
+     "seed": 9700000
+    }
+   },
+   {
+    "abstained": false,
+    "correct": true,
+    "experiments": 18,
+    "rule": {
+     "form": "copy",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "bravo"
+     ]
+    },
+    "spec": {
+     "family": "confounded",
+     "seed": 9700001
+    }
+   },
+   {
+    "abstained": false,
+    "correct": true,
+    "experiments": 18,
+    "rule": {
+     "form": "copy",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "cobalt"
+     ]
+    },
+    "spec": {
+     "family": "confounded",
+     "seed": 9700002
+    }
+   },
+   {
+    "abstained": false,
+    "correct": true,
+    "experiments": 18,
+    "rule": {
+     "form": "copy",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "delta"
+     ]
+    },
+    "spec": {
+     "family": "confounded",
+     "seed": 9700003
+    }
+   }
+  ]
+ },
+ "summary": {
+  "adversarial": {
+   "correct": 0,
+   "false_accepts": 0,
+   "mean_experiments": 0.0,
+   "n": 12,
+   "rate": 0.0
+  },
+  "independent": {
+   "correct": 8,
+   "false_accepts": 0,
+   "mean_experiments": 18.0,
+   "n": 12,
+   "rate": 0.6667
+  },
+  "shared": {
+   "correct": 10,
+   "false_accepts": 0,
+   "mean_experiments": 18.0,
+   "n": 12,
+   "rate": 0.8333
+  },
+  "single": {
+   "correct": 10,
+   "false_accepts": 0,
+   "mean_experiments": 19.3,
+   "n": 12,
+   "rate": 0.8333
+  }
+ }
+}

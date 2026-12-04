@@ -1,0 +1,413 @@
+{
+ "schema": "cain.e125.development.v1",
+ "prior": {
+  "prim": {
+   "mod5": 3,
+   "inc": 3,
+   "sign": 4,
+   "clamp09": 5,
+   "square": 2,
+   "cube": 4,
+   "tens": 2,
+   "abs": 4,
+   "neg": 3,
+   "digitsum": 3,
+   "double": 2,
+   "parity": 3,
+   "mod3": 1,
+   "mod7": 1,
+   "identity": 2,
+   "half": 2
+  },
+  "feature": {
+   "v": 20,
+   "readings.sum": 2,
+   "hidden": 5,
+   "items.max_value_min_cost": 2,
+   "readings.min": 1,
+   "items.max_value": 1,
+   "readings.mean": 1,
+   "items.count_feasible": 1,
+   "readings.max": 1,
+   "items.max_ratio": 1
+  },
+  "structure": {
+   "single": 16,
+   "chain": 4,
+   "conditional": 10,
+   "constraint": 5
+  },
+  "macro": {
+   "inc|sign": 1,
+   "inc|abs": 1,
+   "double|square": 1,
+   "half|abs": 1
+  },
+  "n_development_families": 35
+ },
+ "rows": [
+  {
+   "family_id": "DEV-000",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "mod5(v)",
+   "evaluations": 400,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-001",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "sign(inc(v))",
+   "evaluations": 400,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-002",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "if ctx then clamp09(v) else sign(v)",
+   "evaluations": 666,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-003",
+   "status": "ABSTAIN",
+   "method": "flat",
+   "program_spec": "clamp09(neg(seq.sum))",
+   "evaluations": 800,
+   "fit": 0.0,
+   "val": 0.5
+  },
+  {
+   "family_id": "DEV-004",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "clamp09(readings.sum)",
+   "evaluations": 800,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-005",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "if ctx then square(v) else cube(v)",
+   "evaluations": 666,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-006",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "clamp09(hidden)",
+   "evaluations": 342,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-007",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "constraint[max_value_min_cost]",
+   "evaluations": 5,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-008",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "tens(v)",
+   "evaluations": 400,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-009",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "abs(inc(v))",
+   "evaluations": 400,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-010",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "if ctx then neg(v) else sign(v)",
+   "evaluations": 666,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-011",
+   "status": "ABSTAIN",
+   "method": "flat",
+   "program_spec": "cube(inc(seq.mean))",
+   "evaluations": 800,
+   "fit": 0.0,
+   "val": 0.5
+  },
+  {
+   "family_id": "DEV-012",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "digitsum(readings.min)",
+   "evaluations": 800,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-013",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "if ctx then cube(v) else abs(v)",
+   "evaluations": 666,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-014",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "neg(hidden)",
+   "evaluations": 342,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-015",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "constraint[max_value]",
+   "evaluations": 5,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-016",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "clamp09(v)",
+   "evaluations": 400,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-017",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "square(double(v))",
+   "evaluations": 400,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-018",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "if ctx then neg(v) else tens(v)",
+   "evaluations": 666,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-019",
+   "status": "ABSTAIN",
+   "method": "flat",
+   "program_spec": "mod5(seq.min)",
+   "evaluations": 800,
+   "fit": 0.125,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-020",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "cube(readings.sum)",
+   "evaluations": 800,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-021",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "if ctx then parity(v) else mod3(v)",
+   "evaluations": 666,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-022",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "parity(hidden)",
+   "evaluations": 342,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-023",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "constraint[max_value_min_cost]",
+   "evaluations": 5,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-024",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "mod7(v)",
+   "evaluations": 400,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-025",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "identity(v)",
+   "evaluations": 400,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-026",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "if ctx then sign(v) else mod5(v)",
+   "evaluations": 666,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-027",
+   "status": "ABSTAIN",
+   "method": "flat",
+   "program_spec": "cube(seq.median)",
+   "evaluations": 800,
+   "fit": 0.125,
+   "val": 0.25
+  },
+  {
+   "family_id": "DEV-028",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "clamp09(readings.mean)",
+   "evaluations": 800,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-029",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "if ctx then parity(v) else cube(v)",
+   "evaluations": 666,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-030",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "inc(hidden)",
+   "evaluations": 342,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-031",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "constraint[count_feasible]",
+   "evaluations": 5,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-032",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "digitsum(v)",
+   "evaluations": 400,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-033",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "abs(half(v))",
+   "evaluations": 400,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-034",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "if ctx then identity(v) else abs(v)",
+   "evaluations": 666,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-035",
+   "status": "ABSTAIN",
+   "method": "flat",
+   "program_spec": "parity(seq.sum)",
+   "evaluations": 800,
+   "fit": 0.5,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-036",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "double(readings.max)",
+   "evaluations": 800,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-037",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "if ctx then mod5(v) else digitsum(v)",
+   "evaluations": 666,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-038",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "half(hidden)",
+   "evaluations": 342,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-039",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "constraint[max_ratio]",
+   "evaluations": 5,
+   "fit": 1.0,
+   "val": 1.0
+  }
+ ],
+ "solved": 35,
+ "n": 40,
+ "budget_per_family": 800
+}

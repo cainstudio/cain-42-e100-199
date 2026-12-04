@@ -1,0 +1,189 @@
+{
+  "all_four_consistent": true,
+  "browser_rendered_audit": {
+    "checked_at": "2026-11-24T13:19:47Z",
+    "engine": "Playwright Chromium headless",
+    "ok": true,
+    "pages": {
+      "cainstudio_e176": {
+        "desktop": {
+          "has_1050": true,
+          "has_ch": true,
+          "has_e176": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        },
+        "mobile": {
+          "has_1050": true,
+          "has_ch": true,
+          "has_e176": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        }
+      },
+      "cainstudio_home": {
+        "desktop": {
+          "has_1050": true,
+          "has_ch": true,
+          "has_e176": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        },
+        "mobile": {
+          "has_1050": true,
+          "has_ch": true,
+          "has_e176": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        }
+      },
+      "clawx_e176": {
+        "desktop": {
+          "has_1050": true,
+          "has_ch": true,
+          "has_e176": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        },
+        "mobile": {
+          "has_1050": true,
+          "has_ch": true,
+          "has_e176": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        }
+      },
+      "clawx_home": {
+        "desktop": {
+          "has_1050": true,
+          "has_ch": true,
+          "has_e176": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        },
+        "mobile": {
+          "has_1050": true,
+          "has_ch": true,
+          "has_e176": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        }
+      },
+      "huggingface_space": {
+        "desktop": {
+          "has_1050": true,
+          "has_ch": true,
+          "has_e176": false,
+          "has_merkle": true,
+          "ok": false,
+          "status": 200
+        }
+      },
+      "mcpgate_e176": {
+        "desktop": {
+          "has_1050": true,
+          "has_ch": true,
+          "has_e176": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        },
+        "mobile": {
+          "has_1050": true,
+          "has_ch": true,
+          "has_e176": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        }
+      },
+      "mcpgate_home": {
+        "desktop": {
+          "has_1050": true,
+          "has_ch": true,
+          "has_e176": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        },
+        "mobile": {
+          "has_1050": true,
+          "has_ch": true,
+          "has_e176": true,
+          "has_merkle": true,
+          "ok": true,
+          "status": 200
+        }
+      }
+    }
+  },
+  "chapters_total": 24,
+  "generated_at": "2026-11-24T13:20:51Z",
+  "manifest_merkle_root": "c21e2fccc639b3208be570c65a2bd561fd439df1240e94a1a5b154c118257869",
+  "portal_1050_verified": true,
+  "schema": "cain42.e176.public_publication_audit.v1",
+  "surfaces": {
+    "cainstudio": {
+      "https://cainstudio.online/e176-snapshot.json": {
+        "ok": true,
+        "sha256": "6cdafe0e9983d4373717183d9de187f94754452eb01a2f2b2cb818c1ee3097e2",
+        "status": 200
+      },
+      "https://cainstudio.online/e176.html": {
+        "ok": true,
+        "sha256": "92b5ef3369e8432623df8b95d0d744414d827f37564c42e9262ce1cb58d2952c",
+        "status": 200
+      },
+      "https://cainstudio.online/proof/bundle/e176-extreme-software-math-crucible-2026-11-24/E176_SIGNATURES/manifest.json": {
+        "ok": true,
+        "sha256": "1aba31bef03d8f8ac457fdb587d9bf7d0fe1f72a34f22da7924d0841155c69f8",
+        "status": 200
+      },
+      "parity": true
+    },
+    "clawx": {
+      "https://clawx.click/e176-snapshot.json": {
+        "ok": true,
+        "sha256": "6cdafe0e9983d4373717183d9de187f94754452eb01a2f2b2cb818c1ee3097e2",
+        "status": 200
+      },
+      "https://clawx.click/e176.html": {
+        "ok": true,
+        "sha256": "bae55277852d7a3f5acb61c2736c233693822b83a0a2a8ffc7d6de6b56185add",
+        "status": 200
+      },
+      "https://clawx.click/evidence/e176-extreme-software-math-crucible-2026-11-24/E176_SIGNATURES/manifest.json": {
+        "ok": true,
+        "sha256": "1aba31bef03d8f8ac457fdb587d9bf7d0fe1f72a34f22da7924d0841155c69f8",
+        "status": 200
+      },
+      "parity": true
+    },
+    "huggingface": {
+      "commit": "https://huggingface.co/spaces/vicentenoriega/CAIN-42/commit/aae34c0abf2a6c082755700acf9b539b40666a48",
+      "ok": true,
+      "space": "https://huggingface.co/spaces/vicentenoriega/CAIN-42"
+    },
+    "mcpgate": {
+      "https://mcpgate.online/e176-snapshot.json": {
+        "ok": true,
+        "sha256": "6cdafe0e9983d4373717183d9de187f94754452eb01a2f2b2cb818c1ee3097e2",
+        "status": 200
+      },
+      "https://mcpgate.online/e176.html": {
+        "ok": true,
+        "sha256": "edd3f320e6656c5353f748e40b53dbc7c03e722ad04bb1edbcbd209fe54e7a85",
+        "status": 200
+      },
+      "parity": true
+    }
+  }
+}

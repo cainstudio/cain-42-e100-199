@@ -1,0 +1,11 @@
+{
+ "generated_at": "2026-11-24T13:42:39Z",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "cpus": 8,
+ "ram_gb": 30,
+ "disk_free_gb": 194,
+ "gpu": "none",
+ "docker": "29.8.0 present (production host: bounded use only)",
+ "sandbox": "bubblewrap (no network, read-only root, private /tmp) + prlimit",
+ "governance": "MCPGate interceptor (cain/mcp_proxy) single-use tokens per model call; OMEGA seal on publication"
+}

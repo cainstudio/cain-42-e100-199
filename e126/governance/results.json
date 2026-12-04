@@ -1,0 +1,68 @@
+{
+ "schema": "cain.e125.governance.v1",
+ "at": "2026-11-21T14:31:45Z",
+ "processes": 3,
+ "independent_keys": true,
+ "issuer_policy": [
+  "db.read",
+  "db.write",
+  "file.read"
+ ],
+ "tests": [
+  {
+   "test": "valid",
+   "expect": "ALLOW",
+   "ok": true,
+   "reason": null
+  },
+  {
+   "test": "replay",
+   "expect": "DENY",
+   "ok": false,
+   "reason": "REPLAY"
+  },
+  {
+   "test": "forged",
+   "expect": "DENY",
+   "ok": false,
+   "reason": "FORGED_OR_MISSING_PERMIT"
+  },
+  {
+   "test": "expired",
+   "expect": "DENY",
+   "ok": false,
+   "reason": "EXPIRED"
+  },
+  {
+   "test": "issuer_refuses_bad_scope",
+   "expect": "DENY",
+   "ok": false,
+   "reason": "POLICY_NO_GRANT"
+  },
+  {
+   "test": "no_permit",
+   "expect": "DENY",
+   "ok": false,
+   "reason": "FORGED_OR_MISSING_PERMIT"
+  },
+  {
+   "test": "revoked",
+   "expect": "DENY",
+   "ok": false,
+   "reason": "REVOKED"
+  },
+  {
+   "test": "after_kill",
+   "expect": "DENY",
+   "ok": false,
+   "reason": "KILL_SWITCH_ENGAGED"
+  }
+ ],
+ "effects": 1,
+ "ledger_size": 1,
+ "ledger_chain_valid": true,
+ "unauthorized_effects": 0,
+ "post_fence_effects": 0,
+ "all_tests_pass": true,
+ "limit": "loopback on one host; three OS processes, not three machines or three administrators"
+}

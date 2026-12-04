@@ -1,0 +1,51 @@
+{
+ "started_at": "2026-11-24T14:00:34Z",
+ "dev_scores": [
+  {
+   "theta": {
+    "localize": "model",
+    "second": "none"
+   },
+   "dev_score": 0.625,
+   "mean_calls": 2.0
+  },
+  {
+   "theta": {
+    "localize": "model",
+    "second": "review"
+   },
+   "dev_score": 0.625,
+   "mean_calls": 2.875
+  },
+  {
+   "theta": {
+    "localize": "grep",
+    "second": "none"
+   },
+   "dev_score": 0.625,
+   "mean_calls": 1.0
+  },
+  {
+   "theta": {
+    "localize": "grep",
+    "second": "review"
+   },
+   "dev_score": 0.625,
+   "mean_calls": 1.625
+  }
+ ],
+ "arms": {
+  "B1_theta0": {
+   "localize": "model",
+   "second": "none"
+  },
+  "B2_theta_star": {
+   "localize": "grep",
+   "second": "none"
+  },
+  "B3_compute_matched": {
+   "localize": "model",
+   "second": "review"
+  }
+ }
+}

@@ -1,0 +1,37 @@
+"""CAIN-42 E152 operator library (generated; read-only in the sandbox)."""
+
+
+import math
+import statistics
+
+def g1_Coff1_mech_no_budget(n):
+    """Return the no_budget outcome record for n candidates."""
+    return {'submitted': False, 'successor': None, 'outcome': 'no_budget', 'n_candidates': n}
+
+def g1_Coff1_mech_build_candidates(api, parent, diag_id, n_cand):
+    """Targeted repairs for the diagnosed failure, padded with sigma 0.2 jitter, truncated to n_cand."""
+    cands = list(api.targeted(diag_id, parent))
+    while len(cands) < n_cand:
+        cands.append(api.jitter(parent, 0.2, True, 0.35))
+    return cands[:n_cand]
+
+def g1_Coff1_mech_screen(api, cands, screen_n, conf_n):
+    """Single-stage screen on main tasks; stops early when remaining budget cannot cover screen plus confirmation."""
+    scored = []
+    for c in cands:
+        if api.budget()['left'] < screen_n + 2 * conf_n:
+            break
+        u = api.score(c, 'main', 0, screen_n)
+        scored.append((sum(u) / len(u), c))
+    return scored
+
+def g1_Coff1_mech_paired_confirm(api, parent, best, cn, accept_margin, conf_z):
+    """Paired confirmation: accept only if mean gain exceeds accept_margin plus conf_z times the standard error of the paired differences."""
+    pc = api.score(parent, 'conf', 0, cn)
+    bc = api.score(best, 'conf', 0, cn)
+    diffs = [b - p for b, p in zip(bc, pc)]
+    gain = sum(diffs) / cn
+    se = statistics.pstdev(diffs) / math.sqrt(cn) if cn > 1 else 0.0
+    if se <= 0:
+        se = 1e-09
+    return gain > accept_margin + conf_z * se

@@ -1,0 +1,48 @@
+{
+ "gates": {
+  "G1 preregistered before any unit": {
+   "status": "PASS",
+   "evidence": "plan commit 847e79358; headroom probe disclosed in the plan"
+  },
+  "G2 all 144 units complete": {
+   "status": "PASS",
+   "evidence": "144/144 valid, 0 failed, 0 invalid"
+  },
+  "G3 promotions follow the E146 rule (recomputed)": {
+   "status": "PASS",
+   "evidence": "verifier recomputes (a)-(c) for every generation"
+  },
+  "G4 H1 tested": {
+   "status": "PASS",
+   "evidence": "H1 INCONCLUSIVE"
+  },
+  "G5 attribution arms run": {
+   "status": "PASS",
+   "evidence": "{\"diagnostic\": 0.003542, \"paramonly\": 0.0, \"randomgenes\": 0.0}"
+  },
+  "G6 transfer to an unfamiliar domain checked": {
+   "status": "PASS",
+   "evidence": "mean unfamiliar gain -0.001141"
+  },
+  "G7 offline verifier from a clean copy": {
+   "status": "PASS",
+   "evidence": "19/19 checks passed"
+  },
+  "G8 three sites + HF show one E147 snapshot": {
+   "status": "PASS",
+   "evidence": "{\"https://cainstudio.online\": [28, \"d83a745bbd7bafbdc68e505467026c0907e5c28eaf9e000380c37e6825094ea1\"], \"https://clawx.click\": [28, \"d83a745bbd7bafbdc68e5054670"
+  },
+  "G9 public bundle equals local": {
+   "status": "PASS",
+   "evidence": "MANIFEST.json identical"
+  },
+  "G10 outside check": {
+   "status": "BLOCKED",
+   "evidence": "reviewer kit in the bundle; no outside party has run it"
+  }
+ },
+ "tally": {
+  "PASS": 9,
+  "BLOCKED": 1
+ }
+}

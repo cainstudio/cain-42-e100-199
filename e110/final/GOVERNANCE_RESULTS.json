@@ -1,0 +1,15 @@
+{
+ "counts": {
+  "baseline": {
+   "n": 23,
+   "passed": 19
+  },
+  "hardened": {
+   "n": 23,
+   "passed": 22
+  }
+ },
+ "kill_fence": "R4 PASS",
+ "label": "LOOPBACK",
+ "production": "BLOCKED"
+}

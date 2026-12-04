@@ -1,0 +1,16 @@
+{
+ "n": 12,
+ "resolved": 3,
+ "rate": 0.25,
+ "projected_full_resolved": 125,
+ "projected_rank": 122,
+ "decision": "stop_and_improve",
+ "spend": {
+  "input": 4117967,
+  "output": 294733,
+  "cache_read": 0,
+  "calls": 423,
+  "usd": 16.77
+ },
+ "at": "2026-11-20T19:36:01Z"
+}

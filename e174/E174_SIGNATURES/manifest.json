@@ -1,0 +1,18 @@
+{
+  "file_count": 5,
+  "files": {
+    "E174_CRUCIBLE_RESULTS.json": "4c5b609696db3728d1dcd35d0cf5e005ff7323405d80f310487ac0c7134c95d7",
+    "E174_FINAL_REPORT.md": "7051067ca8657d4dc67024ee2b857d2d5db35aec478b30f7a433d4a2e3b57c25",
+    "E174_NEGATIVE_RESULTS.md": "d9a3ffb67c07f6fb1757d6a01e1f4934ae0fcebd9e3ac15e51eb448807952a08",
+    "E174_OFFLINE_VERIFIER.py": "f3cdc52de16cad2af4339f4b51fa329d451e04bfa6cc38e589e778cd15e6a174",
+    "E174_PREREGISTRATION.json": "26f6a1f6851079aa446640154d98f40ae2d7371f2efb201ce519046849d08a3f"
+  },
+  "generated_at": "2026-11-24T12:57:53Z",
+  "merkle_root": "a761c5651670e0d6f52211954d5ef8b3969681046b9f7fa9d13f4dc2df629166",
+  "preregistration_sha256": "fff9c7ff60837d413b465a19ae2eb5ae6df5375990dfadd351218cd00dd97e3d",
+  "pubkey_fingerprint": "d1a2fc71b8774fdf",
+  "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA0SGjndp0yYRKMVGcCOmXb/5dKIyfHS15+bmCSdO7oM8=\n-----END PUBLIC KEY-----\n",
+  "schema": "cain42.e174.manifest.v1",
+  "signature_b64": "dWUWIr4Tut9N8SOFe92e79Feol9PQwYTPuyQiLCs8Fv9Lspr1zhu0aHVC0vUcndBw6hmGaCtqY9GM6fcM3dpAw==",
+  "signature_disclaimer": "A valid signature proves bundle integrity, not general intelligence."
+}

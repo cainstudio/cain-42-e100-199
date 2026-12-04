@@ -1,0 +1,409 @@
+{
+ "schema": "cain.e125.development.v1",
+ "prior": {
+  "prim": {
+   "parity": 6,
+   "abs": 1,
+   "identity": 7,
+   "clamp09": 4,
+   "dec": 2,
+   "tens": 1,
+   "mod7": 4,
+   "inc": 2,
+   "square": 3,
+   "cube": 1,
+   "mod5": 2,
+   "digitsum": 2,
+   "half": 2,
+   "mod3": 1,
+   "neg": 1,
+   "is_gt20": 1
+  },
+  "feature": {
+   "v": 20,
+   "seq.min": 1,
+   "readings.mean": 2,
+   "hidden": 5,
+   "items.max_ratio": 3,
+   "readings.max": 2,
+   "items.max_value_min_cost": 2,
+   "readings.mode": 1
+  },
+  "structure": {
+   "single": 22,
+   "conditional": 7,
+   "constraint": 5,
+   "chain": 2
+  },
+  "macro": {
+   "mod7|inc": 1,
+   "square|clamp09": 1
+  },
+  "n_development_families": 36
+ },
+ "rows": [
+  {
+   "family_id": "DEV-000",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "parity(v)",
+   "evaluations": 400,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-001",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "parity(v)",
+   "evaluations": 400,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-002",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "if ctx then abs(v) else identity(v)",
+   "evaluations": 666,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-003",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "clamp09(seq.min)",
+   "evaluations": 800,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-004",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "dec(readings.mean)",
+   "evaluations": 800,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-005",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "tens(v)",
+   "evaluations": 666,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-006",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "identity(hidden)",
+   "evaluations": 342,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-007",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "constraint[max_ratio]",
+   "evaluations": 5,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-008",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "identity(v)",
+   "evaluations": 400,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-009",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "inc(mod7(v))",
+   "evaluations": 400,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-010",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "if ctx then square(v) else identity(v)",
+   "evaluations": 666,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-011",
+   "status": "ABSTAIN",
+   "method": "flat",
+   "program_spec": "mod5(seq.min)",
+   "evaluations": 800,
+   "fit": 0.25,
+   "val": 0.75
+  },
+  {
+   "family_id": "DEV-012",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "dec(readings.max)",
+   "evaluations": 800,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-013",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "if ctx then identity(v) else cube(v)",
+   "evaluations": 666,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-014",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "mod5(hidden)",
+   "evaluations": 342,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-015",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "constraint[max_ratio]",
+   "evaluations": 5,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-016",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "digitsum(v)",
+   "evaluations": 400,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-017",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "mod7(v)",
+   "evaluations": 400,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-018",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "if ctx then square(v) else half(v)",
+   "evaluations": 666,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-019",
+   "status": "ABSTAIN",
+   "method": "flat",
+   "program_spec": "identity(seq.first)",
+   "evaluations": 800,
+   "fit": 0.25,
+   "val": 0.5
+  },
+  {
+   "family_id": "DEV-020",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "mod7(readings.mean)",
+   "evaluations": 800,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-021",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "digitsum(v)",
+   "evaluations": 666,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-022",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "clamp09(hidden)",
+   "evaluations": 342,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-023",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "constraint[max_value_min_cost]",
+   "evaluations": 5,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-024",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "inc(v)",
+   "evaluations": 400,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-025",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "identity(v)",
+   "evaluations": 400,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-026",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "if ctx then mod3(v) else mod5(v)",
+   "evaluations": 666,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-027",
+   "status": "ABSTAIN",
+   "method": "flat",
+   "program_spec": "identity(seq.diff)",
+   "evaluations": 800,
+   "fit": 0.0,
+   "val": 0.25
+  },
+  {
+   "family_id": "DEV-028",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "identity(readings.max)",
+   "evaluations": 800,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-029",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "parity(v)",
+   "evaluations": 666,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-030",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "parity(hidden)",
+   "evaluations": 342,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-031",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "constraint[max_value_min_cost]",
+   "evaluations": 5,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-032",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "neg(v)",
+   "evaluations": 400,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-033",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "clamp09(square(v))",
+   "evaluations": 400,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-034",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "if ctx then is_gt20(v) else clamp09(v)",
+   "evaluations": 666,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-035",
+   "status": "ABSTAIN",
+   "method": "flat",
+   "program_spec": "cube(seq.min)",
+   "evaluations": 800,
+   "fit": 0.25,
+   "val": 0.25
+  },
+  {
+   "family_id": "DEV-036",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "parity(readings.mode)",
+   "evaluations": 800,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-037",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "if ctx then parity(v) else half(v)",
+   "evaluations": 666,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-038",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "mod7(hidden)",
+   "evaluations": 342,
+   "fit": 1.0,
+   "val": 1.0
+  },
+  {
+   "family_id": "DEV-039",
+   "status": "VERIFIED",
+   "method": "flat",
+   "program_spec": "constraint[max_ratio]",
+   "evaluations": 5,
+   "fit": 1.0,
+   "val": 1.0
+  }
+ ],
+ "solved": 36,
+ "n": 40,
+ "budget_per_family": 800
+}

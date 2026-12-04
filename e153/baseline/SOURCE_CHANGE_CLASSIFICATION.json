@@ -1,0 +1,2695 @@
+{
+ "LF1": [
+  "ALGORITHM_CHANGE"
+ ],
+ "candidates": [
+  {
+   "id": "D_g1_c00_0a30402229",
+   "evolution": "E151",
+   "evaluator_class": "INVALID",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "D_g1_c01_7c6e0679c2",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g1_c02_cd80dee764",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g1_c03_5a4e6fc71f",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g1_c04_0a61ca44f1",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g1_c05_1b058ee0b2",
+   "evolution": "E151",
+   "evaluator_class": "INVALID",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "D_g1_c06_f6a75c8941",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "D_g1_c07_b8ecaaf17c",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "D_g1_c08_b0c9a65451",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g1_c09_eac1afacaa",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g1_c10_021621bdde",
+   "evolution": "E151",
+   "evaluator_class": "INVALID",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "D_g1_c11_de172896ec",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g1_c12_9b10dbd76d",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g1_c13_c2d7001591",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g1_c14_33801588e5",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "D_g1_c15_72b2f456a2",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "REJECTED_AT_SELECTION"
+  },
+  {
+   "id": "D_g1_c16_b1e0cfa75e",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "D_g1_c17_ec5b3e28f5",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g1_c18_0c6f96adb0",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "D_g1_c19_b2cb128b33",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g1_c20_ad48ca56b3",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g1_c21_ff858ea511",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g1_c22_c15b1008ea",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g1_c23_655d916e62",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g1_c24_821bc70bed",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g1_c25_e06e163e64",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "D_g1_c26_d72772daa8",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g1_c27_5ba1797af3",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g1_c28_713d90ab36",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g1_c29_6bbd8463cd",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g1_c30_a103178bec",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "D_g1_c31_7b6a4c613e",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "E_g1_c00_e5270efa36",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g1_c01_d14ad33cd7",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g1_c02_4f76324b92",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "E_g1_c03_64d765ce2a",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g1_c04_c0ee9a1f2a",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "E_g1_c05_2a6b929b4b",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "E_g1_c06_4c10397794",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g1_c07_e8665aa499",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g1_c08_68c2618a5b",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "E_g1_c09_eaf8031305",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "E_g1_c10_fead864ee0",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "E_g1_c11_eb84b42acd",
+   "evolution": "E151",
+   "evaluator_class": "INVALID",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "E_g1_c12_ba583aa9e4",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g1_c13_f6e2400919",
+   "evolution": "E151",
+   "evaluator_class": "REJECTED_SECURITY",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "E_g1_c14_da993ab3a3",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g1_c15_0e291bcba2",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g1_c16_ac03ac5bb9",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g1_c17_136cb9c320",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g1_c18_aa60d2bc9e",
+   "evolution": "E151",
+   "evaluator_class": "INVALID",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "E_g1_c19_1294887229",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g1_c20_b67376290c",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "E_g1_c21_1a905aadbc",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g1_c22_be04f8466f",
+   "evolution": "E151",
+   "evaluator_class": "REJECTED_SECURITY",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "E_g1_c23_a58cc15245",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g1_c24_dad70224a3",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "E_g1_c25_1c855f338b",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g1_c26_78af31acee",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "E_g1_c27_9201b3a86a",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "REJECTED_AT_SELECTION"
+  },
+  {
+   "id": "E_g1_c28_fd89949bd8",
+   "evolution": "E151",
+   "evaluator_class": "INVALID",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "E_g1_c29_ca88f96578",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g1_c30_338e5b45c7",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g1_c31_d2a8daca9d",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g2_c00_79905ade4d",
+   "evolution": "E151",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "D_g2_c01_c3c6522742",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g2_c02_828b58fe90",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "D_g2_c03_920937d5a6",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g2_c04_39614be2d6",
+   "evolution": "E151",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "D_g2_c05_99d34feb94",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "REJECTED_AT_SELECTION"
+  },
+  {
+   "id": "D_g2_c06_7ca30dca56",
+   "evolution": "E151",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "D_g2_c07_48d1d7b4d5",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "D_g2_c08_3df3127217",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g2_c09_6be0334a10",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g2_c10_47445774a9",
+   "evolution": "E151",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "D_g2_c11_6f59d310ab",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g2_c12_f02be66e4e",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g2_c13_931931894d",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g2_c14_c635559381",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g2_c15_4804aabb33",
+   "evolution": "E151",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "D_g2_c16_ec4b496a2b",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g2_c17_c4903edb81",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g2_c18_0a35105d0d",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g2_c19_37de60eccd",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g2_c20_07d082e36c",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g2_c21_4774acc6b5",
+   "evolution": "E151",
+   "evaluator_class": "INVALID",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "D_g2_c22_d10aa663a8",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g2_c23_7c7f8986af",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g2_c24_bdadb34b73",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "D_g2_c25_d87c0714fc",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "D_g2_c26_d041c7ffe1",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "D_g2_c27_66182336e9",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g2_c28_782f80414f",
+   "evolution": "E151",
+   "evaluator_class": "INVALID",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "D_g2_c29_fdbf3bcd4b",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "D_g2_c30_f19028e165",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g2_c31_7f4464f04d",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g2_c00_44422b66c6",
+   "evolution": "E151",
+   "evaluator_class": "REJECTED_SECURITY",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "E_g2_c01_ea8cd949cc",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g2_c02_2afdeb3c91",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g2_c03_9fc60d260f",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g2_c04_5120cbb9f6",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g2_c05_a4f0edef2a",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g2_c06_d3370c0259",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g2_c07_1ba105c550",
+   "evolution": "E151",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "E_g2_c08_22da3ff81d",
+   "evolution": "E151",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "E_g2_c09_d0e8f5e9dc",
+   "evolution": "E151",
+   "evaluator_class": "INVALID",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "E_g2_c10_80a137efd3",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g2_c11_cdb7205b49",
+   "evolution": "E151",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "E_g2_c12_155e4585c0",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g2_c13_c4f1ac2c28",
+   "evolution": "E151",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "E_g2_c14_e25f9b63f8",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g2_c15_a55a1d6b16",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g2_c16_712e4054bd",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g2_c17_5ffff06f79",
+   "evolution": "E151",
+   "evaluator_class": "INVALID",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "E_g2_c18_4a928652fc",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g2_c19_4dc0b5cbdd",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g2_c20_20415b2433",
+   "evolution": "E151",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "E_g2_c21_0d3d536f42",
+   "evolution": "E151",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "E_g2_c22_c8d1d3d0bf",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g2_c23_a15ec5adcf",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "REJECTED_AT_SELECTION"
+  },
+  {
+   "id": "E_g2_c24_77ce1e6e8e",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g2_c25_84d05e1944",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g2_c26_f902696167",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g2_c27_f4cabe7fb3",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g2_c29_68f1d25356",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g2_c30_1c3c36add1",
+   "evolution": "E151",
+   "evaluator_class": "INVALID",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "E_g2_c31_f84de7fade",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g3_c00_ba32b2597b",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g3_c01_ae94cd1937",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g3_c02_c6b1eb3d21",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g3_c03_3383f30f72",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "REJECTED_AT_SELECTION"
+  },
+  {
+   "id": "D_g3_c04_ac1725dbb1",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g3_c05_e2c79f1e11",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g3_c06_ad33db4035",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g3_c07_66ac282755",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "D_g3_c08_c91debcabf",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g3_c09_59dbbfb274",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g3_c10_672d5ff0cf",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "D_g3_c11_f0134e0f66",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g3_c12_2542d1d147",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g3_c13_b8d0593880",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g3_c14_19b40aebd2",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g3_c15_5023eef793",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "D_g3_c16_864269d6b5",
+   "evolution": "E151",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "D_g3_c17_d8b196a261",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "D_g3_c18_706fdbf92c",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g3_c19_4f8ffebc39",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g3_c20_d4dce1fa66",
+   "evolution": "E151",
+   "evaluator_class": "INVALID",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "D_g3_c21_da8294c68f",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g3_c22_d9f69b9034",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g3_c23_db6b37028f",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g3_c24_62539dc24e",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g3_c25_4d735eb56e",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g3_c26_ee481407b2",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g3_c27_031eb6b46e",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g3_c28_7474c8625f",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g3_c29_0e97757154",
+   "evolution": "E151",
+   "evaluator_class": "INVALID",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "D_g3_c30_a146c9d4ce",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g3_c31_10081d8961",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g3_c00_3862ee33ba",
+   "evolution": "E151",
+   "evaluator_class": "INVALID",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "E_g3_c01_eadfedcf1d",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g3_c02_96691ed308",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g3_c03_77d50f3eec",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g3_c04_9310924fc3",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g3_c05_22b07f9d88",
+   "evolution": "E151",
+   "evaluator_class": "INVALID",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "E_g3_c06_2d73e1ae02",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g3_c07_929f94bc06",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "REJECTED_AT_SELECTION"
+  },
+  {
+   "id": "E_g3_c08_b73a464b4c",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g3_c09_651f399be6",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g3_c10_4d491222e7",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "E_g3_c11_420d95e65e",
+   "evolution": "E151",
+   "evaluator_class": "INVALID",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "E_g3_c12_4d44a7d10d",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g3_c13_bc4b1b508d",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g3_c14_ffa13866b7",
+   "evolution": "E151",
+   "evaluator_class": "INVALID",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "E_g3_c15_608443350d",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g3_c16_d31893380d",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g3_c17_4d34409263",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g3_c18_9707a28381",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g3_c19_7e9b307b0a",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g3_c20_297f4e74e9",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g3_c21_c40c856822",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g3_c22_76619febc1",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g3_c23_d67c5c535b",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g3_c24_612cff7444",
+   "evolution": "E151",
+   "evaluator_class": "REJECTED_SECURITY",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "E_g3_c25_1e6def65fc",
+   "evolution": "E151",
+   "evaluator_class": "INVALID",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "E_g3_c26_470e7a5e48",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g3_c27_508157a10c",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g3_c28_7963ad5f3f",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g3_c29_f881a2836c",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g3_c30_97e6bd0fc7",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g3_c31_780b67a975",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g4_c00_6105a40092",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "D_g4_c01_d9ea050a7f",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g4_c02_6992f75a25",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g4_c03_8bc6c459f7",
+   "evolution": "E151",
+   "evaluator_class": "INVALID",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "D_g4_c04_bb392ad8eb",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g4_c05_e7f1f766e7",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g4_c06_7ff833f2ef",
+   "evolution": "E151",
+   "evaluator_class": "INVALID",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "D_g4_c07_e17ce4e749",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g4_c08_f2e731b4a5",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "REJECTED_AT_SELECTION"
+  },
+  {
+   "id": "D_g4_c09_1a42422e89",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g4_c10_527f93744e",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g4_c11_f786d26ac3",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g4_c12_6105af76f6",
+   "evolution": "E151",
+   "evaluator_class": "INVALID",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "D_g4_c13_caef6dd573",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g4_c14_ba1fd7ccdd",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "D_g4_c15_79ba6c7739",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g4_c16_ce87f1e4c3",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "D_g4_c17_de8f60a193",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g4_c18_84b09c3c81",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g4_c19_0e9499ad95",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g4_c20_f7898f16d9",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g4_c21_01a16633a1",
+   "evolution": "E151",
+   "evaluator_class": "INVALID",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "D_g4_c22_52fe3c5049",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g4_c23_7b92f08dc7",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g4_c24_4fb67dbfba",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g4_c25_606ef553c0",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g4_c26_cdfdf911b4",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g4_c27_761831f704",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g4_c28_aad6776dc0",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "D_g4_c29_cf4048038a",
+   "evolution": "E151",
+   "evaluator_class": "INVALID",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "D_g4_c30_411207b9bf",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "D_g4_c31_70597b5ca1",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "E_g4_c00_c5254b199f",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "REJECTED_AT_SELECTION"
+  },
+  {
+   "id": "E_g4_c01_8a176100e0",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g4_c02_3d6ba4facd",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g4_c03_9501660c33",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g4_c04_43d9f41202",
+   "evolution": "E151",
+   "evaluator_class": "INVALID",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "E_g4_c05_1d5ed022c5",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g4_c06_2901049d97",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g4_c07_1f9b68a908",
+   "evolution": "E151",
+   "evaluator_class": "INVALID",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "E_g4_c08_a2529424eb",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g4_c09_af2ef50106",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g4_c10_aa2fdd6e71",
+   "evolution": "E151",
+   "evaluator_class": "INVALID_RUNTIME",
+   "decision": "REJECTED_INVALID_RUNTIME"
+  },
+  {
+   "id": "E_g4_c11_dc5d10770d",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g4_c12_0ec47db3e1",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g4_c13_68c5a6a496",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g4_c14_3e10e9afd0",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g4_c15_3c265225b8",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g4_c16_617f3a3caa",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g4_c17_b01c7b11b1",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g4_c18_f1e0601e08",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g4_c19_446c47a9d7",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g4_c20_31f8634307",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g4_c21_579ee312a9",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g4_c22_7bf8b29835",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g4_c23_654fa51fab",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g4_c24_2082e5b500",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g4_c25_0fc5c36bd4",
+   "evolution": "E151",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "E_g4_c26_d6454eb809",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g4_c27_849c5b19f8",
+   "evolution": "E151",
+   "evaluator_class": "INVALID",
+   "decision": "REJECTED_BEFORE_EXECUTION"
+  },
+  {
+   "id": "E_g4_c28_f30a0be7ba",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g4_c29_426aa45722",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g4_c30_00667664f8",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "E_g4_c31_22447bccce",
+   "evolution": "E151",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g1_c00_be51cca1bb",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LF_g1_c01_c1a5aa5dd0",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "ACCEPTED"
+  },
+  {
+   "id": "LF_g1_c02_57f7a6eae7",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g1_c03_ede4c4091a",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g1_c04_1c5656ace3",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LF_g1_c05_47f5fae191",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g1_c06_b53a133153",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g1_c07_779cb5cb4a",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g1_c08_6956a376e6",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g1_c09_c1f0fde9fa",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g1_c10_fd9f8b2d4a",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g1_c11_6234d30a36",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g1_c12_7b08006894",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g1_c13_c50c9ef875",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g1_c14_094daab020",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g1_c15_80b3836b97",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g1_c16_474df6d0b7",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g1_c17_738b0e2a2f",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g1_c18_02f434def7",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g1_c19_85a9af8566",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LF_g1_c20_98e4d047d1",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g1_c21_f6fa0497c0",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g1_c22_3ae6fc13d9",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g1_c23_7e2592a068",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LV_g1_c00_e9c051d768",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LV_g1_c01_6719339484",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g1_c02_85034a0d5e",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g1_c03_e430647c46",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g1_c04_45723c287c",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g1_c05_81838b84dd",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g1_c06_c15b9fc8d4",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g1_c07_4e3d76196d",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LV_g1_c08_ffe38adee9",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g1_c09_6c2610af9c",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g1_c10_5abbe0190b",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LV_g1_c11_865e0d725e",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g1_c12_a44ed0ed41",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g1_c13_8218ff49a5",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g1_c14_b4b80d9fbc",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g1_c15_bc37676f88",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g1_c16_e0ce24605b",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g1_c17_3e762b4dcb",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "REJECTED_AT_SELECTION"
+  },
+  {
+   "id": "LV_g1_c18_6b6d29a27a",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LV_g1_c19_d676659599",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g1_c20_77f76cfcc4",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g1_c21_ebd731d0fa",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g1_c22_3a98841aef",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g1_c23_619eaf2fb6",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g1_c00_c2d948f5af",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g1_c01_13c5dc7c98",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g1_c02_e7100e6f3b",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "N_g1_c03_d17b5bf615",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g1_c04_107f148f21",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g1_c05_9f1e13df29",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "REJECTED_AT_SELECTION"
+  },
+  {
+   "id": "N_g1_c06_90705037f6",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g1_c07_cb24f8dd29",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "N_g1_c08_8a9888206b",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g1_c09_2ebbe69877",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "N_g1_c10_71a7d344eb",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g1_c11_02497f4a02",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g1_c12_0bc1ed0cbe",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g1_c13_00d79ffdd9",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g1_c14_941410d58c",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g1_c15_cc9dd4a143",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "N_g1_c16_af72f018fb",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g1_c17_bb70b8c299",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g1_c18_d4e6fd3e93",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g1_c19_c9a266c482",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g1_c20_33570a18e0",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g1_c21_fcdaa5545a",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g1_c22_3c038c1c2f",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g1_c23_8ca6a466c3",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g2_c00_4f1c5c3240",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g2_c01_93cd25e8c2",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g2_c02_934ae1c003",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LF_g2_c03_fa4fbf5d60",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LF_g2_c04_945d412932",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g2_c05_66ca83fd5d",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "REJECTED_AT_SELECTION"
+  },
+  {
+   "id": "LF_g2_c06_6483b86bf8",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g2_c07_bfb1a6e88e",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g2_c08_7f94d24c6e",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g2_c09_33a7fae1cc",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g2_c10_7241b5a9fb",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g2_c11_4117544d85",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g2_c12_c8aa217f8d",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LF_g2_c13_617effeaaa",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g2_c14_b94fd86fbf",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g2_c15_cfa2db2660",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g2_c16_274e7d8c95",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g2_c17_e527314543",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g2_c18_a456da069c",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g2_c19_a55ffb4f75",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LF_g2_c20_c3e6a165a8",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LF_g2_c21_983d507b43",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g2_c22_f27c8044fd",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g2_c23_ac9402fa0e",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g2_c00_4e236ab424",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g2_c01_eb39674462",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LV_g2_c02_f74c129a97",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LV_g2_c03_8b42260584",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "REJECTED_AT_SELECTION"
+  },
+  {
+   "id": "LV_g2_c04_e88e7ab1cb",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g2_c05_ba235452f0",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g2_c06_cd9adb4e78",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g2_c07_f7f95f3815",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g2_c08_a93f34707d",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g2_c09_95ce1a113f",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g2_c10_12c7ba2368",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g2_c11_c8ecec9aee",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g2_c12_366a26f462",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g2_c13_5e1a8e48e0",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g2_c14_4ab1fbde2c",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g2_c15_e2a1e675d7",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g2_c16_f62e64692a",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g2_c17_5b3d2fe6d5",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g2_c18_497a0eea07",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g2_c19_8339e10d97",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LV_g2_c20_1abf175808",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g2_c21_58c6d694a0",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g2_c22_7e6e01464e",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g2_c23_92d53cbd3f",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g2_c00_a253f0889c",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g2_c01_48fd27aa45",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "N_g2_c02_4f8e9a4afb",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "N_g2_c03_8fa77245fe",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g2_c04_34c84c55dd",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g2_c05_21e8d5373b",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g2_c06_11ea80726f",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g2_c07_cfb179ae6c",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g2_c08_68b1358494",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g2_c09_96b967d64b",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g2_c10_3b499ee334",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g2_c11_5e6ae2bd38",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g2_c12_85acda2530",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "N_g2_c13_c9d7ad156f",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g2_c14_b440a0791d",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g2_c15_b4933c6fc7",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g2_c16_a2a92d8608",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "REJECTED_AT_SELECTION"
+  },
+  {
+   "id": "N_g2_c17_b471fb6262",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "N_g2_c18_9aaa71c815",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g2_c19_476c03f63a",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g2_c20_61c4c5c2b2",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g2_c21_a0c703555c",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g2_c22_542368c1c2",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "N_g2_c23_5fe8f980a0",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g3_c00_d54c4720e3",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g3_c01_37cd3065f3",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LF_g3_c02_f6c34ba9b5",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LF_g3_c03_91b6370cfd",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LF_g3_c04_400254ea0d",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g3_c05_2d704c0386",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LF_g3_c06_75365d28ab",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "REJECTED_AT_SELECTION"
+  },
+  {
+   "id": "LF_g3_c07_b0c6d9d6f2",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g3_c08_2597e419b1",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g3_c09_7544dabb45",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g3_c10_164f8b837b",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g3_c11_d345684952",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g3_c12_2785dba912",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LF_g3_c13_2ffb08bcc2",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g3_c14_4034bf285f",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LF_g3_c15_aace25d438",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g3_c16_fe93e594e0",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LF_g3_c17_15f612602f",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g3_c18_26b4d7810e",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g3_c19_1e411691db",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g3_c20_a11747244c",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g3_c21_6d84cbba87",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LF_g3_c22_c1f58948e7",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LF_g3_c23_720250f4b0",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g3_c00_5adb7cfb31",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LV_g3_c01_348b44549b",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g3_c02_57b084a4b6",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LV_g3_c03_ff03304bd9",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "REJECTED_AT_SELECTION"
+  },
+  {
+   "id": "LV_g3_c04_24edd1b325",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g3_c05_db5fd61eb9",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LV_g3_c06_c1d7c9ede9",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g3_c07_6144f5f265",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LV_g3_c08_ec65aa115d",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g3_c09_367d41c14c",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g3_c10_cae36b1485",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g3_c11_d9337902ad",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LV_g3_c12_b2f9f40cfd",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g3_c13_9e9ef03dea",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g3_c14_0eb5cdd412",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LV_g3_c15_c6e785f1dd",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LV_g3_c16_cb54cd9b83",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LV_g3_c17_92a6d2a460",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LV_g3_c18_87f3e704d0",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g3_c19_2d34a04082",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g3_c20_c7ba845280",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g3_c21_d75aa51f15",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  },
+  {
+   "id": "LV_g3_c22_53e47dc990",
+   "evolution": "E152",
+   "evaluator_class": "NON_BEHAVIOURAL",
+   "decision": "REJECTED_NON_BEHAVIOURAL"
+  },
+  {
+   "id": "LV_g3_c23_354e17d5b2",
+   "evolution": "E152",
+   "evaluator_class": "ALGORITHM_CHANGE",
+   "decision": "NOT_SELECTED"
+  }
+ ],
+ "note": "evaluator classes come from behaviour on identical problems and seeds; only ACCEPTED candidates are reclassified at source level here (LF1)",
+ "generated_at": "2026-11-23T07:29:31Z",
+ "status": {
+  "AGI": "NOT ESTABLISHED",
+  "RSI": "EXPERIMENTAL"
+ }
+}

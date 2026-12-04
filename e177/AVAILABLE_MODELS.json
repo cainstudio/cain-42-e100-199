@@ -1,0 +1,19 @@
+{
+ "generated_at": "2026-11-24T13:42:39Z",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "providers": {
+  "anthropic": {
+   "credential": "present (.env, not exposed)",
+   "models_used": [
+    "claude-haiku-5-5 (organism base)",
+    "claude-sonnet-5-5 (stronger competitor, same provider)"
+   ],
+   "balance_estimate_usd": 3.4,
+   "authorized_e177_budget_usd": 3.0
+  },
+  "openai": "BLOCKED (no credential)",
+  "google": "BLOCKED (no credential)",
+  "local": "SmolLM2/Qwen2.5 0.5B CPU models exist (too weak for these benchmarks)"
+ },
+ "note": "No non-Anthropic frontier model is available, so external-competitor comparisons are same-provider (stronger model) and labelled as such."
+}

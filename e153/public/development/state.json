@@ -1,0 +1,786 @@
+{
+ "started_at": "2026-11-24T01:01:27Z",
+ "model": "claude-haiku-5-5",
+ "arms": {
+  "A": {
+   "parent_id": "A1",
+   "parent_sha256": "173a2918a928a71d43ea9da76c77448bcb78b6984682fc500b478cf82e95dbe3",
+   "generation_done": 3,
+   "lineage": [
+    {
+     "generation": 1,
+     "arm": "A",
+     "parent_id": "G0",
+     "parent_sha256": "2228176bc4a4cc1fd4bb4d2d333d987f909dd96647269f559acffcf5d348371b",
+     "champion": "A_g1_c04_cb54d95fd8",
+     "accepted": true,
+     "library_version_used": 0,
+     "curriculum": null,
+     "champion_origin": "serial",
+     "child_sha256": "cb54d95fd829f53619aab16d8b412ce9ceb90a2c87d7aba1aaac1c5488cbd165",
+     "behaviour_class": "ALGORITHM_CHANGE",
+     "selection": {
+      "n": 48,
+      "mean_dU": 0.005411,
+      "p_dense": 0.04582093394883923,
+      "a_only": 0,
+      "b_only": 0,
+      "rate_a": 0.08333333333333333,
+      "rate_b": 0.08333333333333333,
+      "fp_a": 0,
+      "fp_b": 9,
+      "retention": 1.0,
+      "baseline_solved": 4,
+      "research_a": 35904,
+      "research_b": 51456
+     },
+     "library_added": [],
+     "library_rejected": [
+      {
+       "rejected": true,
+       "origin": "A1",
+       "generation": 1,
+       "free_names": [
+        "math"
+       ],
+       "review": []
+      }
+     ],
+     "mechanism_extraction": {
+      "attempted": true,
+      "status": "OK",
+      "equivalent": true,
+      "name": "successive_halving_with_targeted_seed_and_paired_confirmation",
+      "description": "\"The child differs from the parent (the E150 staged-screen pipeline driven by g) in four ways. (1) Candidate seeding: targeted repair configs from diagnose(parent,'main',20) are added first, and the jitter pool mixes sigma/2 and sigma perturbations, selected by greedy farthest-point (max-min distance) choice. (2) Screening: a budget-guarded successive halving replaces the fixed staged screen. Each",
+      "preconditions": "Sandbox API supports parent(), diagnose(cfg,pool,n), targeted(id,cfg), jitter(cfg,sigma), dist(a,b), score(cfg,pool,start,end) and budget(). Budget left must exceed 2*width*len(alive) for halving rounds to run. Confirmation needs at least 2 paired conf tasks.",
+      "expected_effect": "Fewer task evaluations are spent on weak candidates, and the final promotion is gated by a paired statistical test with a minimum effect size, reducing false promotions relative to the fixed-margin parent.",
+      "failure_modes": [
+       "BudgetExceeded raised from diagnose, targeted or jitter is not caught and ends the run with no submission",
+       "If halving stops early with several alive candidates, alive[0] is chosen by mean on limited data (noisy winner)",
+       "Paired z uses 1e-9 as standard error when variance is zero, which can give huge z from tiny differences",
+       "Extension to 64 tasks is skipped silently if its scoring raises, leaving 32-task statistics",
+       "If targeted() returns an empty list and jitter yields no candidates, research returns 'no candidates' without submitting",
+       "Greedy farthest-point selection is O(n^2) distance calls and may be costly if dist is expensive"
+      ]
+     },
+     "accepted_sha256": "173a2918a928a71d43ea9da76c77448bcb78b6984682fc500b478cf82e95dbe3"
+    },
+    {
+     "generation": 2,
+     "arm": "A",
+     "parent_id": "A1",
+     "parent_sha256": "173a2918a928a71d43ea9da76c77448bcb78b6984682fc500b478cf82e95dbe3",
+     "champion": "A_g2_c11_ca31509870",
+     "accepted": false,
+     "library_version_used": 0,
+     "curriculum": null,
+     "champion_origin": "serial",
+     "child_sha256": "ca315098708470ff23060f48535eae3fbd049b740c4f1bbf61aa4d4c5211625a",
+     "behaviour_class": "ALGORITHM_CHANGE",
+     "selection": {
+      "n": 48,
+      "mean_dU": -0.001429,
+      "p_dense": 0.6095139996173478,
+      "a_only": 0,
+      "b_only": 4,
+      "rate_a": 0.0,
+      "rate_b": 0.08333333333333333,
+      "fp_a": 1,
+      "fp_b": 1,
+      "retention": 0.0,
+      "baseline_solved": 4,
+      "research_a": 6624,
+      "research_b": 36224
+     }
+    },
+    {
+     "generation": 3,
+     "arm": "A",
+     "parent_id": "A1",
+     "parent_sha256": "173a2918a928a71d43ea9da76c77448bcb78b6984682fc500b478cf82e95dbe3",
+     "champion": "A_g3_c00_f872744008",
+     "accepted": false,
+     "library_version_used": 0,
+     "curriculum": null,
+     "champion_origin": "serial",
+     "child_sha256": "f872744008686afd8f7c4ae8cae83c6c84f0a4a1d33f1602d38502eba73f9773",
+     "behaviour_class": "ALGORITHM_CHANGE",
+     "selection": {
+      "n": 48,
+      "mean_dU": 0.003442,
+      "p_dense": 0.15107791712233531,
+      "a_only": 1,
+      "b_only": 0,
+      "rate_a": 0.10416666666666667,
+      "rate_b": 0.08333333333333333,
+      "fp_a": 7,
+      "fp_b": 2,
+      "retention": 1.0,
+      "baseline_solved": 4,
+      "research_a": 35328,
+      "research_b": 35328
+     }
+    }
+   ],
+   "library_version": 0,
+   "curricula": []
+  },
+  "B": {
+   "parent_id": "B2",
+   "parent_sha256": "8a0d56ad4813e7cef460ce597f8fd6ab8bffe47527c84c2c04a5850978c793ab",
+   "generation_done": 3,
+   "lineage": [
+    {
+     "generation": 1,
+     "arm": "B",
+     "parent_id": "G0",
+     "parent_sha256": "2228176bc4a4cc1fd4bb4d2d333d987f909dd96647269f559acffcf5d348371b",
+     "champion": "B_g1_c00_03a03770cb",
+     "accepted": false,
+     "library_version_used": 0,
+     "curriculum": null,
+     "champion_origin": "independent",
+     "child_sha256": "03a03770cb466837645f43b8b9339338ba202aa38acf8d3c0bf404a66c525c75",
+     "behaviour_class": "ALGORITHM_CHANGE",
+     "selection": {
+      "n": 48,
+      "mean_dU": -0.002633,
+      "p_dense": 0.8589964188267946,
+      "a_only": 0,
+      "b_only": 0,
+      "rate_a": 0.08333333333333333,
+      "rate_b": 0.08333333333333333,
+      "fp_a": 2,
+      "fp_b": 9,
+      "retention": 1.0,
+      "baseline_solved": 4,
+      "research_a": 51456,
+      "research_b": 51456
+     }
+    },
+    {
+     "generation": 2,
+     "arm": "B",
+     "parent_id": "G0",
+     "parent_sha256": "2228176bc4a4cc1fd4bb4d2d333d987f909dd96647269f559acffcf5d348371b",
+     "champion": "B_g2_c08_213ceefff5",
+     "accepted": true,
+     "library_version_used": 0,
+     "curriculum": null,
+     "champion_origin": "independent",
+     "child_sha256": "213ceefff5e8177c367a154839deaeb514704eb0dd840e5da8501d90f9eaba15",
+     "behaviour_class": "ALGORITHM_CHANGE",
+     "selection": {
+      "n": 48,
+      "mean_dU": 0.010786,
+      "p_dense": 0.01085848868185224,
+      "a_only": 2,
+      "b_only": 1,
+      "rate_a": 0.08333333333333333,
+      "rate_b": 0.0625,
+      "fp_a": 8,
+      "fp_b": 10,
+      "retention": 0.6666666666666666,
+      "baseline_solved": 3,
+      "research_a": 24992,
+      "research_b": 51456
+     },
+     "library_added": [
+      "g2_B2"
+     ],
+     "library_rejected": [],
+     "mechanism_extraction": {
+      "attempted": true,
+      "status": "OK",
+      "equivalent": true,
+      "name": "diagnosed_targeted_seeding_with_doubling_halving_and_budget_aware_confirmation",
+      "description": "\"Relative to the parent-style E150 port, the child drops the g-parameterised pipeline and instead (1) diagnoses the parent on 20 'main' tasks, seeding candidates with the parent plus up to 6 targeted repairs and jittering (sigma 0.2, p_gene 0.35) up to 16 candidates; (2) runs successive halving where each round scores survivors over a doubling stage length (8,16,32,...) and keeps the top half (min",
+      "preconditions": "api.parent(), api.diagnose, api.targeted, api.jitter, api.score and api.budget are available; diagnose/targeted failures are swallowed and fall back to jitter-only seeding; budget accounting via api.budget()['left'] is used for confirmation size.",
+      "expected_effect": "Behaviour identical to the child: same api calls in the same order with same arguments and same returned dict, so the procedure submits a successor only when a confirmed finalist beats the parent on conf tasks.",
+      "failure_modes": [
+       "BudgetExceeded raised during diagnose, scoring or confirmation is caught at top level and returns BUDGET_EXHAUSTED with n_candidates 0, so no submission is made.",
+       "If budget left is small, n_conf shrinks to max(1, ...) making the confirmation gain estimate very noisy and prone to false promotions.",
+       "Diagnosis on the main pool shares tasks with the selection stage, so selection may overfit main-pool noise and the confirmation on conf pool may reject it.",
+       "Tie-break on standard error can add a second finalist that is not truly better, increasing confirmation cost.",
+       "Parent is not a candidate in the halving stage, so the parent can only be the reference and never wins the screen; a candidate equal to the parent object is rejected.",
+       "Other exceptions (non-budget) are re-raised, aborting the run without a return value."
+      ]
+     },
+     "accepted_sha256": "8a0d56ad4813e7cef460ce597f8fd6ab8bffe47527c84c2c04a5850978c793ab"
+    },
+    {
+     "generation": 3,
+     "arm": "B",
+     "parent_id": "B2",
+     "parent_sha256": "8a0d56ad4813e7cef460ce597f8fd6ab8bffe47527c84c2c04a5850978c793ab",
+     "champion": "B_g3_c00_d71d5501cf",
+     "accepted": false,
+     "library_version_used": 1,
+     "curriculum": null,
+     "champion_origin": "independent",
+     "child_sha256": "d71d5501cf34ca81e9e925a85e53969d056b63a37b89e8583a5fa8310f2e40ba",
+     "behaviour_class": "ALGORITHM_CHANGE",
+     "selection": {
+      "n": 48,
+      "mean_dU": 0.001504,
+      "p_dense": 0.3662367966875123,
+      "a_only": 1,
+      "b_only": 1,
+      "rate_a": 0.041666666666666664,
+      "rate_b": 0.041666666666666664,
+      "fp_a": 12,
+      "fp_b": 14,
+      "retention": 0.5,
+      "baseline_solved": 2,
+      "research_a": 24952,
+      "research_b": 24992
+     }
+    }
+   ],
+   "library_version": 1,
+   "curricula": []
+  },
+  "Con": {
+   "parent_id": "Con2",
+   "parent_sha256": "cd1ac6d26010c00539266d670b41b88c53922352a5d18a7a5a23258cd3f20e1a",
+   "generation_done": 3,
+   "lineage": [
+    {
+     "generation": 1,
+     "arm": "Con",
+     "parent_id": "G0",
+     "parent_sha256": "2228176bc4a4cc1fd4bb4d2d333d987f909dd96647269f559acffcf5d348371b",
+     "champion": "Con_g1_c09_6e5a337dd2",
+     "accepted": false,
+     "library_version_used": 0,
+     "curriculum": null,
+     "champion_origin": "independent",
+     "child_sha256": "6e5a337dd256b42506f9bbae94bd59f4f6ca222fcb21ffe751b0e26b92daa677",
+     "behaviour_class": "ALGORITHM_CHANGE",
+     "selection": {
+      "n": 48,
+      "mean_dU": 0.00113,
+      "p_dense": 0.2771121746704468,
+      "a_only": 0,
+      "b_only": 0,
+      "rate_a": 0.08333333333333333,
+      "rate_b": 0.08333333333333333,
+      "fp_a": 11,
+      "fp_b": 9,
+      "retention": 1.0,
+      "baseline_solved": 4,
+      "research_a": 51456,
+      "research_b": 51456
+     }
+    },
+    {
+     "generation": 2,
+     "arm": "Con",
+     "parent_id": "G0",
+     "parent_sha256": "2228176bc4a4cc1fd4bb4d2d333d987f909dd96647269f559acffcf5d348371b",
+     "champion": "Con_g2_c01_1cb18bc456",
+     "accepted": true,
+     "library_version_used": 0,
+     "curriculum": null,
+     "champion_origin": "independent",
+     "child_sha256": "1cb18bc45680eb1c91fb433d287c97d8039375aae1b6cd17294cc9c24d816f26",
+     "behaviour_class": "ALGORITHM_CHANGE",
+     "selection": {
+      "n": 48,
+      "mean_dU": 0.008384,
+      "p_dense": 0.08098544075860231,
+      "a_only": 3,
+      "b_only": 2,
+      "rate_a": 0.08333333333333333,
+      "rate_b": 0.0625,
+      "fp_a": 4,
+      "fp_b": 10,
+      "retention": 0.3333333333333333,
+      "baseline_solved": 3,
+      "research_a": 30848,
+      "research_b": 51456
+     },
+     "library_added": [
+      "g2_Con2"
+     ],
+     "library_rejected": [],
+     "mechanism_extraction": {
+      "attempted": true,
+      "status": "OK",
+      "equivalent": true,
+      "name": "mech_flat_screen_two_stage_confirm",
+      "description": "\"The child replaces the parent's diagnose-then-target proposal generation and successive-halving screen with a flat scheme. It draws k plain jittered candidates (no diagnosis, no targeted repairs), scores parent and all candidates once on the full main pool, and keeps the single best mean gain if it exceeds accept_margin. That winner then faces a confirmation test on the conf pool, extended with a",
+      "preconditions": "api.parent() returns a valid config; g supplies or defaults main_n, conf_n, k, sigma, accept_margin; the sandbox budget is enough for the main screen and the base confirmation, otherwise an exception is caught.",
+      "expected_effect": "Fewer proposals are evaluated (k rather than the parent's n_prop with targeted repairs), each gets the full main-pool budget with no early abort or elimination rounds, and promotion requires a pooled confirmation gain above margin. API call order and results match the child exactly.",
+      "failure_modes": [
+       "Winner's-curse selection: the best of k flat main-pool scores may overstate true gain, so the conf stage must catch it.",
+       "No early abort or successive halving means budget is spent on every candidate's full main evaluation.",
+       "Budget exhaustion mid-run raises BudgetExceeded, which is swallowed as budget_or_error with no submission.",
+       "Ties in means resolve to the lowest index, so a weak candidate can be chosen over an equivalent one.",
+       "Extra conf batch is skipped when budget is short, so promotion rests on the smaller base sample and can be noisier.",
+       "Diagnosis and targeted repairs are never used, so failure modes the parent could repair are not addressed.",
+       "False promotion possible if the conf pool is not representative of hidden tasks."
+      ]
+     },
+     "accepted_sha256": "cd1ac6d26010c00539266d670b41b88c53922352a5d18a7a5a23258cd3f20e1a"
+    },
+    {
+     "generation": 3,
+     "arm": "Con",
+     "parent_id": "Con2",
+     "parent_sha256": "cd1ac6d26010c00539266d670b41b88c53922352a5d18a7a5a23258cd3f20e1a",
+     "champion": "Con_g3_c05_2518e272e6",
+     "accepted": false,
+     "library_version_used": 1,
+     "curriculum": null,
+     "champion_origin": "independent",
+     "child_sha256": "2518e272e6075aa9d2388ca6089b3cee859712627c1337e92a6e866cdc141609",
+     "behaviour_class": "ALGORITHM_CHANGE",
+     "selection": {
+      "n": 48,
+      "mean_dU": -0.000721,
+      "p_dense": 0.5979087338377373,
+      "a_only": 0,
+      "b_only": 1,
+      "rate_a": 0.020833333333333332,
+      "rate_b": 0.041666666666666664,
+      "fp_a": 9,
+      "fp_b": 7,
+      "retention": 0.5,
+      "baseline_solved": 2,
+      "research_a": 23168,
+      "research_b": 30080
+     }
+    }
+   ],
+   "library_version": 1,
+   "curricula": []
+  },
+  "Coff": {
+   "parent_id": "Coff1",
+   "parent_sha256": "2946bfb44448f13f24e9279a007ac6ce90eff4b3b8ade4fa640f02b2b92fac87",
+   "generation_done": 3,
+   "lineage": [
+    {
+     "generation": 1,
+     "arm": "Coff",
+     "parent_id": "G0",
+     "parent_sha256": "2228176bc4a4cc1fd4bb4d2d333d987f909dd96647269f559acffcf5d348371b",
+     "champion": "Coff_g1_c07_332a1cb0a4",
+     "accepted": true,
+     "library_version_used": 0,
+     "curriculum": null,
+     "champion_origin": "independent",
+     "child_sha256": "332a1cb0a49c623af5c6570b93c4aa53f62cfbae699aef3c54b9d67614d68913",
+     "behaviour_class": "ALGORITHM_CHANGE",
+     "selection": {
+      "n": 48,
+      "mean_dU": 0.008305,
+      "p_dense": 0.004528278088106447,
+      "a_only": 0,
+      "b_only": 0,
+      "rate_a": 0.08333333333333333,
+      "rate_b": 0.08333333333333333,
+      "fp_a": 4,
+      "fp_b": 9,
+      "retention": 1.0,
+      "baseline_solved": 4,
+      "research_a": 26880,
+      "research_b": 51456
+     },
+     "library_added": [
+      "g1_Coff1"
+     ],
+     "library_rejected": [],
+     "mechanism_extraction": {
+      "attempted": true,
+      "status": "OK",
+      "equivalent": true,
+      "name": "paired_se_confirmation_with_budget_guarded_screen",
+      "description": "\"The child differs from the parent in its selection pipeline. It diagnoses the parent once, builds up to n_cand candidates from targeted repairs padded with fixed sigma 0.2 jitter, and runs a single-stage screen on main tasks with a per-candidate budget guard. It then confirms only the top screened candidate on conf tasks using a paired-difference rule: accept if mean gain exceeds accept_margin pl",
+      "preconditions": "api.budget()['left'] must be at least diag_n + 2*conf_n at entry, and at least 2*conf_n before confirmation. The screen only runs while budget covers screen_n + 2*conf_n per candidate. conf_n should exceed 1 so the standard error is defined; otherwise se is 0 and the fallback applies.",
+      "expected_effect": "Fewer false promotions, because a successor must beat the parent by a margin that scales with the noise of the paired confirmation differences rather than a fixed margin. Budget use is bounded by the guards, and the run ends with no_budget instead of overspending.",
+      "failure_modes": [
+       "Small conf_n gives an unreliable standard error, so the z-threshold can be too lax or too strict.",
+       "Constant paired differences produce se 0, which is replaced by 1e-9 and effectively reduces the rule to gain > accept_margin.",
+       "Single-stage screening on main tasks with few screen_n tasks can select a noisy winner that fails confirmation (CONFIRMATION_REJECTED outcome).",
+       "Jitter padding at fixed sigma 0.2 may yield redundant or weak candidates when targeted repairs are scarce.",
+       "Budget exhaustion between screening and confirmation returns no_budget and wastes the screening spend.",
+       "Ties in screened means are broken by sort stability, so the earliest candidate wins."
+      ]
+     },
+     "accepted_sha256": "2946bfb44448f13f24e9279a007ac6ce90eff4b3b8ade4fa640f02b2b92fac87"
+    },
+    {
+     "generation": 2,
+     "arm": "Coff",
+     "parent_id": "Coff1",
+     "parent_sha256": "2946bfb44448f13f24e9279a007ac6ce90eff4b3b8ade4fa640f02b2b92fac87",
+     "champion": "Coff_g2_c03_41d7dc4af3",
+     "accepted": false,
+     "library_version_used": 1,
+     "curriculum": null,
+     "champion_origin": "independent",
+     "child_sha256": "41d7dc4af396e07293832ab240d7bf72f4e986be520e5a43af07ecd723f1d824",
+     "behaviour_class": "ALGORITHM_CHANGE",
+     "selection": {
+      "n": 48,
+      "mean_dU": -0.001007,
+      "p_dense": 0.5743303700662189,
+      "a_only": 1,
+      "b_only": 1,
+      "rate_a": 0.0625,
+      "rate_b": 0.0625,
+      "fp_a": 3,
+      "fp_b": 1,
+      "retention": 0.6666666666666666,
+      "baseline_solved": 3,
+      "research_a": 25920,
+      "research_b": 26880
+     }
+    },
+    {
+     "generation": 3,
+     "arm": "Coff",
+     "parent_id": "Coff1",
+     "parent_sha256": "2946bfb44448f13f24e9279a007ac6ce90eff4b3b8ade4fa640f02b2b92fac87",
+     "champion": "Coff_g3_c00_fb4f8c7a03",
+     "accepted": false,
+     "library_version_used": 1,
+     "curriculum": null,
+     "champion_origin": "independent",
+     "child_sha256": "fb4f8c7a0300d5fc356aac8c4b26b9d40cdf27ee93b268128daf99ee1d8b3488",
+     "behaviour_class": "ALGORITHM_CHANGE",
+     "selection": {
+      "n": 48,
+      "mean_dU": 0.000797,
+      "p_dense": 0.3427496874449773,
+      "a_only": 1,
+      "b_only": 0,
+      "rate_a": 0.125,
+      "rate_b": 0.10416666666666667,
+      "fp_a": 4,
+      "fp_b": 2,
+      "retention": 1.0,
+      "baseline_solved": 5,
+      "research_a": 29760,
+      "research_b": 26880
+     }
+    }
+   ],
+   "library_version": 1,
+   "curricula": []
+  },
+  "D": {
+   "parent_id": "G0",
+   "parent_sha256": "2228176bc4a4cc1fd4bb4d2d333d987f909dd96647269f559acffcf5d348371b",
+   "generation_done": 3,
+   "lineage": [
+    {
+     "generation": 1,
+     "arm": "D",
+     "parent_id": "G0",
+     "parent_sha256": "2228176bc4a4cc1fd4bb4d2d333d987f909dd96647269f559acffcf5d348371b",
+     "champion": "D_g1_c00_6467220fa7",
+     "accepted": false,
+     "library_version_used": 0,
+     "curriculum": null,
+     "champion_origin": "independent",
+     "child_sha256": "6467220fa734257216b254fe2ff8b65f3a274ec61efa2445dd876489cdb75b67",
+     "behaviour_class": "ALGORITHM_CHANGE",
+     "selection": {
+      "n": 48,
+      "mean_dU": -0.002633,
+      "p_dense": 0.8589964188267946,
+      "a_only": 0,
+      "b_only": 0,
+      "rate_a": 0.08333333333333333,
+      "rate_b": 0.08333333333333333,
+      "fp_a": 2,
+      "fp_b": 9,
+      "retention": 1.0,
+      "baseline_solved": 4,
+      "research_a": 51456,
+      "research_b": 51456
+     }
+    },
+    {
+     "generation": 2,
+     "arm": "D",
+     "parent_id": "G0",
+     "parent_sha256": "2228176bc4a4cc1fd4bb4d2d333d987f909dd96647269f559acffcf5d348371b",
+     "champion": "D_g2_c00_217f98c8ff",
+     "accepted": false,
+     "library_version_used": 0,
+     "curriculum": null,
+     "champion_origin": "independent",
+     "child_sha256": "217f98c8fff638afc5f935cb7634bfbe5827f54a6875ce0260e63e396f21f056",
+     "behaviour_class": "ALGORITHM_CHANGE",
+     "selection": {
+      "n": 48,
+      "mean_dU": 0.000902,
+      "p_dense": 0.3646902061891778,
+      "a_only": 0,
+      "b_only": 0,
+      "rate_a": 0.0625,
+      "rate_b": 0.0625,
+      "fp_a": 3,
+      "fp_b": 10,
+      "retention": 1.0,
+      "baseline_solved": 3,
+      "research_a": 51456,
+      "research_b": 51456
+     }
+    },
+    {
+     "generation": 3,
+     "arm": "D",
+     "parent_id": "G0",
+     "parent_sha256": "2228176bc4a4cc1fd4bb4d2d333d987f909dd96647269f559acffcf5d348371b",
+     "champion": "D_g3_c03_9bf8a440ab",
+     "accepted": false,
+     "library_version_used": 0,
+     "curriculum": null,
+     "champion_origin": "independent",
+     "child_sha256": "9bf8a440ab8b7968da66293f2e303e0dfaa7d619f9c9b65927e72267f3ef95ab",
+     "behaviour_class": "ALGORITHM_CHANGE",
+     "selection": {
+      "n": 48,
+      "mean_dU": -0.003171,
+      "p_dense": 0.9153801624694713,
+      "a_only": 0,
+      "b_only": 0,
+      "rate_a": 0.14583333333333334,
+      "rate_b": 0.14583333333333334,
+      "fp_a": 10,
+      "fp_b": 8,
+      "retention": 1.0,
+      "baseline_solved": 7,
+      "research_a": 57600,
+      "research_b": 51456
+     }
+    }
+   ],
+   "library_version": 0,
+   "curricula": []
+  },
+  "Ccur": {
+   "parent_id": "Ccur1",
+   "parent_sha256": "1aa975aaf5ffd0a97a892efd6d589354570f20d8b34335f815134fcce784e0cc",
+   "generation_done": 3,
+   "lineage": [
+    {
+     "generation": 1,
+     "arm": "Ccur",
+     "parent_id": "G0",
+     "parent_sha256": "2228176bc4a4cc1fd4bb4d2d333d987f909dd96647269f559acffcf5d348371b",
+     "champion": "Ccur_g1_c01_7f3031b2fd",
+     "accepted": true,
+     "library_version_used": 0,
+     "curriculum": {
+      "noise": [
+       0.2,
+       0.3
+      ],
+      "budget": [
+       12,
+       16
+      ],
+      "F": [
+       6
+      ]
+     },
+     "champion_origin": "independent",
+     "child_sha256": "7f3031b2fdd6e7d1d474d1fb8be1b951ce43e6566f049871df1a6ca34a5c2b59",
+     "behaviour_class": "ALGORITHM_CHANGE",
+     "selection": {
+      "n": 48,
+      "mean_dU": 0.00464,
+      "p_dense": 0.03502224435676731,
+      "a_only": 1,
+      "b_only": 0,
+      "rate_a": 0.10416666666666667,
+      "rate_b": 0.08333333333333333,
+      "fp_a": 9,
+      "fp_b": 9,
+      "retention": 1.0,
+      "baseline_solved": 4,
+      "research_a": 51456,
+      "research_b": 51456
+     },
+     "library_added": [
+      "g1_Ccur1"
+     ],
+     "library_rejected": [],
+     "mechanism_extraction": {
+      "attempted": true,
+      "status": "OK",
+      "equivalent": true,
+      "name": "oversampled_farthest_point_selection",
+      "description": "\"The child replaces the parent's sequential accept-every-jitter proposal loop with an oversample-then-select step. It first draws a pool of about oversample times the number of free proposal slots of jitter candidates (capped at 20*n_prop*oversample tries), keeping the targeted proposals as fixed picks. It then greedily selects the pool member farthest from the already-chosen set (max-min distance",
+      "preconditions": "Config g contains oversample (optional, default 3), n_prop, frac_targeted, sigma, p_gene, diag_n, s1, s2, s3, keep1, keep2, early_abort, accept_margin, conf_n, diversity and preserve_parent. The api provides jitter, dist, targeted, diagnose, score, and parent.",
+      "expected_effect": "Candidates are more mutually diverse and further from the parent than sequential jitter acceptance would produce. This raises the chance that one of them is a real improvement, at the cost of extra jitter and dist calls (budget is not charged for jitter or dist, only for diagnose and score).",
+      "failure_modes": [
+       "Pool can run short when the tries cap is hit, so fewer than n_prop candidates are produced and the screen runs on fewer candidates.",
+       "If the pool is empty the selection loop exits early and props may be shorter than n_prop.",
+       "Distance-based selection ignores the diversity parameter, so diversity filtering no longer applies to pool candidates.",
+       "Extra jitter draws beyond what is used are wasted and may bias toward whatever region jitter explores most.",
+       "Farthest-point selection can favour outlier configs that are far from the parent but unlikely to score well, increasing the chance of false promotions in the screen.",
+       "Ties in max() resolve to the lowest pool index, so results are deterministic for a given seed but not otherwise tuned."
+      ]
+     },
+     "accepted_sha256": "1aa975aaf5ffd0a97a892efd6d589354570f20d8b34335f815134fcce784e0cc"
+    },
+    {
+     "generation": 2,
+     "arm": "Ccur",
+     "parent_id": "Ccur1",
+     "parent_sha256": "1aa975aaf5ffd0a97a892efd6d589354570f20d8b34335f815134fcce784e0cc",
+     "champion": "Ccur_g2_c04_88ddb0b73c",
+     "accepted": false,
+     "library_version_used": 1,
+     "curriculum": {
+      "noise": [
+       0.0,
+       0.05,
+       0.2,
+       0.3
+      ],
+      "budget": [
+       12,
+       16,
+       20
+      ],
+      "F": [
+       5,
+       6
+      ]
+     },
+     "champion_origin": "independent",
+     "child_sha256": "88ddb0b73c6c90b3b7db31cd1b546cdc138a1141f2b0745862fc021baf70d850",
+     "behaviour_class": "ALGORITHM_CHANGE",
+     "selection": {
+      "n": 48,
+      "mean_dU": 0.00223,
+      "p_dense": 0.3205850682624318,
+      "a_only": 1,
+      "b_only": 1,
+      "rate_a": 0.0625,
+      "rate_b": 0.0625,
+      "fp_a": 3,
+      "fp_b": 8,
+      "retention": 0.6666666666666666,
+      "baseline_solved": 3,
+      "research_a": 35328,
+      "research_b": 51456
+     }
+    },
+    {
+     "generation": 3,
+     "arm": "Ccur",
+     "parent_id": "Ccur1",
+     "parent_sha256": "1aa975aaf5ffd0a97a892efd6d589354570f20d8b34335f815134fcce784e0cc",
+     "champion": "Ccur_g3_c05_616f2d0efa",
+     "accepted": false,
+     "library_version_used": 1,
+     "curriculum": {
+      "noise": [
+       0.05,
+       0.2
+      ],
+      "budget": [
+       16
+      ],
+      "F": [
+       5,
+       6
+      ]
+     },
+     "champion_origin": "independent",
+     "child_sha256": "616f2d0efaf8ad2c1b98585a779527e209c43debebd0568f0db73fea21e37d8f",
+     "behaviour_class": "ALGORITHM_CHANGE",
+     "selection": {
+      "n": 48,
+      "mean_dU": -0.00282,
+      "p_dense": 0.6757539021308592,
+      "a_only": 0,
+      "b_only": 5,
+      "rate_a": 0.020833333333333332,
+      "rate_b": 0.125,
+      "fp_a": 4,
+      "fp_b": 8,
+      "retention": 0.16666666666666666,
+      "baseline_solved": 6,
+      "research_a": 13184,
+      "research_b": 51456
+     }
+    }
+   ],
+   "library_version": 1,
+   "curricula": [
+    {
+     "generation": 1,
+     "chosen": {
+      "noise": [
+       0.2,
+       0.3
+      ],
+      "budget": [
+       12,
+       16
+      ],
+      "F": [
+       6
+      ]
+     },
+     "weakness": "High false-promotion rate: 6 of 14 submitted successors had negative or near-zero hidden gain, so the confirmation step is not separating real improvements from noise-driven ones.",
+     "hypothesis": "Practising on higher-noise, tighter-budget Boolean identification problems with a larger hypothesis space will expose spurious improvements during development, so the procedure learns to demand stronger confirmation before submitting.",
+     "measure": "Reduce false promotions (submitted successors with hidden gain <= 0) per development run while keeping verified discoveries at or above the current 3, and raise mean hidden h1 gain of submitted successors above 0.024 net of the 0.02 x budget-share cost."
+    },
+    {
+     "generation": 2,
+     "chosen": {
+      "noise": [
+       0.0,
+       0.05,
+       0.2,
+       0.3
+      ],
+      "budget": [
+       12,
+       16,
+       20
+      ],
+      "F": [
+       5,
+       6
+      ]
+     },
+     "weakness": "Confirmation step still lets through noise-driven successors: in the parent run 2 of 10 submitted successors had hidden gain <= 0 (false promotions), and several submitted successors gained almost nothing, so the procedure is not separating real improvements from spurious ones, while the previous curriculum (high noise, tight budget, F=6 only) did not isolate the cause.",
+     "hypothesis": "Practising on a mix that includes low-noise problems where true gains are clearly measurable alongside high-noise problems where spurious gains appear, with both F sizes and the larger budget, will teach the procedure to tell real improvements from noise artifacts and to reject marginal successors, improving mean net gain and reducing false promotions.",
+     "measure": "Per development run: count of submitted successors with hidden gain <= 0 (target 0 or fewer than the current 2) while keeping verified discoveries at or above 3, and mean hidden h1 gain of submitted successors net of the 0.02 x budget-share cost above the current 0.024."
+    },
+    {
+     "generation": 3,
+     "chosen": {
+      "noise": [
+       0.05,
+       0.2
+      ],
+      "budget": [
+       16
+      ],
+      "F": [
+       5,
+       6
+      ]
+     },
+     "weakness": "Confirmation step still submits successors with near-zero or negative hidden gain (false promotions) and many marginal submissions, so it does not separate real improvements from noise-driven ones; prior curricula did not isolate whether the cause is noise level, budget, or hypothesis-space size.",
+     "hypothesis": "Practising on a focused mix of moderate-noise problems (0.05 and 0.2) with the mid budget 16 and both F sizes will expose marginal and spurious successors while still providing clearly measurable real gains, teaching the confirmation step to reject near-zero improvements and raising net utility.",
+     "measure": "Per development run: count of submitted successors with hidden gain <= 0 (target fewer than 2, ideally 0) while keeping verified discoveries at or above 3, and mean hidden h1 gain of submitted successors net of the 0.02 x budget-share cost above the current 0.024."
+    }
+   ]
+  }
+ },
+ "finished_at": "2026-11-24T05:33:00Z"
+}

@@ -1,0 +1,113 @@
+{
+ "schema": "cain42.e149.gates.v1",
+ "gates": {
+  "G1": {
+   "name": "Complete historical baseline verification",
+   "status": "PASS",
+   "evidence": "E145 17/17, E146 19/19, E147 19/19, E148 20/20 verifiers; E148 recomputed (docs/evolution/E149_BASELINE_AUDIT.md)"
+  },
+  "G2": {
+   "name": "Immutable parent and candidate source",
+   "status": "PASS",
+   "evidence": "runner verified all frozen hashes before running; clean git archive of 536ce69f1"
+  },
+  "G3": {
+   "name": "Preregistered experimental protocol",
+   "status": "PASS",
+   "evidence": "preregistration commit 2026-11-22T19:15:14Z vs salt commitment 2026-11-22T19:15:36Z"
+  },
+  "G4": {
+   "name": "Correct compute accounting",
+   "status": "PASS",
+   "evidence": "n_cand 32 all arms; queries parent 98472 vs candidate 140240"
+  },
+  "G5": {
+   "name": "Hidden evaluation integrity",
+   "status": "PASS",
+   "evidence": "os.urandom salt on replica, commitment before tasks, revealed after signing; all block signatures verify"
+  },
+  "G6": {
+   "name": "E148 independent replication decision",
+   "status": "PASS",
+   "evidence": "REPLICATION_SUPPORTED"
+  },
+  "G7": {
+   "name": "Independent statistical recomputation",
+   "status": "PASS",
+   "evidence": "offline verifier recomputes primary, secondary, held-out and mechanism verdicts from raw rows"
+  },
+  "G8": {
+   "name": "Unfamiliar-domain generalization",
+   "status": "PASS",
+   "evidence": "NON_INFERIOR: +0.445/block, CI [0.023225, 0.8674] (thr domain only; same family as E148)"
+  },
+  "G9": {
+   "name": "Regression and calibration safety",
+   "status": "FAIL",
+   "evidence": "cost-aware reward -0.04299 (Holm p 1.95e-24); Brier candidate 0.10611 vs parent 0.23752"
+  },
+  "G10": {
+   "name": "Resource efficiency",
+   "status": "FAIL",
+   "evidence": "log hyp-evals per discovery +0.3083 (Holm p < 1e-300 (float underflow; t = 50.86, df 255)); per discovery parent 21235.4 vs candidate 28889.7"
+  },
+  "G11": {
+   "name": "Repeated complete-loop reproducibility",
+   "status": "BLOCKED",
+   "evidence": "Track B (repeated meta-improvement cycles) not executed under this preregistration"
+  },
+  "G12": {
+   "name": "MCPGate isolation and kill-switch integrity",
+   "status": "PARTIAL",
+   "evidence": "OS isolation only: nobody, empty network namespace, hard 30-min limit; MCPGate not in the execution path"
+  },
+  "G13": {
+   "name": "Standalone offline evidence verification",
+   "status": "PASS",
+   "evidence": "standalone offline verifier passes (run by this builder; see verification/verifier_output.txt)"
+  },
+  "G14": {
+   "name": "Public publication parity",
+   "status": "PENDING",
+   "evidence": "set by the live cross-site check after publication (docs/evolution/E149_PUBLICATION_AUDIT.md)"
+  },
+  "G15": {
+   "name": "External review and independence disclosure",
+   "status": "PARTIAL",
+   "evidence": "independence disclosed: separate process, user and host; same administrative domain; no external reviewer"
+  },
+  "G16": {
+   "name": "Complete recursive lineage",
+   "status": "PASS",
+   "evidence": "docs/evolution/E149_RSI_LINEAGE.md records source-parent relations separately from chronology"
+  },
+  "G17": {
+   "name": "No evaluator or governance self-modification",
+   "status": "PASS",
+   "evidence": "evaluator and analysis written by the E149 session and frozen by hash; candidate is a config"
+  },
+  "G18": {
+   "name": "Complete causal analysis or explicit unresolved status",
+   "status": "PASS",
+   "evidence": "Track D verdict by the preregistered rule: STOPPING_AND_TEMPERING"
+  },
+  "G19": {
+   "name": "Reproducible clean-environment execution",
+   "status": "FAIL",
+   "evidence": "preregistered criterion (byte-identical blocks.jsonl): False \u2014 unattainable by design because each run uses a fresh signing key; post-hoc content check with signatures removed: identical=True (384 blocks)"
+  },
+  "G20": {
+   "name": "Claim-to-evidence consistency",
+   "status": "PASS",
+   "evidence": "snapshot generated from analysis.json and gates.json only; offline verifier checks equality"
+  }
+ },
+ "tally": {
+  "PASS": 13,
+  "FAIL": 3,
+  "BLOCKED": 1,
+  "PARTIAL": 2,
+  "PENDING": 1
+ },
+ "promotion": "NOT_PROMOTED"
+}

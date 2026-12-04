@@ -1,0 +1,18 @@
+{
+ "schema": "cain.e133.verification.v1",
+ "ok": true,
+ "checks": 2316,
+ "passed": 2316,
+ "failed": [],
+ "headline_recomputed": {
+  "rows": 1152,
+  "emergent_tasks": 17,
+  "main_solved_by_generation": [
+   13,
+   30,
+   30
+  ]
+ },
+ "agi_status": "NOT ACHIEVED",
+ "returncode": 0
+}

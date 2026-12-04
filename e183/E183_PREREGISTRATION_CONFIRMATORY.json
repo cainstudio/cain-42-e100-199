@@ -1,0 +1,38 @@
+{
+ "schema": "cain42.e183.confirmatory.preregistration.v1",
+ "evolution": "E183-C",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "title": "Confirmatory fresh-salt run of the E183 RSI capability stack",
+ "reason": "Runs A and B of E183 were exploratory: the sealed set changed from 12 to 24 tasks after Run A, and the original freeze was written after Run B. This preregistration is frozen BEFORE Run C and fixes the design and the decision rule.",
+ "frozen_design": {
+  "engine": "cain/cain2027/e183/domain.py + stack.py, unchanged from Run B",
+  "concepts": 4,
+  "dev_tasks": "28 (one per concept, all 16 concept pairs, 8 deeper)",
+  "sealed_tasks": "24 fresh tasks, seeds 900-905 per concept count 1-4; never used in dev, Run A, or Run B",
+  "solver": "up to two library entries, 2,000-candidate budget",
+  "generations": 4,
+  "promotion": "strict sealed-rate improvement plus G0 retention",
+  "control": "frozen primitive library at 2x budget",
+  "capability_audit": "12 features (11 expected to pass; diagnosis is the known gap)"
+ },
+ "primary_endpoint": {
+  "claim": "sealed performance compounds over generations on fresh salts",
+  "test": "exact one-sided McNemar, G2 vs G0, paired on the 24 sealed tasks",
+  "pass": "p < 0.05 AND at least two positive generation increases AND final > start"
+ },
+ "secondary": {
+  "control": "2x-compute frozen library stays flat",
+  "retention": "all G0-solved sealed tasks remain solved",
+  "diagnosis": "C01 precision and recall >= 0.50",
+  "capabilities": "report the count; no threshold"
+ },
+ "decision_rule": "Report Run C exactly as it comes out. If the primary endpoint fails, the confirmatory compounding claim is NOT_SUPPORTED even if Runs A/B were positive. No engine, domain, seed, or threshold changes after this freeze.",
+ "limits": [
+  "constructed four-concept compositional domain",
+  "24 sealed tasks",
+  "same team wrote domain, solver and verifier",
+  "no external reviewer",
+  "no model calls",
+  "one host"
+ ]
+}

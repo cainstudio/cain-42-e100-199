@@ -1,0 +1,7 @@
+{
+ "schema": "cain42.e169.signatures.v1",
+ "pubkey_ed25519": "6fabaea0d93f1f2abd3de0a0466fc98863ac896de35f279ceadb9665257611a4",
+ "pubkey_fingerprint": "6fabaea0d93f1f2a",
+ "signature": "8c2cb91f0ea22912490ef3d3ed003b5b5b0fa6a4d83c1e86283642b98a7015b48c152cafd64d32846816f7450202a0d7b7d835575ebd842b0d88dcc08ee6e606",
+ "key_note": "self-generated for E169 (integrity, not third-party identity)"
+}

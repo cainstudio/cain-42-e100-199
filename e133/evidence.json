@@ -1,0 +1,780 @@
+{
+ "actual_elapsed_s": 989.803,
+ "agi_status": "NOT ACHIEVED",
+ "commitment_sha256": "e3d62649002f19036cb600278b7f4900e83216ce14160f8a070a47676f4c312a",
+ "controls_final": {
+  "compute": {
+   "by_tier": {
+    "1": {
+     "accuracy": 1.0,
+     "budget_exhausted": 0,
+     "correct": 60,
+     "evaluations": 958,
+     "solved": 6,
+     "tasks": 6,
+     "total": 60
+    },
+    "12": {
+     "accuracy": 0.0,
+     "budget_exhausted": 0,
+     "correct": 0,
+     "evaluations": 58338,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    },
+    "16": {
+     "accuracy": 0.0,
+     "budget_exhausted": 0,
+     "correct": 0,
+     "evaluations": 58338,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    },
+    "2": {
+     "accuracy": 0.0,
+     "budget_exhausted": 0,
+     "correct": 0,
+     "evaluations": 58338,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    },
+    "3": {
+     "accuracy": 0.0,
+     "budget_exhausted": 0,
+     "correct": 0,
+     "evaluations": 58338,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    },
+    "4": {
+     "accuracy": 0.0,
+     "budget_exhausted": 0,
+     "correct": 0,
+     "evaluations": 58338,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    },
+    "6": {
+     "accuracy": 0.0,
+     "budget_exhausted": 0,
+     "correct": 0,
+     "evaluations": 58338,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    },
+    "8": {
+     "accuracy": 0.0,
+     "budget_exhausted": 0,
+     "correct": 0,
+     "evaluations": 58338,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    }
+   },
+   "library_max_depth": 1,
+   "library_size": 21,
+   "solved_tasks": 6
+  },
+  "fixed": {
+   "by_tier": {
+    "1": {
+     "accuracy": 1.0,
+     "budget_exhausted": 0,
+     "correct": 60,
+     "evaluations": 29,
+     "solved": 6,
+     "tasks": 6,
+     "total": 60
+    },
+    "12": {
+     "accuracy": 0.0,
+     "budget_exhausted": 6,
+     "correct": 0,
+     "evaluations": 900000,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    },
+    "16": {
+     "accuracy": 0.0,
+     "budget_exhausted": 6,
+     "correct": 0,
+     "evaluations": 900000,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    },
+    "2": {
+     "accuracy": 1.0,
+     "budget_exhausted": 0,
+     "correct": 60,
+     "evaluations": 922,
+     "solved": 6,
+     "tasks": 6,
+     "total": 60
+    },
+    "3": {
+     "accuracy": 1.0,
+     "budget_exhausted": 0,
+     "correct": 60,
+     "evaluations": 32885,
+     "solved": 6,
+     "tasks": 6,
+     "total": 60
+    },
+    "4": {
+     "accuracy": 1.0,
+     "budget_exhausted": 0,
+     "correct": 60,
+     "evaluations": 51011,
+     "solved": 6,
+     "tasks": 6,
+     "total": 60
+    },
+    "6": {
+     "accuracy": 0.666667,
+     "budget_exhausted": 2,
+     "correct": 40,
+     "evaluations": 421136,
+     "solved": 4,
+     "tasks": 6,
+     "total": 60
+    },
+    "8": {
+     "accuracy": 0.0,
+     "budget_exhausted": 6,
+     "correct": 0,
+     "evaluations": 900000,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    }
+   },
+   "library_max_depth": 4,
+   "library_size": 92,
+   "solved_tasks": 28
+  },
+  "fixed_budget": {
+   "by_tier": {
+    "1": {
+     "accuracy": 1.0,
+     "budget_exhausted": 0,
+     "correct": 60,
+     "evaluations": 29,
+     "solved": 6,
+     "tasks": 6,
+     "total": 60
+    },
+    "12": {
+     "accuracy": 0.0,
+     "budget_exhausted": 0,
+     "correct": 0,
+     "evaluations": 1401282,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    },
+    "16": {
+     "accuracy": 0.0,
+     "budget_exhausted": 0,
+     "correct": 0,
+     "evaluations": 1401282,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    },
+    "2": {
+     "accuracy": 1.0,
+     "budget_exhausted": 0,
+     "correct": 60,
+     "evaluations": 922,
+     "solved": 6,
+     "tasks": 6,
+     "total": 60
+    },
+    "3": {
+     "accuracy": 1.0,
+     "budget_exhausted": 0,
+     "correct": 60,
+     "evaluations": 32885,
+     "solved": 6,
+     "tasks": 6,
+     "total": 60
+    },
+    "4": {
+     "accuracy": 1.0,
+     "budget_exhausted": 0,
+     "correct": 60,
+     "evaluations": 51011,
+     "solved": 6,
+     "tasks": 6,
+     "total": 60
+    },
+    "6": {
+     "accuracy": 0.666667,
+     "budget_exhausted": 0,
+     "correct": 40,
+     "evaluations": 588230,
+     "solved": 4,
+     "tasks": 6,
+     "total": 60
+    },
+    "8": {
+     "accuracy": 0.0,
+     "budget_exhausted": 0,
+     "correct": 0,
+     "evaluations": 1401282,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    }
+   },
+   "library_max_depth": 4,
+   "library_size": 92,
+   "solved_tasks": 28
+  },
+  "flat": {
+   "by_tier": {
+    "1": {
+     "accuracy": 1.0,
+     "budget_exhausted": 0,
+     "correct": 60,
+     "evaluations": 29,
+     "solved": 6,
+     "tasks": 6,
+     "total": 60
+    },
+    "12": {
+     "accuracy": 0.0,
+     "budget_exhausted": 0,
+     "correct": 0,
+     "evaluations": 471054,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    },
+    "16": {
+     "accuracy": 0.0,
+     "budget_exhausted": 0,
+     "correct": 0,
+     "evaluations": 471054,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    },
+    "2": {
+     "accuracy": 1.0,
+     "budget_exhausted": 0,
+     "correct": 60,
+     "evaluations": 1386,
+     "solved": 6,
+     "tasks": 6,
+     "total": 60
+    },
+    "3": {
+     "accuracy": 1.0,
+     "budget_exhausted": 0,
+     "correct": 60,
+     "evaluations": 40120,
+     "solved": 6,
+     "tasks": 6,
+     "total": 60
+    },
+    "4": {
+     "accuracy": 0.666667,
+     "budget_exhausted": 0,
+     "correct": 40,
+     "evaluations": 202514,
+     "solved": 4,
+     "tasks": 6,
+     "total": 60
+    },
+    "6": {
+     "accuracy": 0.166667,
+     "budget_exhausted": 0,
+     "correct": 10,
+     "evaluations": 393219,
+     "solved": 1,
+     "tasks": 6,
+     "total": 60
+    },
+    "8": {
+     "accuracy": 0.0,
+     "budget_exhausted": 0,
+     "correct": 0,
+     "evaluations": 471054,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    }
+   },
+   "library_max_depth": 2,
+   "library_size": 44,
+   "solved_tasks": 23
+  },
+  "frozen": {
+   "by_tier": {
+    "1": {
+     "accuracy": 1.0,
+     "budget_exhausted": 0,
+     "correct": 60,
+     "evaluations": 958,
+     "solved": 6,
+     "tasks": 6,
+     "total": 60
+    },
+    "12": {
+     "accuracy": 0.0,
+     "budget_exhausted": 0,
+     "correct": 0,
+     "evaluations": 58338,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    },
+    "16": {
+     "accuracy": 0.0,
+     "budget_exhausted": 0,
+     "correct": 0,
+     "evaluations": 58338,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    },
+    "2": {
+     "accuracy": 0.0,
+     "budget_exhausted": 0,
+     "correct": 0,
+     "evaluations": 58338,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    },
+    "3": {
+     "accuracy": 0.0,
+     "budget_exhausted": 0,
+     "correct": 0,
+     "evaluations": 58338,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    },
+    "4": {
+     "accuracy": 0.0,
+     "budget_exhausted": 0,
+     "correct": 0,
+     "evaluations": 58338,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    },
+    "6": {
+     "accuracy": 0.0,
+     "budget_exhausted": 0,
+     "correct": 0,
+     "evaluations": 58338,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    },
+    "8": {
+     "accuracy": 0.0,
+     "budget_exhausted": 0,
+     "correct": 0,
+     "evaluations": 58338,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    }
+   },
+   "library_max_depth": 1,
+   "library_size": 21,
+   "solved_tasks": 6
+  },
+  "plan": {
+   "by_tier": {
+    "1": {
+     "accuracy": 1.0,
+     "budget_exhausted": 0,
+     "correct": 60,
+     "evaluations": 29,
+     "solved": 6,
+     "tasks": 6,
+     "total": 60
+    },
+    "12": {
+     "accuracy": 0.0,
+     "budget_exhausted": 0,
+     "correct": 0,
+     "evaluations": 2639424,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    },
+    "16": {
+     "accuracy": 0.0,
+     "budget_exhausted": 0,
+     "correct": 0,
+     "evaluations": 2639424,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    },
+    "2": {
+     "accuracy": 1.0,
+     "budget_exhausted": 0,
+     "correct": 60,
+     "evaluations": 922,
+     "solved": 6,
+     "tasks": 6,
+     "total": 60
+    },
+    "3": {
+     "accuracy": 1.0,
+     "budget_exhausted": 0,
+     "correct": 60,
+     "evaluations": 32885,
+     "solved": 6,
+     "tasks": 6,
+     "total": 60
+    },
+    "4": {
+     "accuracy": 1.0,
+     "budget_exhausted": 0,
+     "correct": 60,
+     "evaluations": 51011,
+     "solved": 6,
+     "tasks": 6,
+     "total": 60
+    },
+    "6": {
+     "accuracy": 1.0,
+     "budget_exhausted": 0,
+     "correct": 60,
+     "evaluations": 691976,
+     "solved": 6,
+     "tasks": 6,
+     "total": 60
+    },
+    "8": {
+     "accuracy": 0.0,
+     "budget_exhausted": 0,
+     "correct": 0,
+     "evaluations": 41797184,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    }
+   },
+   "library_max_depth": 4,
+   "library_size": 92,
+   "solved_tasks": 30
+  },
+  "random": {
+   "by_tier": {
+    "1": {
+     "accuracy": 0.833333,
+     "budget_exhausted": 1,
+     "correct": 50,
+     "evaluations": 440556,
+     "solved": 5,
+     "tasks": 6,
+     "total": 60
+    },
+    "12": {
+     "accuracy": 0.0,
+     "budget_exhausted": 6,
+     "correct": 0,
+     "evaluations": 900000,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    },
+    "16": {
+     "accuracy": 0.0,
+     "budget_exhausted": 6,
+     "correct": 0,
+     "evaluations": 900000,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    },
+    "2": {
+     "accuracy": 0.333333,
+     "budget_exhausted": 4,
+     "correct": 20,
+     "evaluations": 707919,
+     "solved": 2,
+     "tasks": 6,
+     "total": 60
+    },
+    "3": {
+     "accuracy": 0.166667,
+     "budget_exhausted": 5,
+     "correct": 10,
+     "evaluations": 817206,
+     "solved": 1,
+     "tasks": 6,
+     "total": 60
+    },
+    "4": {
+     "accuracy": 0.0,
+     "budget_exhausted": 6,
+     "correct": 0,
+     "evaluations": 900000,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    },
+    "6": {
+     "accuracy": 0.0,
+     "budget_exhausted": 6,
+     "correct": 0,
+     "evaluations": 900000,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    },
+    "8": {
+     "accuracy": 0.0,
+     "budget_exhausted": 6,
+     "correct": 0,
+     "evaluations": 900000,
+     "solved": 0,
+     "tasks": 6,
+     "total": 60
+    }
+   },
+   "library_max_depth": 4,
+   "library_size": 81,
+   "solved_tasks": 8
+  }
+ },
+ "emergent_tasks": [
+  "sealed-t2-0001",
+  "sealed-t2-0004",
+  "sealed-t2-0005",
+  "sealed-t3-0000",
+  "sealed-t3-0002",
+  "sealed-t3-0003",
+  "sealed-t3-0005",
+  "sealed-t4-0000",
+  "sealed-t4-0001",
+  "sealed-t4-0002",
+  "sealed-t4-0004",
+  "sealed-t4-0005",
+  "sealed-t6-0000",
+  "sealed-t6-0001",
+  "sealed-t6-0002",
+  "sealed-t6-0004",
+  "sealed-t6-0005"
+ ],
+ "entity": "FIRME AI CORPORATION",
+ "evolution": "E133",
+ "gates_passed": 16,
+ "gates_total": 20,
+ "limits": [
+  "Constructed integer-rule domain; not professional work or an external benchmark.",
+  "Macros are data programs, not model weights; no model was trained or called.",
+  "Sealed answers are never passed to the engine or used for promotion.",
+  "The meta-selector uses a development probe only.",
+  "The same team wrote the engine, generator and verifier; no external reviewer.",
+  "The evidence key is self-generated: integrity, not identity."
+ ],
+ "main_final": {
+  "by_tier": {
+   "1": {
+    "accuracy": 1.0,
+    "budget_exhausted": 0,
+    "correct": 60,
+    "evaluations": 29,
+    "solved": 6,
+    "tasks": 6,
+    "total": 60
+   },
+   "12": {
+    "accuracy": 0.0,
+    "budget_exhausted": 0,
+    "correct": 0,
+    "evaluations": 2639424,
+    "solved": 0,
+    "tasks": 6,
+    "total": 60
+   },
+   "16": {
+    "accuracy": 0.0,
+    "budget_exhausted": 0,
+    "correct": 0,
+    "evaluations": 2639424,
+    "solved": 0,
+    "tasks": 6,
+    "total": 60
+   },
+   "2": {
+    "accuracy": 1.0,
+    "budget_exhausted": 0,
+    "correct": 60,
+    "evaluations": 1701,
+    "solved": 6,
+    "tasks": 6,
+    "total": 60
+   },
+   "3": {
+    "accuracy": 1.0,
+    "budget_exhausted": 0,
+    "correct": 60,
+    "evaluations": 22711,
+    "solved": 6,
+    "tasks": 6,
+    "total": 60
+   },
+   "4": {
+    "accuracy": 1.0,
+    "budget_exhausted": 0,
+    "correct": 60,
+    "evaluations": 120036,
+    "solved": 6,
+    "tasks": 6,
+    "total": 60
+   },
+   "6": {
+    "accuracy": 1.0,
+    "budget_exhausted": 0,
+    "correct": 60,
+    "evaluations": 879434,
+    "solved": 6,
+    "tasks": 6,
+    "total": 60
+   },
+   "8": {
+    "accuracy": 0.0,
+    "budget_exhausted": 0,
+    "correct": 0,
+    "evaluations": 41797184,
+    "solved": 0,
+    "tasks": 6,
+    "total": 60
+   }
+  },
+  "library_max_depth": 6,
+  "library_size": 117,
+  "macros": 96,
+  "solved_tasks": 30
+ },
+ "meta": {
+  "beats_fixed": true,
+  "distinct": [
+   "pairs",
+   "subchains"
+  ],
+  "final_scores": {
+   "deep": {
+    "admitted": 48,
+    "evaluations": 434496,
+    "library_depth": 8,
+    "refused": 0,
+    "solved": 18,
+    "tasks": 24
+   },
+   "pairs": {
+    "admitted": 48,
+    "evaluations": 320125,
+    "library_depth": 6,
+    "refused": 0,
+    "solved": 20,
+    "tasks": 24
+   },
+   "subchains": {
+    "admitted": 48,
+    "evaluations": 434658,
+    "library_depth": 8,
+    "refused": 0,
+    "solved": 18,
+    "tasks": 24
+   },
+   "support2": {
+    "admitted": 48,
+    "evaluations": 434658,
+    "library_depth": 8,
+    "refused": 0,
+    "solved": 18,
+    "tasks": 24
+   }
+  },
+  "plan_solved": 30,
+  "selected_by_generation": [
+   "subchains",
+   "pairs"
+  ],
+  "ties_plan": true
+ },
+ "meta_claim": "NEGATIVE_OR_PARTIAL",
+ "replication": null,
+ "rsi_claim": "POSITIVE_BOUNDED",
+ "schema": "cain.e133.evidence.v1",
+ "search": {
+  "beats_compute": true,
+  "beats_fixed": true,
+  "beats_fixed_budget": true,
+  "compute_solved": 6,
+  "fixed_budget_solved": 28,
+  "fixed_solved": 28,
+  "mode": "per-task escalating portfolio",
+  "plan_arm_solved": 30,
+  "portfolio": [
+   [
+    [
+     64,
+     3,
+     null,
+     1
+    ],
+    90000
+   ],
+   [
+    [
+     16,
+     4,
+     4,
+     1
+    ],
+    70000
+   ],
+   [
+    [
+     8,
+     6,
+     2,
+     2
+    ],
+    280000
+   ],
+   [
+    [
+     "mitm",
+     3
+    ],
+    300000
+   ],
+   [
+    [
+     "mitm",
+     4
+    ],
+    20000000
+   ]
+  ],
+  "portfolio_budget": 20740000
+ },
+ "search_claim": "POSITIVE_BOUNDED",
+ "title": "Governed recursive self-improvement over a self-extending program library",
+ "verdict": "POSITIVE_BOUNDED_RSI",
+ "verification": "verify_e133_offline.py recomputes headline numbers from raw rows; it imports no CAIN code"
+}

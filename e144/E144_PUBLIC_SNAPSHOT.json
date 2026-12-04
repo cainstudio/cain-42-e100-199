@@ -1,0 +1,106 @@
+{
+ "bundle": "e144-autonomous-research-2026-11-22",
+ "confirmatory": {
+  "H1": {
+   "ci95_bootstrap": [
+    -0.071429,
+    0.142857
+   ],
+   "losses": 2,
+   "mean_diff": 0.02381,
+   "n_experiments": 7,
+   "p_display": "0.687",
+   "ties": 3,
+   "verdict": "UNDERPOWERED",
+   "wins": 2
+  },
+  "H2": {
+   "ci95_bootstrap": [
+    0.0,
+    0.004371
+   ],
+   "losses": 0,
+   "mean_diff": 0.001457,
+   "n_experiments": 5,
+   "p_display": "0.5",
+   "ties": 4,
+   "verdict": "UNDERPOWERED",
+   "wins": 1
+  },
+  "H3": {
+   "ci95_bootstrap": [
+    0.014799,
+    0.025333
+   ],
+   "losses": 0,
+   "mean_diff": 0.019979,
+   "n_experiments": 7,
+   "p_display": "0.00781",
+   "ties": 0,
+   "verdict": "UNDERPOWERED",
+   "wins": 7
+  }
+ },
+ "cutoff": "2026-11-22T13:57:37Z",
+ "experiments": {
+  "e144_director": 8,
+  "e144_meta": 6,
+  "e144_selfmodel": 8
+ },
+ "exploratory": {
+  "exploratory": true,
+  "gates": {
+   "FAIL": 2,
+   "PARTIAL": 3
+  },
+  "math": "organism/E144_MATH.json",
+  "preregistration": "docs/evolution/E144_PREREGISTRATION_AMENDMENT_1.md",
+  "suite": "organism/E144_ORGANISM.json",
+  "verdicts": {
+   "O1": {
+    "goal_aligned_minus_no_model": "SUPPORTED",
+    "goal_aligned_minus_scratch": "NOT SUPPORTED (treatment worse)",
+    "prediction_aligned_minus_frequency": "NOT SUPPORTED",
+    "prediction_aligned_minus_naive": "NOT SUPPORTED",
+    "prediction_aligned_minus_scratch": "NOT SUPPORTED (treatment worse)"
+   },
+   "O2": {
+    "score_capability_minus_no_world_model": "SUPPORTED",
+    "score_capability_minus_random": "SUPPORTED",
+    "score_capability_minus_retrieval": "SUPPORTED",
+    "score_capability_minus_scratch": "NOT SUPPORTED (treatment worse)"
+   },
+   "O3": {
+    "sealed_full_minus_none": "NOT SUPPORTED",
+    "sealed_full_minus_reset": "NOT SUPPORTED (treatment worse)",
+    "sealed_full_minus_retrieval": "SUPPORTED"
+   },
+   "O4": {
+    "exact_discovery_minus_random": "SUPPORTED",
+    "exact_discovery_minus_random_matched": "NOT SUPPORTED (treatment worse)",
+    "prediction_discovery_minus_prior": "SUPPORTED",
+    "prediction_discovery_minus_random_matched": "NOT SUPPORTED (treatment worse)"
+   },
+   "O5": {
+    "heldout_collective_minus_single": "NOT SUPPORTED (treatment worse)"
+   }
+  }
+ },
+ "gates": {
+  "BLOCKED": 4,
+  "FAIL": 1,
+  "PARTIAL": 10,
+  "PASS": 8
+ },
+ "generated_at": "2026-11-22T13:58:03Z",
+ "schema": "cain42.e144.public.v1",
+ "status": {
+  "agi": "NOT ESTABLISHED",
+  "independent_reproductions": 0,
+  "model_calls": 0,
+  "neural_weights_modified": false,
+  "official_benchmarks_run_in_e144": 0,
+  "paid_api_usd": 0.0,
+  "rsi": "EXPERIMENTAL"
+ }
+}

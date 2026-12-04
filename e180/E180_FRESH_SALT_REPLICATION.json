@@ -1,0 +1,74 @@
+{
+  "generated_at": "2026-11-24T15:21:00Z",
+  "note": "Independent OS subprocess on fresh secret salt (same host/team; 0 external third-party reproductions).",
+  "pid": 3388506,
+  "replicated_ok": false,
+  "replication_salt_sha256": "9808d1c5517c3fa6ddc9eed88ad82c3e3e565317b3acf4c1bd6617378ef7d131",
+  "schema": "cain42.e180.fresh_salt_replication.v1",
+  "track_a_library": {
+    "G4_vs_frozen_5x": {
+      "diff_rate": 0.5625,
+      "diff_tasks": 45,
+      "losses": 0,
+      "p_mcnemar_one_sided": 2.842170943040401e-14,
+      "wins": 45
+    },
+    "all_four_steps_positive": false,
+    "rates": [
+      0.225,
+      0.425,
+      0.5875,
+      0.6125,
+      0.8375
+    ],
+    "solved": [
+      18,
+      34,
+      47,
+      49,
+      67
+    ],
+    "total": 80
+  },
+  "track_b_researcher": {
+    "G4_vs_5x_G0": {
+      "ci95": [
+        -0.31497,
+        -0.02197
+      ],
+      "losses": 56,
+      "mean_a": 0.47699,
+      "mean_b": 0.64546,
+      "mean_diff": -0.16847,
+      "n": 72,
+      "p_one_sided_t": 0.9863561996117267,
+      "p_one_sided_wilcoxon": 0.9999670949617366,
+      "wins": 13
+    },
+    "G4_vs_G0": {
+      "ci95": [
+        -0.31628,
+        -0.05828
+      ],
+      "losses": 52,
+      "mean_a": 0.47699,
+      "mean_b": 0.66427,
+      "mean_diff": -0.18728,
+      "n": 72,
+      "p_one_sided_t": 0.997104366637596,
+      "p_one_sided_wilcoxon": 0.9999975908180849,
+      "wins": 15
+    },
+    "mean_slope": -0.05777,
+    "means": [
+      0.66427,
+      0.64765,
+      0.74369,
+      0.44452,
+      0.47699
+    ],
+    "p_slope": 0.9980925090095063,
+    "strictly_monotonic": false
+  },
+  "wall_s": 79.61
+}

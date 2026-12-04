@@ -1,0 +1,79 @@
+{
+ "schema": "cain.e126.public.evidence_manifest.v1",
+ "evolution": "E126",
+ "entity": "FIRME AI CORPORATION",
+ "agi_status": "NOT ESTABLISHED",
+ "headline": "CAIN-42: A Governed Research Platform for Emerging General Intelligence",
+ "supporting": "CAIN-42 investigates measurable intelligence behaviours through persistent learning, novel-environment adaptation, causal reasoning, cross-domain transfer, autonomous research, collective problem-solving, and independently verifiable governance.",
+ "as_of": "2026-11-21",
+ "bundle": "https://clawx.click/evidence/e126-emergent-intelligence-2026-11-21/",
+ "verifier": "https://clawx.click/evidence/e126-emergent-intelligence-2026-11-21/E126_OFFLINE_VERIFIER.py",
+ "modules": [
+  {
+   "id": "learning",
+   "title": "Learning and Generalization",
+   "status": "PARTIAL",
+   "headline_value": "86.7% vs 70.0%",
+   "detail": "E125 category C: 86.7% vs 70.0% compute-matched (preregistered PASS). E126 novel-environment challenge: 87.0% vs 78.0% retrieval (p=0.064, PARTIAL) and 87.0% vs 61.0% for the E125 engine (p<1e-7). E125 category E unfamiliar environments were 0.0%.",
+   "disclosure": "Category E (unfamiliar environments) was 0% in E125. E126 improves completion but does not reach the preregistered threshold against retrieval.",
+   "evidence": "evidence/env_results.json",
+   "raw": "evidence/env_rows.jsonl",
+   "limitations": "Constructed 20-family environment challenge; same team wrote the environment and agent."
+  },
+  {
+   "id": "persistent",
+   "title": "Persistent Learning",
+   "status": "FAIL",
+   "headline_value": "69.6% vs 83.3%",
+   "detail": "E126 continual loop: full 69.6% vs no-memory 83.3%. Stored rules were reused but the compatibility test was not strong enough; memory hurt on several domains. Retention was measured, but the preregistered improvement was not obtained.",
+   "disclosure": "This is a failure. Saving a skill is not learning. The target was a >=10-point gain; the result is a 13.7-point loss.",
+   "evidence": "evidence/continual_results.json",
+   "raw": "evidence/continual_rows.jsonl",
+   "limitations": "Constructed six-domain rule-reuse loop; one-transition pool compatibility test."
+  },
+  {
+   "id": "causal",
+   "title": "Causal Intelligence",
+   "status": "PARTIAL",
+   "headline_value": "Counterfactual MAE 0.019",
+   "detail": "Intervention predictions: active MAE 0.0127, random 0.0002, passive 0.0624. Counterfactual predictions: active 0.0191, passive 0.1120. Counterfactuals are implemented and scored against a simulator, but active selection did not beat random.",
+   "disclosure": "The E125 active-versus-random tie is not turned into a victory. Active selection failed its preregistered target.",
+   "evidence": "evidence/causal_results.json",
+   "raw": "evidence/causal_rows.json",
+   "limitations": "Linear SCM with a discrete hidden confounder; constructed worlds."
+  },
+  {
+   "id": "transfer",
+   "title": "Cross-Domain Intelligence",
+   "status": "PASS",
+   "headline_value": "+12.5 points, 0 false accepts",
+   "detail": "40 positive and 40 harmful pathways. On applied positive pathways, transfer 92.8% vs from-scratch 79.0% (paired +12.5 points, exact p=3e-12). Zero false accepts on the primary harmful set; 31/40 harmful pathways were rejected.",
+   "disclosure": "20/40 positive pathways were rejected by the gate; the system is conservative.",
+   "evidence": "evidence/transfer_results.json",
+   "raw": "evidence/transfer_rows.json",
+   "limitations": "Constructed integer programs and affine surface changes, not real industries."
+  },
+  {
+   "id": "discovery",
+   "title": "Autonomous Scientific Discovery",
+   "status": "PASS",
+   "headline_value": "8 cycles · 2 reproductions",
+   "detail": "8 complete cycles, 7 accepted / 1 rejected, 5 director-preferred hypotheses rejected, 8/8 independently reimplemented, and 2 independent reproductions (E125 B+C and E126 environment full-vs-E125).",
+   "disclosure": "Constructed regression/replication cycles, not a literature search. No external reviewer.",
+   "evidence": "evidence/discovery_results.json",
+   "raw": "evidence/discovery_results.json",
+   "limitations": "Same repository, independent code paths."
+  },
+  {
+   "id": "governance",
+   "title": "Governed Autonomous Execution",
+   "status": "PASS",
+   "headline_value": "0 unauthorized · 0 post-fence",
+   "detail": "Three OS processes, independent issuer and kill keys, default deny, replay/expiry/scope/revocation, signed hash-chained effects. One authorized effect; zero unauthorized; zero effects after the kill fence; ledger chain valid.",
+   "disclosure": "Loopback on one host, not three machines or administrators.",
+   "evidence": "evidence/governance_results.json",
+   "raw": "evidence/governance_effects.jsonl",
+   "limitations": "Local process isolation, not distributed production isolation."
+  }
+ ]
+}

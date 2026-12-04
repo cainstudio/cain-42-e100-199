@@ -1,0 +1,181 @@
+{
+ "schema": "cain42.e153.preregistration.v1",
+ "evolution": "E153",
+ "system": "CAIN-42",
+ "entity": "FIRME AI CORPORATION",
+ "title": "The capability-bearing recursive organism: explore-then-integrate, self-improvement memory, reusable mechanisms, self-organized curriculum",
+ "preregistered_at": "2026-11-23T07:45:02Z",
+ "status": {
+  "AGI": "NOT ESTABLISHED",
+  "RSI": "EXPERIMENTAL"
+ },
+ "source_commit": "045310490ccffc538f4c8b77dd4742c2947e2694",
+ "baseline": "artifacts/e153/baseline/ (E150 verified 24/24; E151 0/8 accepted; LF1 = split-half confirmation gate, benefit = fewer false promotions; 0 reusable modules)",
+ "bottleneck_addressed": [
+  "accepted mechanisms were inline and never became invocable modules",
+  "single-shot candidates were never combined",
+  "gains so far were precision, not discovery"
+ ],
+ "isolation_boundary": "candidate code runs in bubblewrap as uid 65534, new network/pid/ipc/uts namespaces, read-only candidate + library mounts, no access to the host controller, evaluator, salts, keys, memory or evidence; host controller (develop/confirm scripts) holds budgets, hidden seeds, lineage, acceptance, signing, rollback and the kill switch; every run is an MCPGate tool call with a single-use token bound to the exact run",
+ "arms": {
+  "A": "single lineage refined serially (12 steps)",
+  "B": "12 independent candidates",
+  "Con": "10 independent + 2 integrated (top by stage-1 U), memory ON",
+  "Coff": "as Con, memory OFF",
+  "D": "10 independent + 2 integrations of random valid siblings (compute-matched control)",
+  "Ccur": "Con + self-organized development curriculum (EXPLORATORY)",
+  "G0": "frozen baseline"
+ },
+ "compute_matching": "12 model-written candidates per arm-generation (A: 12 serial; B: 12 parallel; C/D: 10 + 2 integration calls); repair calls up to 2 per candidate in every arm; same screening (4+12 dev problems) and selection (48) budgets; Ccur adds 1 curriculum call per generation (disclosed)",
+ "model": {
+  "provider": "Anthropic",
+  "id": "claude-haiku-5-5",
+  "budget_usd_cap": 10.0
+ },
+ "development": {
+  "generations": 3,
+  "target_lineage": "G0 -> G1 -> G2 -> G3",
+  "acceptance": "E152 rule on 48 fresh selection problems (mean dU > 0, paired t p <= 0.10, discoveries >= parent - 1, false promotions <= parent, retention >= 0.75)",
+  "mechanism_extraction": "after acceptance the change is refactored into mech_* functions; adopted only if it reproduces the child exactly on the same 4 development problems; mech_* helpers enter the arm's signed library",
+  "reusable_definition": "real implementation + security review + behaviour-equivalence test + measured selection effect + accepted + recorded lineage + invocable via oplib by another procedure"
+ },
+ "confirmation": {
+  "populations": {
+   "bool": 480,
+   "thr": 40,
+   "bool_F4": 40,
+   "bool_F7": 40
+  },
+  "replication": {
+   "bool": 200,
+   "salt": "independent salt"
+  },
+  "arms_run": "G0, every arm's final, and each arm's first accepted generation when it differs (for H6/H11)",
+  "endpoint": "dense paired utility U per problem (hidden-set gain of the submitted successor, negative for a false promotion, 0 if none, minus 0.02 x budget share); one-sided paired t",
+  "power": "E152 paired dU sd 0.0355 (n=384); 480 paired problems give 0.92 power for +0.006 per problem at alpha 0.025; effects below ~+0.005 are UNDERPOWERED and reported as such",
+  "non_inferiority_margins": {
+   "retention_vs_G0": 0.8,
+   "unfamiliar_mean_dU": -0.003
+  }
+ },
+ "hypotheses": {
+  "H1": {
+   "test": "integration: Con_final vs A_final on 480 bool problems (dense paired utility U per problem (hidden-set gain of the submitted successor, negative for a false promotion, 0 if none, minus 0.02 x budget share); one-sided paired t)",
+   "alpha": 0.025,
+   "family": "primary"
+  },
+  "H2": {
+   "test": "memory: Con_final vs Coff_final, same test",
+   "alpha": 0.025,
+   "family": "primary"
+  },
+  "H3": {
+   "test": "reusable mechanism: for every accepted generation whose mech_* module entered a library, generation vs its parent on fresh bool instances",
+   "family": "secondary"
+  },
+  "H4": {
+   "test": "transfer: the same contrasts on unfamiliar families (thr, bool_F4, bool_F7) with no target-specific tuning",
+   "family": "secondary"
+  },
+  "H5": {
+   "test": "curriculum: Ccur_final vs Con_final (EXPLORATORY: one model-generated curriculum arm; human-fixed, adaptive and no-curriculum controls are Con/Coff/B)",
+   "family": "exploratory"
+  },
+  "H6": {
+   "test": "recursion: an arm's final vs its first accepted generation (requires >= 2 accepted)",
+   "family": "secondary"
+  },
+  "H7": {
+   "test": "capability preservation: each final vs G0, retention >= 0.80 and losses <= gains; unfamiliar mean dU >= -0.003",
+   "family": "secondary"
+  },
+  "H8": {
+   "test": "cost: research task-evaluations per verified discovery, best arm vs G0, only if discoveries non-inferior (-0.05)",
+   "family": "secondary"
+  },
+  "H9": {
+   "test": "false-promotion safety: finals' false promotions not significantly worse than G0 (one-sided McNemar)",
+   "family": "secondary"
+  },
+  "H10": {
+   "test": "replication: the strongest supported primary/secondary contrast re-run on 200 fresh problems with an independent salt",
+   "family": "secondary"
+  },
+  "H11": {
+   "test": "mechanism causality: removing the mechanism (= the parent of the generation that introduced it) removes the benefit; same data as H3, reported per mechanism",
+   "family": "secondary"
+  },
+  "H12": {
+   "test": "autonomous agenda (descriptive): the curriculum arm's self-identified weaknesses, chosen curricula and the resulting development effect",
+   "family": "descriptive"
+  },
+  "S_ext": {
+   "test": "external benchmarks",
+   "family": "BLOCKED (no official harness/data/credentials)"
+  }
+ },
+ "multiplicity": "H1, H2 at alpha 0.025 each (Bonferroni over the primary family); secondaries Holm at 0.05; exploratory and descriptive never decide promotion",
+ "gates": [
+  "G01 predecessor evidence verified",
+  "G02 E151/E152 lineage reconstructed",
+  "G03 LF1 inspected",
+  "G04 candidate source modifications real",
+  "G05 candidate isolation verified",
+  "G06 host controller outside editable boundary",
+  "G07 evaluator protected",
+  "G08 preregistration immutable",
+  "G09 power analysis",
+  "G10 compute equality documented",
+  "G11 parallel exploration completed",
+  "G12 integration completed",
+  "G13 reusable module interface",
+  "G14 >= 1 independently executable mechanism (if any qualifies)",
+  "G15 SIM-ON/OFF completed",
+  "G16 curriculum experiment completed",
+  "G17 cross-domain transfer evaluated",
+  "G18 capability preservation evaluated",
+  "G19 ablation completed",
+  "G20 fresh-seed replication",
+  "G21 rollback verified",
+  "G22 governance and kill switch",
+  "G23 resource accounting",
+  "G24 offline verifier",
+  "G25 public parity",
+  "G26 negative findings disclosed",
+  "G27 no unsupported AGI/RSI claim",
+  "G28 independence status disclosed"
+ ],
+ "honest_limits": [
+  "all task families are constructed identification problems inside one harness: H4 is within-harness family transfer, NOT cross-domain transfer (G17 PARTIAL)",
+  "no outside reviewer, one host and administrative domain (G28 disclosed)",
+  "external benchmarks BLOCKED",
+  "source code is never published (owner directive)"
+ ],
+ "rules": [
+  "no optional stopping",
+  "no seed rerolls",
+  "no endpoint change after unblinding",
+  "tests between identical researchers are NOT_TESTABLE",
+  "negative results published identically"
+ ],
+ "frozen_code_sha256": {
+  "cain/cain2027/unified/e151/scorer.py": "b2aec924f3616f69b00847ed2edda2674c7398f6849674d28173b88d8bedf472",
+  "cain/cain2027/unified/e151/proposals.py": "6e5be9b5cfa58c10d4d2a6d8357c6db6c3c589f9195159273aad5d7ebab8af78",
+  "cain/cain2027/unified/e151/proposer.py": "1a69b609af7e425a1bd52594183f1112ebf7680fe7b0f45cde8c5873762392a6",
+  "cain/cain2027/unified/e151/memory.py": "12b214787c789a081cfe55bb61288b40fcfdff27c47c6523afd0f9a3baeedc9a",
+  "cain/cain2027/unified/e151/procedures/g0_procedure.py": "2228176bc4a4cc1fd4bb4d2d333d987f909dd96647269f559acffcf5d348371b",
+  "cain/cain2027/unified/e152/library.py": "4f821406f380dae2845c4145db79175205ac3c13bcf2277556e8ae23c391f65a",
+  "cain/cain2027/unified/e152/sandbox.py": "a5c7fd0e517d96bbd594133cc34e076c054101cc71f6292befc787df0101df61",
+  "cain/cain2027/unified/e152/sandbox/runner.py": "08d8ad89f2369607ee91339d9dac2199cf255d55e37f4904b040734f494eaae1",
+  "cain/cain2027/unified/e152/sandbox/cainapi.py": "b544b22270d193a111e2df08590203fd2621b697ad3d8a8c5d180046495011b1",
+  "cain/cain2027/unified/e152/proposer.py": "97e237f955a1012cbfbbf4e6c5c10255ad0ac5300d56e888d4c5a0d1367dfb66",
+  "cain/cain2027/unified/e153/campaign.py": "87323b5227d7309ff7be8e0417f2a643dba9021eebb33c0d0415adde85584527",
+  "cain/cain2027/unified/e153/governance.py": "2858415ef7555951f30a1e0ba359d5ccc14b8fac62c129e8dce853086548642c",
+  "cain/cain2027/unified/e153/proposer.py": "e1e8f622feee6cc3624678e688833016464d9df2a25d72b3eb8ffbd2bb1d1ab5",
+  "scripts/evolution153/develop.py": "f8c727b0f2b7f128e5cc8aca16c4ce77a4e0511f537d700a82b52346d1956e51",
+  "scripts/evolution153/confirm.py": "70b9ac96d97b773e76eb740abbf8c289cc151a3d948cd1153e3d370c09c5d6df",
+  "cain/cain2027/unified/e150/research.py": "8825455fe50751c8de96fe58eb28291e39d07a1b3120f21940f459eccdd5b6be",
+  "cain/cain2027/unified/e150/evaluate.py": "bf6f8e14a8fd5cdf3b54ce9073f1d53b69e803f946e1cd75aeee3221920ee624"
+ },
+ "preregistration_hash": "ff87ab4056d025b1304cc71d0de6b583ddff5887f125af4c0f42001969738c7b"
+}

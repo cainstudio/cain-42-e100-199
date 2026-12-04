@@ -1,0 +1,2 @@
+2026-11-22T11:59:21Z start prereg=4611a8122
+2026-11-22T12:11:46Z setting max_load_per_core 1.6 -> 6 (host load ~4.7/core from other work; at target 1 the single worker was AGI_LAB-only so H2 (RSI_LAB) could never run; 2 workers = preregistered plan, both nice 10)

@@ -1,0 +1,26 @@
+{
+ "theta0": {
+  "eval_size": "2x1",
+  "holdout_frac": 0.0,
+  "accept_margin": 0.01,
+  "scope": "singles",
+  "compose": "none",
+  "domain_floor": "none"
+ },
+ "theta_star": {
+  "eval_size": "6x2",
+  "holdout_frac": 0.25,
+  "accept_margin": 0.0,
+  "scope": "pairs_first",
+  "compose": "greedy",
+  "domain_floor": "none"
+ },
+ "theta_random": {
+  "eval_size": "6x1",
+  "holdout_frac": 0.0,
+  "accept_margin": 0.02,
+  "scope": "pairs_first",
+  "compose": "none",
+  "domain_floor": -0.02
+ }
+}

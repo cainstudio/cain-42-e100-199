@@ -1,0 +1,55 @@
+{
+  "bottlenecks": [
+    {
+      "description": "Organism lacks a calibrated Question Generator (with separate priority evaluator), Competing-Hypothesis Engine, Bayesian EIG Experiment Designer, and Scientific Judgment Evaluator.",
+      "id": "U1",
+      "node": "B7_NO_SCIENTIFIC_JUDGMENT",
+      "target_gate": "G2,G3,G5"
+    },
+    {
+      "description": "Generated research tasks and failure diagnoses lack construct validity, discriminative power, and confound/underpower detection (E167 prec 0.476, flag recall 0.0).",
+      "id": "U2",
+      "node": "B4_DIAGNOSIS_NOISE",
+      "target_gate": "G4,G5"
+    },
+    {
+      "description": "Prior memory tiers collapsed (E165/E166 M1=M2=M3); need 6 genuinely distinct memory architectures with provenance, poisoning defense, and active revision.",
+      "id": "U3",
+      "node": "B5_UNDIFFERENTIATED_MEMORY",
+      "target_gate": "G6"
+    },
+    {
+      "description": "Need clean head-to-head Explore-then-Integrate vs Evaluate-and-Select with full 7-arm factorial causal attribution of main & interaction effects.",
+      "id": "U4",
+      "node": "B6_NON_ATTRIBUTED_INTEGRATION",
+      "target_gate": "G8,G9"
+    },
+    {
+      "description": "Need Pareto cost-aware discovery accounting (discoveries per 1k evals / CPU-s / $) with strict preregistered quality non-inferiority margins.",
+      "id": "U5",
+      "node": "B2_COST_BLIND_PROMOTION",
+      "target_gate": "G10"
+    },
+    {
+      "description": "Need genuine cross-model transfer (two distinct real models: claude-haiku-5-5 vs claude-sonnet-5-5), protected cross-domain transfer firewall, and explicit acquisition-vs-forgetting retention.",
+      "id": "U6",
+      "node": "B3_DEV_OVERFIT_AND_BLIND_COLLAPSE",
+      "target_gate": "G7,G11,G12"
+    },
+    {
+      "description": "Need crash-recoverable persistent research supervisor, MCPGate governance receipts, and independent clean-process fresh-seed replication.",
+      "id": "U7",
+      "node": "B1_UNDERPOWERED_GATES",
+      "target_gate": "G13,G14,G15"
+    },
+    {
+      "description": "Synchronize all 4 public surfaces to one canonical evolution chain (E148-E171) while honestly marking external third-party review BLOCKED / NOT COMPLETED.",
+      "id": "U8",
+      "node": "B8_PUBLIC_SYNC_AND_EXT_REVIEW",
+      "target_gate": "G16,G17"
+    }
+  ],
+  "count": 8,
+  "generated_at": "2026-11-24T11:34:13Z",
+  "schema": "cain42.e171.unresolved_bottlenecks.v1"
+}

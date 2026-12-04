@@ -1,0 +1,64 @@
+{
+  "arms": [
+    "B0_SINGLE_SHOT_UNVERIFIED",
+    "C1_CAIN_GOVERNED_CRUCIBLE"
+  ],
+  "budget_cap_usd": 4.5,
+  "code_sha256": {
+    "cain/cain2027/e174/__init__.py": "9dd082442347a9f5a339077bcff4f7e8c46c39f21236371c50c9c68b65215da1",
+    "cain/cain2027/e174/analyze.py": "4dc8c42be8126afa4ce3ca16ca3a37825a8bb73a4a9be7009ec07fbc88906d77",
+    "cain/cain2027/e174/evidence.py": "6b267994ea3c5e758f587e1cee89ef97fbc6ee5e025455ed1fb85cdf759053a9",
+    "cain/cain2027/e174/experiments.py": "4de90f1e8d541c3cf1da31fb7bb904c7eba03b9526893ca05ed6b2917a51ac87",
+    "cain/cain2027/e174/governed_crucible.py": "9d8ae235ac626c324292f8dacb484de9f480dab48873df8d657dc658e0cf4eb7",
+    "cain/cain2027/e174/math_problems.py": "899afbd609bc58263249990470f951df8b1620ca2b318cee766c334b8c4ce8a0",
+    "cain/cain2027/e174/software_problems.py": "3873954d725c61643943fb2ed6ceb34cf3da84a49d64f4a5c8e4791e03b4ad8f",
+    "cain/cain2027/e174/verify_e174_offline.py": "edcd0e85900adb885e706b1cb904cacc2559c7d371d9535464936585fe0b8041"
+  },
+  "entity": "FIRME AI CORPORATION",
+  "frozen_at": "2026-11-24T12:55:29Z",
+  "identity": "CAIN-42 is an AGI\u2013RSI superorganism.",
+  "math_problem_ids": [
+    "MATH01_PELL_FUNDAMENTAL_SOLUTION",
+    "MATH02_DIOPHANTINE_EULER_TOTIENT_TOWER",
+    "MATH03_EXACT_CONTOUR_RESIDUE_INTEGRAL",
+    "MATH04_SYMMETRIC_POLYNOMIAL_NEWTON_IDENTITIES",
+    "MATH05_SPECTRAL_KIRCHHOFF_SPANNING_TREES",
+    "MATH06_ANALYTIC_COMBINATORICS_CYCLE_RESTRICTED_PERMUTATIONS",
+    "MATH07_MODULAR_MATRIX_EXPONENTIATION_RECURRENCE",
+    "MATH08_NONLINEAR_OPTIMIZATION_KKT_EXACT",
+    "MATH09_COMBINATORIAL_CRT_DIGIT_SUM_WITNESS",
+    "MATH10_ELLIPTIC_CURVE_FINITE_FIELD_SCALAR_MUL_AND_ORDER",
+    "MATH11_EULER_PENTAGONAL_PARTITION_FUNCTION",
+    "MATH12_EXACT_INFINITE_RATIONAL_ZETA_SERIES",
+    "MATH13_FAULHABER_MODULAR_FIFTH_POWER_SUM",
+    "MATH14_FINITE_FIELD_IRREDUCIBLE_POLYNOMIALS_MOBIUS",
+    "MATH15_MARKOV_ABSORPTION_FUNDAMENTAL_MATRIX"
+  ],
+  "model": "claude-sonnet-5-5",
+  "namespace_note": "Assigned dedicated E176 identifier to prevent collision with parallel E174/E175 runs; preserves original verbatim execution records and MCPGate receipts.",
+  "original_run_preregistration_sha256": "fff9c7ff60837d413b465a19ae2eb5ae6df5375990dfadd351218cd00dd97e3d",
+  "preregistration_sha256": "dd00172801ce12ca21a187635f9cda4bc41b0ac7593e162725d5ec9532672141",
+  "primary_hypothesis": "C1 (CAIN governed Propose->MCPGate->Isolated-Sandbox->Verify->Repair) outperforms B0 (single-shot unverified) on exact hidden software suites + exact SymPy/Z3/mpmath-50-digit math verification (one-sided McNemar p < 0.05).",
+  "schema": "cain42.e176.preregistration.v1",
+  "software_problem_ids": [
+    "SW01_PBFT_VIEW_CHANGE_SAFETY",
+    "SW02_RFC6962_MERKLE_CONSISTENCY_PROOF",
+    "SW03_LOCK_FREE_MVCC_SNAPSHOT_ISOLATION",
+    "SW04_MIN_COST_MAX_FLOW_NEGATIVE_CYCLE",
+    "SW05_CYK_WEIGHTED_PROBABILISTIC_PARSER",
+    "SW06_TARJAN_2SAT_AND_BRIDGE_DECOMPOSITION",
+    "SW07_GALOIS_GF256_REED_SOLOMON_ERASURE",
+    "SW08_INTERVAL_RED_BLACK_AUGMENTED_TREE",
+    "SW09_TOKEN_BUCKET_DISTRIBUTED_DRIFT_RATE_LIMITER",
+    "SW10_CONSTANT_TIME_EDWARDS_MODULAR_INVERSE_AND_CRT",
+    "SW11_RAFT_LOG_COMMIT_RULE_SAFETY",
+    "SW12_B_PLUS_TREE_SPLIT_MERGE_RANGE_SCAN",
+    "SW13_AHO_CORASICK_AUTOMATON_OVERLAP_FAIL_LINKS",
+    "SW14_DINIC_MAX_FLOW_AND_EXACT_MIN_CUT",
+    "SW15_ILL_CONDITIONED_EXACT_LINEAR_SOLVER"
+  ],
+  "status": {
+    "AGI": "NOT ESTABLISHED",
+    "RSI": "EXPERIMENTAL"
+  }
+}

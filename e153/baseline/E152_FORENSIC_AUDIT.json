@@ -1,0 +1,34 @@
+{
+ "preregistration_hash": "f264191a4d9d6caecb49041e7ee5fe1ed76e47ec9f4c2ea5d784f37c6a6c93cc",
+ "status": {
+  "AGI": "NOT ESTABLISHED",
+  "RSI": "EXPERIMENTAL"
+ },
+ "generations_done": {
+  "LF": 3,
+  "LV": 3,
+  "N": 2
+ },
+ "candidates": 192,
+ "behaviour_classes": {
+  "NON_BEHAVIOURAL": 42,
+  "ALGORITHM_CHANGE": 150
+ },
+ "accepted": {
+  "LF": [
+   1
+  ],
+  "LV": [],
+  "N": []
+ },
+ "strategy_adoptions_LV": 1,
+ "library_modules": {
+  "LF": 0,
+  "LV": 0
+ },
+ "repair": {
+  "attempted": 44,
+  "rescued": 44
+ },
+ "generated_at": "2026-11-23T07:29:31Z"
+}

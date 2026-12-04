@@ -1,0 +1,7 @@
+{
+ "written_at": "2026-11-24T15:41:07Z",
+ "what": "Exploratory cross-host replication (not part of the preregistered verdict): one more E179 chain from the frozen commit 7072f2b66 on a different machine (replica host, 2 vCPU), fresh salt committed here before the run.",
+ "frozen_commit": "7072f2b66d6e56feb53434c0cc3be2cf0a348246",
+ "salt_commitment_sha256": "73a393370ce3dee1d787660c8458c5d3a3d25d9e4501196fca1446b501130c27",
+ "rule": "same per-generation test as E179; reported descriptively"
+}

@@ -1,0 +1,4 @@
+{
+ "returncode": 0,
+ "output": "PASS manifest_file_hashes  [17 files]\nPASS no_unlisted_files\nPASS merkle_root\nPASS ed25519_signature\nPASS data_matches_frozen_manifest\nPASS preregistration_before_run  [2026-11-24T12:52:48Z <= 2026-11-24T12:52:52Z]\nPASS math_rows_rescored  [1109 rows, 0 mismatches]\nPASS call_cap_respected  [0 problems over 2 calls]\nPASS selection_is_dev_argmax  [theta* = highest development accuracy (ties: fewer calls, then theta0)]\nPASS recomputed_H1  [+0.2240 n 183 p 4.17e-10]\nPASS recomputed_H2  [+0.1333 n 60 p 0.0019]\nPASS recomputed_H3_math  [+0.2240 n 183 p 4.17e-10]\nPASS recomputed_H3_code  [+0.1333 n 60 p 0.0019]\nPASS recomputed_H4_math  [+0.3800 n 100 p 3.38e-12]\nPASS holm_recomputed\nPASS api_spend_within_ceiling  [$0.6832 of $2.00, 1226 calls]\n\n16/16 checks passed\n"
+}

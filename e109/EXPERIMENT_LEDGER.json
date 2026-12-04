@@ -1,0 +1,2492 @@
+{
+ "rows": [
+  {
+   "assignment": {
+    "alpha": 0,
+    "onyx": 0
+   },
+   "family": "threshold",
+   "index": 0,
+   "kind": "joint",
+   "lab_id": "threshold:10500000",
+   "step": 41,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "harbor": 9
+   },
+   "family": "threshold",
+   "index": 1,
+   "kind": "context",
+   "lab_id": "threshold:10500000",
+   "step": 42,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "onyx": 0
+   },
+   "family": "threshold",
+   "index": 2,
+   "kind": "single",
+   "lab_id": "threshold:10500000",
+   "step": 43,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "harbor": 0
+   },
+   "family": "threshold",
+   "index": 3,
+   "kind": "single",
+   "lab_id": "threshold:10500000",
+   "step": 44,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "harbor": 0
+   },
+   "family": "threshold",
+   "index": 4,
+   "kind": "joint",
+   "lab_id": "threshold:10500000",
+   "step": 45,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0
+   },
+   "family": "threshold",
+   "index": 5,
+   "kind": "single",
+   "lab_id": "threshold:10500000",
+   "step": 46,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "onyx": 1
+   },
+   "family": "threshold",
+   "index": 6,
+   "kind": "context",
+   "lab_id": "threshold:10500000",
+   "step": 47,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 9,
+    "harbor": 1
+   },
+   "family": "threshold",
+   "index": 7,
+   "kind": "context",
+   "lab_id": "threshold:10500000",
+   "step": 48,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "bravo": 0
+   },
+   "family": "threshold",
+   "index": 8,
+   "kind": "joint",
+   "lab_id": "threshold:10500000",
+   "step": 49,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "bravo": 0
+   },
+   "family": "threshold",
+   "index": 9,
+   "kind": "single",
+   "lab_id": "threshold:10500000",
+   "step": 50,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "indigo": 0
+   },
+   "family": "threshold",
+   "index": 10,
+   "kind": "single",
+   "lab_id": "threshold:10500000",
+   "step": 51,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 4
+   },
+   "family": "threshold",
+   "index": 11,
+   "kind": "single",
+   "lab_id": "threshold:10500000",
+   "step": 52,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 5
+   },
+   "family": "threshold",
+   "index": 12,
+   "kind": "single",
+   "lab_id": "threshold:10500000",
+   "step": 53,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 5,
+    "harbor": 0
+   },
+   "family": "threshold",
+   "index": 13,
+   "kind": "joint",
+   "lab_id": "threshold:10500000",
+   "step": 54,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 5,
+    "onyx": 1
+   },
+   "family": "threshold",
+   "index": 14,
+   "kind": "joint",
+   "lab_id": "threshold:10500000",
+   "step": 55,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 9,
+    "onyx": 1
+   },
+   "family": "threshold",
+   "index": 15,
+   "kind": "joint",
+   "lab_id": "threshold:10500000",
+   "step": 56,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 9,
+    "harbor": 0
+   },
+   "family": "threshold",
+   "index": 16,
+   "kind": "joint",
+   "lab_id": "threshold:10500000",
+   "step": 57,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 5,
+    "onyx": 0
+   },
+   "family": "threshold",
+   "index": 17,
+   "kind": "joint",
+   "lab_id": "threshold:10500000",
+   "step": 58,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 9,
+    "onyx": 0
+   },
+   "family": "threshold",
+   "index": 18,
+   "kind": "joint",
+   "lab_id": "threshold:10500000",
+   "step": 59,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 5,
+    "bravo": 0
+   },
+   "family": "threshold",
+   "index": 19,
+   "kind": "joint",
+   "lab_id": "threshold:10500000",
+   "step": 60,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "harbor": 0
+   },
+   "family": "resource",
+   "index": 0,
+   "kind": "single",
+   "lab_id": "resource:10500000",
+   "step": 41,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "onyx": 0
+   },
+   "family": "resource",
+   "index": 1,
+   "kind": "single",
+   "lab_id": "resource:10500000",
+   "step": 42,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "onyx": 0
+   },
+   "family": "resource",
+   "index": 2,
+   "kind": "joint",
+   "lab_id": "resource:10500000",
+   "step": 43,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0
+   },
+   "family": "resource",
+   "index": 3,
+   "kind": "single",
+   "lab_id": "resource:10500000",
+   "step": 44,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "onyx": 1
+   },
+   "family": "resource",
+   "index": 4,
+   "kind": "context",
+   "lab_id": "resource:10500000",
+   "step": 45,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "bravo": 0
+   },
+   "family": "resource",
+   "index": 5,
+   "kind": "joint",
+   "lab_id": "resource:10500000",
+   "step": 46,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "harbor": 1
+   },
+   "family": "resource",
+   "index": 6,
+   "kind": "context",
+   "lab_id": "resource:10500000",
+   "step": 47,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "bravo": 0
+   },
+   "family": "resource",
+   "index": 7,
+   "kind": "single",
+   "lab_id": "resource:10500000",
+   "step": 48,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "harbor": 0
+   },
+   "family": "resource",
+   "index": 8,
+   "kind": "joint",
+   "lab_id": "resource:10500000",
+   "step": 49,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 1,
+    "onyx": 1
+   },
+   "family": "resource",
+   "index": 9,
+   "kind": "joint",
+   "lab_id": "resource:10500000",
+   "step": 50,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "bravo": 3,
+    "harbor": 1
+   },
+   "family": "resource",
+   "index": 10,
+   "kind": "joint",
+   "lab_id": "resource:10500000",
+   "step": 51,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1
+   },
+   "family": "resource",
+   "index": 11,
+   "kind": "single",
+   "lab_id": "resource:10500000",
+   "step": 52,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "bravo": 2,
+    "harbor": 1
+   },
+   "family": "resource",
+   "index": 12,
+   "kind": "joint",
+   "lab_id": "resource:10500000",
+   "step": 53,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 1
+   },
+   "family": "resource",
+   "index": 13,
+   "kind": "single",
+   "lab_id": "resource:10500000",
+   "step": 54,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "bravo": 3
+   },
+   "family": "resource",
+   "index": 14,
+   "kind": "joint",
+   "lab_id": "resource:10500000",
+   "step": 55,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "harbor": 0
+   },
+   "family": "resource",
+   "index": 15,
+   "kind": "joint",
+   "lab_id": "resource:10500000",
+   "step": 56,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "onyx": 1
+   },
+   "family": "resource",
+   "index": 16,
+   "kind": "single",
+   "lab_id": "resource:10500000",
+   "step": 57,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "onyx": 0
+   },
+   "family": "resource",
+   "index": 17,
+   "kind": "joint",
+   "lab_id": "resource:10500000",
+   "step": 58,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "harbor": 1
+   },
+   "family": "resource",
+   "index": 18,
+   "kind": "joint",
+   "lab_id": "resource:10500000",
+   "step": 59,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 1,
+    "onyx": 0
+   },
+   "family": "resource",
+   "index": 19,
+   "kind": "joint",
+   "lab_id": "resource:10500000",
+   "step": 60,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 0
+   },
+   "family": "dependency",
+   "index": 0,
+   "kind": "single",
+   "lab_id": "dependency:10500000",
+   "step": 41,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "onyx": 0
+   },
+   "family": "dependency",
+   "index": 1,
+   "kind": "single",
+   "lab_id": "dependency:10500000",
+   "step": 42,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "onyx": 0
+   },
+   "family": "dependency",
+   "index": 2,
+   "kind": "joint",
+   "lab_id": "dependency:10500000",
+   "step": 43,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0
+   },
+   "family": "dependency",
+   "index": 3,
+   "kind": "single",
+   "lab_id": "dependency:10500000",
+   "step": 44,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "onyx": 5
+   },
+   "family": "dependency",
+   "index": 4,
+   "kind": "context",
+   "lab_id": "dependency:10500000",
+   "step": 45,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "bravo": 0
+   },
+   "family": "dependency",
+   "index": 5,
+   "kind": "joint",
+   "lab_id": "dependency:10500000",
+   "step": 46,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "harbor": 1
+   },
+   "family": "dependency",
+   "index": 6,
+   "kind": "context",
+   "lab_id": "dependency:10500000",
+   "step": 47,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "bravo": 0
+   },
+   "family": "dependency",
+   "index": 7,
+   "kind": "single",
+   "lab_id": "dependency:10500000",
+   "step": 48,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "harbor": 0
+   },
+   "family": "dependency",
+   "index": 8,
+   "kind": "joint",
+   "lab_id": "dependency:10500000",
+   "step": 49,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 1,
+    "onyx": 5
+   },
+   "family": "dependency",
+   "index": 9,
+   "kind": "joint",
+   "lab_id": "dependency:10500000",
+   "step": 50,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 1,
+    "onyx": 3
+   },
+   "family": "dependency",
+   "index": 10,
+   "kind": "joint",
+   "lab_id": "dependency:10500000",
+   "step": 51,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 1
+   },
+   "family": "dependency",
+   "index": 11,
+   "kind": "single",
+   "lab_id": "dependency:10500000",
+   "step": 52,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "onyx": 5
+   },
+   "family": "dependency",
+   "index": 12,
+   "kind": "single",
+   "lab_id": "dependency:10500000",
+   "step": 53,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "onyx": 4
+   },
+   "family": "dependency",
+   "index": 13,
+   "kind": "single",
+   "lab_id": "dependency:10500000",
+   "step": 54,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "onyx": 3
+   },
+   "family": "dependency",
+   "index": 14,
+   "kind": "joint",
+   "lab_id": "dependency:10500000",
+   "step": 55,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "harbor": 1
+   },
+   "family": "dependency",
+   "index": 15,
+   "kind": "joint",
+   "lab_id": "dependency:10500000",
+   "step": 56,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1
+   },
+   "family": "dependency",
+   "index": 16,
+   "kind": "single",
+   "lab_id": "dependency:10500000",
+   "step": 57,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "harbor": 0
+   },
+   "family": "dependency",
+   "index": 17,
+   "kind": "joint",
+   "lab_id": "dependency:10500000",
+   "step": 58,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 1,
+    "onyx": 0
+   },
+   "family": "dependency",
+   "index": 18,
+   "kind": "joint",
+   "lab_id": "dependency:10500000",
+   "step": 59,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "onyx": 5
+   },
+   "family": "dependency",
+   "index": 19,
+   "kind": "joint",
+   "lab_id": "dependency:10500000",
+   "step": 60,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "onyx": 0
+   },
+   "family": "conditional",
+   "index": 0,
+   "kind": "single",
+   "lab_id": "conditional:10500000",
+   "step": 41,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 0
+   },
+   "family": "conditional",
+   "index": 1,
+   "kind": "single",
+   "lab_id": "conditional:10500000",
+   "step": 42,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "bravo": 0
+   },
+   "family": "conditional",
+   "index": 2,
+   "kind": "joint",
+   "lab_id": "conditional:10500000",
+   "step": 43,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "onyx": 0
+   },
+   "family": "conditional",
+   "index": 3,
+   "kind": "joint",
+   "lab_id": "conditional:10500000",
+   "step": 44,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0
+   },
+   "family": "conditional",
+   "index": 4,
+   "kind": "single",
+   "lab_id": "conditional:10500000",
+   "step": 45,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "onyx": 1
+   },
+   "family": "conditional",
+   "index": 5,
+   "kind": "context",
+   "lab_id": "conditional:10500000",
+   "step": 46,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "harbor": 4
+   },
+   "family": "conditional",
+   "index": 6,
+   "kind": "context",
+   "lab_id": "conditional:10500000",
+   "step": 47,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "harbor": 1
+   },
+   "family": "conditional",
+   "index": 7,
+   "kind": "context",
+   "lab_id": "conditional:10500000",
+   "step": 48,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "bravo": 0
+   },
+   "family": "conditional",
+   "index": 8,
+   "kind": "single",
+   "lab_id": "conditional:10500000",
+   "step": 49,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "harbor": 0
+   },
+   "family": "conditional",
+   "index": 9,
+   "kind": "joint",
+   "lab_id": "conditional:10500000",
+   "step": 50,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "harbor": 2
+   },
+   "family": "conditional",
+   "index": 10,
+   "kind": "joint",
+   "lab_id": "conditional:10500000",
+   "step": 51,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "harbor": 4,
+    "onyx": 1
+   },
+   "family": "conditional",
+   "index": 11,
+   "kind": "joint",
+   "lab_id": "conditional:10500000",
+   "step": 52,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 4
+   },
+   "family": "conditional",
+   "index": 12,
+   "kind": "single",
+   "lab_id": "conditional:10500000",
+   "step": 53,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 2,
+    "onyx": 1
+   },
+   "family": "conditional",
+   "index": 13,
+   "kind": "joint",
+   "lab_id": "conditional:10500000",
+   "step": 54,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 2
+   },
+   "family": "conditional",
+   "index": 14,
+   "kind": "single",
+   "lab_id": "conditional:10500000",
+   "step": 55,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 3
+   },
+   "family": "conditional",
+   "index": 15,
+   "kind": "single",
+   "lab_id": "conditional:10500000",
+   "step": 56,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "harbor": 4
+   },
+   "family": "conditional",
+   "index": 16,
+   "kind": "joint",
+   "lab_id": "conditional:10500000",
+   "step": 57,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1
+   },
+   "family": "conditional",
+   "index": 17,
+   "kind": "single",
+   "lab_id": "conditional:10500000",
+   "step": 58,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "bravo": 2,
+    "harbor": 2
+   },
+   "family": "conditional",
+   "index": 18,
+   "kind": "joint",
+   "lab_id": "conditional:10500000",
+   "step": 59,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "bravo": 3
+   },
+   "family": "conditional",
+   "index": 19,
+   "kind": "joint",
+   "lab_id": "conditional:10500000",
+   "step": 60,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 0
+   },
+   "family": "state",
+   "index": 0,
+   "kind": "single",
+   "lab_id": "state:10500000",
+   "step": 41,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "onyx": 0
+   },
+   "family": "state",
+   "index": 1,
+   "kind": "single",
+   "lab_id": "state:10500000",
+   "step": 42,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "harbor": 0,
+    "onyx": 0
+   },
+   "family": "state",
+   "index": 2,
+   "kind": "joint",
+   "lab_id": "state:10500000",
+   "step": 43,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 0
+   },
+   "family": "state",
+   "index": 3,
+   "kind": "single",
+   "lab_id": "state:10500000",
+   "step": 44,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "onyx": 1
+   },
+   "family": "state",
+   "index": 4,
+   "kind": "context",
+   "lab_id": "state:10500000",
+   "step": 45,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 9,
+    "harbor": 1
+   },
+   "family": "state",
+   "index": 5,
+   "kind": "context",
+   "lab_id": "state:10500000",
+   "step": 46,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "harbor": 1
+   },
+   "family": "state",
+   "index": 6,
+   "kind": "context",
+   "lab_id": "state:10500000",
+   "step": 47,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "harbor": 0
+   },
+   "family": "state",
+   "index": 7,
+   "kind": "joint",
+   "lab_id": "state:10500000",
+   "step": 48,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "onyx": 0
+   },
+   "family": "state",
+   "index": 8,
+   "kind": "joint",
+   "lab_id": "state:10500000",
+   "step": 49,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "onyx": 1
+   },
+   "family": "state",
+   "index": 9,
+   "kind": "single",
+   "lab_id": "state:10500000",
+   "step": 50,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 4
+   },
+   "family": "state",
+   "index": 10,
+   "kind": "single",
+   "lab_id": "state:10500000",
+   "step": 51,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 5
+   },
+   "family": "state",
+   "index": 11,
+   "kind": "single",
+   "lab_id": "state:10500000",
+   "step": 52,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 3
+   },
+   "family": "state",
+   "index": 12,
+   "kind": "single",
+   "lab_id": "state:10500000",
+   "step": 53,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 1
+   },
+   "family": "state",
+   "index": 13,
+   "kind": "single",
+   "lab_id": "state:10500000",
+   "step": 54,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 2
+   },
+   "family": "state",
+   "index": 14,
+   "kind": "single",
+   "lab_id": "state:10500000",
+   "step": 55,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "harbor": 1
+   },
+   "family": "state",
+   "index": 15,
+   "kind": "single",
+   "lab_id": "state:10500000",
+   "step": 56,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 5,
+    "harbor": 0
+   },
+   "family": "state",
+   "index": 16,
+   "kind": "joint",
+   "lab_id": "state:10500000",
+   "step": 57,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 5,
+    "onyx": 1
+   },
+   "family": "state",
+   "index": 17,
+   "kind": "joint",
+   "lab_id": "state:10500000",
+   "step": 58,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "onyx": 1
+   },
+   "family": "state",
+   "index": 18,
+   "kind": "joint",
+   "lab_id": "state:10500000",
+   "step": 59,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "harbor": 1,
+    "onyx": 1
+   },
+   "family": "state",
+   "index": 19,
+   "kind": "joint",
+   "lab_id": "state:10500000",
+   "step": 60,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "harbor": 0
+   },
+   "family": "null",
+   "index": 0,
+   "kind": "single",
+   "lab_id": "null:10500000",
+   "step": 41,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "onyx": 0
+   },
+   "family": "null",
+   "index": 1,
+   "kind": "single",
+   "lab_id": "null:10500000",
+   "step": 42,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "harbor": 0,
+    "onyx": 0
+   },
+   "family": "null",
+   "index": 2,
+   "kind": "joint",
+   "lab_id": "null:10500000",
+   "step": 43,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 0
+   },
+   "family": "null",
+   "index": 3,
+   "kind": "single",
+   "lab_id": "null:10500000",
+   "step": 44,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "onyx": 4
+   },
+   "family": "null",
+   "index": 4,
+   "kind": "context",
+   "lab_id": "null:10500000",
+   "step": 45,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "harbor": 1
+   },
+   "family": "null",
+   "index": 5,
+   "kind": "context",
+   "lab_id": "null:10500000",
+   "step": 46,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "harbor": 3
+   },
+   "family": "null",
+   "index": 6,
+   "kind": "context",
+   "lab_id": "null:10500000",
+   "step": 47,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "harbor": 0
+   },
+   "family": "null",
+   "index": 7,
+   "kind": "joint",
+   "lab_id": "null:10500000",
+   "step": 48,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "onyx": 0
+   },
+   "family": "null",
+   "index": 8,
+   "kind": "joint",
+   "lab_id": "null:10500000",
+   "step": 49,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1
+   },
+   "family": "null",
+   "index": 9,
+   "kind": "single",
+   "lab_id": "null:10500000",
+   "step": 50,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "harbor": 1
+   },
+   "family": "null",
+   "index": 10,
+   "kind": "single",
+   "lab_id": "null:10500000",
+   "step": 51,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "onyx": 4
+   },
+   "family": "null",
+   "index": 11,
+   "kind": "single",
+   "lab_id": "null:10500000",
+   "step": 52,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 2
+   },
+   "family": "null",
+   "index": 12,
+   "kind": "single",
+   "lab_id": "null:10500000",
+   "step": 53,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "harbor": 3
+   },
+   "family": "null",
+   "index": 13,
+   "kind": "single",
+   "lab_id": "null:10500000",
+   "step": 54,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "onyx": 1
+   },
+   "family": "null",
+   "index": 14,
+   "kind": "single",
+   "lab_id": "null:10500000",
+   "step": 55,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "onyx": 3
+   },
+   "family": "null",
+   "index": 15,
+   "kind": "single",
+   "lab_id": "null:10500000",
+   "step": 56,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "onyx": 2
+   },
+   "family": "null",
+   "index": 16,
+   "kind": "single",
+   "lab_id": "null:10500000",
+   "step": 57,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 2,
+    "onyx": 4
+   },
+   "family": "null",
+   "index": 17,
+   "kind": "joint",
+   "lab_id": "null:10500000",
+   "step": 58,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "harbor": 3,
+    "onyx": 4
+   },
+   "family": "null",
+   "index": 18,
+   "kind": "joint",
+   "lab_id": "null:10500000",
+   "step": 59,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "harbor": 0
+   },
+   "family": "null",
+   "index": 19,
+   "kind": "joint",
+   "lab_id": "null:10500000",
+   "step": 60,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "onyx": 0
+   },
+   "family": "shuffled",
+   "index": 0,
+   "kind": "single",
+   "lab_id": "shuffled:10500000",
+   "step": 41,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 0
+   },
+   "family": "shuffled",
+   "index": 1,
+   "kind": "single",
+   "lab_id": "shuffled:10500000",
+   "step": 42,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "bravo": 0
+   },
+   "family": "shuffled",
+   "index": 2,
+   "kind": "joint",
+   "lab_id": "shuffled:10500000",
+   "step": 43,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "onyx": 0
+   },
+   "family": "shuffled",
+   "index": 3,
+   "kind": "joint",
+   "lab_id": "shuffled:10500000",
+   "step": 44,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0
+   },
+   "family": "shuffled",
+   "index": 4,
+   "kind": "single",
+   "lab_id": "shuffled:10500000",
+   "step": 45,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "onyx": 1
+   },
+   "family": "shuffled",
+   "index": 5,
+   "kind": "context",
+   "lab_id": "shuffled:10500000",
+   "step": 46,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "harbor": 4
+   },
+   "family": "shuffled",
+   "index": 6,
+   "kind": "context",
+   "lab_id": "shuffled:10500000",
+   "step": 47,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "harbor": 1
+   },
+   "family": "shuffled",
+   "index": 7,
+   "kind": "context",
+   "lab_id": "shuffled:10500000",
+   "step": 48,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "bravo": 0
+   },
+   "family": "shuffled",
+   "index": 8,
+   "kind": "single",
+   "lab_id": "shuffled:10500000",
+   "step": 49,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "harbor": 0
+   },
+   "family": "shuffled",
+   "index": 9,
+   "kind": "joint",
+   "lab_id": "shuffled:10500000",
+   "step": 50,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 2
+   },
+   "family": "shuffled",
+   "index": 10,
+   "kind": "single",
+   "lab_id": "shuffled:10500000",
+   "step": 51,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "bravo": 1,
+    "harbor": 2
+   },
+   "family": "shuffled",
+   "index": 11,
+   "kind": "joint",
+   "lab_id": "shuffled:10500000",
+   "step": 52,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1
+   },
+   "family": "shuffled",
+   "index": 12,
+   "kind": "single",
+   "lab_id": "shuffled:10500000",
+   "step": 53,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "onyx": 1
+   },
+   "family": "shuffled",
+   "index": 13,
+   "kind": "single",
+   "lab_id": "shuffled:10500000",
+   "step": 54,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "harbor": 1
+   },
+   "family": "shuffled",
+   "index": 14,
+   "kind": "single",
+   "lab_id": "shuffled:10500000",
+   "step": 55,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "bravo": 1
+   },
+   "family": "shuffled",
+   "index": 15,
+   "kind": "single",
+   "lab_id": "shuffled:10500000",
+   "step": 56,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "harbor": 3
+   },
+   "family": "shuffled",
+   "index": 16,
+   "kind": "single",
+   "lab_id": "shuffled:10500000",
+   "step": 57,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 4
+   },
+   "family": "shuffled",
+   "index": 17,
+   "kind": "single",
+   "lab_id": "shuffled:10500000",
+   "step": 58,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 2,
+    "onyx": 1
+   },
+   "family": "shuffled",
+   "index": 18,
+   "kind": "joint",
+   "lab_id": "shuffled:10500000",
+   "step": 59,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "harbor": 2
+   },
+   "family": "shuffled",
+   "index": 19,
+   "kind": "joint",
+   "lab_id": "shuffled:10500000",
+   "step": 60,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "harbor": 1
+   },
+   "family": "temporal",
+   "index": 0,
+   "kind": "context",
+   "lab_id": "temporal:10500000",
+   "step": 41,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1
+   },
+   "family": "temporal",
+   "index": 1,
+   "kind": "hold",
+   "lab_id": "temporal:10500000",
+   "step": 44,
+   "steps": 3,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "harbor": 0,
+    "onyx": 0
+   },
+   "family": "temporal",
+   "index": 2,
+   "kind": "joint",
+   "lab_id": "temporal:10500000",
+   "step": 45,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "onyx": 0
+   },
+   "family": "temporal",
+   "index": 3,
+   "kind": "single",
+   "lab_id": "temporal:10500000",
+   "step": 46,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "onyx": 1
+   },
+   "family": "temporal",
+   "index": 4,
+   "kind": "hold",
+   "lab_id": "temporal:10500000",
+   "step": 48,
+   "steps": 2,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "onyx": 1
+   },
+   "family": "temporal",
+   "index": 5,
+   "kind": "hold",
+   "lab_id": "temporal:10500000",
+   "step": 51,
+   "steps": 3,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 1
+   },
+   "family": "temporal",
+   "index": 6,
+   "kind": "hold",
+   "lab_id": "temporal:10500000",
+   "step": 53,
+   "steps": 2,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 0
+   },
+   "family": "temporal",
+   "index": 7,
+   "kind": "single",
+   "lab_id": "temporal:10500000",
+   "step": 54,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0
+   },
+   "family": "temporal",
+   "index": 8,
+   "kind": "single",
+   "lab_id": "temporal:10500000",
+   "step": 55,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1
+   },
+   "family": "temporal",
+   "index": 9,
+   "kind": "hold",
+   "lab_id": "temporal:10500000",
+   "step": 57,
+   "steps": 2,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "harbor": 1
+   },
+   "family": "temporal",
+   "index": 10,
+   "kind": "hold",
+   "lab_id": "temporal:10500000",
+   "step": 60,
+   "steps": 3,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "onyx": 3
+   },
+   "family": "temporal",
+   "index": 11,
+   "kind": "context",
+   "lab_id": "temporal:10500000",
+   "step": 61,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "harbor": 0
+   },
+   "family": "temporal",
+   "index": 12,
+   "kind": "joint",
+   "lab_id": "temporal:10500000",
+   "step": 62,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "onyx": 0
+   },
+   "family": "temporal",
+   "index": 13,
+   "kind": "joint",
+   "lab_id": "temporal:10500000",
+   "step": 63,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1
+   },
+   "family": "temporal",
+   "index": 14,
+   "kind": "single",
+   "lab_id": "temporal:10500000",
+   "step": 64,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "onyx": 3
+   },
+   "family": "temporal",
+   "index": 15,
+   "kind": "single",
+   "lab_id": "temporal:10500000",
+   "step": 65,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 1
+   },
+   "family": "temporal",
+   "index": 16,
+   "kind": "single",
+   "lab_id": "temporal:10500000",
+   "step": 66,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "onyx": 3
+   },
+   "family": "temporal",
+   "index": 17,
+   "kind": "joint",
+   "lab_id": "temporal:10500000",
+   "step": 67,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 0,
+    "onyx": 3
+   },
+   "family": "temporal",
+   "index": 18,
+   "kind": "joint",
+   "lab_id": "temporal:10500000",
+   "step": 68,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 1,
+    "onyx": 3
+   },
+   "family": "temporal",
+   "index": 19,
+   "kind": "joint",
+   "lab_id": "temporal:10500000",
+   "step": 69,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 0
+   },
+   "family": "interaction",
+   "index": 0,
+   "kind": "single",
+   "lab_id": "interaction:10500000",
+   "step": 41,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "onyx": 0
+   },
+   "family": "interaction",
+   "index": 1,
+   "kind": "single",
+   "lab_id": "interaction:10500000",
+   "step": 42,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "onyx": 0
+   },
+   "family": "interaction",
+   "index": 2,
+   "kind": "joint",
+   "lab_id": "interaction:10500000",
+   "step": 43,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0
+   },
+   "family": "interaction",
+   "index": 3,
+   "kind": "single",
+   "lab_id": "interaction:10500000",
+   "step": 44,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "onyx": 1
+   },
+   "family": "interaction",
+   "index": 4,
+   "kind": "context",
+   "lab_id": "interaction:10500000",
+   "step": 45,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "bravo": 0
+   },
+   "family": "interaction",
+   "index": 5,
+   "kind": "joint",
+   "lab_id": "interaction:10500000",
+   "step": 46,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "harbor": 1
+   },
+   "family": "interaction",
+   "index": 6,
+   "kind": "context",
+   "lab_id": "interaction:10500000",
+   "step": 47,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "bravo": 0
+   },
+   "family": "interaction",
+   "index": 7,
+   "kind": "single",
+   "lab_id": "interaction:10500000",
+   "step": 48,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "harbor": 0
+   },
+   "family": "interaction",
+   "index": 8,
+   "kind": "joint",
+   "lab_id": "interaction:10500000",
+   "step": 49,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1
+   },
+   "family": "interaction",
+   "index": 9,
+   "kind": "single",
+   "lab_id": "interaction:10500000",
+   "step": 50,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "harbor": 1
+   },
+   "family": "interaction",
+   "index": 10,
+   "kind": "single",
+   "lab_id": "interaction:10500000",
+   "step": 51,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "onyx": 1
+   },
+   "family": "interaction",
+   "index": 11,
+   "kind": "single",
+   "lab_id": "interaction:10500000",
+   "step": 52,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "bravo": 2
+   },
+   "family": "interaction",
+   "index": 12,
+   "kind": "joint",
+   "lab_id": "interaction:10500000",
+   "step": 53,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "bravo": 3
+   },
+   "family": "interaction",
+   "index": 13,
+   "kind": "joint",
+   "lab_id": "interaction:10500000",
+   "step": 54,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "bravo": 2,
+    "harbor": 1
+   },
+   "family": "interaction",
+   "index": 14,
+   "kind": "joint",
+   "lab_id": "interaction:10500000",
+   "step": 55,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "harbor": 0
+   },
+   "family": "interaction",
+   "index": 15,
+   "kind": "joint",
+   "lab_id": "interaction:10500000",
+   "step": 56,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "bravo": 3,
+    "harbor": 1
+   },
+   "family": "interaction",
+   "index": 16,
+   "kind": "joint",
+   "lab_id": "interaction:10500000",
+   "step": 57,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "onyx": 0
+   },
+   "family": "interaction",
+   "index": 17,
+   "kind": "joint",
+   "lab_id": "interaction:10500000",
+   "step": 58,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "harbor": 1
+   },
+   "family": "interaction",
+   "index": 18,
+   "kind": "joint",
+   "lab_id": "interaction:10500000",
+   "step": 59,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "bravo": 0
+   },
+   "family": "interaction",
+   "index": 19,
+   "kind": "joint",
+   "lab_id": "interaction:10500000",
+   "step": 60,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "harbor": 1
+   },
+   "family": "confounded",
+   "index": 0,
+   "kind": "context",
+   "lab_id": "confounded:10500000",
+   "step": 41,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "onyx": 0
+   },
+   "family": "confounded",
+   "index": 1,
+   "kind": "single",
+   "lab_id": "confounded:10500000",
+   "step": 42,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "onyx": 1
+   },
+   "family": "confounded",
+   "index": 2,
+   "kind": "context",
+   "lab_id": "confounded:10500000",
+   "step": 43,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 0
+   },
+   "family": "confounded",
+   "index": 3,
+   "kind": "single",
+   "lab_id": "confounded:10500000",
+   "step": 44,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 0,
+    "onyx": 0
+   },
+   "family": "confounded",
+   "index": 4,
+   "kind": "joint",
+   "lab_id": "confounded:10500000",
+   "step": 45,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "harbor": 0
+   },
+   "family": "confounded",
+   "index": 5,
+   "kind": "joint",
+   "lab_id": "confounded:10500000",
+   "step": 46,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 0
+   },
+   "family": "confounded",
+   "index": 6,
+   "kind": "single",
+   "lab_id": "confounded:10500000",
+   "step": 47,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "onyx": 0
+   },
+   "family": "confounded",
+   "index": 7,
+   "kind": "joint",
+   "lab_id": "confounded:10500000",
+   "step": 48,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 1
+   },
+   "family": "confounded",
+   "index": 8,
+   "kind": "single",
+   "lab_id": "confounded:10500000",
+   "step": 49,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 1
+   },
+   "family": "confounded",
+   "index": 9,
+   "kind": "single",
+   "lab_id": "confounded:10500000",
+   "step": 50,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "harbor": 0
+   },
+   "family": "confounded",
+   "index": 10,
+   "kind": "joint",
+   "lab_id": "confounded:10500000",
+   "step": 51,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "alpha": 1,
+    "onyx": 0
+   },
+   "family": "confounded",
+   "index": 11,
+   "kind": "joint",
+   "lab_id": "confounded:10500000",
+   "step": 52,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "harbor": 1,
+    "onyx": 1
+   },
+   "family": "confounded",
+   "index": 12,
+   "kind": "joint",
+   "lab_id": "confounded:10500000",
+   "step": 53,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "harbor": 1
+   },
+   "family": "confounded",
+   "index": 13,
+   "kind": "joint",
+   "lab_id": "confounded:10500000",
+   "step": 54,
+   "steps": 1,
+   "target": 1
+  },
+  {
+   "assignment": {
+    "harbor": 1,
+    "onyx": 0
+   },
+   "family": "confounded",
+   "index": 14,
+   "kind": "joint",
+   "lab_id": "confounded:10500000",
+   "step": 55,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "onyx": 1
+   },
+   "family": "confounded",
+   "index": 15,
+   "kind": "single",
+   "lab_id": "confounded:10500000",
+   "step": 56,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "alpha": 0,
+    "onyx": 1
+   },
+   "family": "confounded",
+   "index": 16,
+   "kind": "joint",
+   "lab_id": "confounded:10500000",
+   "step": 57,
+   "steps": 1,
+   "target": 0
+  },
+  {
+   "assignment": {
+    "harbor": 0,
+    "onyx": 1
+   },
+   "family": "confounded",
+   "index": 17,
+   "kind": "joint",
+   "lab_id": "confounded:10500000",
+   "step": 58,
+   "steps": 1,
+   "target": 0
+  }
+ ],
+ "schema": "cain.e109.experiment_ledger.v1"
+}

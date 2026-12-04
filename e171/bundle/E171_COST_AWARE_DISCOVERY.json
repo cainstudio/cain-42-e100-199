@@ -1,0 +1,109 @@
+{
+  "arms": {
+    "P0_frozen": {
+      "discoveries_per_1k_evals": 4.8611,
+      "discoveries_per_cpu_s": 8.9491,
+      "false_promotions": 0,
+      "gain_per_1k_evals": 0.0,
+      "gain_vs_P0": 0.0,
+      "mean_quality": 0.59155,
+      "pareto_optimal": false,
+      "quality_non_inferior_vs_P0": true,
+      "total_evals": 7200,
+      "usd_cost": 0.0,
+      "verified_discoveries": 35,
+      "wall_s": 3.911
+    },
+    "P10_best_frozen_equal_compute": {
+      "discoveries_per_1k_evals": 9.1667,
+      "discoveries_per_cpu_s": 17.9935,
+      "false_promotions": 0,
+      "gain_per_1k_evals": 0.02261,
+      "gain_vs_P0": 0.16282,
+      "mean_quality": 0.75437,
+      "pareto_optimal": false,
+      "quality_non_inferior_vs_P0": true,
+      "total_evals": 7200,
+      "usd_cost": 0.0,
+      "verified_discoveries": 66,
+      "wall_s": 3.668
+    },
+    "P1_eval_and_select": {
+      "discoveries_per_1k_evals": 10.2778,
+      "discoveries_per_cpu_s": 21.2156,
+      "false_promotions": 0,
+      "gain_per_1k_evals": 0.02731,
+      "gain_vs_P0": 0.19662,
+      "mean_quality": 0.78817,
+      "pareto_optimal": true,
+      "quality_non_inferior_vs_P0": true,
+      "total_evals": 7200,
+      "usd_cost": 0.0,
+      "verified_discoveries": 74,
+      "wall_s": 3.488
+    },
+    "P2_explore_integrate_eval_free": {
+      "discoveries_per_1k_evals": 10.1389,
+      "discoveries_per_cpu_s": 5.4633,
+      "false_promotions": 0,
+      "gain_per_1k_evals": 0.0266,
+      "gain_vs_P0": 0.19152,
+      "mean_quality": 0.78307,
+      "pareto_optimal": false,
+      "quality_non_inferior_vs_P0": true,
+      "total_evals": 7200,
+      "usd_cost": 0.0,
+      "verified_discoveries": 73,
+      "wall_s": 13.362
+    },
+    "P3_memory_guided_integrated": {
+      "discoveries_per_1k_evals": 10.1389,
+      "discoveries_per_cpu_s": 5.3767,
+      "false_promotions": 0,
+      "gain_per_1k_evals": 0.0266,
+      "gain_vs_P0": 0.19152,
+      "mean_quality": 0.78307,
+      "pareto_optimal": false,
+      "quality_non_inferior_vs_P0": true,
+      "total_evals": 7200,
+      "usd_cost": 0.0,
+      "verified_discoveries": 73,
+      "wall_s": 13.577
+    },
+    "P4_integrated_judgment_organism": {
+      "discoveries_per_1k_evals": 9.3056,
+      "discoveries_per_cpu_s": 6.0826,
+      "false_promotions": 0,
+      "gain_per_1k_evals": 0.02156,
+      "gain_vs_P0": 0.15522,
+      "mean_quality": 0.74677,
+      "pareto_optimal": false,
+      "quality_non_inferior_vs_P0": true,
+      "total_evals": 7200,
+      "usd_cost": 0.0,
+      "verified_discoveries": 67,
+      "wall_s": 11.015
+    },
+    "P9_frozen_2x_compute": {
+      "discoveries_per_1k_evals": 2.1528,
+      "discoveries_per_cpu_s": 2.9465,
+      "false_promotions": 0,
+      "gain_per_1k_evals": -0.00228,
+      "gain_vs_P0": -0.0329,
+      "mean_quality": 0.55865,
+      "pareto_optimal": false,
+      "quality_non_inferior_vs_P0": false,
+      "total_evals": 14400,
+      "usd_cost": 0.0,
+      "verified_discoveries": 31,
+      "wall_s": 10.521
+    }
+  },
+  "p0_baseline_quality": 0.59155,
+  "pareto_frontier_non_inferior": [
+    "P1_eval_and_select"
+  ],
+  "policy": "A cost reduction that violates the quality non-inferiority margin (-0.02) is rejected from the valid Pareto frontier.",
+  "quality_non_inferiority_margin": -0.02,
+  "schema": "cain42.e171.cost_aware_discovery.v1"
+}

@@ -1,0 +1,12 @@
+{
+  "seal_label": "OMEGA-000000147",
+  "seal_number": 147,
+  "verdict": "ALLOWED",
+  "authorizes": true,
+  "merkle_root": "2aaed5342bd7244e533a25c3f15254e565ce6f4566ca107fc75353aeb21d4d66",
+  "verifier": "verify_e196_offline.py: exit 0 \u00b7 E196 OFFLINE VERIFIER: 25/25 checks PASS",
+  "ip_flagged": 0,
+  "decision_id": "fd_29a3cf5fe66a49c5a79bdb76",
+  "sealed_at": "2026-11-24T18:00:58Z",
+  "bundle": "https://clawx.click/evidence/e196-adaptive-lml-gp-organism-2026-11-24/"
+}

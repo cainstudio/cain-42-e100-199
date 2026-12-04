@@ -1,0 +1,18 @@
+{
+ "fetched_at": "2026-11-24T12:32:30Z",
+ "sources": {
+  "APPS": "codeparrot/apps (Hendrycks et al. 2021), test split, difficulty=competition, stdin/stdout problems, up to 25 hidden tests each, seed 173",
+  "HumanEvalFix": "bigcode/humanevalpack python (Muennighoff et al. 2023): 164 human-written bugs injected into HumanEval solutions"
+ },
+ "splits": {
+  "apps_competition": {
+   "n": 60,
+   "sha256": "39ded5b2963c125562a9c81baf61c097a11f65d494aba8b987f146c4770cd984"
+  },
+  "humanevalfix": {
+   "n": 164,
+   "sha256": "8875058dc50fe3aea2cbd6d6b657c513844bf280df629d8f1224efc361dbc550"
+  }
+ },
+ "apps_validity_rule": "pool of 289 competition-level stdin problems shuffled with seed 173; kept the first 60 whose official reference solution (any of the first 3) passes the E173 sandbox harness; 96 tried; decided before any model call"
+}

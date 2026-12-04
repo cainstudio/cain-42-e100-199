@@ -1,0 +1,18 @@
+PASS manifest_file_hashes  [25 files, mismatched: []]
+PASS merkle_root  [58b9bff07fc2294140a8f67484b35e87bb4e00b634acfa274bbd4e3cc156eeab]
+PASS manifest_signature  [0b00fe53501740b3]
+PASS event_chain  [12396 events, head d974087012563b1c]
+PASS event_sequence_monotonic  [12396]
+PASS verdict_signatures  [1687 verdicts, bad: []]
+PASS verdict_statistics_recompute  [1641 recomputed, mismatches: []]
+PASS no_zero_p_values  [0 zero/non-finite p values]
+PASS confirmatory_analysis_recompute  [12 tests (OW1-OW7, H2-H4), mismatches: []]
+PASS no_duplicate_results_or_verdicts  [1888 completed, 1687 judged]
+PASS preregistration_precedes_start  [1898 started]
+PASS adversarial_fabrications_rejected  [49 audits, 46 rejected, 3 claims that were true, not rejected: []]
+PASS open_world_experiments_preregistered_E142  [1431 experiments]
+PASS drills_passed  [latest kill-switch=True, latest worker-crash=True; earlier failed/invalid records kept: 2]
+PASS gate_matrix_consistent  [{"BLOCKED": 2, "FAIL": 5, "PARTIAL": 11, "PASS": 21}]
+PASS status_invariants  [{"agi": "NOT ESTABLISHED", "independent_reproductions": 0, "neural_weights_modified": false, "official_benchmarks_run_in_e142": 0, "paid_api_usd": 0.0, "rsi": "EXPERIMENTAL"}]
+
+16/16 checks passed; 0 failed

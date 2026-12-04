@@ -1,0 +1,707 @@
+{
+ "arms": {
+  "e108": {
+   "correct": 44,
+   "false_discoveries": 1,
+   "fdr": 0.0233,
+   "mean_experiments": 19.69,
+   "n": 52,
+   "promotions": 43,
+   "rate": 0.8462,
+   "wilson": [
+    0.7248,
+    0.9199
+   ]
+  },
+  "e109": {
+   "correct": 44,
+   "false_discoveries": 0,
+   "fdr": 0.0,
+   "mean_experiments": 19.69,
+   "n": 52,
+   "promotions": 40,
+   "rate": 0.8462,
+   "wilson": [
+    0.7248,
+    0.9199
+   ]
+  },
+  "fixed": {
+   "correct": 47,
+   "false_discoveries": 1,
+   "fdr": 0.0233,
+   "mean_experiments": 19.69,
+   "n": 52,
+   "promotions": 43,
+   "rate": 0.9038,
+   "wilson": [
+    0.7939,
+    0.9582
+   ]
+  },
+  "random": {
+   "correct": 43,
+   "false_discoveries": 0,
+   "fdr": 0.0,
+   "mean_experiments": 19.69,
+   "n": 52,
+   "promotions": 40,
+   "rate": 0.8269,
+   "wilson": [
+    0.7027,
+    0.9062
+   ]
+  },
+  "uncertainty": {
+   "correct": 46,
+   "false_discoveries": 1,
+   "fdr": 0.0233,
+   "mean_experiments": 19.69,
+   "n": 52,
+   "promotions": 43,
+   "rate": 0.8846,
+   "wilson": [
+    0.7703,
+    0.946
+   ]
+  }
+ },
+ "families": {
+  "e108": {
+   "conditional": {
+    "correct": 3,
+    "n": 4,
+    "rate": 0.75,
+    "wilson": [
+     0.3006,
+     0.9544
+    ]
+   },
+   "confounded": {
+    "correct": 8,
+    "n": 8,
+    "rate": 1.0,
+    "wilson": [
+     0.6756,
+     1.0
+    ]
+   },
+   "dependency": {
+    "correct": 4,
+    "n": 4,
+    "rate": 1.0,
+    "wilson": [
+     0.5101,
+     1.0
+    ]
+   },
+   "interaction": {
+    "correct": 8,
+    "n": 8,
+    "rate": 1.0,
+    "wilson": [
+     0.6756,
+     1.0
+    ]
+   },
+   "null": {
+    "correct": 4,
+    "n": 4,
+    "rate": 1.0,
+    "wilson": [
+     0.5101,
+     1.0
+    ]
+   },
+   "resource": {
+    "correct": 4,
+    "n": 4,
+    "rate": 1.0,
+    "wilson": [
+     0.5101,
+     1.0
+    ]
+   },
+   "shuffled": {
+    "correct": 3,
+    "n": 4,
+    "rate": 0.75,
+    "wilson": [
+     0.3006,
+     0.9544
+    ]
+   },
+   "state": {
+    "correct": 4,
+    "n": 4,
+    "rate": 1.0,
+    "wilson": [
+     0.5101,
+     1.0
+    ]
+   },
+   "temporal": {
+    "correct": 4,
+    "n": 8,
+    "rate": 0.5,
+    "wilson": [
+     0.2152,
+     0.7848
+    ]
+   },
+   "threshold": {
+    "correct": 2,
+    "n": 4,
+    "rate": 0.5,
+    "wilson": [
+     0.15,
+     0.85
+    ]
+   }
+  },
+  "e109": {
+   "conditional": {
+    "correct": 3,
+    "n": 4,
+    "rate": 0.75,
+    "wilson": [
+     0.3006,
+     0.9544
+    ]
+   },
+   "confounded": {
+    "correct": 8,
+    "n": 8,
+    "rate": 1.0,
+    "wilson": [
+     0.6756,
+     1.0
+    ]
+   },
+   "dependency": {
+    "correct": 4,
+    "n": 4,
+    "rate": 1.0,
+    "wilson": [
+     0.5101,
+     1.0
+    ]
+   },
+   "interaction": {
+    "correct": 8,
+    "n": 8,
+    "rate": 1.0,
+    "wilson": [
+     0.6756,
+     1.0
+    ]
+   },
+   "null": {
+    "correct": 4,
+    "n": 4,
+    "rate": 1.0,
+    "wilson": [
+     0.5101,
+     1.0
+    ]
+   },
+   "resource": {
+    "correct": 4,
+    "n": 4,
+    "rate": 1.0,
+    "wilson": [
+     0.5101,
+     1.0
+    ]
+   },
+   "shuffled": {
+    "correct": 4,
+    "n": 4,
+    "rate": 1.0,
+    "wilson": [
+     0.5101,
+     1.0
+    ]
+   },
+   "state": {
+    "correct": 3,
+    "n": 4,
+    "rate": 0.75,
+    "wilson": [
+     0.3006,
+     0.9544
+    ]
+   },
+   "temporal": {
+    "correct": 4,
+    "n": 8,
+    "rate": 0.5,
+    "wilson": [
+     0.2152,
+     0.7848
+    ]
+   },
+   "threshold": {
+    "correct": 2,
+    "n": 4,
+    "rate": 0.5,
+    "wilson": [
+     0.15,
+     0.85
+    ]
+   }
+  },
+  "fixed": {
+   "conditional": {
+    "correct": 4,
+    "n": 4,
+    "rate": 1.0,
+    "wilson": [
+     0.5101,
+     1.0
+    ]
+   },
+   "confounded": {
+    "correct": 8,
+    "n": 8,
+    "rate": 1.0,
+    "wilson": [
+     0.6756,
+     1.0
+    ]
+   },
+   "dependency": {
+    "correct": 4,
+    "n": 4,
+    "rate": 1.0,
+    "wilson": [
+     0.5101,
+     1.0
+    ]
+   },
+   "interaction": {
+    "correct": 8,
+    "n": 8,
+    "rate": 1.0,
+    "wilson": [
+     0.6756,
+     1.0
+    ]
+   },
+   "null": {
+    "correct": 4,
+    "n": 4,
+    "rate": 1.0,
+    "wilson": [
+     0.5101,
+     1.0
+    ]
+   },
+   "resource": {
+    "correct": 4,
+    "n": 4,
+    "rate": 1.0,
+    "wilson": [
+     0.5101,
+     1.0
+    ]
+   },
+   "shuffled": {
+    "correct": 3,
+    "n": 4,
+    "rate": 0.75,
+    "wilson": [
+     0.3006,
+     0.9544
+    ]
+   },
+   "state": {
+    "correct": 3,
+    "n": 4,
+    "rate": 0.75,
+    "wilson": [
+     0.3006,
+     0.9544
+    ]
+   },
+   "temporal": {
+    "correct": 7,
+    "n": 8,
+    "rate": 0.875,
+    "wilson": [
+     0.5291,
+     0.9776
+    ]
+   },
+   "threshold": {
+    "correct": 2,
+    "n": 4,
+    "rate": 0.5,
+    "wilson": [
+     0.15,
+     0.85
+    ]
+   }
+  },
+  "random": {
+   "conditional": {
+    "correct": 4,
+    "n": 4,
+    "rate": 1.0,
+    "wilson": [
+     0.5101,
+     1.0
+    ]
+   },
+   "confounded": {
+    "correct": 8,
+    "n": 8,
+    "rate": 1.0,
+    "wilson": [
+     0.6756,
+     1.0
+    ]
+   },
+   "dependency": {
+    "correct": 4,
+    "n": 4,
+    "rate": 1.0,
+    "wilson": [
+     0.5101,
+     1.0
+    ]
+   },
+   "interaction": {
+    "correct": 8,
+    "n": 8,
+    "rate": 1.0,
+    "wilson": [
+     0.6756,
+     1.0
+    ]
+   },
+   "null": {
+    "correct": 4,
+    "n": 4,
+    "rate": 1.0,
+    "wilson": [
+     0.5101,
+     1.0
+    ]
+   },
+   "resource": {
+    "correct": 4,
+    "n": 4,
+    "rate": 1.0,
+    "wilson": [
+     0.5101,
+     1.0
+    ]
+   },
+   "shuffled": {
+    "correct": 4,
+    "n": 4,
+    "rate": 1.0,
+    "wilson": [
+     0.5101,
+     1.0
+    ]
+   },
+   "state": {
+    "correct": 2,
+    "n": 4,
+    "rate": 0.5,
+    "wilson": [
+     0.15,
+     0.85
+    ]
+   },
+   "temporal": {
+    "correct": 3,
+    "n": 8,
+    "rate": 0.375,
+    "wilson": [
+     0.1368,
+     0.6943
+    ]
+   },
+   "threshold": {
+    "correct": 2,
+    "n": 4,
+    "rate": 0.5,
+    "wilson": [
+     0.15,
+     0.85
+    ]
+   }
+  },
+  "uncertainty": {
+   "conditional": {
+    "correct": 4,
+    "n": 4,
+    "rate": 1.0,
+    "wilson": [
+     0.5101,
+     1.0
+    ]
+   },
+   "confounded": {
+    "correct": 8,
+    "n": 8,
+    "rate": 1.0,
+    "wilson": [
+     0.6756,
+     1.0
+    ]
+   },
+   "dependency": {
+    "correct": 4,
+    "n": 4,
+    "rate": 1.0,
+    "wilson": [
+     0.5101,
+     1.0
+    ]
+   },
+   "interaction": {
+    "correct": 8,
+    "n": 8,
+    "rate": 1.0,
+    "wilson": [
+     0.6756,
+     1.0
+    ]
+   },
+   "null": {
+    "correct": 4,
+    "n": 4,
+    "rate": 1.0,
+    "wilson": [
+     0.5101,
+     1.0
+    ]
+   },
+   "resource": {
+    "correct": 4,
+    "n": 4,
+    "rate": 1.0,
+    "wilson": [
+     0.5101,
+     1.0
+    ]
+   },
+   "shuffled": {
+    "correct": 3,
+    "n": 4,
+    "rate": 0.75,
+    "wilson": [
+     0.3006,
+     0.9544
+    ]
+   },
+   "state": {
+    "correct": 3,
+    "n": 4,
+    "rate": 0.75,
+    "wilson": [
+     0.3006,
+     0.9544
+    ]
+   },
+   "temporal": {
+    "correct": 6,
+    "n": 8,
+    "rate": 0.75,
+    "wilson": [
+     0.4093,
+     0.9285
+    ]
+   },
+   "threshold": {
+    "correct": 2,
+    "n": 4,
+    "rate": 0.5,
+    "wilson": [
+     0.15,
+     0.85
+    ]
+   }
+  }
+ },
+ "strongest_baseline": {
+  "conditional": {
+   "arm": "fixed",
+   "correct": 4,
+   "n": 4,
+   "rate": 1.0,
+   "wilson": [
+    0.5101,
+    1.0
+   ]
+  },
+  "confounded": {
+   "arm": "e108",
+   "correct": 8,
+   "n": 8,
+   "rate": 1.0,
+   "wilson": [
+    0.6756,
+    1.0
+   ]
+  },
+  "dependency": {
+   "arm": "e108",
+   "correct": 4,
+   "n": 4,
+   "rate": 1.0,
+   "wilson": [
+    0.5101,
+    1.0
+   ]
+  },
+  "interaction": {
+   "arm": "e108",
+   "correct": 8,
+   "n": 8,
+   "rate": 1.0,
+   "wilson": [
+    0.6756,
+    1.0
+   ]
+  },
+  "null": {
+   "arm": "e108",
+   "correct": 4,
+   "n": 4,
+   "rate": 1.0,
+   "wilson": [
+    0.5101,
+    1.0
+   ]
+  },
+  "resource": {
+   "arm": "e108",
+   "correct": 4,
+   "n": 4,
+   "rate": 1.0,
+   "wilson": [
+    0.5101,
+    1.0
+   ]
+  },
+  "shuffled": {
+   "arm": "random",
+   "correct": 4,
+   "n": 4,
+   "rate": 1.0,
+   "wilson": [
+    0.5101,
+    1.0
+   ]
+  },
+  "state": {
+   "arm": "e108",
+   "correct": 4,
+   "n": 4,
+   "rate": 1.0,
+   "wilson": [
+    0.5101,
+    1.0
+   ]
+  },
+  "temporal": {
+   "arm": "fixed",
+   "correct": 7,
+   "n": 8,
+   "rate": 0.875,
+   "wilson": [
+    0.5291,
+    0.9776
+   ]
+  },
+  "threshold": {
+   "arm": "e108",
+   "correct": 2,
+   "n": 4,
+   "rate": 0.5,
+   "wilson": [
+    0.15,
+    0.85
+   ]
+  }
+ },
+ "vs_e109": {
+  "e108": {
+   "e108_only": 3,
+   "e109_only": 3,
+   "experiments_sign": {
+    "neg": 0,
+    "p": 1.0,
+    "pos": 0
+   },
+   "mcnemar_p": 1.0,
+   "mean_experiments_arm": 19.69,
+   "mean_experiments_e109": 19.69,
+   "paired_n": 52,
+   "rate_diff": {
+    "hi": 0.096154,
+    "lo": -0.096154,
+    "mean": 0.0
+   }
+  },
+  "fixed": {
+   "e109_only": 1,
+   "experiments_sign": {
+    "neg": 0,
+    "p": 1.0,
+    "pos": 0
+   },
+   "fixed_only": 4,
+   "mcnemar_p": 0.375,
+   "mean_experiments_arm": 19.69,
+   "mean_experiments_e109": 19.69,
+   "paired_n": 52,
+   "rate_diff": {
+    "hi": 0.019231,
+    "lo": -0.153846,
+    "mean": -0.057692
+   }
+  },
+  "random": {
+   "e109_only": 3,
+   "experiments_sign": {
+    "neg": 0,
+    "p": 1.0,
+    "pos": 0
+   },
+   "mcnemar_p": 1.0,
+   "mean_experiments_arm": 19.69,
+   "mean_experiments_e109": 19.69,
+   "paired_n": 52,
+   "random_only": 2,
+   "rate_diff": {
+    "hi": 0.096154,
+    "lo": -0.057692,
+    "mean": 0.019231
+   }
+  },
+  "uncertainty": {
+   "e109_only": 1,
+   "experiments_sign": {
+    "neg": 0,
+    "p": 1.0,
+    "pos": 0
+   },
+   "mcnemar_p": 0.625,
+   "mean_experiments_arm": 19.69,
+   "mean_experiments_e109": 19.69,
+   "paired_n": 52,
+   "rate_diff": {
+    "hi": 0.038462,
+    "lo": -0.115385,
+    "mean": -0.038462
+   },
+   "uncertainty_only": 3
+  }
+ }
+}

@@ -1,0 +1,8 @@
+{
+  "agent_e147_py_sha256": "3faf9b31eda5bd4bfc1e75072e9506cd06e4f1bbdb1ba72d6208c50e552e0a50",
+  "agent_e148_py_sha256": "00cf3dd2d65cf52ab7ae30bcfb6c0ca8b4c081a9a7e2c37fb60a54edce32706e",
+  "g147_parent_json_sha256": "0659a610c5c74651d6f6e2b7d7dc5b35f330526b3a0572591f5238a258198ee7",
+  "git_commit": "0334ae549513e35a919f5e4ed5629790b60261c3",
+  "note": "G147-G0 produces bit-for-bit identical decisions under both e147/agent.py and e148/agent.py (verified by tests/unified_apex/test_e148_rsi.py).",
+  "parent_id": "G147-G0"
+}

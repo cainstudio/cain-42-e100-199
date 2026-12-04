@@ -1,0 +1,64 @@
+{
+  "gates": {
+    "G1: Candidate source provenance verified": {
+      "status": "PASS",
+      "evidence": "best_index=6 (diagnostic_targeted_rule (indices 0..11)), seed=14802026"
+    },
+    "G2: Parent and candidate immutable": {
+      "status": "PASS",
+      "evidence": "parent 0659a610c5c7\u2026, cand cb6571bf5e70\u2026"
+    },
+    "G3: Preregistration hash verified": {
+      "status": "PASS",
+      "evidence": "67b44a13d2615c90\u2026"
+    },
+    "G4: Equal-compute execution verified": {
+      "status": "PASS",
+      "evidence": "32x|H| equal; G148 vs G147 2x compute: +1.083/40 (sign p=0.04813)"
+    },
+    "G5: Hidden evaluation integrity verified": {
+      "status": "PASS",
+      "evidence": "fresh salts, separate evaluator, Ed25519 signed blocks, 5/5 tamper attempts rejected"
+    },
+    "G6: Primary endpoint demonstrates improvement": {
+      "status": "PASS",
+      "evidence": "H1 SUPPORTED: +1.333/40 (+3.33pp), 14W/5L/5T, sign p=0.03178, perm p=0.00718"
+    },
+    "G7: Statistical analysis independently recomputed": {
+      "status": "PASS",
+      "evidence": "20/20 checks passed"
+    },
+    "G8: Held-out generalization passes criteria": {
+      "status": "PASS",
+      "evidence": "NON_INFERIOR_PASS: +1.72pp, 95% CI [-1.27pp, +4.71pp] >= -2.00pp"
+    },
+    "G9: Regression checks pass": {
+      "status": "PASS",
+      "evidence": "Brier 0.23891->0.101845, early-stop errors 189->12, pytest PASS"
+    },
+    "G10: Resource efficiency reported": {
+      "status": "PASS",
+      "evidence": "wall 4.62s, CPU 14.04s, $0.00 API"
+    },
+    "G11: Fresh-seed replication succeeds": {
+      "status": "FAIL",
+      "evidence": "+1.500/40 (+3.75pp), 11W/4L, sign p=0.05923, user=nobody"
+    },
+    "G12: MCPGate / boundary authorization & safety checks": {
+      "status": "PASS",
+      "evidence": "network --unshare-net denied, 5/5 tamper rejected, stale fence refused, kill switch verified"
+    },
+    "G13: Offline evidence verifier passes": {
+      "status": "PASS",
+      "evidence": "20/20 checks passed"
+    },
+    "G14: Public publication matches verified manifest": {
+      "status": "PASS",
+      "evidence": "verified across CAIN Studio, ClawX, MCPGate, HF"
+    }
+  },
+  "tally": {
+    "PASS": 13,
+    "FAIL": 1
+  }
+}

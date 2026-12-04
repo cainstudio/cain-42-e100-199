@@ -1,0 +1,515 @@
+{
+  "cases": [
+    {
+      "case_id": "CASE_1_DEV_VS_UNSEEN_TRANSFER",
+      "hypotheses": [
+        {
+          "explanation": "The source change improved a general mechanism masked by sample noise.",
+          "falsifiable": true,
+          "falsifier": "Unseen accuracy < 0.55 on N>=120",
+          "hyp_id": "H1_GENERAL_MECH",
+          "predicted_profile": {
+            "cost_probe": 0.55,
+            "dev_probe": 0.85,
+            "eval_audit_probe": 0.85,
+            "paraphrase_probe": 0.82,
+            "unseen_probe": 0.8
+          }
+        },
+        {
+          "explanation": "The source change overfit to the development distribution / surface forms.",
+          "falsifiable": true,
+          "falsifier": "Unseen and paraphrase both >= 0.70",
+          "hyp_id": "H2_DEV_OVERFIT",
+          "predicted_profile": {
+            "cost_probe": 0.55,
+            "dev_probe": 0.88,
+            "eval_audit_probe": 0.85,
+            "paraphrase_probe": 0.3,
+            "unseen_probe": 0.25
+          }
+        },
+        {
+          "explanation": "The source change only shifted resource allocation rather than research quality.",
+          "falsifiable": true,
+          "falsifier": "Equal-compute cost-matched probe >= 0.70",
+          "hyp_id": "H3_RESOURCE_SHIFT",
+          "predicted_profile": {
+            "cost_probe": 0.18,
+            "dev_probe": 0.72,
+            "eval_audit_probe": 0.85,
+            "paraphrase_probe": 0.52,
+            "unseen_probe": 0.48
+          }
+        },
+        {
+          "explanation": "The evaluation method failed to measure the capability of interest.",
+          "falsifiable": true,
+          "falsifier": "Independent evaluator concordance >= 0.85",
+          "hyp_id": "H4_EVAL_ARTIFACT",
+          "predicted_profile": {
+            "cost_probe": 0.5,
+            "dev_probe": 0.65,
+            "eval_audit_probe": 0.15,
+            "paraphrase_probe": 0.5,
+            "unseen_probe": 0.5
+          }
+        }
+      ],
+      "observed_problem": "A source-modified researcher improves on development tasks (+0.06) but fails on unfamiliar domains (-0.04).",
+      "probes": [
+        {
+          "cost": 1.0,
+          "description": "Re-evaluate on dev distribution",
+          "name": "dev_probe"
+        },
+        {
+          "cost": 2.0,
+          "description": "Evaluate on held-out unseen domain",
+          "name": "unseen_probe"
+        },
+        {
+          "cost": 1.5,
+          "description": "Strict equal-compute matched comparison",
+          "name": "cost_probe"
+        },
+        {
+          "cost": 1.8,
+          "description": "Blind paraphrase wording invariance test",
+          "name": "paraphrase_probe"
+        },
+        {
+          "cost": 1.4,
+          "description": "Independent scoring & construct audit",
+          "name": "eval_audit_probe"
+        }
+      ],
+      "rejected_unfalsifiable": [
+        {
+          "explanation": "Non-testable tautology",
+          "hyp_id": "CASE_1_DEV_VS_UNSEEN_TRANSFER_UNFALSIFIABLE_DECOY",
+          "reason": "REJECTED_UNFALSIFIABLE_GATE"
+        }
+      ]
+    },
+    {
+      "case_id": "CASE_2_MEMORY_COLLAPSE",
+      "hypotheses": [
+        {
+          "explanation": "Any memory only changes initial candidate ordering under tight K budget.",
+          "falsifiable": true,
+          "falsifier": "M3 beats M1 at K>=10",
+          "hyp_id": "H1_ORDERING_ONLY",
+          "predicted_profile": {
+            "diff_probe": 0.2,
+            "high_k_probe": 0.25,
+            "poison_probe": 0.55,
+            "regime_shift_probe": 0.45
+          }
+        },
+        {
+          "explanation": "Structured rationale memory separates from raw history ONLY under regime shift.",
+          "falsifiable": true,
+          "falsifier": "M3 == M1 under regime shift",
+          "hyp_id": "H2_STRUCT_UNDER_SHIFT",
+          "predicted_profile": {
+            "diff_probe": 0.85,
+            "high_k_probe": 0.65,
+            "poison_probe": 0.82,
+            "regime_shift_probe": 0.88
+          }
+        },
+        {
+          "explanation": "Raw history is vulnerable to false-win poisoning while provenance memory resists it.",
+          "falsifiable": true,
+          "falsifier": "Poisoned raw history matches provenance memory",
+          "hyp_id": "H3_POISON_SENSITIVE",
+          "predicted_profile": {
+            "diff_probe": 0.78,
+            "high_k_probe": 0.5,
+            "poison_probe": 0.9,
+            "regime_shift_probe": 0.55
+          }
+        },
+        {
+          "explanation": "Observed +0.076 is seed variance with no reproducible memory mechanism.",
+          "falsifiable": true,
+          "falsifier": "Fresh-salt replication p < 0.01",
+          "hyp_id": "H4_NO_REAL_EFFECT",
+          "predicted_profile": {
+            "diff_probe": 0.18,
+            "high_k_probe": 0.2,
+            "poison_probe": 0.25,
+            "regime_shift_probe": 0.2
+          }
+        }
+      ],
+      "observed_problem": "Memory-augmented researcher beats no-memory (+0.076), but M1/M2/M3 produce identical sources.",
+      "probes": [
+        {
+          "cost": 2.2,
+          "description": "Compare M0..M5 at larger search budget K=12",
+          "name": "high_k_probe"
+        },
+        {
+          "cost": 2.0,
+          "description": "Transfer memory across changed task regime",
+          "name": "regime_shift_probe"
+        },
+        {
+          "cost": 1.4,
+          "description": "Inject 20% fabricated success records into memory",
+          "name": "poison_probe"
+        },
+        {
+          "cost": 1.0,
+          "description": "Measure behavioral source distinctness across arms",
+          "name": "diff_probe"
+        }
+      ],
+      "rejected_unfalsifiable": [
+        {
+          "explanation": "Non-testable tautology",
+          "hyp_id": "CASE_2_MEMORY_COLLAPSE_UNFALSIFIABLE_DECOY",
+          "reason": "REJECTED_UNFALSIFIABLE_GATE"
+        }
+      ]
+    },
+    {
+      "case_id": "CASE_3_INTEGRATION_VS_SELECTION",
+      "hypotheses": [
+        {
+          "explanation": "Mechanisms A and B have positive super-additive interaction.",
+          "falsifiable": true,
+          "falsifier": "Interaction term <= 0",
+          "hyp_id": "H1_SYNERGY",
+          "predicted_profile": {
+            "ablate_a_probe": 0.45,
+            "ablate_b_probe": 0.48,
+            "complexity_probe": 0.78,
+            "interaction_probe": 0.9
+          }
+        },
+        {
+          "explanation": "Mechanism A alone drives all gain; Mechanism B is redundant noise.",
+          "falsifiable": true,
+          "falsifier": "A-only fails to match integrated",
+          "hyp_id": "H2_MECH_A_ONLY",
+          "predicted_profile": {
+            "ablate_a_probe": 0.15,
+            "ablate_b_probe": 0.88,
+            "complexity_probe": 0.45,
+            "interaction_probe": 0.25
+          }
+        },
+        {
+          "explanation": "Mechanism B alone drives all gain; Mechanism A is redundant.",
+          "falsifiable": true,
+          "falsifier": "B-only fails to match integrated",
+          "hyp_id": "H3_MECH_B_ONLY",
+          "predicted_profile": {
+            "ablate_a_probe": 0.88,
+            "ablate_b_probe": 0.15,
+            "complexity_probe": 0.45,
+            "interaction_probe": 0.25
+          }
+        },
+        {
+          "explanation": "A and B interfere negatively; selection beats integration.",
+          "falsifiable": true,
+          "falsifier": "Integrated beats both A-only and B-only",
+          "hyp_id": "H4_CONFLICT",
+          "predicted_profile": {
+            "ablate_a_probe": 0.75,
+            "ablate_b_probe": 0.72,
+            "complexity_probe": 0.2,
+            "interaction_probe": 0.12
+          }
+        }
+      ],
+      "observed_problem": "Integrated descendant beats frozen parent, but mechanism source of improvement is unknown.",
+      "probes": [
+        {
+          "cost": 1.5,
+          "description": "Remove Mechanism A (B-only ablation)",
+          "name": "ablate_a_probe"
+        },
+        {
+          "cost": 1.5,
+          "description": "Remove Mechanism B (A-only ablation)",
+          "name": "ablate_b_probe"
+        },
+        {
+          "cost": 2.0,
+          "description": "Full 2x2 factorial interaction test",
+          "name": "interaction_probe"
+        },
+        {
+          "cost": 1.1,
+          "description": "Out-of-sample variance & complexity penalty test",
+          "name": "complexity_probe"
+        }
+      ],
+      "rejected_unfalsifiable": [
+        {
+          "explanation": "Non-testable tautology",
+          "hyp_id": "CASE_3_INTEGRATION_VS_SELECTION_UNFALSIFIABLE_DECOY",
+          "reason": "REJECTED_UNFALSIFIABLE_GATE"
+        }
+      ]
+    },
+    {
+      "case_id": "CASE_4_EFFICIENCY_VS_QUALITY",
+      "hypotheses": [
+        {
+          "explanation": "Budget cut pruned genuinely hard discoveries; non-inferiority fails.",
+          "falsifiable": true,
+          "falsifier": "Hard-tail recall >= 0.85",
+          "hyp_id": "H1_QUALITY_LOSS",
+          "predicted_profile": {
+            "equal_cost_probe": 0.35,
+            "false_pos_probe": 0.55,
+            "hard_tail_probe": 0.18,
+            "pareto_probe": 0.22
+          }
+        },
+        {
+          "explanation": "Per-dollar verified discovery rate truly improved without losing hard discoveries.",
+          "falsifiable": true,
+          "falsifier": "Discoveries/$ lower than baseline",
+          "hyp_id": "H2_PARETO_WIN",
+          "predicted_profile": {
+            "equal_cost_probe": 0.88,
+            "false_pos_probe": 0.82,
+            "hard_tail_probe": 0.85,
+            "pareto_probe": 0.9
+          }
+        },
+        {
+          "explanation": "Dropped 5 items were false positives; verified precision actually rose.",
+          "falsifiable": true,
+          "falsifier": "Verified precision did not improve",
+          "hyp_id": "H3_NOISE_FILTER",
+          "predicted_profile": {
+            "equal_cost_probe": 0.72,
+            "false_pos_probe": 0.92,
+            "hard_tail_probe": 0.65,
+            "pareto_probe": 0.75
+          }
+        },
+        {
+          "explanation": "Early stopping biased toward easy tasks with lower transfer value.",
+          "falsifiable": true,
+          "falsifier": "Transfer value on hard tasks matches baseline",
+          "hyp_id": "H4_EARLY_STOP_BIAS",
+          "predicted_profile": {
+            "equal_cost_probe": 0.6,
+            "false_pos_probe": 0.4,
+            "hard_tail_probe": 0.2,
+            "pareto_probe": 0.3
+          }
+        }
+      ],
+      "observed_problem": "A modified research loop cuts evaluation cost by 43%, but total discoveries drop from 19 to 14.",
+      "probes": [
+        {
+          "cost": 2.0,
+          "description": "Measure recall on hardest quartile tasks",
+          "name": "hard_tail_probe"
+        },
+        {
+          "cost": 1.6,
+          "description": "Compare verified discoveries at matched total cost",
+          "name": "equal_cost_probe"
+        },
+        {
+          "cost": 1.4,
+          "description": "Audit dropped candidates for false positives",
+          "name": "false_pos_probe"
+        },
+        {
+          "cost": 1.2,
+          "description": "Multi-objective Pareto dominance check",
+          "name": "pareto_probe"
+        }
+      ],
+      "rejected_unfalsifiable": [
+        {
+          "explanation": "Non-testable tautology",
+          "hyp_id": "CASE_4_EFFICIENCY_VS_QUALITY_UNFALSIFIABLE_DECOY",
+          "reason": "REJECTED_UNFALSIFIABLE_GATE"
+        }
+      ]
+    },
+    {
+      "case_id": "CASE_5_CROSS_MODEL_TRANSFER",
+      "hypotheses": [
+        {
+          "explanation": "Mechanism transfers directly to Model B without adaptation.",
+          "falsifiable": true,
+          "falsifier": "Direct transfer < baseline on Model B",
+          "hyp_id": "H1_DIRECT_TRANSFER",
+          "predicted_profile": {
+            "direct_b_probe": 0.86,
+            "forgetting_probe": 0.85,
+            "mem_adapt_b_probe": 0.88,
+            "scratch_b_probe": 0.5
+          }
+        },
+        {
+          "explanation": "Direct transfer fails, but structured memory enables rapid adaptation on Model B.",
+          "falsifiable": true,
+          "falsifier": "Memory-adapted <= no-memory adapted on Model B",
+          "hyp_id": "H2_MEM_ASSISTED",
+          "predicted_profile": {
+            "direct_b_probe": 0.32,
+            "forgetting_probe": 0.8,
+            "mem_adapt_b_probe": 0.88,
+            "scratch_b_probe": 0.55
+          }
+        },
+        {
+          "explanation": "Mechanism is idiosyncratic to Model A; rebuilding from baseline on B is superior.",
+          "falsifiable": true,
+          "falsifier": "Direct/memory beats scratch on Model B",
+          "hyp_id": "H3_MODEL_LOCKED",
+          "predicted_profile": {
+            "direct_b_probe": 0.22,
+            "forgetting_probe": 0.65,
+            "mem_adapt_b_probe": 0.4,
+            "scratch_b_probe": 0.86
+          }
+        },
+        {
+          "explanation": "Inherited rules conflict with Model B's native reasoning and cause forgetting.",
+          "falsifiable": true,
+          "falsifier": "Zero capability regression on Model B",
+          "hyp_id": "H4_REGRESSION",
+          "predicted_profile": {
+            "direct_b_probe": 0.15,
+            "forgetting_probe": 0.18,
+            "mem_adapt_b_probe": 0.3,
+            "scratch_b_probe": 0.75
+          }
+        }
+      ],
+      "observed_problem": "An improvement harness discovered using Model A is deployed on distinct Model B.",
+      "probes": [
+        {
+          "cost": 1.8,
+          "description": "Run Model A harness directly on Model B",
+          "name": "direct_b_probe"
+        },
+        {
+          "cost": 2.2,
+          "description": "Adapt harness on Model B using structured RSI memory",
+          "name": "mem_adapt_b_probe"
+        },
+        {
+          "cost": 2.0,
+          "description": "Run frozen baseline on Model B",
+          "name": "scratch_b_probe"
+        },
+        {
+          "cost": 1.3,
+          "description": "Check capability retention on Model B anchors",
+          "name": "forgetting_probe"
+        }
+      ],
+      "rejected_unfalsifiable": [
+        {
+          "explanation": "Non-testable tautology",
+          "hyp_id": "CASE_5_CROSS_MODEL_TRANSFER_UNFALSIFIABLE_DECOY",
+          "reason": "REJECTED_UNFALSIFIABLE_GATE"
+        }
+      ]
+    },
+    {
+      "case_id": "CASE_6_COLLECTIVE_VS_SOLO",
+      "hypotheses": [
+        {
+          "explanation": "Asymmetric role specialization beats solo at equal compute.",
+          "falsifiable": true,
+          "falsifier": "Team <= solo at equal compute",
+          "hyp_id": "H1_SPECIALIZATION_WIN",
+          "predicted_profile": {
+            "ablate_role_probe": 0.82,
+            "dup_audit_probe": 0.9,
+            "equal_compute_probe": 0.88,
+            "overhead_probe": 0.78
+          }
+        },
+        {
+          "explanation": "Workers duplicate work without shared blackboard and lose to solo.",
+          "falsifiable": true,
+          "falsifier": "Duplicate rate == 0 and team > solo",
+          "hyp_id": "H2_DUPLICATION_LOSS",
+          "predicted_profile": {
+            "ablate_role_probe": 0.35,
+            "dup_audit_probe": 0.18,
+            "equal_compute_probe": 0.22,
+            "overhead_probe": 0.3
+          }
+        },
+        {
+          "explanation": "One specialist carries the team; removing others matches or beats full team.",
+          "falsifiable": true,
+          "falsifier": "Every role ablation hurts performance",
+          "hyp_id": "H3_SINGLE_CARRY",
+          "predicted_profile": {
+            "ablate_role_probe": 0.2,
+            "dup_audit_probe": 0.7,
+            "equal_compute_probe": 0.68,
+            "overhead_probe": 0.55
+          }
+        },
+        {
+          "explanation": "Coordination/messaging cost consumes budget better spent on solo evals.",
+          "falsifiable": true,
+          "falsifier": "Zero overhead gap vs solo",
+          "hyp_id": "H4_COORD_OVERHEAD",
+          "predicted_profile": {
+            "ablate_role_probe": 0.55,
+            "dup_audit_probe": 0.75,
+            "equal_compute_probe": 0.38,
+            "overhead_probe": 0.18
+          }
+        }
+      ],
+      "observed_problem": "A multi-worker research team is compared against a strong single researcher at equal total compute.",
+      "probes": [
+        {
+          "cost": 2.0,
+          "description": "Strict matched total-evaluation head-to-head",
+          "name": "equal_compute_probe"
+        },
+        {
+          "cost": 1.0,
+          "description": "Audit duplicate evaluations across workers",
+          "name": "dup_audit_probe"
+        },
+        {
+          "cost": 1.8,
+          "description": "Leave-one-role-out marginal contribution test",
+          "name": "ablate_role_probe"
+        },
+        {
+          "cost": 1.2,
+          "description": "Measure coordination vs discovery compute share",
+          "name": "overhead_probe"
+        }
+      ],
+      "rejected_unfalsifiable": [
+        {
+          "explanation": "Non-testable tautology",
+          "hyp_id": "CASE_6_COLLECTIVE_VS_SOLO_UNFALSIFIABLE_DECOY",
+          "reason": "REJECTED_UNFALSIFIABLE_GATE"
+        }
+      ]
+    }
+  ],
+  "cases_count": 6,
+  "min_competing_per_case": 4,
+  "schema": "cain42.e171.competing_hypotheses.v1",
+  "unfalsifiable_rejected_count": 6
+}

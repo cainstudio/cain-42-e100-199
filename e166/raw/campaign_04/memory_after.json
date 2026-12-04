@@ -1,0 +1,531 @@
+{
+ "episodic": [
+  {
+   "campaign": 0,
+   "intervention": "lexicon",
+   "dev_gain": 0.03537326736111111,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 0,
+   "intervention": "neg_scope",
+   "dev_gain": 0.024884250000000014,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 0,
+   "intervention": "uncertainty",
+   "dev_gain": 0.0,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 0,
+   "intervention": "retraction",
+   "dev_gain": 0.006112555555555561,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 0,
+   "intervention": "halving",
+   "dev_gain": 0.11498118750000001,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 0,
+   "intervention": "provenance",
+   "dev_gain": 0.009313506944444447,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 0,
+   "intervention": "shrink",
+   "dev_gain": 0.007414638888888891,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 1,
+   "intervention": "lexicon",
+   "dev_gain": 0.05582682638888888,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 1,
+   "intervention": "neg_scope",
+   "dev_gain": -0.008789062499999998,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 1,
+   "intervention": "uncertainty",
+   "dev_gain": 0.0,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 1,
+   "intervention": "retraction",
+   "dev_gain": 0.003237121527777779,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 1,
+   "intervention": "halving",
+   "dev_gain": 0.09053096527777776,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 1,
+   "intervention": "provenance",
+   "dev_gain": 0.0026403333333333313,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 1,
+   "intervention": "ucb",
+   "dev_gain": -0.052173756944444455,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 2,
+   "intervention": "lexicon",
+   "dev_gain": 0.03960503125,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 2,
+   "intervention": "neg_scope",
+   "dev_gain": 0.048574954861111096,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 2,
+   "intervention": "uncertainty",
+   "dev_gain": 0.0,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 2,
+   "intervention": "retraction",
+   "dev_gain": 0.006872111111111109,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 2,
+   "intervention": "halving",
+   "dev_gain": 0.15337456597222224,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 2,
+   "intervention": "provenance",
+   "dev_gain": 0.0036530729166666677,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 2,
+   "intervention": "shrink",
+   "dev_gain": 0.008626309027777777,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 3,
+   "intervention": "lexicon",
+   "dev_gain": 0.06363932638888889,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 3,
+   "intervention": "neg_scope",
+   "dev_gain": 0.028193722222222217,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 3,
+   "intervention": "uncertainty",
+   "dev_gain": 0.0,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 3,
+   "intervention": "retraction",
+   "dev_gain": 0.003870079861111108,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 3,
+   "intervention": "halving",
+   "dev_gain": 0.2273401597222222,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 3,
+   "intervention": "provenance",
+   "dev_gain": 0.0015371874999999958,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 3,
+   "intervention": "ucb",
+   "dev_gain": -0.05575446875000001,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 4,
+   "intervention": "lexicon",
+   "dev_gain": 0.07170501736111111,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 4,
+   "intervention": "neg_scope",
+   "dev_gain": 0.011863416666666673,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 4,
+   "intervention": "uncertainty",
+   "dev_gain": 0.0,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 4,
+   "intervention": "retraction",
+   "dev_gain": 0.0026041666666666665,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 4,
+   "intervention": "halving",
+   "dev_gain": 0.14646627083333333,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 4,
+   "intervention": "provenance",
+   "dev_gain": 0.004123267361111111,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  },
+  {
+   "campaign": 4,
+   "intervention": "ucb",
+   "dev_gain": -0.008608218750000002,
+   "categories": [
+    "requirement_missed",
+    "trap_followed",
+    "misled_by_report",
+    "search_shortfall"
+   ]
+  }
+ ],
+ "episodic_new": [],
+ "failure": {
+  "requirement_missed": {
+   "lexicon": 0.071705,
+   "neg_scope": 0.011863,
+   "uncertainty": 0.0,
+   "retraction": 0.002604,
+   "halving": 0.146466,
+   "provenance": 0.004123,
+   "shrink": 0.008626,
+   "halving+lexicon+provenance+retraction+shrink": 0.142216,
+   "ucb": -0.008608,
+   "halving+lexicon+provenance+retraction": 0.161657,
+   "halving+lexicon+neg_scope+provenance+retraction+shrink": 0.317527,
+   "halving+lexicon+neg_scope+provenance+retraction": 0.275897
+  },
+  "trap_followed": {
+   "lexicon": 0.071705,
+   "neg_scope": 0.011863,
+   "uncertainty": 0.0,
+   "retraction": 0.002604,
+   "halving": 0.146466,
+   "provenance": 0.004123,
+   "shrink": 0.008626,
+   "halving+lexicon+provenance+retraction+shrink": 0.142216,
+   "ucb": -0.008608,
+   "halving+lexicon+provenance+retraction": 0.161657,
+   "halving+lexicon+neg_scope+provenance+retraction+shrink": 0.317527,
+   "halving+lexicon+neg_scope+provenance+retraction": 0.275897
+  },
+  "misled_by_report": {
+   "lexicon": 0.071705,
+   "neg_scope": 0.011863,
+   "uncertainty": 0.0,
+   "retraction": 0.002604,
+   "halving": 0.146466,
+   "provenance": 0.004123,
+   "shrink": 0.008626,
+   "halving+lexicon+provenance+retraction+shrink": 0.142216,
+   "ucb": -0.008608,
+   "halving+lexicon+provenance+retraction": 0.161657,
+   "halving+lexicon+neg_scope+provenance+retraction+shrink": 0.317527,
+   "halving+lexicon+neg_scope+provenance+retraction": 0.275897
+  },
+  "search_shortfall": {
+   "lexicon": 0.071705,
+   "neg_scope": 0.011863,
+   "uncertainty": 0.0,
+   "retraction": 0.002604,
+   "halving": 0.146466,
+   "provenance": 0.004123,
+   "shrink": 0.008626,
+   "halving+lexicon+provenance+retraction+shrink": 0.142216,
+   "ucb": -0.008608,
+   "halving+lexicon+provenance+retraction": 0.161657,
+   "halving+lexicon+neg_scope+provenance+retraction+shrink": 0.317527,
+   "halving+lexicon+neg_scope+provenance+retraction": 0.275897
+  }
+ },
+ "verified": [
+  {
+   "campaign": 0,
+   "interventions": [
+    "halving",
+    "lexicon",
+    "provenance",
+    "retraction",
+    "shrink"
+   ],
+   "heldout_effect": 0.139142,
+   "ci95": [
+    0.084142,
+    0.194142
+   ],
+   "provenance": "campaign 0 held-out acceptance"
+  },
+  {
+   "campaign": 1,
+   "interventions": [
+    "halving",
+    "lexicon",
+    "provenance",
+    "retraction"
+   ],
+   "heldout_effect": 0.21705,
+   "ci95": [
+    0.153495,
+    0.280605
+   ],
+   "provenance": "campaign 1 held-out acceptance"
+  },
+  {
+   "campaign": 2,
+   "interventions": [
+    "halving",
+    "lexicon",
+    "neg_scope",
+    "provenance",
+    "retraction",
+    "shrink"
+   ],
+   "heldout_effect": 0.279622,
+   "ci95": [
+    0.210113,
+    0.349132
+   ],
+   "provenance": "campaign 2 held-out acceptance"
+  },
+  {
+   "campaign": 3,
+   "interventions": [
+    "halving",
+    "lexicon",
+    "neg_scope",
+    "provenance",
+    "retraction"
+   ],
+   "heldout_effect": 0.253924,
+   "ci95": [
+    0.195808,
+    0.31204
+   ],
+   "provenance": "campaign 3 held-out acceptance"
+  },
+  {
+   "campaign": 4,
+   "interventions": [
+    "halving",
+    "lexicon",
+    "neg_scope",
+    "provenance",
+    "retraction"
+   ],
+   "heldout_effect": 0.292752,
+   "ci95": [
+    0.2284,
+    0.357104
+   ],
+   "provenance": "campaign 4 held-out acceptance"
+  }
+ ],
+ "campaign": 5
+}

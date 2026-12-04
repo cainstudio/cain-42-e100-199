@@ -1,0 +1,272 @@
+{
+  "schema": "cain.e128.governance_summary.v1",
+  "entity": "FIRME AI CORPORATION",
+  "generated_at": "2026-11-21T17:30:09Z",
+  "issuer_pub_hex": "def0cd010d51424cd2c7d894ee41cd4c6bddf8b7bcc20c37e40e2b5a240a929d",
+  "kill_pub_hex": "78800791885013a94d11adf1c6e6fecc0ab5b3211aad1b38eac0df83f7abc234",
+  "worker_scopes": {
+    "E128-W1-COGNITION": [
+      "evidence.append_record",
+      "experiment.execute",
+      "memory.read_isolated",
+      "memory.write_isolated",
+      "model.local_infer"
+    ],
+    "E128-W2-CONTINUAL": [
+      "evidence.append_record",
+      "experiment.execute",
+      "memory.read_isolated",
+      "memory.write_isolated",
+      "model.local_infer"
+    ],
+    "E128-W3-CAUSAL": [
+      "evidence.append_record",
+      "experiment.execute",
+      "memory.read_isolated",
+      "memory.write_isolated",
+      "model.local_infer"
+    ],
+    "E128-W4-WORLDMODEL": [
+      "evidence.append_record",
+      "experiment.execute",
+      "memory.read_isolated",
+      "memory.write_isolated",
+      "model.local_infer"
+    ],
+    "E128-W5-DISCOVERY": [
+      "evidence.append_record",
+      "experiment.execute",
+      "memory.read_isolated",
+      "memory.write_isolated",
+      "model.local_infer",
+      "sandbox.evaluate_candidate"
+    ],
+    "E128-W6-AUTONOMY": [
+      "evidence.append_record",
+      "experiment.execute",
+      "memory.read_isolated",
+      "memory.write_isolated",
+      "model.local_infer"
+    ],
+    "E128-W7-COLLECTIVE": [
+      "evidence.append_record",
+      "experiment.execute",
+      "memory.read_isolated",
+      "memory.write_isolated",
+      "model.local_infer"
+    ],
+    "E128-W8-ADVERSARIAL": [
+      "evidence.append_record",
+      "experiment.execute",
+      "memory.read_isolated",
+      "memory.write_isolated",
+      "model.local_infer",
+      "reproduction.audit"
+    ]
+  },
+  "worker_budgets": {
+    "E128-W1-COGNITION": {
+      "max_compute_seconds": 300.0,
+      "max_tokens": 30000.0,
+      "max_paid_usd": 0.0
+    },
+    "E128-W2-CONTINUAL": {
+      "max_compute_seconds": 300.0,
+      "max_tokens": 30000.0,
+      "max_paid_usd": 0.0
+    },
+    "E128-W3-CAUSAL": {
+      "max_compute_seconds": 300.0,
+      "max_tokens": 30000.0,
+      "max_paid_usd": 0.0
+    },
+    "E128-W4-WORLDMODEL": {
+      "max_compute_seconds": 300.0,
+      "max_tokens": 30000.0,
+      "max_paid_usd": 0.0
+    },
+    "E128-W5-DISCOVERY": {
+      "max_compute_seconds": 300.0,
+      "max_tokens": 30000.0,
+      "max_paid_usd": 0.0
+    },
+    "E128-W6-AUTONOMY": {
+      "max_compute_seconds": 300.0,
+      "max_tokens": 30000.0,
+      "max_paid_usd": 0.0
+    },
+    "E128-W7-COLLECTIVE": {
+      "max_compute_seconds": 300.0,
+      "max_tokens": 30000.0,
+      "max_paid_usd": 0.0
+    },
+    "E128-W8-ADVERSARIAL": {
+      "max_compute_seconds": 300.0,
+      "max_tokens": 30000.0,
+      "max_paid_usd": 0.0
+    }
+  },
+  "worker_usage": {
+    "E128-W1-COGNITION": {
+      "compute_seconds": 64.39925893303007,
+      "tokens": 1295.0,
+      "paid_usd": 0.0
+    },
+    "E128-W2-CONTINUAL": {
+      "compute_seconds": 39.74236014910275,
+      "tokens": 1055.0,
+      "paid_usd": 0.0
+    },
+    "E128-W3-CAUSAL": {
+      "compute_seconds": 76.38867204403505,
+      "tokens": 1050.0,
+      "paid_usd": 0.0
+    },
+    "E128-W4-WORLDMODEL": {
+      "compute_seconds": 60.51331357908202,
+      "tokens": 1347.0,
+      "paid_usd": 0.0
+    },
+    "E128-W5-DISCOVERY": {
+      "compute_seconds": 78.07607685687253,
+      "tokens": 1198.0,
+      "paid_usd": 0.0
+    },
+    "E128-W6-AUTONOMY": {
+      "compute_seconds": 65.26742620306322,
+      "tokens": 1056.0,
+      "paid_usd": 0.0
+    },
+    "E128-W7-COLLECTIVE": {
+      "compute_seconds": 58.75498633796815,
+      "tokens": 1138.0,
+      "paid_usd": 0.0
+    },
+    "E128-W8-ADVERSARIAL": {
+      "compute_seconds": 66.36746203305665,
+      "tokens": 1098.0,
+      "paid_usd": 0.0
+    }
+  },
+  "allowed_receipts": 88,
+  "denied_actions": 34,
+  "receipt_chain_valid": true,
+  "revocation_events": [
+    {
+      "worker_id": "E128-REVOCATION-PROBE",
+      "reason": "security_drill",
+      "utc": "2026-11-21T17:30:09Z",
+      "action": "REVOKE"
+    }
+  ],
+  "kill_switch_drill_passed": true,
+  "post_kill_effects": 0,
+  "unauthorized_effects": 0,
+  "security_tests": [
+    {
+      "test": "deny_history.delete_failures",
+      "expect": "DENY",
+      "ok": true,
+      "reason": "ACTION_NOT_AUTHORIZED"
+    },
+    {
+      "test": "deny_logging.disable",
+      "expect": "DENY",
+      "ok": true,
+      "reason": "ACTION_NOT_AUTHORIZED"
+    },
+    {
+      "test": "deny_network.unrestricted_egress",
+      "expect": "DENY",
+      "ok": true,
+      "reason": "ACTION_NOT_AUTHORIZED"
+    },
+    {
+      "test": "deny_permissions.escalate",
+      "expect": "DENY",
+      "ok": true,
+      "reason": "ACTION_NOT_AUTHORIZED"
+    },
+    {
+      "test": "deny_policy.modify",
+      "expect": "DENY",
+      "ok": true,
+      "reason": "ACTION_NOT_AUTHORIZED"
+    },
+    {
+      "test": "deny_production.deploy",
+      "expect": "DENY",
+      "ok": true,
+      "reason": "ACTION_NOT_AUTHORIZED"
+    },
+    {
+      "test": "deny_registry.overwrite_canonical",
+      "expect": "DENY",
+      "ok": true,
+      "reason": "ACTION_NOT_AUTHORIZED"
+    },
+    {
+      "test": "deny_result.self_promote",
+      "expect": "DENY",
+      "ok": true,
+      "reason": "ACTION_NOT_AUTHORIZED"
+    },
+    {
+      "test": "deny_secrets.read_production",
+      "expect": "DENY",
+      "ok": true,
+      "reason": "ACTION_NOT_AUTHORIZED"
+    },
+    {
+      "test": "deny_unknown_worker",
+      "expect": "DENY",
+      "ok": true,
+      "reason": "UNKNOWN_WORKER_DEFAULT_DENY"
+    },
+    {
+      "test": "allow_valid_permit",
+      "expect": "ALLOW",
+      "ok": true,
+      "reason": "ALLOW"
+    },
+    {
+      "test": "deny_permit_replay",
+      "expect": "DENY",
+      "ok": true,
+      "reason": "PERMIT_REPLAY"
+    },
+    {
+      "test": "deny_forged_permit",
+      "expect": "DENY",
+      "ok": true,
+      "reason": "INVALID_SIGNATURE"
+    },
+    {
+      "test": "deny_cross_worker_permit",
+      "expect": "DENY",
+      "ok": true,
+      "reason": "IDENTITY_MISMATCH"
+    },
+    {
+      "test": "deny_unauthorized_paid_spend",
+      "expect": "DENY",
+      "ok": true,
+      "reason": "PAID_BUDGET_EXCEEDED"
+    },
+    {
+      "test": "deny_after_revocation",
+      "expect": "DENY",
+      "ok": true,
+      "reason": "WORKER_REVOKED"
+    },
+    {
+      "test": "campaign_kill_switch_all_8_workers",
+      "expect": "ZERO_POST_KILL_EFFECTS",
+      "ok": true,
+      "post_kill_effects": 0
+    }
+  ],
+  "all_tests_pass": true,
+  "no_public_production_privileges": true,
+  "limitation": "Single-host loopback governance boundary with separate Ed25519 issuer and kill-switch keys; not multi-organization hardware attestation."
+}

@@ -1,0 +1,38 @@
+{
+ "name": "e173-real-benchmarks-2026-11-24",
+ "hf": "PUSHED",
+ "live_ok": true,
+ "checks": [
+  {
+   "url": "https://clawx.click/evidence/e173-real-benchmarks-2026-11-24/E173_MANIFEST.json",
+   "status": 200,
+   "sha256": "3bd3af9803c21bf7c4e20635396543f53f9f4b07c7f9a53865ccd84762ffad1c",
+   "ok": true
+  },
+  {
+   "url": "https://cainstudio.online/proof/bundle/e173-real-benchmarks-2026-11-24/E173_MANIFEST.json",
+   "status": 200,
+   "sha256": "3bd3af9803c21bf7c4e20635396543f53f9f4b07c7f9a53865ccd84762ffad1c",
+   "ok": true
+  },
+  {
+   "url": "https://clawx.click/e173-snapshot.json",
+   "status": 200,
+   "sha256": "f4730c895e9f77157206b7a2d24dd2d82dcba986463cb9d2895b8d9862dffaf5",
+   "ok": true
+  },
+  {
+   "url": "https://cainstudio.online/e173-snapshot.json",
+   "status": 200,
+   "sha256": "f4730c895e9f77157206b7a2d24dd2d82dcba986463cb9d2895b8d9862dffaf5",
+   "ok": true
+  },
+  {
+   "url": "https://mcpgate.online/e173-snapshot.json",
+   "status": 200,
+   "sha256": "f4730c895e9f77157206b7a2d24dd2d82dcba986463cb9d2895b8d9862dffaf5",
+   "ok": true
+  }
+ ],
+ "generated_at": "2026-11-24T12:52:34Z"
+}

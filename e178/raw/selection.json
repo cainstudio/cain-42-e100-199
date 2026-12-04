@@ -1,0 +1,12 @@
+{
+ "dev_accuracy": {
+  "direct": 0.5333333333333333,
+  "cot": 0.5583333333333333
+ },
+ "dev_wins_cot": 7,
+ "dev_losses_cot": 4,
+ "dev_sign_p": 0.2744140625,
+ "gated_choice": "direct",
+ "naive_choice": "cot",
+ "at": "2026-11-24T14:08:29Z"
+}

@@ -1,0 +1,7 @@
+{
+ "schema": "cain.e126.env.commitment.v1",
+ "at": "2026-11-21T14:03:07Z",
+ "seed": 128,
+ "commitment": "7b568c647b9f6ac7d42f7f31371dfab037eecaa4cf82d4380fd7eb6f3466df45",
+ "note": "SHA-256 of the environment answer key before any candidate run."
+}

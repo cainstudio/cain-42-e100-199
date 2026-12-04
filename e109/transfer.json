@@ -1,0 +1,949 @@
+{
+ "conditional_to_null": {
+  "direction": "conditional_to_null",
+  "e109_only": 0,
+  "flat_correct": 8,
+  "flat_false_discoveries": 0,
+  "flat_only": 0,
+  "flat_rate": 1.0,
+  "kind": "NEGATIVE",
+  "mcnemar_p": 1.0,
+  "mean_experiments_flat": 20.0,
+  "mean_experiments_transfer": 20.0,
+  "n": 8,
+  "rate_diff": {
+   "hi": 0.0,
+   "lo": 0.0,
+   "mean": 0.0
+  },
+  "rows": [
+   {
+    "family": "null",
+    "flat": {
+     "abstained": true,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100000,
+    "spec": {
+     "family": "null",
+     "seed": 9100000
+    },
+    "transfer": {
+     "abstained": true,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    }
+   },
+   {
+    "family": "null",
+    "flat": {
+     "abstained": true,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100001,
+    "spec": {
+     "family": "null",
+     "seed": 9100001
+    },
+    "transfer": {
+     "abstained": true,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    }
+   },
+   {
+    "family": "null",
+    "flat": {
+     "abstained": true,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100002,
+    "spec": {
+     "family": "null",
+     "seed": 9100002
+    },
+    "transfer": {
+     "abstained": true,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    }
+   },
+   {
+    "family": "null",
+    "flat": {
+     "abstained": true,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100003,
+    "spec": {
+     "family": "null",
+     "seed": 9100003
+    },
+    "transfer": {
+     "abstained": true,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    }
+   },
+   {
+    "family": "null",
+    "flat": {
+     "abstained": true,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100004,
+    "spec": {
+     "family": "null",
+     "seed": 9100004
+    },
+    "transfer": {
+     "abstained": true,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    }
+   },
+   {
+    "family": "null",
+    "flat": {
+     "abstained": true,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100005,
+    "spec": {
+     "family": "null",
+     "seed": 9100005
+    },
+    "transfer": {
+     "abstained": true,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    }
+   },
+   {
+    "family": "null",
+    "flat": {
+     "abstained": true,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100006,
+    "spec": {
+     "family": "null",
+     "seed": 9100006
+    },
+    "transfer": {
+     "abstained": true,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    }
+   },
+   {
+    "family": "null",
+    "flat": {
+     "abstained": true,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100007,
+    "spec": {
+     "family": "null",
+     "seed": 9100007
+    },
+    "transfer": {
+     "abstained": true,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    }
+   }
+  ],
+  "source_runs": [
+   {
+    "correct": true,
+    "family": "conditional",
+    "rule": {
+     "form": "gate_ge",
+     "lag": 0,
+     "neg": false,
+     "params": [
+      1.5
+     ],
+     "parents": [
+      "harbor",
+      "alpha"
+     ]
+    },
+    "seed": 9000000
+   },
+   {
+    "correct": true,
+    "family": "conditional",
+    "rule": {
+     "form": "gate_ge",
+     "lag": 0,
+     "neg": false,
+     "params": [
+      1.5
+     ],
+     "parents": [
+      "indigo",
+      "bravo"
+     ]
+    },
+    "seed": 9000001
+   },
+   {
+    "correct": true,
+    "family": "conditional",
+    "rule": {
+     "form": "gate_ge",
+     "lag": 0,
+     "neg": false,
+     "params": [
+      1.5
+     ],
+     "parents": [
+      "juniper",
+      "cobalt"
+     ]
+    },
+    "seed": 9000002
+   }
+  ],
+  "template": {
+   "bonus": 12.0,
+   "cardinality": 2,
+   "cardinality_bonus": 4.0,
+   "form": "gate_ge",
+   "identification": "joint"
+  },
+  "transfer_correct": 8,
+  "transfer_false_discoveries": 0,
+  "transfer_rate": 1.0
+ },
+ "interaction_to_resource": {
+  "direction": "interaction_to_resource",
+  "e109_only": 0,
+  "flat_correct": 8,
+  "flat_false_discoveries": 0,
+  "flat_only": 0,
+  "flat_rate": 1.0,
+  "kind": "STRUCTURAL",
+  "mcnemar_p": 1.0,
+  "mean_experiments_flat": 20.0,
+  "mean_experiments_transfer": 20.0,
+  "n": 8,
+  "rate_diff": {
+   "hi": 0.0,
+   "lo": 0.0,
+   "mean": 0.0
+  },
+  "rows": [
+   {
+    "family": "resource",
+    "flat": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100000,
+    "spec": {
+     "family": "resource",
+     "seed": 9100000
+    },
+    "transfer": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    }
+   },
+   {
+    "family": "resource",
+    "flat": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100001,
+    "spec": {
+     "family": "resource",
+     "seed": 9100001
+    },
+    "transfer": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    }
+   },
+   {
+    "family": "resource",
+    "flat": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100002,
+    "spec": {
+     "family": "resource",
+     "seed": 9100002
+    },
+    "transfer": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    }
+   },
+   {
+    "family": "resource",
+    "flat": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100003,
+    "spec": {
+     "family": "resource",
+     "seed": 9100003
+    },
+    "transfer": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    }
+   },
+   {
+    "family": "resource",
+    "flat": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100004,
+    "spec": {
+     "family": "resource",
+     "seed": 9100004
+    },
+    "transfer": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    }
+   },
+   {
+    "family": "resource",
+    "flat": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100005,
+    "spec": {
+     "family": "resource",
+     "seed": 9100005
+    },
+    "transfer": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    }
+   },
+   {
+    "family": "resource",
+    "flat": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100006,
+    "spec": {
+     "family": "resource",
+     "seed": 9100006
+    },
+    "transfer": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    }
+   },
+   {
+    "family": "resource",
+    "flat": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100007,
+    "spec": {
+     "family": "resource",
+     "seed": 9100007
+    },
+    "transfer": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    }
+   }
+  ],
+  "source_runs": [
+   {
+    "correct": true,
+    "family": "interaction",
+    "rule": {
+     "form": "xor",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "alpha",
+      "harbor"
+     ]
+    },
+    "seed": 9000000
+   },
+   {
+    "correct": true,
+    "family": "interaction",
+    "rule": {
+     "form": "xor",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "bravo",
+      "indigo"
+     ]
+    },
+    "seed": 9000001
+   },
+   {
+    "correct": true,
+    "family": "interaction",
+    "rule": {
+     "form": "xor",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "cobalt",
+      "juniper"
+     ]
+    },
+    "seed": 9000002
+   }
+  ],
+  "template": {
+   "cardinality": 2,
+   "cardinality_bonus": 4.0,
+   "identification": "joint"
+  },
+  "transfer_correct": 8,
+  "transfer_false_discoveries": 0,
+  "transfer_rate": 1.0
+ },
+ "resource_to_dependency": {
+  "direction": "resource_to_dependency",
+  "e109_only": 0,
+  "flat_correct": 8,
+  "flat_false_discoveries": 0,
+  "flat_only": 0,
+  "flat_rate": 1.0,
+  "kind": "NEAR",
+  "mcnemar_p": 1.0,
+  "mean_experiments_flat": 20.0,
+  "mean_experiments_transfer": 12.0,
+  "n": 8,
+  "rate_diff": {
+   "hi": 0.0,
+   "lo": 0.0,
+   "mean": 0.0
+  },
+  "rows": [
+   {
+    "family": "dependency",
+    "flat": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100000,
+    "spec": {
+     "family": "dependency",
+     "seed": 9100000
+    },
+    "transfer": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 12,
+     "false_discovery": false
+    }
+   },
+   {
+    "family": "dependency",
+    "flat": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100001,
+    "spec": {
+     "family": "dependency",
+     "seed": 9100001
+    },
+    "transfer": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 12,
+     "false_discovery": false
+    }
+   },
+   {
+    "family": "dependency",
+    "flat": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100002,
+    "spec": {
+     "family": "dependency",
+     "seed": 9100002
+    },
+    "transfer": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 12,
+     "false_discovery": false
+    }
+   },
+   {
+    "family": "dependency",
+    "flat": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100003,
+    "spec": {
+     "family": "dependency",
+     "seed": 9100003
+    },
+    "transfer": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 12,
+     "false_discovery": false
+    }
+   },
+   {
+    "family": "dependency",
+    "flat": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100004,
+    "spec": {
+     "family": "dependency",
+     "seed": 9100004
+    },
+    "transfer": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 12,
+     "false_discovery": false
+    }
+   },
+   {
+    "family": "dependency",
+    "flat": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100005,
+    "spec": {
+     "family": "dependency",
+     "seed": 9100005
+    },
+    "transfer": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 12,
+     "false_discovery": false
+    }
+   },
+   {
+    "family": "dependency",
+    "flat": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100006,
+    "spec": {
+     "family": "dependency",
+     "seed": 9100006
+    },
+    "transfer": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 12,
+     "false_discovery": false
+    }
+   },
+   {
+    "family": "dependency",
+    "flat": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100007,
+    "spec": {
+     "family": "dependency",
+     "seed": 9100007
+    },
+    "transfer": {
+     "abstained": false,
+     "correct": true,
+     "experiments": 12,
+     "false_discovery": false
+    }
+   }
+  ],
+  "source_runs": [
+   {
+    "correct": true,
+    "family": "resource",
+    "rule": {
+     "form": "conjunction",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "alpha",
+      "harbor"
+     ]
+    },
+    "seed": 9000000
+   },
+   {
+    "correct": true,
+    "family": "resource",
+    "rule": {
+     "form": "conjunction",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "bravo",
+      "indigo"
+     ]
+    },
+    "seed": 9000001
+   },
+   {
+    "correct": true,
+    "family": "resource",
+    "rule": {
+     "form": "conjunction",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "cobalt",
+      "juniper"
+     ]
+    },
+    "seed": 9000002
+   }
+  ],
+  "template": {
+   "bonus": 12.0,
+   "cardinality": 2,
+   "cardinality_bonus": 4.0,
+   "form": "conjunction",
+   "identification": "joint"
+  },
+  "transfer_correct": 8,
+  "transfer_false_discoveries": 0,
+  "transfer_rate": 1.0
+ },
+ "temporal_to_state": {
+  "direction": "temporal_to_state",
+  "e109_only": 0,
+  "flat_correct": 0,
+  "flat_false_discoveries": 0,
+  "flat_only": 0,
+  "flat_rate": 0.0,
+  "kind": "STRATEGY",
+  "mcnemar_p": 1.0,
+  "mean_experiments_flat": 20.0,
+  "mean_experiments_transfer": 20.0,
+  "n": 8,
+  "rate_diff": {
+   "hi": 0.0,
+   "lo": 0.0,
+   "mean": 0.0
+  },
+  "rows": [
+   {
+    "family": "state",
+    "flat": {
+     "abstained": true,
+     "correct": false,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100000,
+    "spec": {
+     "family": "state",
+     "seed": 9100000
+    },
+    "transfer": {
+     "abstained": true,
+     "correct": false,
+     "experiments": 20,
+     "false_discovery": false
+    }
+   },
+   {
+    "family": "state",
+    "flat": {
+     "abstained": false,
+     "correct": false,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100001,
+    "spec": {
+     "family": "state",
+     "seed": 9100001
+    },
+    "transfer": {
+     "abstained": false,
+     "correct": false,
+     "experiments": 20,
+     "false_discovery": false
+    }
+   },
+   {
+    "family": "state",
+    "flat": {
+     "abstained": true,
+     "correct": false,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100002,
+    "spec": {
+     "family": "state",
+     "seed": 9100002
+    },
+    "transfer": {
+     "abstained": true,
+     "correct": false,
+     "experiments": 20,
+     "false_discovery": false
+    }
+   },
+   {
+    "family": "state",
+    "flat": {
+     "abstained": false,
+     "correct": false,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100003,
+    "spec": {
+     "family": "state",
+     "seed": 9100003
+    },
+    "transfer": {
+     "abstained": false,
+     "correct": false,
+     "experiments": 20,
+     "false_discovery": false
+    }
+   },
+   {
+    "family": "state",
+    "flat": {
+     "abstained": false,
+     "correct": false,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100004,
+    "spec": {
+     "family": "state",
+     "seed": 9100004
+    },
+    "transfer": {
+     "abstained": false,
+     "correct": false,
+     "experiments": 20,
+     "false_discovery": false
+    }
+   },
+   {
+    "family": "state",
+    "flat": {
+     "abstained": true,
+     "correct": false,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100005,
+    "spec": {
+     "family": "state",
+     "seed": 9100005
+    },
+    "transfer": {
+     "abstained": true,
+     "correct": false,
+     "experiments": 20,
+     "false_discovery": false
+    }
+   },
+   {
+    "family": "state",
+    "flat": {
+     "abstained": true,
+     "correct": false,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100006,
+    "spec": {
+     "family": "state",
+     "seed": 9100006
+    },
+    "transfer": {
+     "abstained": true,
+     "correct": false,
+     "experiments": 20,
+     "false_discovery": false
+    }
+   },
+   {
+    "family": "state",
+    "flat": {
+     "abstained": true,
+     "correct": false,
+     "experiments": 20,
+     "false_discovery": false
+    },
+    "seed": 9100007,
+    "spec": {
+     "family": "state",
+     "seed": 9100007
+    },
+    "transfer": {
+     "abstained": true,
+     "correct": false,
+     "experiments": 20,
+     "false_discovery": false
+    }
+   }
+  ],
+  "source_runs": [
+   {
+    "correct": false,
+    "family": "temporal",
+    "rule": {
+     "form": "copy",
+     "lag": 0,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "alpha"
+     ]
+    },
+    "seed": 9000000
+   },
+   {
+    "correct": true,
+    "family": "temporal",
+    "rule": {
+     "form": "delay",
+     "lag": 1,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "bravo"
+     ]
+    },
+    "seed": 9000001
+   },
+   {
+    "correct": true,
+    "family": "temporal",
+    "rule": {
+     "form": "delay",
+     "lag": 3,
+     "neg": false,
+     "params": [],
+     "parents": [
+      "cobalt"
+     ]
+    },
+    "seed": 9000002
+   }
+  ],
+  "template": {
+   "cardinality": 1,
+   "cardinality_bonus": 4.0,
+   "identification": "temporal"
+  },
+  "transfer_correct": 0,
+  "transfer_false_discoveries": 0,
+  "transfer_rate": 0.0
+ }
+}

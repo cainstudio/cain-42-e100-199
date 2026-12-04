@@ -1,0 +1,66 @@
+{
+  "champion_name": "G2_e159_vaulted",
+  "champion_sha256": "f5483549d7a70cc3ec6c72dc5b4e04458f60b56b9dfeeb70bdd8a9e5a9634e39",
+  "combined_vs_G0": {
+    "ci95": [
+      -0.11663,
+      0.03247
+    ],
+    "mean_ctrl": 0.6268,
+    "mean_diff": -0.04208,
+    "mean_treat": 0.58472,
+    "n": 160,
+    "p_one_sided_t": 0.8648733049589286,
+    "p_one_sided_wilcoxon": 0.8177446502289687,
+    "valid_ctrl": 160,
+    "valid_treat": 160
+  },
+  "g0_sha256": "9b529d5ef9204fd1af53025543357b22e91f9dedfb36ee5805954c3bda2d4d4f",
+  "n_per_domain": 80,
+  "n_total": 160,
+  "per_domain": {
+    "packing": {
+      "ci95": [
+        -0.12674,
+        -0.0034
+      ],
+      "err_champ": null,
+      "err_g0": null,
+      "mean_ctrl": 0.84316,
+      "mean_diff": -0.06507,
+      "mean_treat": 0.77809,
+      "n": 80,
+      "p_one_sided_t": 0.9790484210908095,
+      "p_one_sided_wilcoxon": 0.9318314289249396,
+      "unseen_domain": true,
+      "valid_ctrl": 80,
+      "valid_treat": 80
+    },
+    "realdata": {
+      "ci95": [
+        -0.15517,
+        0.11699
+      ],
+      "err_champ": null,
+      "err_g0": null,
+      "mean_ctrl": 0.41043,
+      "mean_diff": -0.01909,
+      "mean_treat": 0.39134,
+      "n": 80,
+      "p_one_sided_t": 0.6079728555516497,
+      "p_one_sided_wilcoxon": 0.49368035220112255,
+      "unseen_domain": true,
+      "valid_ctrl": 80,
+      "valid_treat": 80
+    }
+  },
+  "sandbox": "MCPGate + bwrap --unshare-all + AST guard",
+  "schema": "cain42.e161.unseen_code_transfer.v1",
+  "source_disclosure": "WITHHELD_BLACK_BOX_IP_VAULT; SHA-256 commitments only",
+  "tag": "sealed",
+  "unseen_domains": [
+    "packing",
+    "realdata"
+  ],
+  "wall_s": 244.04
+}

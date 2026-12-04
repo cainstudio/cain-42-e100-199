@@ -1,0 +1,175 @@
+{
+  "chronology": [
+    {
+      "evidence": "https://clawx.click/evidence/e135-rsi-2026-11-21/",
+      "evolution": "E135",
+      "id": "G135",
+      "source_parent": "G132 (E132 library engine)",
+      "track": "self-written program library (integer DSL)",
+      "verdict": "POSITIVE_BOUNDED_RSI"
+    },
+    {
+      "evidence": "https://clawx.click/evidence/e136-rsi-2026-11-21/",
+      "evolution": "E136",
+      "id": "G136",
+      "source_parent": "G135",
+      "track": "self-written program library (tier-12 scaling ceiling)",
+      "verdict": "PARTIAL (tier-12 unit 10/10, campaign 0/6)"
+    },
+    {
+      "evidence": "https://clawx.click/evidence/e137-branching-rsi-2026-11-21/",
+      "evolution": "E137",
+      "id": "G137",
+      "source_parent": "G136",
+      "track": "branching library RSI probe",
+      "verdict": "PARTIAL (unsigned local bundle)"
+    },
+    {
+      "evidence": "https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/",
+      "evolution": "E145",
+      "id": "G145",
+      "source_parent": "E145 G0 (new baseline)",
+      "track": "active-identification research agent (separate codebase from E135 DSL)",
+      "verdict": "NEGATIVE (sign-test rule rewarded early stopping: -0.0289)"
+    },
+    {
+      "evidence": "https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/",
+      "evolution": "E146",
+      "id": "G146",
+      "source_parent": "G145 G0",
+      "track": "active-identification research agent (mean-based acceptance safety filter)",
+      "verdict": "INCONCLUSIVE (1/96 promoted, false positive -0.045 on 120-task audit)"
+    },
+    {
+      "evidence": "https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/",
+      "evolution": "E147",
+      "id": "G147",
+      "source_parent": "G145/G146 G0 (bit-for-bit identical)",
+      "track": "active-identification research agent (diagnosing proposer + 3 genes)",
+      "verdict": "INCONCLUSIVE (H1 +0.0035, p=0.1753; 1/128 promoted)"
+    }
+  ],
+  "e145_sign_test_diagnosis": {
+    "failure_mechanism": "Per-task sign test rewarded stopping 1-2 queries earlier on already-solved easy tasks (+0.025/step), while dropping identification accuracy from 84.2% to 70-77% (-1.0 per miss), yielding net -0.0289 mean loss.",
+    "g0_budget_frac": 0.7382,
+    "g0_ident": 0.8417,
+    "g0_mean": 0.6202
+  },
+  "e146_false_positive_forensics": {
+    "audit_120_gain": -0.045,
+    "audit_120_unfamiliar": -0.055083,
+    "audit_ident_final_vs_g0": [
+      0.7916666666666666,
+      0.85
+    ],
+    "branch": "adaptive-5",
+    "experiment_id": "E141-e146_rsi-1c895dda5715",
+    "generation": 1,
+    "hidden_80_gain": 0.07
+  },
+  "e147_promoted_candidate_forensics": {
+    "audit_experiment_id": "E141-e147_rsi-970b3006c4aa",
+    "best_index": 17,
+    "branch": "diagnostic-2",
+    "candidate_config": {
+      "eps": 0.039694,
+      "n_cand": 32,
+      "noise": "fixed",
+      "repeat": 0,
+      "stop": 0.915511,
+      "stopper": "threshold",
+      "voi_scale": 0.491953,
+      "w_ig": 1.312263,
+      "w_novel": 0.0,
+      "w_split": 0.605035
+    },
+    "config_diff": {
+      "eps": {
+        "candidate": 0.039694,
+        "parent": 0.05
+      },
+      "stop": {
+        "candidate": 0.915511,
+        "parent": 0.95
+      },
+      "voi_scale": {
+        "candidate": 0.491953,
+        "parent": 1.0
+      },
+      "w_ig": {
+        "candidate": 1.312263,
+        "parent": 1.0
+      },
+      "w_split": {
+        "candidate": 0.605035,
+        "parent": 0.0
+      }
+    },
+    "dev_confirm_candidate": 0.594219,
+    "dev_confirm_parent": 0.586562,
+    "diagnosis_at_proposal": {
+      "right_efficient": 0.5,
+      "right_wasteful": 0.2266,
+      "wrong_early_stop": 0.1328,
+      "wrong_exhausted": 0.1406
+    },
+    "e147_final_audit_120": {
+      "hidden_gain": 0.028333,
+      "only_final_solved": 4,
+      "only_g0_solved": 2,
+      "paired_t": {
+        "df": 119,
+        "mean": 0.028333333,
+        "n": 120,
+        "p_one_sided": 0.08381264962496698,
+        "t": 1.388346
+      },
+      "solved_final": 97,
+      "solved_g0": 95,
+      "unfamiliar_gain": -0.01825,
+      "unfamiliar_solved_final": 78,
+      "unfamiliar_solved_g0": 81,
+      "unfamiliar_t": {
+        "df": 119,
+        "mean": -0.01825,
+        "n": 120,
+        "p_one_sided": 0.713199434177843,
+        "t": -0.564316
+      }
+    },
+    "e147_hidden_gate_80": {
+      "ident_child": 0.8375,
+      "ident_parent": 0.825,
+      "mean_gain": 0.02625,
+      "p_one_sided": 0.019695044513073762,
+      "t": 2.094836,
+      "unfamiliar_delta_40": -0.01975
+    },
+    "experiment_id": "E141-e147_rsi-8b04acf143c2",
+    "generation": 2,
+    "generation_submechanism": "random_exploration_tail (indices 12..23 of diagnostic arm; NOT targeted diagnostic rules 0..11)",
+    "leakage_check": "PASS \u2014 worker sandboxed with --tmpfs eval; evaluator salted hidden & audit sets independently; candidate saw dev tasks only.",
+    "mechanism_genes_changed": [],
+    "parent_config": {
+      "eps": 0.05,
+      "n_cand": 32,
+      "noise": "fixed",
+      "repeat": 0,
+      "stop": 0.95,
+      "stopper": "threshold",
+      "voi_scale": 1.0,
+      "w_ig": 1.0,
+      "w_novel": 0.0,
+      "w_split": 0.0
+    },
+    "phase1_assessment": "REJECTED FOR REUSE AS CONFIRMATORY E148 CANDIDATE: although authentically generated by CAIN without leakage, forensic inspection proved (1) best_index=17 came from the random perturbation tail rather than diagnostic mechanism selection, (2) zero mechanism genes changed (only scalar stop/eps/w_ig/w_split), (3) 34/38 audit wins came from saving ~0.3 queries via lower stop=0.9155 rather than higher verified discovery accuracy (97/120 vs 95/120), and (4) unfamiliar-domain score degraded (-0.01975 on 40 tasks, -0.01825 on 120 tasks, 78/120 vs 81/120 solved), right at the -0.02 non-inferiority boundary.",
+    "prereg_hash": "7a6a3ad821e8583f499aef4ba0de20f6a6c4ecc027ffbf9a78aaccf9a47740b4",
+    "result_hash": "8a8d72091bcbb3f208a590fbda9cb434a7e9ade88f4cfdf82f68bdab3f82c910",
+    "seed": 1795924494,
+    "what_changed": "Scalar experiment-selection & stopping parameters only (w_ig, w_split, eps, stop; voi_scale unused with threshold stopper). All 3 mechanism genes stayed at G0."
+  },
+  "entity": "FIRME AI CORPORATION",
+  "generated_at": "2026-11-22T18:25:26Z",
+  "note": "Evolution chronology is recorded separately from actual source-parent relationships.",
+  "schema": "cain42.e148.parent_candidate_lineage.v1"
+}

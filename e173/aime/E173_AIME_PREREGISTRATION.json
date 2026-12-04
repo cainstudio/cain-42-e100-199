@@ -1,0 +1,39 @@
+{
+ "schema": "cain42.e173.aime-addendum.v1",
+ "written_at": "2026-11-24T12:31:16Z",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "why": "Owner request: give CAIN-42 extremely hard maths. AIME is the qualifying round of the US Mathematical Olympiad; answers are integers 000-999.",
+ "data": {
+  "sources": [
+   "Maxwell-Jia/AIME_2024 (AIME 2024 I+II, 30 problems)",
+   "MathArena/aime_2025 (AIME 2025 I+II, 30 problems)"
+  ],
+  "n": 60,
+  "sha256": "31ac2e222fee4910e4a46698f147f89649b279730bd0c1c23bc1d813473fe783"
+ },
+ "processes": {
+  "theta0": {
+   "style": "direct",
+   "tool": "none",
+   "second": "none"
+  },
+  "theta_star": {
+   "second": "verify",
+   "style": "cot",
+   "tool": "none"
+  },
+  "theta_star_source": "artifacts/e173/raw/math_selection.json (selected on MATH development problems before any AIME problem was loaded)",
+  "math_selection_sha256": "8f4f76b910d9339caf84802cee7f65be7da6201ae9673285f0140f7d0ffce32c"
+ },
+ "hypothesis": {
+  "H5_aime": "self-selected minus original accuracy on all 60 AIME problems; SUPPORTED iff mean > 0, 95% CI > 0, one-sided p < 0.05; exact McNemar reported"
+ },
+ "scoring": "integer answer exact match after the E173 normaliser",
+ "model": "claude-haiku-5-5",
+ "call_cap_per_problem": 2,
+ "disclosures": [
+  "AIME 2024 and 2025 problems are public and may be in the model's training data.",
+  "n = 60 is small; a null result is likely to be INCONCLUSIVE rather than contradicted.",
+  "Same designed strategies as E173; no new process was searched on AIME."
+ ]
+}
